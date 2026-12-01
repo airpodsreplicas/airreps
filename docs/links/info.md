@@ -1,6 +1,6 @@
 ---
 title: "Where to Buy AirPods Replicas: Trusted Sellers"
-description: "Verified AirPods replica sellers (Earhive, HiCity, Jenny), typical prices, payment methods, Weidian/KakoBuy links, and ordering FAQs."
+description: "Verified AirPods replica sellers (Earhive, HiCity, Jenny), typical prices, payment methods, Weidian/ZentBuy links, and ordering FAQs."
 faq:
   - q: "Will I get a good quality unit?"
     a: "It is not possible to guarantee the quality of a unit, as it can vary even among units from the same seller. However, trusted sellers are generally known for offering good quality products."
@@ -13,7 +13,7 @@ faq:
   - q: "My card is not working. What should I do?"
     a: "Contact the seller to ask about alternative payment methods. Some methods like Wise do not offer buyer protection. You can also try a different card or purchase from a different seller."
   - q: "Why am I redirected to a crypto website when paying via Credit Card?"
-    a: "Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card buys crypto, which completes the order. If you want to avoid KYC, use KakoBuy, an agent that accepts regular credit cards without identity checks."
+    a: "Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card buys crypto, which completes the order. Prefer a regular checkout? Order through ZentBuy, an agent that accepts PayPal and international credit/debit cards."
 ---
 
 # Where to Buy AirPods Replicas
@@ -89,13 +89,13 @@ HiCity's Alipay payments go straight to the seller and are confirmed by hand, so
 HiCity's OnlyPay methods depend on the billing country: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX and Boleto (BR). These country options come from HiCity's cashier and were last checked against completed payments on 29 October 2026. OnlyPay confirms final availability for each order. UK buyers see Trustly in the cashier, but UK payments don't go through, so choose another method there. No OnlyPay option is offered for the US, Canada, Australia or France.
 
 ::: tip Trouble paying?
-If you have trouble paying or checking out on the sellers' websites, we recommend [KakoBuy](https://airreps.link/kakobuy). It supports normal payment methods like PayPal and credit/debit cards that work for about 90% of customers, and it's a good agent overall. You can also pick KakoBuy right at the seller's checkout; it takes you to the seller's listing on KakoBuy. See our [KakoBuy guide](/ordering/kakobuy).
+If you have trouble paying or checking out on the sellers' websites, we recommend [ZentBuy](https://airreps.link/zentbuy). It supports normal payment methods like PayPal and international credit/debit cards, adds no markup to item prices, and includes free QC photos. Each seller's Weidian link has a ZentBuy button that takes you to the seller's listing on ZentBuy. See our [ZentBuy guide](/ordering/zentbuy).
 :::
 
 ::: tip Wise review time
 Payments via Wise require manual review by the seller, which can take up to 24 hours to process.
 
-For Weidian orders, you'll need to use an agent. We recommend [KakoBuy](https://airreps.link/kakobuy), which accepts Credit Cards and multiple payment methods — see our [KakoBuy guide](/ordering/kakobuy) for a step-by-step walkthrough.
+For Weidian orders, you'll need to use an agent. We recommend [ZentBuy](https://airreps.link/zentbuy), which accepts PayPal and international credit/debit cards — see our [ZentBuy guide](/ordering/zentbuy) for a step-by-step walkthrough.
 :::
 
 ## FAQ
@@ -131,5 +131,5 @@ Trusted sellers use a secure crypto payment gateway to process Credit Card payme
 
 **Note: Some payment processors may occasionally prompt for an ID check (KYC) to comply with local regulations, though this is not always required.**
 
-**Alternative:** If you want to avoid any possibility of KYC verification, consider using [KakoBuy](https://airreps.link/kakobuy), an agent platform that purchases products from sellers on your behalf and provides quality control (QC) pictures before shipping. KakoBuy uses regular payment processors that accept credit and debit cards and **never require KYC verification** or identity checks. This makes it an excellent option if you prefer to use your card without any KYC requirements while still getting the added assurance of QC pictures. See our [KakoBuy ordering guide](/ordering/kakobuy) for a full walkthrough.
+**Alternative:** If you would rather not pay through a crypto gateway, consider using [ZentBuy](https://airreps.link/zentbuy), an agent platform that purchases products from sellers on your behalf and provides quality control (QC) pictures before shipping. ZentBuy takes **PayPal and international credit/debit cards** (Visa, Mastercard, Discover) through a regular checkout. This makes it a good option if you prefer to pay the usual way while still getting the added assurance of QC pictures. See our [ZentBuy ordering guide](/ordering/zentbuy) for a full walkthrough.
 :::

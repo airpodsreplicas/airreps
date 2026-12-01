@@ -44,9 +44,9 @@ Et "ægthedstjek" verificerer, om et produkt er ægte. Det bruges ofte ved køb 
 
 ## Agent: Fragtagent/speditør
 
-En "agent" er en tredjepart, der hjælper med sikre køb fra sælgere (ofte i Kina) til købere. De fungerer som repræsentanter og sikrer, at produkterne ikke er defekte, og at køberne modtager det, de har bestilt. Vi anbefaler [KakoBuy](https://airreps.link/kakobuy) — se vores [KakoBuy-guide](/da/ordering/kakobuy) for at få at vide, hvordan du bruger tjenesten.
+En "agent" er en tredjepart, der hjælper med sikre køb fra sælgere (ofte i Kina) til købere. De fungerer som repræsentanter og sikrer, at produkterne ikke er defekte, og at køberne modtager det, de har bestilt. Vi anbefaler [ZentBuy](https://airreps.link/zentbuy) — se vores [ZentBuy-guide](/da/ordering/zentbuy) for at få at vide, hvordan du bruger tjenesten.
 
-**Eksempel:** "Brug en agent som KakoBuy, hvis du vil have QC-billeder eller vil samle AirPods med andre varer i én forsendelse."
+**Eksempel:** "Brug en agent som ZentBuy, hvis du vil have QC-billeder eller vil samle AirPods med andre varer i én forsendelse."
 
 ## Mærkninger: Produktmærkning
 

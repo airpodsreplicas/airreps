@@ -98,5 +98,5 @@ As réplicas dos AirPods Max são a opção circum-auricular, com modelos que v�
 > As réplicas dos AirPods Max estão disponíveis em várias cores. Para ver as opções detalhadas, consulte os sites dos respectivos vendedores.
 
 ::: tip Pedidos no Weidian exigem um agente
-Ao escolher um link do Weidian, é necessário usar um agente para o envio. Recomendamos essa opção apenas se você quiser consolidar o envio com outros itens e já conhecer as plataformas de agentes. Para um agente confiável, recomendamos [KakoBuy](https://airreps.link/kakobuy). Nunca usou agentes? Consulte nosso [guia de pedidos da KakoBuy](/pt/ordering/kakobuy).
+Ao escolher um link do Weidian, é necessário usar um agente para o envio. Recomendamos essa opção apenas se você quiser consolidar o envio com outros itens e já conhecer as plataformas de agentes. Para um agente confiável, recomendamos [ZentBuy](https://airreps.link/zentbuy). Nunca usou agentes? Consulte nosso [guia de pedidos da ZentBuy](/pt/ordering/zentbuy).
 :::

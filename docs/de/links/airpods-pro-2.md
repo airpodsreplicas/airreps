@@ -179,5 +179,5 @@ AirPods Pro 2-Repliken sind die beliebtesten und ausgereiftesten In-Ear-Kopfhör
 
 
 ::: tip Für Weidian-Bestellungen wird ein Agent benötigt
-Für Bestellungen über einen Weidian-Link benötigst du einen Agenten für den Versand. Wir empfehlen diese Option nur, wenn du den Versand mit anderen Artikeln zusammenlegen möchtest und mit Agent-Plattformen vertraut bist. Als zuverlässigen Agenten empfehlen wir [KakoBuy](https://airreps.link/kakobuy). Noch keine Erfahrung mit Agenten? Lies unseren [Bestellleitfaden für KakoBuy](/de/ordering/kakobuy).
+Für Bestellungen über einen Weidian-Link benötigst du einen Agenten für den Versand. Wir empfehlen diese Option nur, wenn du den Versand mit anderen Artikeln zusammenlegen möchtest und mit Agent-Plattformen vertraut bist. Als zuverlässigen Agenten empfehlen wir [ZentBuy](https://airreps.link/zentbuy). Noch keine Erfahrung mit Agenten? Lies unseren [Bestellleitfaden für ZentBuy](/de/ordering/zentbuy).
 :::

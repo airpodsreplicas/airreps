@@ -93,5 +93,5 @@ AirPods 4 replikalar açık kulak tasarımı sunar, daha üst versiyonlarda ANC 
 
 
 ::: tip Weidian siparişleri aracı gerektirir
-Weidian bağlantısı seçmek gönderim için bir acente kullanılmasını gerektirir. Bu seçeneği yalnızca gönderimi diğer ürünlerle birleştirmek istiyor ve acente platformlarına aşina iseniz öneririz. Güvenilir bir acente için [KakoBuy](https://airreps.link/kakobuy)'ı öneriyoruz. Acentelere yeni misiniz? [KakoBuy sipariş rehberine](/tr/ordering/kakobuy) göz atın.
+Weidian bağlantısı seçmek gönderim için bir acente kullanılmasını gerektirir. Bu seçeneği yalnızca gönderimi diğer ürünlerle birleştirmek istiyor ve acente platformlarına aşina iseniz öneririz. Güvenilir bir acente için [ZentBuy](https://airreps.link/zentbuy)'ı öneriyoruz. Acentelere yeni misiniz? [ZentBuy sipariş rehberine](/tr/ordering/zentbuy) göz atın.
 :::

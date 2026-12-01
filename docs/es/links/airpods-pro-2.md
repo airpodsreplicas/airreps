@@ -179,5 +179,5 @@ Las réplicas de AirPods Pro 2 son la opción intraauricular más popular y cons
 
 
 ::: tip Los pedidos de Weidian requieren un agente
-Elegir un enlace de Weidian requiere utilizar un agente de envío. Recomendamos esta opción solo si quieres consolidar el envío con otros artículos y conoces las plataformas de agentes. Como agente fiable, recomendamos [KakoBuy](https://airreps.link/kakobuy). ¿No conoces los agentes? Consulta nuestra [guía para hacer pedidos en KakoBuy](/es/ordering/kakobuy).
+Elegir un enlace de Weidian requiere utilizar un agente de envío. Recomendamos esta opción solo si quieres consolidar el envío con otros artículos y conoces las plataformas de agentes. Como agente fiable, recomendamos [ZentBuy](https://airreps.link/zentbuy). ¿No conoces los agentes? Consulta nuestra [guía para hacer pedidos en ZentBuy](/es/ordering/zentbuy).
 :::

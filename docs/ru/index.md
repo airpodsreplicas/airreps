@@ -59,6 +59,6 @@ features:
 
 ## Изучите руководство
 
-[Версии AirPods Pro](/ru/version-info/pro) · [Версии AirPods 4 и 2](/ru/version-info/airpods) · [Версии AirPods Max](/ru/version-info/airpods-max) · [Общая информация о версиях](/ru/version-info/general) · [Полезные приложения (FlyCC и StarFun)](/ru/useful-apps) · [Руководство по агенту KakoBuy](/ru/ordering/kakobuy)
+[Версии AirPods Pro](/ru/version-info/pro) · [Версии AirPods 4 и 2](/ru/version-info/airpods) · [Версии AirPods Max](/ru/version-info/airpods-max) · [Общая информация о версиях](/ru/version-info/general) · [Полезные приложения (FlyCC и StarFun)](/ru/useful-apps) · [Руководство по агенту ZentBuy](/ru/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

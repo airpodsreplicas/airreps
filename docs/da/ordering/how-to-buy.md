@@ -3,9 +3,9 @@ title: Sådan Køber Du AirPods-Kopier Sikkert
 description: 'Bestil AirPods-kopier sikkert. Betalingsmetoder, betroede sælgere, forsendelsestips og undgå svindel.'
 faq:
   - q: Hvilke betalingsmetoder accepterer betroede sælgere?
-    a: 'Betroede sælgere accepterer Kreditkort, Alipay, Revolut, Wise og Bitcoin. Alle sælgere har Weidian-butikker, der kan tilgås gennem agenter som KakoBuy. PayPal er nogle gange tilgængelig hos Earhive og HiCity, og KakoBuy-agenten accepterer det også.'
+    a: 'Betroede sælgere accepterer Kreditkort, Alipay, Revolut, Wise og Bitcoin. Alle sælgere har Weidian-butikker, der kan tilgås gennem agenter som ZentBuy. PayPal er nogle gange tilgængelig hos Earhive og HiCity, og ZentBuy-agenten accepterer det også.'
   - q: 'Hvorfor bliver jeg omdirigeret til et krypto-websted, når jeg betaler med Kreditkort?'
-    a: 'Betroede sælgere bruger en sikker krypto-betalingsgateway til at behandle Kreditkortbetalinger. Dit kort køber krypto, hvilket fuldfører ordren. For at undgå KYC, brug KakoBuy — en agent, der accepterer almindelige kreditkort uden identitetskontrol.'
+    a: 'Betroede sælgere bruger en sikker krypto-betalingsgateway til at behandle Kreditkortbetalinger. Dit kort køber krypto, hvilket fuldfører ordren. Vil du hellere betale på almindelig vis? Bestil gennem ZentBuy — en agent, der accepterer PayPal og internationale kredit-/debetkort.'
   - q: Bemærkning om Alibaba-links og emballage
     a: Apple går hårdt ind mod links til kopivarer på AliExpress og Alibaba. Ordrer via Alibaba leveres altid i neutral emballage (ingen Apple-logoæske). Sælgeres direkte hjemmesider og Weidian-butikker tilbyder flere emballagemuligheder.
 ---
@@ -17,7 +17,7 @@ Leder du efter at købe AirPods-kopier? Denne vejledning dækker sikker sourcing
 
 ## Sådan køber du
 
-Vi anbefaler altid at købe fra [betroede sælgere](/da/links/info). De fleste sælgere har deres egne hjemmesider, der accepterer forskellige betalingsmetoder, herunder [Credit Card](#credit-card-note), [Alipay](#paying-with-alipay), Revolut, Wise og Bitcoin. Alle sælgere har også Weidian-butikker, som kan nås gennem agenter som [KakoBuy](https://airreps.link/kakobuy) — se vores [KakoBuy-guide](/da/ordering/kakobuy) for en fuld gennemgang.
+Vi anbefaler altid at købe fra [betroede sælgere](/da/links/info). De fleste sælgere har deres egne hjemmesider, der accepterer forskellige betalingsmetoder, herunder [Credit Card](#credit-card-note), [Alipay](#paying-with-alipay), Revolut, Wise og Bitcoin. Alle sælgere har også Weidian-butikker, som kan nås gennem agenter som [ZentBuy](https://airreps.link/zentbuy) — se vores [ZentBuy-guide](/da/ordering/zentbuy) for en fuld gennemgang.
 
 AirReps-fællesskabet anbefaler flere sælgere for at undgå et monopol og fremme konkurrence, hvilket gavner brugerne. Hver sælger tilbyder unikke tjenester, kvalitetskontrol (QC), platforme og priser.
 
@@ -42,7 +42,7 @@ Mange betroede sælgere accepterer nu Alipay, hvilket gør det nemt at betale me
 ## Ofte stillede spørgsmål
 
 ::: details Hvilke betalingsmetoder accepterer betroede sælgere?
-Betroede sælgere accepterer flere betalingsmetoder, herunder kreditkort, Alipay, Revolut, Wise og Bitcoin. Alle sælgere har Weidian-butikker, der kan nås gennem agenter som [KakoBuy](https://airreps.link/kakobuy) — se vores [trin-for-trin KakoBuy-guide](/da/ordering/kakobuy). PayPal er nogle gange tilgængelig hos Earhive og HiCity, og agenten [KakoBuy](https://airreps.link/kakobuy) accepterer det også. Betalingsmuligheder kan variere efter sælger — se [betalingsmetodetabellen](/da/links/info#payment-methods) for en detaljeret oversigt.
+Betroede sælgere accepterer flere betalingsmetoder, herunder kreditkort, Alipay, Revolut, Wise og Bitcoin. Alle sælgere har Weidian-butikker, der kan nås gennem agenter som [ZentBuy](https://airreps.link/zentbuy) — se vores [trin-for-trin ZentBuy-guide](/da/ordering/zentbuy). PayPal er nogle gange tilgængelig hos Earhive og HiCity, og agenten [ZentBuy](https://airreps.link/zentbuy) accepterer det også. Betalingsmuligheder kan variere efter sælger — se [betalingsmetodetabellen](/da/links/info#payment-methods) for en detaljeret oversigt.
 :::
 <span id="credit-card-note"></span>
 ::: details Hvorfor bliver jeg omdirigeret til en crypto-hjemmeside, når jeg betaler med kreditkort?
@@ -50,7 +50,7 @@ Betroede sælgere bruger en sikker crypto-betalingsgateway til at behandle kredi
 
 **Bemærk:** Nogle betalingsudbydere kan lejlighedsvis bede om en ID-kontrol (KYC) for at overholde lokale regler, selvom dette ikke altid er påkrævet.
 
-**Alternativ:** Hvis du vil undgå enhver mulighed for KYC-verifikation, kan du overveje at bruge [KakoBuy](https://airreps.link/kakobuy), en agentplatform, der køber produkter fra sælgere på dine vegne og leverer kvalitetskontrol (QC)-billeder før forsendelse. KakoBuy bruger almindelige betalingsprocessorer, der accepterer kredit- og betalingskort og **kræver aldrig KYC-verifikation** eller ID-kontroller. Dette gør det til en fremragende mulighed, hvis du foretrækker at bruge dit kort uden KYC-krav, samtidig med at du får ekstra sikkerhed gennem QC-billeder. Se vores [KakoBuy-bestillingsguide](/da/ordering/kakobuy) for detaljer.
+**Alternativ:** Hvis du helst ikke vil betale gennem en kryptogateway, kan du overveje at bruge [ZentBuy](https://airreps.link/zentbuy), en agentplatform, der køber produkter fra sælgere på dine vegne og leverer kvalitetskontrol (QC)-billeder før forsendelse. ZentBuy tager imod **PayPal og internationale kredit-/debetkort** (Visa, Mastercard, Discover) i en almindelig betalingsproces. Det gør tjenesten til en god mulighed, hvis du foretrækker at betale på den sædvanlige måde og samtidig få den ekstra sikkerhed, som QC-billeder giver. Se vores [ZentBuy-bestillingsguide](/da/ordering/zentbuy) for detaljer.
 :::
 
 ::: details Bemærkning om Alibaba-links og emballage
@@ -62,5 +62,5 @@ At købe replika-AirPods til personlig brug er generelt ikke noget, private pers
 :::
 
 ::: details Er det sikkert at købe AirPods-kopier?
-Ja — når du køber fra de [betroede sælgere](/da/links/info) listet i denne vejledning. De har en lang historik i fællesskabet, sender pålidelige produkter og tilbyder køberstøtte. For at være sikker: bestil via en sælgers officielle hjemmeside, Weidian eller en velrenommeret agent som [KakoBuy](https://airreps.link/kakobuy); brug en betalingsmetode med nogen køberbeskyttelse hvor muligt; og undgå tilfældige annoncer eller "for godt til at være sandt"-tilbud uden for den verificerede liste. Gennemgå altid QC-billeder før forsendelse, når din sælger eller agent tilbyder dem.
+Ja — når du køber fra de [betroede sælgere](/da/links/info) listet i denne vejledning. De har en lang historik i fællesskabet, sender pålidelige produkter og tilbyder køberstøtte. For at være sikker: bestil via en sælgers officielle hjemmeside, Weidian eller en velrenommeret agent som [ZentBuy](https://airreps.link/zentbuy); brug en betalingsmetode med nogen køberbeskyttelse hvor muligt; og undgå tilfældige annoncer eller "for godt til at være sandt"-tilbud uden for den verificerede liste. Gennemgå altid QC-billeder før forsendelse, når din sælger eller agent tilbyder dem.
 :::

@@ -288,7 +288,7 @@ describe('outbound targets', () => {
             ['https://airreps.link/jennyw', 'jenny'],
             ['https://airreps.link/jennyali', 'jenny'],
             ['https://airreps.link/hicityw', 'hicity'],
-            ['https://airreps.link/kakobuy', 'kakobuy'],
+            ['https://airreps.link/zentbuy', 'zentbuy'],
             ['https://airreps.link/discord', 'discord'],
             ['https://airreps.link/dghelp', 'discord'],
             ['https://airreps.link/dgcomm', 'discord'],
@@ -315,8 +315,8 @@ describe('outbound targets', () => {
             ['https://jenny.airreps.info/product/max-v3-tb/', 'jenny'],
             ['https://earhive.com/product/pro-3-v7-tb/', 'earhive'],
             ['https://earhive.com', 'earhive'],
-            ['https://www.kakobuy.com/item/details', 'kakobuy'],
-            ['https://kakoguide.com/guides/is-kakobuy-legit', 'kakoguide'],
+            ['https://zentbuy.com/shipping-estimate', 'zentbuy'],
+            ['https://www.zentbuy.com/product/2/7421283382', 'zentbuy'],
             ['https://discord.gg/airreps', 'discord'],
             ['https://discord.com/invite/airreps', 'discord'],
             ['https://reddit.com/r/airreps', 'reddit'],
@@ -685,9 +685,9 @@ describe('measurement runtime', () => {
 
         browser.click('https://airreps.link/eprov54hl');
         browser.click('https://hicitypods.com/', { ctrlKey: true });
-        browser.click('https://airreps.link/kakobuy', { button: 1, type: 'auxclick' });
+        browser.click('https://airreps.link/zentbuy', { button: 1, type: 'auxclick' });
         // Browsers that also fire `click` for the middle button must not double count.
-        browser.click('https://airreps.link/kakobuy', { button: 1, type: 'click' });
+        browser.click('https://airreps.link/zentbuy', { button: 1, type: 'click' });
         // Right clicks, synthetic clicks, SVG links and unrelated links are ignored.
         browser.click('https://airreps.link/discord', { button: 2, type: 'auxclick' });
         browser.click('https://airreps.link/discord', { isTrusted: false });
@@ -700,7 +700,7 @@ describe('measurement runtime', () => {
             { event: 'view', route: '/links/pro', source: 'search_google', target: '' },
             { event: 'outbound', route: '/links/pro', source: 'search_google', target: 'earhive' },
             { event: 'outbound', route: '/links/pro', source: 'search_google', target: 'hicity' },
-            { event: 'outbound', route: '/links/pro', source: 'search_google', target: 'kakobuy' },
+            { event: 'outbound', route: '/links/pro', source: 'search_google', target: 'zentbuy' },
         ]);
     });
 });

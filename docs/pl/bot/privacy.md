@@ -8,7 +8,7 @@ sidebar: false
 
 Ta strona wyjaśnia, jakie dane gromadzi bot AirReps na Discordzie, dlaczego je przechowujemy oraz jak możesz poprosić o ich usunięcie.
 
-**Ostatnia aktualizacja:** 23 sierpnia 2026 r.
+**Ostatnia aktualizacja:** 1 grudnia 2026 r.
 
 ## Wprowadzenie
 
@@ -26,7 +26,7 @@ Bot przechowuje dane potrzebne do działania funkcji wymienionych w Warunkach. O
 - treść opinii przesłaną za pomocą `/feedback`
 - zgłoszenia do loterii: identyfikator użytkownika Discorda oraz, jeśli wymaga tego loteria, wpisany przez Ciebie UID KakoBuy
 - analitykę członków: liczbę dołączeń i odejść, znaczniki czasu dołączeń, staż, godzinę dołączeń/odejść oraz identyfikatory używane do odróżnienia ponownego dołączenia od pierwszego dołączenia
-- treść wiadomości i załączniki, gdy wymaga ich aktywna funkcja: ochronę przed oszustwami (tekst, sygnatury obrazów oraz kopię pierwszego obrazu do zgłoszenia dla moderatorów), konwerter KakoBuy (adresy URL Weidian / Taobao / 1688 / Tmall w wiadomości) oraz lustro Reddita (tekst i obrazy ze skonfigurowanego kanału ogłoszeń)
+- treść wiadomości i załączniki, gdy wymaga ich aktywna funkcja: ochronę przed oszustwami (tekst, sygnatury obrazów oraz kopię pierwszego obrazu do zgłoszenia dla moderatorów), konwerter linków ZentBuy (adresy URL Weidian / Taobao / 1688 / Tmall w wiadomości) oraz lustro Reddita (tekst i obrazy ze skonfigurowanego kanału ogłoszeń)
 
 Dane te są przechowywane w powiązaniu z Twoją tożsamością na Discordzie oraz serwerami, na których używany jest Bot. Dane trwałe znajdują się w lokalnej bazie SQLite na komputerze, na którym działa Bot. Dopasowywanie oszustw korzysta z krótkiego, przechowywanego w pamięci okna ostatnich wiadomości.
 
@@ -45,7 +45,7 @@ Wykorzystujemy te dane, aby:
 - aktualizować liczbę członków kanału głosowego
 - wysyłać wiadomość powitalną w DM po dołączeniu do skonfigurowanego serwera AirReps
 - oznaczać spam związany z oszustwami w wielu kanałach, wyciszać konto, usuwać serię wiadomości, wysyłać Ci wiadomość prywatną i zgłaszać sprawę na czacie moderatorów
-- odpowiadać na linki do sklepów internetowych adresem URL finalizacji zakupu KakoBuy (z kodem afiliacyjnym `airreps`)
+- odpowiadać na linki do sklepów internetowych adresem URL finalizacji zakupu ZentBuy (z kodem zaproszenia AirReps)
 - publikować wybrane ogłoszenia z Discorda na [r/airreps](https://www.reddit.com/r/airreps)
 - diagnozować błędy i prowadzić ścieżkę audytową administracji, gdy logowanie jest włączone
 
@@ -58,7 +58,8 @@ Bot korzysta z kilku usług, aby realizować powyższe funkcje:
 - **Discord** — API obsługujące każde polecenie, zdarzenie, wiadomość prywatną i wyciszenie. Obowiązują warunki i polityka prywatności Discorda. Nie kontrolujemy Discorda.
 - **Frankfurter (kursy ECB)** — `/convert` wysyła kwotę i kody walut, aby pobrać kurs. Kursy są przechowywane w pamięci przez kilka godzin.
 - **Reddit** — gdy lustro jest włączone, tekst i obrazy ogłoszeń są przesyłane za pośrednictwem API Reddita do skonfigurowanego subreddita.
-- **KakoBuy** — przekonwertowane adresy URL produktów są wysyłane do KakoBuy (w tym kod afiliacyjny AirReps), aby odpowiedź mogła zawierać link do finalizacji zakupu i miniaturę.
+- **ZentBuy** — linki do platform handlowych są przepisywane na linki do finalizacji zakupu w ZentBuy, które zawierają kod zaproszenia AirReps. Bot nie wysyła Twoich danych z Discorda do ZentBuy.
+- **Platformy handlowe (Weidian, Taobao, 1688, Tmall)** — Bot wczytuje stronę podlinkowanego produktu, aby pokazać miniaturę w swojej odpowiedzi.
 
 Udostępniamy dane wyłącznie wtedy, gdy jest to wymagane do działania tych funkcji, wymagane przez prawo lub konieczne do zapobieżenia poważnej szkodzie. Nie sprzedajemy ani nie wynajmujemy danych do celów reklamowych.
 

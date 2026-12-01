@@ -8,7 +8,7 @@ sidebar: false
 
 Auf dieser Seite wird erläutert, welche Daten der AirReps-Discord-Bot erfasst, warum wir sie aufbewahren und wie du uns bitten kannst, sie zu löschen.
 
-**Zuletzt aktualisiert:** 23. August 2026
+**Zuletzt aktualisiert:** 1. Dezember 2026
 
 ## Einleitung
 
@@ -26,7 +26,7 @@ Der Bot speichert die Daten, die er zum Ausführen der in den Nutzungsbedingunge
 - Feedbacktext, den du mit `/feedback` übermittelst
 - Giveaway-Teilnahmen: deine Discord-Benutzer-ID und, falls das Giveaway dies erfordert, die von dir eingegebene KakoBuy-UID
 - Mitgliederanalysen: Beitritts- und Austrittszahlen, Beitrittszeitpunkte, Verweildauer, Uhrzeit der Beitritte/Austritte und IDs, anhand derer ein erneuter Beitritt von einem erstmaligen Beitritt unterschieden werden kann
-- Nachrichteninhalte und Anhänge, wenn eine aktive Funktion diese benötigt: Anti-Scam (Text, Bildsignaturen und eine Kopie des ersten Bildes für den Mod-Bericht), der KakoBuy-Konverter (Weidian-/Taobao-/1688-/Tmall-URLs in einer Nachricht) und der Reddit-Spiegel (Text und Bilder aus dem konfigurierten Ankündigungskanal)
+- Nachrichteninhalte und Anhänge, wenn eine aktive Funktion diese benötigt: Anti-Scam (Text, Bildsignaturen und eine Kopie des ersten Bildes für den Mod-Bericht), der ZentBuy-Link-Konverter (Weidian-/Taobao-/1688-/Tmall-URLs in einer Nachricht) und der Reddit-Spiegel (Text und Bilder aus dem konfigurierten Ankündigungskanal)
 
 Diese Daten werden deiner Discord-Identität und den Servern zugeordnet, auf denen der Bot verwendet wird. Dauerhafte Daten befinden sich in einer lokalen SQLite-Datenbank auf dem Rechner, auf dem der Bot ausgeführt wird. Für das Anti-Scam-Matching wird ein kurzer Speicherzeitraum mit kürzlich eingegangenen Nachrichten im Arbeitsspeicher verwendet.
 
@@ -45,7 +45,7 @@ Wir verwenden diese Daten, um:
 - Die Mitgliederzahl des Sprachkanals zu aktualisieren
 - Eine Willkommens-DM zu senden, wenn du dem konfigurierten AirReps-Guild beitrittst
 - Kanalübergreifenden Scam-Spam zu markieren, das Konto in eine Auszeit zu versetzen, die Nachrichtenserie zu löschen, dir eine DM zu senden und den Vorfall im Mod-Chat zu melden
-- Auf Marketplace-Links mit einer KakoBuy-Checkout-URL zu antworten (Affiliate-Code `airreps`)
+- Auf Marketplace-Links mit einer ZentBuy-Checkout-URL zu antworten (mit dem AirReps-Einladungscode)
 - Ausgewählte Discord-Ankündigungen in [r/airreps](https://www.reddit.com/r/airreps) zu veröffentlichen
 - Fehler zu untersuchen und bei aktiviertem Logging einen Prüfpfad für das Staff-Team zu führen
 
@@ -58,7 +58,8 @@ Der Bot kommuniziert mit mehreren Diensten, um die oben genannten Funktionen aus
 - **Discord** — die API, über die jeder Befehl, jedes Ereignis, jede DM und jede Auszeit ausgeführt wird. Es gelten die Nutzungsbedingungen und die Datenschutzrichtlinie von Discord. Wir haben keine Kontrolle über Discord.
 - **Frankfurter (EZB-Kurse)** — `/convert` sendet den Betrag und die Währungscodes, um einen Kurs abzurufen. Die Kurse werden einige Stunden im Arbeitsspeicher zwischengespeichert.
 - **Reddit** — wenn der Spiegel aktiviert ist, werden Ankündigungstexte und Bilder über die Reddit-API in das konfigurierte Subreddit hochgeladen.
-- **KakoBuy** — umgewandelte Produkt-URLs werden an KakoBuy gesendet (einschließlich eines AirReps-Affiliate-Codes), damit die Antwort einen Checkout-Link und ein Vorschaubild enthalten kann.
+- **ZentBuy** — Marketplace-Links werden in ZentBuy-Checkout-Links umgeschrieben, die den AirReps-Einladungscode enthalten. Der Bot sendet keine deiner Discord-Daten an ZentBuy.
+- **Marktplätze (Weidian, Taobao, 1688, Tmall)** — der Bot ruft die verlinkte Produktseite ab, um in seiner Antwort ein Vorschaubild zu zeigen.
 
 Wir geben Daten nur weiter, wenn dies für den Betrieb dieser Funktionen erforderlich ist, gesetzlich vorgeschrieben ist oder der Verhinderung eines schweren Schadens dient. Wir verkaufen oder vermieten keine Daten zu Werbezwecken.
 

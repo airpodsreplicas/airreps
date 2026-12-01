@@ -8,7 +8,7 @@ sidebar: false
 
 Bu sayfa, AirReps Discord botunun neleri topladığını, bunları neden sakladığımızı ve silmemizi nasıl isteyebileceğinizi açıklar.
 
-**Son güncelleme:** 23 Ağustos 2026
+**Son güncelleme:** 1 Aralık 2026
 
 ## Giriş
 
@@ -26,7 +26,7 @@ Bot, Koşullarda listelenen özellikleri çalıştırmak için ihtiyaç duyduğu
 - `/feedback` ile gönderdiğiniz geri bildirim metni
 - Çekiliş katılımları: Discord kullanıcı kimliğiniz ve çekiliş gerektiriyorsa yazdığınız KakoBuy UID'si
 - Üye analizleri: katılım ve ayrılma sayıları, katılım zaman damgaları, üyelik süresi, katılım/ayrılmaların gün içindeki saati ve yeniden katılımı ilk katılımdan ayırt etmek için kullanılan kimlikler
-- Canlı bir özellik bunlara ihtiyaç duyduğunda mesaj içeriği ve ekler: dolandırıcılık karşıtı özellik (metin, görsel imzaları ve moderatör raporu için ilk görselin bir kopyası), KakoBuy dönüştürücüsü (bir mesajdaki Weidian / Taobao / 1688 / Tmall URL'leri) ve Reddit aynası (yapılandırılmış duyuru kanalındaki metin ve görseller)
+- Canlı bir özellik bunlara ihtiyaç duyduğunda mesaj içeriği ve ekler: dolandırıcılık karşıtı özellik (metin, görsel imzaları ve moderatör raporu için ilk görselin bir kopyası), ZentBuy bağlantı dönüştürücüsü (bir mesajdaki Weidian / Taobao / 1688 / Tmall URL'leri) ve Reddit aynası (yapılandırılmış duyuru kanalındaki metin ve görseller)
 
 Bu bilgiler Discord kimliğiniz ve Botun kullanıldığı sunucularla ilişkilendirilerek saklanır. Kalıcı veriler, Botu çalıştıran makinedeki yerel SQLite veritabanında tutulur. Dolandırıcılık karşıtı eşleştirme, son mesajlardan oluşan kısa süreli bir bellek penceresini kullanır.
 
@@ -45,7 +45,7 @@ Bu verileri şu amaçlarla kullanırız:
 - Ses kanalı üye sayısını güncellemek
 - Yapılandırılmış AirReps guild'ine katıldığınızda hoş geldin DM'si göndermek
 - Kanallar arası dolandırıcılık spam'ini işaretlemek, hesabı zaman aşımına sokmak, spam akışını silmek, size DM göndermek ve moderatör sohbetine raporlamak
-- Pazar yeri bağlantılarına KakoBuy ödeme URL'siyle yanıt vermek (iş ortağı kodu `airreps`)
+- Pazar yeri bağlantılarına ZentBuy ödeme URL'siyle yanıt vermek (AirReps davet koduyla)
 - Seçili Discord duyurularını [r/airreps](https://www.reddit.com/r/airreps) adresine çapraz paylaşmak
 - Hataları ayıklamak ve günlük kaydı açık olduğunda personel denetim izi tutmak
 
@@ -58,7 +58,8 @@ Bot, yukarıdakileri gerçekleştirmek için çeşitli hizmetlerle iletişim kur
 - **Discord** — her komutu, olayı, DM'yi ve zaman aşımını çalıştıran API. Discord'un koşulları ve gizlilik politikası geçerlidir. Discord'u kontrol etmiyoruz.
 - **Frankfurter (ECB kurları)** — `/convert`, bir kur almak için tutarı ve para birimi kodlarını gönderir. Kurlar birkaç saat boyunca bellekte önbelleğe alınır.
 - **Reddit** — ayna açık olduğunda duyuru metni ve görselleri Reddit'in API'si üzerinden yapılandırılmış subreddit'e yüklenir.
-- **KakoBuy** — dönüştürülen ürün URL'leri, yanıtın bir ödeme bağlantısı ve küçük görsel içerebilmesi için KakoBuy'a gönderilir (AirReps iş ortağı kodu dahil).
+- **ZentBuy** — pazar yeri bağlantıları, AirReps davet kodunu içeren ZentBuy ödeme bağlantılarına dönüştürülür. Bot, Discord bilgilerinizi ZentBuy'a göndermez.
+- **Pazar yerleri (Weidian, Taobao, 1688, Tmall)** — Bot, yanıtında küçük bir görsel göstermek için bağlantısı verilen ürün sayfasını yükler.
 
 Verileri yalnızca bu özellikleri işletmek için gerekli olduğunda, yasalar gerektirdiğinde veya ciddi zararı önlemek için paylaşırız. Verileri reklam amacıyla satmayız veya kiralamayız.
 

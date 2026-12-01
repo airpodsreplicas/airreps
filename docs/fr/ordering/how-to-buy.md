@@ -3,9 +3,9 @@ title: Comment acheter des répliques d'AirPods en toute sécurité
 description: 'Commander des répliques d''AirPods en toute sécurité. Méthodes de paiement, vendeurs fiables, conseils d''expédition et éviter les arnaques.'
 faq:
   - q: Quelles méthodes de paiement les vendeurs fiables acceptent-ils ?
-    a: 'Les vendeurs fiables acceptent les cartes de crédit, Alipay, Revolut, Wise et Bitcoin. Tous les vendeurs ont des boutiques Weidian accessibles via des agents comme KakoBuy. PayPal est parfois disponible chez Earhive et HiCity, et l''agent KakoBuy l''accepte également.'
+    a: 'Les vendeurs fiables acceptent les cartes de crédit, Alipay, Revolut, Wise et Bitcoin. Tous les vendeurs ont des boutiques Weidian accessibles via des agents comme ZentBuy. PayPal est parfois disponible chez Earhive et HiCity, et l''agent ZentBuy l''accepte également.'
   - q: Pourquoi suis-je redirigé vers un site crypto lorsque je paie par carte de crédit ?
-    a: 'Les vendeurs fiables utilisent une passerelle de paiement crypto sécurisée pour traiter les paiements par carte de crédit. Votre carte achète des crypto-monnaies, ce qui complète la commande. Pour éviter le KYC, utilisez KakoBuy — un agent qui accepte des cartes de crédit ordinaires sans vérification d''identité.'
+    a: 'Les vendeurs fiables utilisent une passerelle de paiement crypto sécurisée pour traiter les paiements par carte de crédit. Votre carte achète des crypto-monnaies, ce qui complète la commande. Vous préférez un paiement classique ? Commandez via ZentBuy — un agent qui accepte PayPal et les cartes de crédit/débit internationales.'
   - q: Remarque sur les liens Alibaba et l'emballage
     a: Apple réprime les liens vers des répliques sur AliExpress et Alibaba. Les commandes via Alibaba sont toujours livrées dans un emballage neutre (pas de boîte avec le logo Apple). Les sites directs des vendeurs et les boutiques Weidian offrent plus d'options d'emballage.
 ---
@@ -17,7 +17,7 @@ Vous cherchez à acheter des répliques d'AirPods ? Ce guide couvre les sources 
 
 ## Comment acheter
 
-Nous recommandons toujours d'acheter auprès de [vendeurs de confiance](/fr/links/info). La plupart des vendeurs ont leurs propres sites qui acceptent divers moyens de paiement, notamment [Carte bancaire](#credit-card-note), [Alipay](#paying-with-alipay), Revolut, Wise et Bitcoin. Tous les vendeurs disposent également de boutiques Weidian accessibles via des agents comme [KakoBuy](https://airreps.link/kakobuy) — consultez notre [guide KakoBuy](/fr/ordering/kakobuy) pour une procédure complète.
+Nous recommandons toujours d'acheter auprès de [vendeurs de confiance](/fr/links/info). La plupart des vendeurs ont leurs propres sites qui acceptent divers moyens de paiement, notamment [Carte bancaire](#credit-card-note), [Alipay](#paying-with-alipay), Revolut, Wise et Bitcoin. Tous les vendeurs disposent également de boutiques Weidian accessibles via des agents comme [ZentBuy](https://airreps.link/zentbuy) — consultez notre [guide ZentBuy](/fr/ordering/zentbuy) pour une procédure complète.
 
 La communauté AirReps recommande plusieurs vendeurs pour éviter un monopole et encourager la concurrence, ce qui profite aux utilisateurs. Chaque vendeur propose des services, un contrôle qualité (QC), des plateformes et des tarifs uniques.
 
@@ -42,7 +42,7 @@ De nombreux vendeurs de confiance acceptent désormais Alipay, permettant des pa
 ## FAQ
 
 ::: details Quels modes de paiement les vendeurs de confiance acceptent-ils ?
-Les vendeurs de confiance acceptent plusieurs moyens de paiement, notamment les cartes bancaires, Alipay, Revolut, Wise et Bitcoin. Tous les vendeurs ont des boutiques Weidian accessibles via des agents comme [KakoBuy](https://airreps.link/kakobuy) — consultez notre [guide pas à pas KakoBuy](/fr/ordering/kakobuy). PayPal est parfois disponible chez Earhive et HiCity, et l'agent [KakoBuy](https://airreps.link/kakobuy) l'accepte également. Les options de paiement peuvent varier selon le vendeur — consultez le [tableau des méthodes de paiement](/fr/links/info#payment-methods) pour un aperçu détaillé.
+Les vendeurs de confiance acceptent plusieurs moyens de paiement, notamment les cartes bancaires, Alipay, Revolut, Wise et Bitcoin. Tous les vendeurs ont des boutiques Weidian accessibles via des agents comme [ZentBuy](https://airreps.link/zentbuy) — consultez notre [guide pas à pas ZentBuy](/fr/ordering/zentbuy). PayPal est parfois disponible chez Earhive et HiCity, et l'agent [ZentBuy](https://airreps.link/zentbuy) l'accepte également. Les options de paiement peuvent varier selon le vendeur — consultez le [tableau des méthodes de paiement](/fr/links/info#payment-methods) pour un aperçu détaillé.
 :::
 <span id="credit-card-note"></span>
 ::: details Pourquoi suis-je redirigé vers un site crypto lorsque je paie par carte de crédit ?
@@ -50,7 +50,7 @@ Les vendeurs de confiance utilisent une passerelle de paiement crypto sécurisé
 
 **Remarque : certains processeurs de paiement peuvent occasionnellement demander une vérification d'identité (KYC) pour se conformer aux régulations locales, bien que cela ne soit pas toujours requis.**
 
-**Alternative :** si vous voulez éviter toute possibilité de vérification KYC, envisagez d'utiliser [KakoBuy](https://airreps.link/kakobuy), une plateforme d'agent qui achète les produits pour vous auprès des vendeurs et fournit des photos de contrôle qualité (QC) avant l'expédition. KakoBuy utilise des processeurs de paiement classiques qui acceptent les cartes de crédit et de débit et **n'exigent jamais de vérification KYC** ou de vérification d'identité. C'est une excellente option si vous préférez utiliser votre carte sans aucune exigence KYC tout en obtenant l'assurance supplémentaire des photos QC. Voir notre [guide de commande KakoBuy](/fr/ordering/kakobuy) pour plus de détails.
+**Alternative :** si vous préférez ne pas payer via une passerelle crypto, envisagez d'utiliser [ZentBuy](https://airreps.link/zentbuy), une plateforme d'agent qui achète les produits pour vous auprès des vendeurs et fournit des photos de contrôle qualité (QC) avant l'expédition. ZentBuy accepte **PayPal et les cartes de crédit/débit internationales** (Visa, Mastercard, Discover) avec un paiement classique. C'est une bonne option si vous préférez payer de la manière habituelle tout en obtenant l'assurance supplémentaire des photos QC. Voir notre [guide de commande ZentBuy](/fr/ordering/zentbuy) pour plus de détails.
 :::
 
 ::: details Remarque sur les liens Alibaba et l'emballage
@@ -62,5 +62,5 @@ Acheter des répliques d'AirPods pour un usage personnel n'entraîne généralem
 :::
 
 ::: details Est-il sûr d'acheter des répliques d'AirPods ?
-Oui — lorsque vous achetez auprès des [vendeurs de confiance](/fr/links/info) répertoriés dans ce guide. Ils ont une longue expérience au sein de la communauté, expédient des produits fiables et offrent un support aux acheteurs. Pour rester en sécurité : commandez via le site officiel d'un vendeur, Weidian ou un agent réputé comme [KakoBuy](https://airreps.link/kakobuy) ; utilisez un moyen de paiement offrant une certaine protection de l'acheteur lorsque c'est possible ; et évitez les annonces aléatoires ou les offres "trop belles pour être vraies" en dehors de la liste vérifiée. Demandez toujours les photos QC avant l'expédition lorsque votre vendeur ou agent les propose.
+Oui — lorsque vous achetez auprès des [vendeurs de confiance](/fr/links/info) répertoriés dans ce guide. Ils ont une longue expérience au sein de la communauté, expédient des produits fiables et offrent un support aux acheteurs. Pour rester en sécurité : commandez via le site officiel d'un vendeur, Weidian ou un agent réputé comme [ZentBuy](https://airreps.link/zentbuy) ; utilisez un moyen de paiement offrant une certaine protection de l'acheteur lorsque c'est possible ; et évitez les annonces aléatoires ou les offres "trop belles pour être vraies" en dehors de la liste vérifiée. Demandez toujours les photos QC avant l'expédition lorsque votre vendeur ou agent les propose.
 :::

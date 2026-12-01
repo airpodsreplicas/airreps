@@ -44,9 +44,9 @@ Eine „Legit Check“ überprüft, ob ein Produkt echt ist. Der Begriff wird h�
 
 ## Agent: Frachtagent/Versanddienstleister
 
-Ein „Agent“ ist ein Drittanbieter, der sichere Einkäufe bei Verkäufern (oft in China) für Käufer ermöglicht. Er vertritt die Käufer und stellt sicher, dass die Produkte keine Mängel haben und die Käufer erhalten, was sie bestellt haben. Wir empfehlen [KakoBuy](https://airreps.link/kakobuy) — in unserem [KakoBuy-Leitfaden](/de/ordering/kakobuy) erfährst du, wie du den Dienst nutzt.
+Ein „Agent“ ist ein Drittanbieter, der sichere Einkäufe bei Verkäufern (oft in China) für Käufer ermöglicht. Er vertritt die Käufer und stellt sicher, dass die Produkte keine Mängel haben und die Käufer erhalten, was sie bestellt haben. Wir empfehlen [ZentBuy](https://airreps.link/zentbuy) — in unserem [ZentBuy-Leitfaden](/de/ordering/zentbuy) erfährst du, wie du den Dienst nutzt.
 
-**Beispiel:** „Nutze einen Agenten wie KakoBuy, wenn du QC-Fotos möchtest oder AirPods zusammen mit anderen Artikeln in einer Sendung verschicken willst.“
+**Beispiel:** „Nutze einen Agenten wie ZentBuy, wenn du QC-Fotos möchtest oder AirPods zusammen mit anderen Artikeln in einer Sendung verschicken willst.“
 
 ## Markierungen: Produktbeschriftung
 

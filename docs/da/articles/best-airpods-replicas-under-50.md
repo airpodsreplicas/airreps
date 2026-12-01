@@ -64,7 +64,7 @@ Ingen kopier, uanset pris, har Apples **Find My-netværk**, så forvent ikke at 
 Markedet under $50 er også dér, hvor de mest tvivlsomme annoncer findes. Sådan handler du sikkert:
 
 1. Vælg din version på siden med [versionssammenligning](/da/version-info/general), eller tag [quizzen](/da/quiz), og lad den vælge for dig.
-2. Køb kun hos en [betroet sælger](/da/links/info) — alle tre sender til hele verden og tager imod kort, Revolut, Wise og krypto. Hvis budgettet er stramt, kan du også bruge [KakoBuy](/da/ordering/kakobuy) som mellemmand uden KYC-kontrol.
+2. Køb kun hos en [betroet sælger](/da/links/info) — alle tre sender til hele verden og tager imod kort, Revolut, Wise og krypto. Hvis budgettet er stramt, kan du også bruge [ZentBuy](/da/ordering/zentbuy) som agent og betale med PayPal eller kort.
 3. Følg [bestillingsvejledningen](/da/ordering/how-to-buy) for oplysninger om betaling og forsendelse — betroede sælgere håndterer EU-moms på forhånd, så der ikke kommer uventede toldgebyrer.
 
 Tilfældige annoncer på markedspladser med priser, der er «for gode», er grunden til, at folk ender med de dårligste kloner. Det samme produkt fra en verificeret sælger koster et par dollar mere og er faktisk den version, der reklameres med.

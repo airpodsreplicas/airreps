@@ -3,7 +3,7 @@ import path from 'node:path';
 
 // Search Console (indexing report, 23 Oct 2026) listed 104 URLs as 404. About
 // 45 are real pages with a trailing slash (/introduction/overview/,
-// /ordering/kakobuy/, /useful-apps/ ...), and a dozen are links written in
+// /ordering/how-to-buy/, /useful-apps/ ...), and a dozen are links written in
 // other languages with text glued on (/links/info)de, /links/info)tuyển).
 // GitHub Pages serves `page.html` for /page and `page/index.html` for /page/
 // when both exist (the product-family stubs already rely on this), so each

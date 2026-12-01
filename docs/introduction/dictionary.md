@@ -45,9 +45,9 @@ A "Legit Check" verifies the authenticity of a product, often used when purchasi
 
 ## Agent: Freight Agent/Shipping Forwarder
 
-An "Agent" is a third party who facilitates safe purchases from sellers (often in China) to buyers. They act as representatives, ensuring products are not faulty and buyers receive what they ordered. We recommend [KakoBuy](https://airreps.link/kakobuy) — see our [KakoBuy guide](/ordering/kakobuy) for how to use it.
+An "Agent" is a third party who facilitates safe purchases from sellers (often in China) to buyers. They act as representatives, ensuring products are not faulty and buyers receive what they ordered. We recommend [ZentBuy](https://airreps.link/zentbuy) — see our [ZentBuy guide](/ordering/zentbuy) for how to use it.
 
-**Example:** "Use an agent like KakoBuy if you want QC photos or want to combine AirPods with other items in one shipment."
+**Example:** "Use an agent like ZentBuy if you want QC photos or want to combine AirPods with other items in one shipment."
 
 ## Markings: Product Labeling
 

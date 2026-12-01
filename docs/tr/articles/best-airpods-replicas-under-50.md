@@ -64,7 +64,7 @@ Hiçbir fiyattaki replikada Apple'ın **Find My ağı** yok; bu yüzden kaybolan
 50 dolar altı pazarında en şüpheli ilanlar da yer alıyor. Güvenli yol şöyle:
 
 1. [Sürüm karşılaştırma](/tr/version-info/general) sayfasından sürümünüzü seçin veya [testi](/tr/quiz) çözerek seçimi ona bırakın.
-2. Yalnızca [güvenilir bir satıcıdan](/tr/links/info) satın alın — üçü de dünya çapında gönderim yapıyor ve kart, Revolut, Wise ve kripto para kabul ediyor. Bütçeniz kısıtlıysa [KakoBuy](/tr/ordering/kakobuy) da KYC doğrulaması gerektirmeyen bir aracı olarak kullanılabilir.
+2. Yalnızca [güvenilir bir satıcıdan](/tr/links/info) satın alın — üçü de dünya çapında gönderim yapıyor ve kart, Revolut, Wise ve kripto para kabul ediyor. Bütçeniz kısıtlıysa [ZentBuy](/tr/ordering/zentbuy) da PayPal ve kartla ödeme kabul eden bir aracı olarak kullanılabilir.
 3. Ödeme ve gönderim ayrıntıları için [sipariş verme kılavuzunu](/tr/ordering/how-to-buy) izleyin — güvenilir satıcılar AB KDV'sini önceden halleder, böylece beklenmedik gümrük ücretleriyle karşılaşmazsınız.
 
 "Fazla iyi" fiyatlara sahip rastgele pazaryeri ilanları, insanların en düşük kalite sınıfındaki klonlarla karşılaşmasına yol açıyor. Aynı ürün doğrulanmış bir satıcıda birkaç dolar daha pahalıdır ve gerçekten ilan edilen sürümdür.

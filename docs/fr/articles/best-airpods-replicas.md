@@ -81,7 +81,7 @@ Aucune réplique d’AirPods, quel que soit son prix, ne fonctionne avec le **r�
 
 1. **Évitez les sites frauduleux qui imitent les boutiques :** Des sites non officiels semblables aux originaux usurpent régulièrement l’identité d’Earhive, de HiCity et de Jenny dans les résultats de recherche. Ouvrez toujours les URL vérifiées des boutiques à partir de notre [répertoire des liens d’achat](/fr/links/info) — ou répondez au [quiz d’une minute](/fr/quiz) pour trouver le modèle et le lien vendeur qui vous conviennent.
 2. Lisez [Comment acheter des répliques d’AirPods en toute sécurité](/fr/ordering/how-to-buy) pour des conseils sur les cartes, Alipay, Revolut, Wise et les cryptomonnaies.
-3. Vous voulez payer avec PayPal, régler par carte sans KYC, obtenir des photos de contrôle qualité ou regrouper vos envois depuis la Chine ? Suivez notre [guide de commande KakoBuy](/fr/ordering/kakobuy) (les nouveaux utilisateurs de KakoBuy peuvent saisir le code d’inscription `airreps` lors de l’enregistrement pour obtenir des coupons de livraison) — les trois vendeurs ont en stock les modèles Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 et Max sur Weidian.
+3. Vous voulez payer avec PayPal ou par carte de façon classique, obtenir des photos de contrôle qualité ou regrouper vos envois depuis la Chine ? Suivez notre [guide de commande ZentBuy](/fr/ordering/zentbuy) (les nouveaux comptes créés via [airreps.link/zentbuy](https://airreps.link/zentbuy) reçoivent un coupon de 40 % de réduction sur la livraison) — les trois vendeurs ont en stock les modèles Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 et Max sur Weidian.
 
 ## À lire également
 
@@ -109,7 +109,7 @@ Seuls cinq modèles à base de Huilian prennent en charge iCloud Connect : AirPo
 :::
 
 ::: details Où acheter des répliques d’AirPods en toute sécurité ?
-Commandez auprès de l’un des trois vendeurs vérifiés par la communauté — **Earhive**, **HiCity** ou **Jenny** — en passant par le [répertoire des liens d’achat](/fr/links/info), ou par leurs boutiques Weidian avec l’agent d’achat [KakoBuy](/fr/ordering/kakobuy), qui permet d’obtenir des photos de contrôle qualité et de payer par carte ou PayPal sans KYC.
+Commandez auprès de l’un des trois vendeurs vérifiés par la communauté — **Earhive**, **HiCity** ou **Jenny** — en passant par le [répertoire des liens d’achat](/fr/links/info), ou par leurs boutiques Weidian avec l’agent d’achat [ZentBuy](/fr/ordering/zentbuy), qui permet d’obtenir des photos de contrôle qualité et de payer par carte ou PayPal.
 :::
 
 ::: details Certaines répliques d’AirPods fonctionnent-elles avec le réseau Localiser d’Apple ?

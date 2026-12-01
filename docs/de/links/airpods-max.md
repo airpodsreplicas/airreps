@@ -98,5 +98,5 @@ AirPods Max-Nachbildungen sind die Over-Ear-Option und reichen von günstigen Ku
 > AirPods Max-Nachbildungen sind in vielen Farben erhältlich. Ausführliche Informationen zu den Optionen findest du auf den Websites der jeweiligen Verkäufer.
 
 ::: tip Für Weidian-Bestellungen ist ein Agent erforderlich
-Wenn du einen Weidian-Link auswählst, benötigst du für den Versand einen Agenten. Wir empfehlen diese Option nur, wenn du den Versand mit anderen Artikeln zusammenfassen möchtest und mit Agent-Plattformen vertraut bist. Als zuverlässigen Agenten empfehlen wir [KakoBuy](https://airreps.link/kakobuy). Noch keine Erfahrung mit Agenten? In unserem [KakoBuy-Bestellleitfaden](/de/ordering/kakobuy) erfährst du mehr.
+Wenn du einen Weidian-Link auswählst, benötigst du für den Versand einen Agenten. Wir empfehlen diese Option nur, wenn du den Versand mit anderen Artikeln zusammenfassen möchtest und mit Agent-Plattformen vertraut bist. Als zuverlässigen Agenten empfehlen wir [ZentBuy](https://airreps.link/zentbuy). Noch keine Erfahrung mit Agenten? In unserem [ZentBuy-Bestellleitfaden](/de/ordering/zentbuy) erfährst du mehr.
 :::

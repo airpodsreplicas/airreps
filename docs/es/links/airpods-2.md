@@ -45,5 +45,5 @@ Las réplicas de AirPods 2 son la manera más barata de entrar en el ecosistema.
 
 
 ::: tip Los pedidos de Weidian requieren agente
-Elegir un enlace de Weidian requiere el uso de un agente para el envío. Recomendamos esta opción solo si deseas consolidar el envío con otros artículos y estás familiarizado con las plataformas de agentes. Para un agente fiable, recomendamos [KakoBuy](https://airreps.link/kakobuy). ¿Eres nuevo en el uso de agentes? Consulta nuestra [guía de pedidos de KakoBuy](/es/ordering/kakobuy).
+Elegir un enlace de Weidian requiere el uso de un agente para el envío. Recomendamos esta opción solo si deseas consolidar el envío con otros artículos y estás familiarizado con las plataformas de agentes. Para un agente fiable, recomendamos [ZentBuy](https://airreps.link/zentbuy). ¿Eres nuevo en el uso de agentes? Consulta nuestra [guía de pedidos de ZentBuy](/es/ordering/zentbuy).
 :::

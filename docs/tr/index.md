@@ -59,6 +59,6 @@ features:
 
 ## Rehberi keşfedin
 
-[AirPods Pro sürümleri](/tr/version-info/pro) · [AirPods 4 ve 2 sürümleri](/tr/version-info/airpods) · [AirPods Max sürümleri](/tr/version-info/airpods-max) · [Genel sürüm bilgileri](/tr/version-info/general) · [Yararlı uygulamalar (FlyCC ve StarFun)](/tr/useful-apps) · [KakoBuy aracı rehberi](/tr/ordering/kakobuy)
+[AirPods Pro sürümleri](/tr/version-info/pro) · [AirPods 4 ve 2 sürümleri](/tr/version-info/airpods) · [AirPods Max sürümleri](/tr/version-info/airpods-max) · [Genel sürüm bilgileri](/tr/version-info/general) · [Yararlı uygulamalar (FlyCC ve StarFun)](/tr/useful-apps) · [ZentBuy aracı rehberi](/tr/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

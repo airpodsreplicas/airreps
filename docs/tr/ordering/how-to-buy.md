@@ -3,9 +3,9 @@ title: AirPods Replikalarını Güvenli Bir Şekilde Nasıl Satın Alınır
 description: 'AirPods replikalarını güvenli bir şekilde sipariş edin. Ödeme yöntemleri, güvenilir satıcılar, gönderim ipuçları ve dolandırıcılıklardan kaçınma.'
 faq:
   - q: Güvenilir satıcılar hangi ödeme yöntemlerini kabul ediyor?
-    a: 'Güvenilir satıcılar kredi kartları, Alipay, Revolut, Wise ve Bitcoin''i kabul eder. Tüm satıcıların KakoBuy gibi aracılar aracılığıyla erişilebilen Weidian vitrinleri vardır. PayPal, Earhive ve HiCity''de bazen kullanılabilir ve KakoBuy acentesi de PayPal''ı kabul eder.'
+    a: 'Güvenilir satıcılar kredi kartları, Alipay, Revolut, Wise ve Bitcoin''i kabul eder. Tüm satıcıların ZentBuy gibi aracılar aracılığıyla erişilebilen Weidian vitrinleri vardır. PayPal, Earhive ve HiCity''de bazen kullanılabilir ve ZentBuy acentesi de PayPal''ı kabul eder.'
   - q: Kredi kartı ile ödeme yaparken neden bir kripto web sitesine yönlendiriliyorum?
-    a: Güvenilir satıcılar kredi kartı ödemelerini işlemek için güvenli bir kripto ödeme geçidi kullanır. Kartınız kripto satın alır; bu da siparişi tamamlar. KYC'den kaçınmak için KakoBuy'ı kullanın - kimlik kontrolleri olmadan normal kredi kartlarını kabul eden bir acente.
+    a: Güvenilir satıcılar kredi kartı ödemelerini işlemek için güvenli bir kripto ödeme geçidi kullanır. Kartınız kripto satın alır; bu da siparişi tamamlar. Normal bir ödeme mi tercih ediyorsunuz? ZentBuy üzerinden sipariş verin - PayPal ve uluslararası kredi/banka kartlarını kabul eden bir acente.
   - q: Alibaba Linkleri ve Ambalaj Hakkında Not
     a: 'Apple, AliExpress ve Alibaba''daki replik bağlantılarına karşı sert önlemler alıyor. Alibaba üzerinden verilen siparişler her zaman nötr ambalajla gelir (Apple logolu kutu yok). Satıcıların doğrudan web siteleri ve Weidian mağazaları daha fazla ambalaj seçeneği sunar.'
 ---
@@ -17,7 +17,7 @@ AirPods kopyası mı satın almak istiyorsunuz? Bu rehber güvenli tedarik, öde
 
 ## Nasıl satın alınır
 
-Her zaman [güvenilir satıcılardan](/tr/links/info) satın almanızı öneririz. Çoğu satıcının kendi web siteleri vardır ve bunlar [Kredi kartı](#credit-card-note), [Alipay](#paying-with-alipay), Revolut, Wise ve Bitcoin gibi çeşitli ödeme yöntemlerini kabul eder. Tüm satıcıların ayrıca [KakoBuy](https://airreps.link/kakobuy) gibi acenteler aracılığıyla erişilebilen Weidian mağazaları vardır — tam bir yol gösterici için [KakoBuy rehberimize](/tr/ordering/kakobuy) bakın.
+Her zaman [güvenilir satıcılardan](/tr/links/info) satın almanızı öneririz. Çoğu satıcının kendi web siteleri vardır ve bunlar [Kredi kartı](#credit-card-note), [Alipay](#paying-with-alipay), Revolut, Wise ve Bitcoin gibi çeşitli ödeme yöntemlerini kabul eder. Tüm satıcıların ayrıca [ZentBuy](https://airreps.link/zentbuy) gibi acenteler aracılığıyla erişilebilen Weidian mağazaları vardır — tam bir yol gösterici için [ZentBuy rehberimize](/tr/ordering/zentbuy) bakın.
 
 AirReps topluluğu, tekelleşmeyi önlemek ve rekabeti teşvik etmek için birden fazla satıcıyı önerir; bu da kullanıcılara fayda sağlar. Her satıcı benzersiz hizmetler, kalite kontrol (QC), platformlar ve fiyatlandırma sunar.
 
@@ -42,7 +42,7 @@ Birçok güvenilir satıcı artık Alipay kabul ediyor; bu, KYC doğrulaması ol
 ## Sıkça sorulan sorular
 
 ::: details Güvenilir satıcılar hangi ödeme yöntemlerini kabul ediyor?
-Güvenilir satıcılar Kredi kartları, Alipay, Revolut, Wise ve Bitcoin dahil olmak üzere birden fazla ödeme yöntemini kabul eder. Tüm satıcıların [KakoBuy](https://airreps.link/kakobuy) gibi aracılar aracılığıyla erişilebilen Weidian mağazaları vardır — adım adım [KakoBuy rehberimize](/tr/ordering/kakobuy) göz atın. PayPal, Earhive ve HiCity'de bazen kullanılabilir ve [KakoBuy](https://airreps.link/kakobuy) acentesi de PayPal kabul eder. Ödeme seçenekleri satıcıya göre değişebilir — ayrıntılı döküm için [ödeme yöntemleri tablosuna](/tr/links/info#payment-methods) bakın.
+Güvenilir satıcılar Kredi kartları, Alipay, Revolut, Wise ve Bitcoin dahil olmak üzere birden fazla ödeme yöntemini kabul eder. Tüm satıcıların [ZentBuy](https://airreps.link/zentbuy) gibi aracılar aracılığıyla erişilebilen Weidian mağazaları vardır — adım adım [ZentBuy rehberimize](/tr/ordering/zentbuy) göz atın. PayPal, Earhive ve HiCity'de bazen kullanılabilir ve [ZentBuy](https://airreps.link/zentbuy) acentesi de PayPal kabul eder. Ödeme seçenekleri satıcıya göre değişebilir — ayrıntılı döküm için [ödeme yöntemleri tablosuna](/tr/links/info#payment-methods) bakın.
 :::
 <span id="credit-card-note"></span>
 ::: details Kredi kartı ile ödeme yaparken neden beni kripto bir siteye yönlendiriyorlar?
@@ -50,7 +50,7 @@ Güvenilir satıcılar, kredi kartı ödemelerini işlemek için güvenli bir kr
 
 **Not: Bazı ödeme işlemcileri yerel düzenlemelere uymak için zaman zaman kimlik kontrolü (KYC) isteyebilir, ancak bu her zaman gerekli değildir.**
 
-**Alternatif:** Herhangi bir KYC doğrulaması olasılığından kaçınmak istiyorsanız, satıcılar adına ürün satın alan ve sevkiyattan önce kalite kontrol (QC) fotoğrafları sağlayan bir acente platformu olan [KakoBuy](https://airreps.link/kakobuy) kullanmayı düşünün. KakoBuy, kredi ve banka kartlarını kabul eden düzenli ödeme işlemcilerini kullanır ve **asla KYC doğrulaması veya kimlik kontrolü gerektirmez**. Kartınızı KYC gereksinimi olmadan kullanmayı tercih ederken yine de QC fotoğrafları almanın ek güvencesini sağladığı için mükemmel bir seçenektir. Ayrıntılar için [KakoBuy sipariş rehberimize](/tr/ordering/kakobuy) bakın.
+**Alternatif:** Kripto ödeme geçidi üzerinden ödeme yapmak istemiyorsanız, sizin adınıza satıcılardan ürün satın alan ve sevkiyattan önce kalite kontrol (QC) fotoğrafları sağlayan bir acente platformu olan [ZentBuy](https://airreps.link/zentbuy) kullanmayı düşünün. ZentBuy, normal bir ödeme adımıyla **PayPal ve uluslararası kredi/banka kartlarını** (Visa, Mastercard, Discover) kabul eder. Alışık olduğunuz şekilde ödeme yaparken QC fotoğraflarının ek güvencesini de sağladığı için iyi bir seçenektir. Ayrıntılar için [ZentBuy sipariş rehberimize](/tr/ordering/zentbuy) bakın.
 :::
 
 ::: details Alibaba bağlantıları ve ambalaj hakkında not
@@ -62,5 +62,5 @@ Kişisel kullanım için kopya AirPods satın almak genellikle bireylerin cezala
 :::
 
 ::: details Kopya AirPods satın almak güvenli mi?
-Evet — bu rehberde listelenen [güvenilir satıcılardan](/tr/links/info) satın aldığınızda. Bu satıcıların toplulukta uzun bir geçmişi vardır, güvenilir ürünler gönderir ve alıcı desteği sunar. Güvende kalmak için: bir satıcının resmi web sitesi, Weidian veya [KakoBuy](https://airreps.link/kakobuy) gibi saygın bir acente aracılığıyla sipariş verin; mümkünse alıcı koruması olan bir ödeme yöntemi kullanın; ve doğrulanmamış listelerden veya "gerçek olamayacak kadar iyi" tekliflerden kaçının. Satıcınız veya acenteniz QC fotoğrafları sunuyorsa, gönderim öncesi her zaman QC fotoğraflarını inceleyin.
+Evet — bu rehberde listelenen [güvenilir satıcılardan](/tr/links/info) satın aldığınızda. Bu satıcıların toplulukta uzun bir geçmişi vardır, güvenilir ürünler gönderir ve alıcı desteği sunar. Güvende kalmak için: bir satıcının resmi web sitesi, Weidian veya [ZentBuy](https://airreps.link/zentbuy) gibi saygın bir acente aracılığıyla sipariş verin; mümkünse alıcı koruması olan bir ödeme yöntemi kullanın; ve doğrulanmamış listelerden veya "gerçek olamayacak kadar iyi" tekliflerden kaçının. Satıcınız veya acenteniz QC fotoğrafları sunuyorsa, gönderim öncesi her zaman QC fotoğraflarını inceleyin.
 :::

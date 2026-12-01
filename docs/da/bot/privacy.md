@@ -8,7 +8,7 @@ sidebar: false
 
 Denne side beskriver, hvad AirReps Discord-botten indsamler, hvorfor vi opbevarer det, og hvordan du kan bede os om at fjerne det.
 
-**Sidst opdateret:** 23. august 2026
+**Sidst opdateret:** 1. december 2026
 
 ## Introduktion
 
@@ -26,7 +26,7 @@ Botten opbevarer de oplysninger, den har brug for til at køre funktionerne, der
 - Feedbacktekst, du indsender med `/feedback`
 - Giveaway-deltagelser: dit Discord-bruger-ID og, hvis giveawayen kræver det, det KakoBuy-UID, du indtaster
 - Medlemsanalyse: antal ind- og udmeldelser, tidspunkter for indmeldelse, medlemsvarighed, tidspunkt på dagen for ind- og udmeldelser samt ID'er, der bruges til at skelne mellem en genindmeldelse og en første indmeldelse
-- Beskedindhold og vedhæftede filer, når en aktiv funktion har brug for dem: anti-svindel (tekst, billedsignaturer og en kopi af det første billede til moderatorrapporten), KakoBuy-konverteren (Weidian- / Taobao- / 1688- / Tmall-URL'er i en besked) og Reddit-spejlingen (tekst og billeder fra den konfigurerede annonceringskanal)
+- Beskedindhold og vedhæftede filer, når en aktiv funktion har brug for dem: anti-svindel (tekst, billedsignaturer og en kopi af det første billede til moderatorrapporten), ZentBuy-linkkonverteren (Weidian- / Taobao- / 1688- / Tmall-URL'er i en besked) og Reddit-spejlingen (tekst og billeder fra den konfigurerede annonceringskanal)
 
 Dette gemmes sammen med din Discord-identitet og de servere, hvor botten bruges. Vedvarende data ligger i en lokal SQLite-database på den maskine, der kører botten. Anti-svindel-matchning bruger et kort vindue i hukommelsen med nylige beskeder.
 
@@ -45,7 +45,7 @@ Vi bruger disse data til at:
 - Opdatere antallet af medlemmer i stemmekanalen
 - Sende en velkomstbesked via DM, når du tilslutter dig den konfigurerede AirReps-guild
 - Markere svindelspam på tværs af kanaler, sætte kontoen i timeout, slette beskedserien, sende dig en DM og rapportere det til moderatorchatten
-- Svare på markedspladslinks med en KakoBuy-checkout-URL (affiliatelinkkode `airreps`)
+- Svare på markedspladslinks med en ZentBuy-checkout-URL (med AirReps' invitationskode)
 - Krydsposte udvalgte Discord-annonceringer til [r/airreps](https://www.reddit.com/r/airreps)
 - Fejlsøge og føre et revisionsspor for personalet, når logning er slået til
 
@@ -58,7 +58,8 @@ Botten kommunikerer med flere tjenester for at udføre ovenstående:
 - **Discord** — API'et, der kører alle kommandoer, hændelser, DM'er og timeouts. Discords vilkår og privatlivspolitik gælder. Vi kontrollerer ikke Discord.
 - **Frankfurter (ECB-kurser)** — `/convert` sender beløbet og valutakoderne for at hente en kurs. Kurser gemmes i hukommelsen i nogle få timer.
 - **Reddit** — når spejlingen er slået til, uploades annonceringstekst og billeder via Reddits API til den konfigurerede subreddit.
-- **KakoBuy** — konverterede produkt-URL'er sendes til KakoBuy (inklusive en AirReps-affiliatelinkkode), så svaret kan indeholde et checkoutlink og et miniaturebillede.
+- **ZentBuy** — markedspladslinks omskrives til ZentBuy-checkoutlinks, der indeholder AirReps' invitationskode. Botten sender ikke dine Discord-oplysninger til ZentBuy.
+- **Markedspladser (Weidian, Taobao, 1688, Tmall)** — botten henter den linkede produktside for at vise et miniaturebillede i sit svar.
 
 Vi deler kun data, når det er nødvendigt for at drive disse funktioner, når loven kræver det, eller for at forhindre alvorlig skade. Vi sælger eller udlejer ikke data til annoncering.
 

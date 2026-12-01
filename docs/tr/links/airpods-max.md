@@ -98,5 +98,5 @@ AirPods Max kopyaları, bütçe dostu plastik modellerden metal gövdeli V3'e ka
 > AirPods Max kopyaları çeşitli renk seçenekleriyle sunulur. Ayrıntılı seçenekler için lütfen ilgili satıcıların web sitelerine bakın.
 
 ::: tip Weidian siparişleri için aracı gerekir
-Weidian bağlantısını seçmek, gönderim için bir aracı kullanmanızı gerektirir. Bu seçeneği yalnızca gönderimi diğer ürünlerle birleştirmek istiyorsanız ve aracı platformlarına aşinaysanız öneririz. Güvenilir bir aracı olarak [KakoBuy](https://airreps.link/kakobuy) hizmetini öneriyoruz. Aracı platformlarını ilk kez mi kullanıyorsunuz? [KakoBuy sipariş rehberimize](/tr/ordering/kakobuy) göz atın.
+Weidian bağlantısını seçmek, gönderim için bir aracı kullanmanızı gerektirir. Bu seçeneği yalnızca gönderimi diğer ürünlerle birleştirmek istiyorsanız ve aracı platformlarına aşinaysanız öneririz. Güvenilir bir aracı olarak [ZentBuy](https://airreps.link/zentbuy) hizmetini öneriyoruz. Aracı platformlarını ilk kez mi kullanıyorsunuz? [ZentBuy sipariş rehberimize](/tr/ordering/zentbuy) göz atın.
 :::

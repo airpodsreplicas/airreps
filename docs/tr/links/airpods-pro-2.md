@@ -179,5 +179,5 @@ AirPods Pro 2 replikaları, kulak içi modeller arasında en popüler ve en geli
 
 
 ::: tip Weidian siparişleri için aracı gerekir
-Weidian bağlantısını seçmek, gönderim için bir aracı kullanmanızı gerektirir. Bu seçeneği yalnızca gönderimi diğer ürünlerle birleştirmek istiyorsanız ve aracı platformlarını kullanmayı biliyorsanız öneririz. Güvenilir bir aracı olarak [KakoBuy](https://airreps.link/kakobuy) kullanmanızı öneririz. Aracıları ilk kez mi kullanacaksınız? [KakoBuy sipariş kılavuzumuza](/tr/ordering/kakobuy) göz atın.
+Weidian bağlantısını seçmek, gönderim için bir aracı kullanmanızı gerektirir. Bu seçeneği yalnızca gönderimi diğer ürünlerle birleştirmek istiyorsanız ve aracı platformlarını kullanmayı biliyorsanız öneririz. Güvenilir bir aracı olarak [ZentBuy](https://airreps.link/zentbuy) kullanmanızı öneririz. Aracıları ilk kez mi kullanacaksınız? [ZentBuy sipariş kılavuzumuza](/tr/ordering/zentbuy) göz atın.
 :::

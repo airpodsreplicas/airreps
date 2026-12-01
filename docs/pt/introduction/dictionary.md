@@ -44,9 +44,9 @@ Uma “verificação de autenticidade” confirma se um produto é genuíno, ger
 
 ## Agente: agente de frete/encaminhador de encomendas
 
-Um “agente” é um terceiro que facilita compras seguras de vendedores (geralmente na China) para compradores. Ele atua como representante, garantindo que os produtos não tenham defeitos e que os compradores recebam o que pediram. Recomendamos a [KakoBuy](https://airreps.link/kakobuy) — consulte nosso [guia da KakoBuy](/pt/ordering/kakobuy) para saber como usá-la.
+Um “agente” é um terceiro que facilita compras seguras de vendedores (geralmente na China) para compradores. Ele atua como representante, garantindo que os produtos não tenham defeitos e que os compradores recebam o que pediram. Recomendamos a [ZentBuy](https://airreps.link/zentbuy) — consulte nosso [guia da ZentBuy](/pt/ordering/zentbuy) para saber como usá-la.
 
-**Exemplo:** “Use um agente como a KakoBuy se quiser fotos de QC ou quiser combinar AirPods com outros itens em uma única remessa.”
+**Exemplo:** “Use um agente como a ZentBuy se quiser fotos de QC ou quiser combinar AirPods com outros itens em uma única remessa.”
 
 ## Inscrições: rotulagem do produto
 

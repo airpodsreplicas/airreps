@@ -179,5 +179,5 @@ Kopier af AirPods Pro 2 er det mest populære og gennemprøvede valg blandt in-e
 
 
 ::: tip Bestillinger via Weidian kræver en agent
-Hvis du vælger et Weidian-link, skal du bruge en agent til forsendelsen. Vi anbefaler kun denne løsning, hvis du ønsker at samle forsendelsen med andre varer og er fortrolig med agentplatforme. Vi anbefaler [KakoBuy](https://airreps.link/kakobuy) som en pålidelig agent. Ny med agenter? Se vores [bestillingsguide til KakoBuy](/da/ordering/kakobuy).
+Hvis du vælger et Weidian-link, skal du bruge en agent til forsendelsen. Vi anbefaler kun denne løsning, hvis du ønsker at samle forsendelsen med andre varer og er fortrolig med agentplatforme. Vi anbefaler [ZentBuy](https://airreps.link/zentbuy) som en pålidelig agent. Ny med agenter? Se vores [bestillingsguide til ZentBuy](/da/ordering/zentbuy).
 :::

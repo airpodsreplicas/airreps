@@ -64,7 +64,7 @@ Zazwyczaj kosztują kilka dolarów powyżej 50 $, ale Pro 2 V5.3 TB to najlepsze
 Na rynku modeli poniżej 50 $ trafiają się też najbardziej podejrzane oferty. Bezpieczny sposób postępowania:
 
 1. Wybierz wersję na stronie [porównania wersji](/pl/version-info/general) albo rozwiąż [quiz](/pl/quiz), który dobierze ją za Ciebie.
-2. Kupuj wyłącznie u [zaufanego sprzedawcy](/pl/links/info) — wszyscy trzej wysyłają na cały świat i akceptują karty, Revolut, Wise oraz kryptowaluty. Przy ograniczonym budżecie możesz też skorzystać z [KakoBuy](/pl/ordering/kakobuy), pośrednika niewymagającego weryfikacji KYC.
+2. Kupuj wyłącznie u [zaufanego sprzedawcy](/pl/links/info) — wszyscy trzej wysyłają na cały świat i akceptują karty, Revolut, Wise oraz kryptowaluty. Przy ograniczonym budżecie możesz też skorzystać z [ZentBuy](/pl/ordering/zentbuy), agenta przyjmującego płatności PayPal i kartą.
 3. Szczegóły płatności i wysyłki znajdziesz w [poradniku zamawiania](/pl/ordering/how-to-buy) — zaufani sprzedawcy z góry uwzględniają VAT UE, więc nie zaskoczą Cię dodatkowe opłaty celne.
 
 Losowe oferty z platform handlowych w „wyjątkowo atrakcyjnych” cenach to prosta droga do najniższej klasy podróbek. Ten sam produkt od zweryfikowanego sprzedawcy kosztuje kilka dolarów więcej i jest faktycznie reklamowaną wersją.

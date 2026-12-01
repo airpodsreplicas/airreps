@@ -81,7 +81,7 @@ Hiçbir AirPods taklidi, fiyatı ne olursa olsun **Apple'ın şifreli Bul ağın
 
 1. **Taklit dolandırıcılık sitelerinden kaçının:** Resmî olmayan benzer web siteleri arama sonuçlarında düzenli olarak Earhive, HiCity ve Jenny'nin kimliğine bürünüyor. Doğrulanmış mağaza URL'lerini her zaman [Satın Alma Bağlantıları dizinimizden](/tr/links/info) açın veya size uygun modelle satıcı bağlantısını bulmak için [1 dakikalık testi](/tr/quiz) yapın.
 2. Kart, Alipay, Revolut, Wise ve kripto para önerileri için [AirPods Taklitleri Güvenli Şekilde Nasıl Satın Alınır](/tr/ordering/how-to-buy) sayfasını okuyun.
-3. PayPal, KYC gerektirmeyen kartla ödeme, kalite kontrol fotoğrafları veya Çin'den birleştirilmiş gönderim mi istiyorsunuz? [KakoBuy sipariş rehberimizi](/tr/ordering/kakobuy) izleyin (yeni KakoBuy kullanıcıları, kargo kuponları için kayıt sırasında `airreps` kayıt kodunu girebilir) — üç satıcının da Weidian mağazalarında Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 ve Max modelleri bulunur.
+3. PayPal, normal kartla ödeme, kalite kontrol fotoğrafları veya Çin'den birleştirilmiş gönderim mi istiyorsunuz? [ZentBuy sipariş rehberimizi](/tr/ordering/zentbuy) izleyin ([airreps.link/zentbuy](https://airreps.link/zentbuy) üzerinden kaydolan yeni hesaplar kargoda %40 indirim kuponu alır) — üç satıcının da Weidian mağazalarında Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 ve Max modelleri bulunur.
 
 ## İlgili okumalar
 
@@ -109,7 +109,7 @@ Yalnızca Huilian tabanlı beş model iCloud Connect'i destekler: AirPods Pro 3 
 :::
 
 ::: details AirPods taklitlerini satın alabileceğim en güvenli yer neresi?
-Topluluk tarafından doğrulanmış üç satıcıdan biri olan **Earhive**, **HiCity** veya **Jenny**'den [Satın Alma Bağlantıları dizini](/tr/links/info) üzerinden sipariş verin. Alternatif olarak, kalite kontrol fotoğrafları ve KYC gerektirmeyen kart/PayPal ödemesi için [KakoBuy](/tr/ordering/kakobuy) alışveriş aracısını kullanarak Weidian mağazalarından sipariş verebilirsiniz.
+Topluluk tarafından doğrulanmış üç satıcıdan biri olan **Earhive**, **HiCity** veya **Jenny**'den [Satın Alma Bağlantıları dizini](/tr/links/info) üzerinden sipariş verin. Alternatif olarak, kalite kontrol fotoğrafları ve kart/PayPal ile ödeme için [ZentBuy](/tr/ordering/zentbuy) alışveriş aracısını kullanarak Weidian mağazalarından sipariş verebilirsiniz.
 :::
 
 ::: details Herhangi bir AirPods taklidi Apple Bul ile çalışıyor mu?

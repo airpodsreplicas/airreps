@@ -82,7 +82,7 @@ No AirPods replica at any price works with **Apple's encrypted Find My network**
 
 1. **Avoid copycat scam sites:** Unofficial lookalike websites regularly impersonate Earhive, HiCity, and Jenny in search results. Always open the verified store URLs from our [Purchase Links directory](/links/info) — or take the [1-minute quiz](/quiz) to get matched straight to the right model and seller link.
 2. Read [How to Buy AirPods Replicas Safely](/ordering/how-to-buy) for card, Alipay, Revolut, Wise, and crypto tips.
-3. Want PayPal, no-KYC card checkout, QC photos, or combined China shipping? Follow our [KakoBuy ordering guide](/ordering/kakobuy) (new KakoBuy users can enter signup code `airreps` at registration for shipping coupons) — all three sellers stock Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4, and Max models on Weidian.
+3. Want PayPal or regular card checkout, QC photos, or combined China shipping? Follow our [ZentBuy ordering guide](/ordering/zentbuy) (new accounts that sign up through [airreps.link/zentbuy](https://airreps.link/zentbuy) get a 40% off shipping coupon) — all three sellers stock Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4, and Max models on Weidian.
 
 ## Related reading
 
@@ -110,7 +110,7 @@ Only five Huilian-based models support iCloud Connect: AirPods Pro 3 V7 Huilian,
 :::
 
 ::: details Where is the safest place to buy AirPods replicas?
-Order from one of the three community-verified sellers — **Earhive**, **HiCity**, or **Jenny** — via the [Purchase Links directory](/links/info), or through their Weidian stores using the [KakoBuy](/ordering/kakobuy) shopping agent for QC photos and no-KYC card/PayPal checkout.
+Order from one of the three community-verified sellers — **Earhive**, **HiCity**, or **Jenny** — via the [Purchase Links directory](/links/info), or through their Weidian stores using the [ZentBuy](/ordering/zentbuy) shopping agent for QC photos and card/PayPal checkout.
 :::
 
 ::: details Do any AirPods replicas work with Apple Find My?

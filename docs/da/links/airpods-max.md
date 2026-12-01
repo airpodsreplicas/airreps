@@ -98,5 +98,5 @@ AirPods Max-replikaer er modellen med over-ear-design og fås i alt fra budgetve
 > AirPods Max-replikaerne fås i mange forskellige farver. Se de respektive sælgeres hjemmesider for detaljerede valgmuligheder.
 
 ::: tip Weidian-ordrer kræver en agent
-Hvis du vælger et Weidian-link, skal du bruge en agent til forsendelsen. Vi anbefaler kun denne mulighed, hvis du ønsker at samle forsendelsen med andre varer og er fortrolig med agentplatforme. Vi anbefaler [KakoBuy](https://airreps.link/kakobuy) som en pålidelig agent. Er du ny med agenter? Se vores [bestillingsvejledning til KakoBuy](/da/ordering/kakobuy).
+Hvis du vælger et Weidian-link, skal du bruge en agent til forsendelsen. Vi anbefaler kun denne mulighed, hvis du ønsker at samle forsendelsen med andre varer og er fortrolig med agentplatforme. Vi anbefaler [ZentBuy](https://airreps.link/zentbuy) som en pålidelig agent. Er du ny med agenter? Se vores [bestillingsvejledning til ZentBuy](/da/ordering/zentbuy).
 :::

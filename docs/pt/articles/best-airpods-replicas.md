@@ -81,7 +81,7 @@ Nenhuma réplica de AirPods, independentemente do preço, funciona com a **rede 
 
 1. **Evite sites fraudulentos que imitam os originais:** Sites não oficiais parecidos com os verdadeiros aparecem regularmente nos resultados de busca, fingindo ser da Earhive, HiCity e Jenny. Acesse sempre as URLs verificadas das lojas pelo nosso [diretório de links de compra](/pt/links/info) — ou faça o [quiz de 1 minuto](/pt/quiz) para receber uma recomendação do modelo certo e o link do vendedor.
 2. Leia [Como comprar réplicas de AirPods com segurança](/pt/ordering/how-to-buy) para obter dicas sobre cartões, Alipay, Revolut, Wise e criptomoedas.
-3. Quer usar PayPal, pagar com cartão sem KYC, receber fotos de controle de qualidade ou combinar o envio da China? Siga nosso [guia de pedidos pelo KakoBuy](/pt/ordering/kakobuy) (novos usuários do KakoBuy podem inserir o código de cadastro `airreps` durante o registro para receber cupons de frete) — os três vendedores têm modelos Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 e Max à venda no Weidian.
+3. Quer usar PayPal, pagar com cartão da forma habitual, receber fotos de controle de qualidade ou combinar o envio da China? Siga nosso [guia de pedidos pelo ZentBuy](/pt/ordering/zentbuy) (contas novas criadas por [airreps.link/zentbuy](https://airreps.link/zentbuy) recebem um cupom de 40% de desconto no frete) — os três vendedores têm modelos Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 e Max à venda no Weidian.
 
 ## Leitura relacionada
 
@@ -109,7 +109,7 @@ Apenas cinco modelos com chipset Huilian são compatíveis com iCloud Connect: A
 :::
 
 ::: details Qual é o lugar mais seguro para comprar réplicas de AirPods?
-Compre de um dos três vendedores verificados pela comunidade — **Earhive**, **HiCity** ou **Jenny** — pelo [diretório de links de compra](/pt/links/info) ou pelas lojas Weidian, usando o agente de compras [KakoBuy](/pt/ordering/kakobuy) para receber fotos de controle de qualidade e pagar com cartão ou PayPal sem KYC.
+Compre de um dos três vendedores verificados pela comunidade — **Earhive**, **HiCity** ou **Jenny** — pelo [diretório de links de compra](/pt/links/info) ou pelas lojas Weidian, usando o agente de compras [ZentBuy](/pt/ordering/zentbuy) para receber fotos de controle de qualidade e pagar com cartão ou PayPal.
 :::
 
 ::: details Alguma réplica de AirPods funciona com o Buscar da Apple?

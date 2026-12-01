@@ -64,7 +64,7 @@ Ninguna réplica, sea cual sea su precio, tiene la **red Find My** de Apple, as�
 El mercado de menos de $50 también es donde aparecen los anuncios más sospechosos. La opción segura es:
 
 1. Elige tu versión en la página de [comparación de versiones](/es/version-info/general) o responde al [cuestionario](/es/quiz) y deja que te recomiende una.
-2. Compra solo a un [vendedor de confianza](/es/links/info): los tres realizan envíos a todo el mundo y aceptan tarjetas, Revolut, Wise y criptomonedas. Si tienes un presupuesto ajustado, [KakoBuy](/es/ordering/kakobuy) también funciona como agente y no exige comprobaciones KYC.
+2. Compra solo a un [vendedor de confianza](/es/links/info): los tres realizan envíos a todo el mundo y aceptan tarjetas, Revolut, Wise y criptomonedas. Si tienes un presupuesto ajustado, [ZentBuy](/es/ordering/zentbuy) también funciona como agente y acepta PayPal y tarjeta.
 3. Sigue la [guía de compra](/es/ordering/how-to-buy) para conocer los detalles de pago y envío: los vendedores de confianza cobran por adelantado el IVA de la UE, así que no tendrás sorpresas con las tasas aduaneras.
 
 Los anuncios aleatorios en tiendas en línea, con precios «demasiado buenos», son la causa de que la gente acabe con réplicas de la categoría más baja. El mismo producto de un vendedor verificado cuesta un par de dólares más y sí corresponde a la versión anunciada.

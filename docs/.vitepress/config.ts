@@ -282,8 +282,8 @@ function getSidebar(lang: string): DefaultTheme.SidebarItem[] {
                     text: t.sidebar.howToBuy,
                 },
                 {
-                    link: `${lang === 'en' ? '' : `/${lang}`}/ordering/kakobuy`,
-                    text: t.sidebar.kakobuy,
+                    link: `${lang === 'en' ? '' : `/${lang}`}/ordering/zentbuy`,
+                    text: t.sidebar.zentbuy,
                 },
                 { link: `${lang === 'en' ? '' : `/${lang}`}/ordering/qc-lc`, text: t.sidebar.qcLc },
             ],
@@ -395,7 +395,7 @@ const translations: Record<
             general: string;
             ordering: string;
             howToBuy: string;
-            kakobuy: string;
+            zentbuy: string;
             qcLc: string;
             links: string;
             info: string;
@@ -437,7 +437,6 @@ const translations: Record<
             howToBuy: 'Sådan Køber Du',
             icloudIncompatibility: 'iCloud Inkompatibilitet',
             info: 'Sælgerinfo',
-            kakobuy: 'KakoBuy Guide',
             links: 'Links',
             macosVolume: 'Lydstyrke på MacOS',
             ordering: 'Bestilling',
@@ -451,6 +450,7 @@ const translations: Record<
             ultimateGuide: 'Ultimativ Guide',
             usefulApps: 'Nyttige Apps',
             versionInfo: 'Versionsinfo',
+            zentbuy: 'ZentBuy Guide',
         },
     },
     de: {
@@ -480,7 +480,6 @@ const translations: Record<
             howToBuy: 'Wie man kauft',
             icloudIncompatibility: 'iCloud-Inkompatibilität',
             info: 'Verkäufer-Info',
-            kakobuy: 'KakoBuy Anleitung',
             links: 'Links',
             macosVolume: 'Lautstärkeregler auf MacOS',
             ordering: 'Bestellung',
@@ -494,6 +493,7 @@ const translations: Record<
             ultimateGuide: 'Ultimativer Leitfaden',
             usefulApps: 'Nützliche Apps',
             versionInfo: 'Versionsinfo',
+            zentbuy: 'ZentBuy Anleitung',
         },
     },
     en: {
@@ -523,7 +523,6 @@ const translations: Record<
             howToBuy: 'How to buy',
             icloudIncompatibility: 'AirReps Incompatibility with iCloud',
             info: 'Seller info',
-            kakobuy: 'KakoBuy Guide',
             links: 'Links',
             macosVolume: 'Volume Slider is Ineffective on MacOS',
             ordering: 'Ordering',
@@ -537,6 +536,7 @@ const translations: Record<
             ultimateGuide: 'Ultimate Guide',
             usefulApps: 'Useful Apps',
             versionInfo: 'Version Info',
+            zentbuy: 'ZentBuy Guide',
         },
     },
     es: {
@@ -566,7 +566,6 @@ const translations: Record<
             howToBuy: 'Cómo Comprar',
             icloudIncompatibility: 'Incompatibilidad con iCloud',
             info: 'Info de vendedores',
-            kakobuy: 'Guía KakoBuy',
             links: 'Enlaces',
             macosVolume: 'Control de Volumen en MacOS',
             ordering: 'Pedidos',
@@ -580,6 +579,7 @@ const translations: Record<
             ultimateGuide: 'Guía Definitiva',
             usefulApps: 'Apps Útiles',
             versionInfo: 'Info de Versión',
+            zentbuy: 'Guía ZentBuy',
         },
     },
     fr: {
@@ -609,7 +609,6 @@ const translations: Record<
             howToBuy: 'Comment Acheter',
             icloudIncompatibility: 'Incompatibilité avec iCloud',
             info: 'Infos vendeurs',
-            kakobuy: 'Guide KakoBuy',
             links: 'Liens',
             macosVolume: 'Volume sur MacOS',
             ordering: 'Commandes',
@@ -623,6 +622,7 @@ const translations: Record<
             ultimateGuide: 'Guide Ultime',
             usefulApps: 'Apps Utiles',
             versionInfo: 'Info Version',
+            zentbuy: 'Guide ZentBuy',
         },
     },
     pl: {
@@ -652,7 +652,6 @@ const translations: Record<
             howToBuy: 'Jak Kupić',
             icloudIncompatibility: 'Niekompatybilność z iCloud',
             info: 'Info o sprzedawcach',
-            kakobuy: 'Poradnik KakoBuy',
             links: 'Linki',
             macosVolume: 'Głośność na MacOS',
             ordering: 'Zamawianie',
@@ -666,6 +665,7 @@ const translations: Record<
             ultimateGuide: 'Kompletny Przewodnik',
             usefulApps: 'Przydatne Aplikacje',
             versionInfo: 'Info o Wersjach',
+            zentbuy: 'Poradnik ZentBuy',
         },
     },
     pt: {
@@ -695,7 +695,6 @@ const translations: Record<
             howToBuy: 'Como Comprar',
             icloudIncompatibility: 'Incompatibilidade com iCloud',
             info: 'Info de vendedores',
-            kakobuy: 'Guia KakoBuy',
             links: 'Links',
             macosVolume: 'Controle de Volume no MacOS',
             ordering: 'Pedidos',
@@ -709,6 +708,7 @@ const translations: Record<
             ultimateGuide: 'Guia Definitivo',
             usefulApps: 'Apps Úteis',
             versionInfo: 'Info de Versão',
+            zentbuy: 'Guia ZentBuy',
         },
     },
     ru: {
@@ -738,7 +738,6 @@ const translations: Record<
             howToBuy: 'Как Купить',
             icloudIncompatibility: 'Несовместимость с iCloud',
             info: 'Информация о продавцах',
-            kakobuy: 'Гид по KakoBuy',
             links: 'Ссылки',
             macosVolume: 'Громкость на MacOS',
             ordering: 'Заказ',
@@ -752,6 +751,7 @@ const translations: Record<
             ultimateGuide: 'Полное Руководство',
             usefulApps: 'Полезные Приложения',
             versionInfo: 'Информация о Версиях',
+            zentbuy: 'Гид по ZentBuy',
         },
     },
     tr: {
@@ -781,7 +781,6 @@ const translations: Record<
             howToBuy: 'Nasıl Satın Alınır',
             icloudIncompatibility: 'iCloud Uyumsuzluğu',
             info: 'Satıcı bilgisi',
-            kakobuy: 'KakoBuy Rehberi',
             links: 'Bağlantılar',
             macosVolume: 'MacOS Ses Kontrolü',
             ordering: 'Sipariş',
@@ -795,6 +794,7 @@ const translations: Record<
             ultimateGuide: 'Kapsamlı Rehber',
             usefulApps: 'Faydalı Uygulamalar',
             versionInfo: 'Sürüm Bilgisi',
+            zentbuy: 'ZentBuy Rehberi',
         },
     },
 };

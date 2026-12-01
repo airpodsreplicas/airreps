@@ -9,7 +9,7 @@ sidebar: false
 
 Esta página explica qué mide la guía de AirReps sobre las visitas y qué no.
 
-**Última actualización:** 22 de octubre de 2026
+**Última actualización:** 1 de diciembre de 2026
 
 ## Recuento de páginas y enlaces
 
@@ -17,7 +17,7 @@ La guía lleva totales diarios sencillos para que podamos ver qué páginas ayud
 
 - **La página**, como su dirección simple, por ejemplo `/es/links/pro`, sin nada de lo que va después de `?` o `#`
 - **Una categoría de origen general**, como búsqueda de Google, Bing, un asistente de IA (ChatGPT, Gemini, Claude, Grok, Perplexity), Reddit/Discord, redes sociales, directo u otro. La categoría se determina en tu navegador y la dirección de referencia en sí nunca se envía al contador.
-- **En los clics salientes**, el destino: un vendedor de confianza, KakoBuy, KakoGuide, Discord o Reddit
+- **En los clics salientes**, el destino: un vendedor de confianza, ZentBuy, Discord o Reddit
 
 Nada más entra en los recuentos. No contienen datos personales: ni dirección IP, ni datos del navegador, ni cookies o identificadores de dispositivo, ni términos de búsqueda, ni nada de lo que escribas. Tampoco registran visitas individuales ni vinculan una página con la siguiente. Los totales diarios se conservan unos 90 días.
 
@@ -41,6 +41,6 @@ Como en la mayoría de los sitios web, los servicios que alojan la guía y el co
 
 ## Otros sitios
 
-Los vendedores, KakoBuy, Discord y Reddit tienen sus propias políticas de privacidad. El bot de Discord de AirReps tiene su propia [política de privacidad](/es/bot/privacy).
+Los vendedores, ZentBuy, Discord y Reddit tienen sus propias políticas de privacidad. El bot de Discord de AirReps tiene su propia [política de privacidad](/es/bot/privacy).
 
 ¿Preguntas? Escribe al staff en el [Discord de AirReps](https://airreps.link/discord).

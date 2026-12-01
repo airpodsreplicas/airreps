@@ -1,6 +1,6 @@
 ---
 title: 'Où acheter des répliques d’AirPods : vendeurs de confiance'
-description: 'Vendeurs de répliques d’AirPods vérifiés (Earhive, HiCity, Jenny), prix habituels, modes de paiement, liens Weidian/KakoBuy et FAQ sur les commandes.'
+description: 'Vendeurs de répliques d’AirPods vérifiés (Earhive, HiCity, Jenny), prix habituels, modes de paiement, liens Weidian/ZentBuy et FAQ sur les commandes.'
 faq:
   - q: Vais-je recevoir un produit de bonne qualité ?
     a: 'Il est impossible de garantir la qualité d’un produit, car elle peut varier même entre des produits provenant du même vendeur. Cependant, les vendeurs de confiance sont généralement réputés pour proposer des produits de bonne qualité.'
@@ -13,7 +13,7 @@ faq:
   - q: Ma carte ne fonctionne pas. Que dois-je faire ?
     a: 'Contactez le vendeur pour vous renseigner sur les autres modes de paiement. Certains moyens de paiement, comme Wise, n’offrent pas de protection de l’acheteur. Vous pouvez aussi essayer une autre carte ou acheter auprès d’un autre vendeur.'
   - q: Pourquoi suis-je redirigé vers un site de cryptomonnaies lorsque je paie par carte bancaire ?
-    a: 'Les vendeurs de confiance utilisent une passerelle de paiement sécurisée en cryptomonnaies pour traiter les paiements par carte bancaire. Votre carte sert à acheter des cryptomonnaies, ce qui permet de finaliser la commande. Si vous souhaitez éviter la vérification d’identité (KYC), utilisez KakoBuy, un agent qui accepte les cartes de crédit classiques sans vérification d’identité.'
+    a: 'Les vendeurs de confiance utilisent une passerelle de paiement sécurisée en cryptomonnaies pour traiter les paiements par carte bancaire. Votre carte sert à acheter des cryptomonnaies, ce qui permet de finaliser la commande. Vous préférez un paiement classique ? Commandez via ZentBuy, un agent qui accepte PayPal et les cartes de crédit/débit internationales.'
 ---
 # Où acheter des répliques d’AirPods
 
@@ -88,13 +88,13 @@ Les paiements Alipay chez HiCity sont directement versés au vendeur et confirm�
 Les moyens de paiement OnlyPay de HiCity dépendent du pays de facturation : Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE) ; Swish (SE) ; PayU (CZ, PL) ; Bancontact (BE) ; EPS (AT) ; PIX et Boleto (BR). Ces options par pays proviennent de la caisse de HiCity et ont été vérifiées pour la dernière fois à partir de paiements effectués le 29 octobre 2026. OnlyPay confirme la disponibilité finale pour chaque commande. Les acheteurs au Royaume-Uni voient Trustly dans la caisse, mais les paiements britanniques ne sont pas traités : choisissez donc un autre mode de paiement. Aucune option OnlyPay n’est proposée aux États-Unis, au Canada, en Australie ou en France.
 
 ::: tip Vous avez des difficultés à payer ?
-Si vous avez du mal à payer ou à finaliser votre commande sur les sites des vendeurs, nous vous recommandons [KakoBuy](https://airreps.link/kakobuy). La plateforme prend en charge des moyens de paiement classiques comme PayPal et les cartes de crédit/débit, qui conviennent à environ 90 % des clients, et c’est un bon agent dans l’ensemble. Vous pouvez également choisir KakoBuy directement au moment du paiement chez le vendeur ; vous serez redirigé vers l’annonce du vendeur sur KakoBuy. Consultez notre [guide KakoBuy](/fr/ordering/kakobuy).
+Si vous avez du mal à payer ou à finaliser votre commande sur les sites des vendeurs, nous vous recommandons [ZentBuy](https://airreps.link/zentbuy). La plateforme prend en charge des moyens de paiement classiques comme PayPal et les cartes de crédit/débit internationales, n’applique aucune majoration sur le prix des articles et inclut des photos QC gratuites. Le lien Weidian de chaque vendeur comporte un bouton ZentBuy qui vous mène à l’annonce du vendeur sur ZentBuy. Consultez notre [guide ZentBuy](/fr/ordering/zentbuy).
 :::
 
 ::: tip Délai de vérification des paiements Wise
 Les paiements via Wise nécessitent une vérification manuelle par le vendeur, qui peut prendre jusqu’à 24 heures.
 
-Pour les commandes Weidian, vous devrez passer par un agent. Nous vous recommandons [KakoBuy](https://airreps.link/kakobuy), qui accepte les cartes de crédit et plusieurs autres moyens de paiement — consultez notre [guide KakoBuy](/fr/ordering/kakobuy) pour suivre les étapes.
+Pour les commandes Weidian, vous devrez passer par un agent. Nous vous recommandons [ZentBuy](https://airreps.link/zentbuy), qui accepte PayPal et les cartes de crédit/débit internationales — consultez notre [guide ZentBuy](/fr/ordering/zentbuy) pour suivre les étapes.
 :::
 
 ## FAQ
@@ -130,5 +130,5 @@ Les vendeurs de confiance utilisent une passerelle de paiement sécurisée en cr
 
 **Remarque : certains prestataires de paiement peuvent parfois demander une vérification d’identité (KYC) pour se conformer aux réglementations locales, mais cette vérification n’est pas toujours requise.**
 
-**Autre option :** si vous souhaitez éviter toute possibilité de vérification KYC, envisagez d’utiliser [KakoBuy](https://airreps.link/kakobuy), une plateforme d’agents qui achète des produits auprès des vendeurs en votre nom et fournit des photos de contrôle qualité (QC) avant l’expédition. KakoBuy utilise des prestataires de paiement classiques qui acceptent les cartes de crédit et de débit et **ne demandent jamais de vérification KYC ni de contrôle d’identité**. C’est donc une excellente option si vous préférez utiliser votre carte sans aucune exigence KYC, tout en bénéficiant de l’assurance supplémentaire apportée par les photos de contrôle qualité. Consultez notre [guide de commande KakoBuy](/fr/ordering/kakobuy) pour découvrir toutes les étapes.
+**Autre option :** si vous préférez ne pas payer via une passerelle de cryptomonnaies, envisagez d’utiliser [ZentBuy](https://airreps.link/zentbuy), une plateforme d’agents qui achète des produits auprès des vendeurs en votre nom et fournit des photos de contrôle qualité (QC) avant l’expédition. ZentBuy accepte **PayPal et les cartes de crédit/débit internationales** (Visa, Mastercard, Discover) avec un paiement classique. C’est donc une bonne option si vous préférez payer de la manière habituelle, tout en bénéficiant de l’assurance supplémentaire apportée par les photos de contrôle qualité. Consultez notre [guide de commande ZentBuy](/fr/ordering/zentbuy) pour découvrir toutes les étapes.
 :::

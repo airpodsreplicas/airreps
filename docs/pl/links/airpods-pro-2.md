@@ -179,5 +179,5 @@ Repliki AirPods Pro 2 to najpopularniejszy i najbardziej dopracowany wybór dous
 
 
 ::: tip Zamówienia przez Weidian wymagają pośrednika
-Wybór linku Weidian wymaga skorzystania z pośrednika przy wysyłce. Polecamy tę opcję tylko wtedy, gdy chcesz połączyć wysyłkę z innymi produktami i znasz platformy pośredników. Jako godnego zaufania pośrednika polecamy [KakoBuy](https://airreps.link/kakobuy). Nie znasz jeszcze pośredników? Zobacz nasz [poradnik zamawiania na KakoBuy](/pl/ordering/kakobuy).
+Wybór linku Weidian wymaga skorzystania z pośrednika przy wysyłce. Polecamy tę opcję tylko wtedy, gdy chcesz połączyć wysyłkę z innymi produktami i znasz platformy pośredników. Jako godnego zaufania pośrednika polecamy [ZentBuy](https://airreps.link/zentbuy). Nie znasz jeszcze pośredników? Zobacz nasz [poradnik zamawiania na ZentBuy](/pl/ordering/zentbuy).
 :::

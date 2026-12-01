@@ -9,7 +9,7 @@ sidebar: false
 
 Bu sayfa, AirReps rehberinin ziyaretlerle ilgili neyi ölçtüğünü ve neyi ölçmediğini açıklar.
 
-**Son güncelleme:** 22 Ekim 2026
+**Son güncelleme:** 1 Aralık 2026
 
 ## Sayfa ve bağlantı sayımları
 
@@ -17,7 +17,7 @@ Rehber, hangi sayfaların okuyuculara yardımcı olduğunu, okuyucuların kabaca
 
 - **Sayfa**: `/tr/links/pro` gibi yalın adresi, `?` veya `#` sonrasındaki hiçbir şey olmadan
 - **Genel bir kaynak kategorisi**: Google araması, Bing, bir yapay zekâ asistanı (ChatGPT, Gemini, Claude, Grok, Perplexity), Reddit/Discord, sosyal medya, doğrudan veya diğer gibi. Kategori tarayıcınızda belirlenir; yönlendiren adresin kendisi sayaca asla gönderilmez.
-- **Dış tıklamalarda** hedef: güvenilir bir satıcı, KakoBuy, KakoGuide, Discord veya Reddit
+- **Dış tıklamalarda** hedef: güvenilir bir satıcı, ZentBuy, Discord veya Reddit
 
 Sayımlara başka hiçbir şey girmez. Sayımlar kişisel veri içermez: IP adresi, tarayıcı bilgisi, çerez veya cihaz kimliği, arama terimi ya da yazdığınız herhangi bir şey yoktur. Tek tek ziyaretleri de kaydetmez ve bir sayfayı bir sonrakine bağlamaz. Günlük toplamlar yaklaşık 90 gün saklanır.
 
@@ -41,6 +41,6 @@ Tarayıcınız **Do Not Track** veya **Global Privacy Control** gönderiyorsa re
 
 ## Diğer siteler
 
-Satıcıların, KakoBuy'ın, Discord'un ve Reddit'in kendi gizlilik politikaları vardır. AirReps Discord botu kendi [gizlilik politikasına](/tr/bot/privacy) tabidir.
+Satıcıların, ZentBuy'ın, Discord'un ve Reddit'in kendi gizlilik politikaları vardır. AirReps Discord botu kendi [gizlilik politikasına](/tr/bot/privacy) tabidir.
 
 Sorularınız mı var? [AirReps Discord](https://airreps.link/discord) sunucusunda ekibe yazın.

@@ -1,6 +1,6 @@
 ---
 title: 'Wo kann man AirPods-Replikate kaufen: Vertrauenswürdige Verkäufer'
-description: 'Verifizierte Verkäufer von AirPods-Replikaten (Earhive, HiCity, Jenny), übliche Preise, Zahlungsmethoden, Weidian-/KakoBuy-Links und FAQs zur Bestellung.'
+description: 'Verifizierte Verkäufer von AirPods-Replikaten (Earhive, HiCity, Jenny), übliche Preise, Zahlungsmethoden, Weidian-/ZentBuy-Links und FAQs zur Bestellung.'
 faq:
   - q: Erhalte ich ein Produkt von guter Qualität?
     a: 'Die Qualität eines Produkts lässt sich nicht garantieren, da sie selbst bei Produkten desselben Verkäufers variieren kann. Vertrauenswürdige Verkäufer sind jedoch allgemein dafür bekannt, Produkte von guter Qualität anzubieten.'
@@ -13,7 +13,7 @@ faq:
   - q: Meine Karte funktioniert nicht. Was soll ich tun?
     a: Kontaktiere den Verkäufer und frage nach alternativen Zahlungsmethoden. Bei einigen Methoden wie Wise gibt es keinen Käuferschutz. Du kannst auch eine andere Karte ausprobieren oder bei einem anderen Verkäufer kaufen.
   - q: Warum werde ich bei der Zahlung mit Kreditkarte zu einer Krypto-Website weitergeleitet?
-    a: 'Vertrauenswürdige Verkäufer nutzen ein sicheres Krypto-Zahlungsgateway, um Kreditkartenzahlungen abzuwickeln. Mit deiner Karte kaufst du Kryptowährung, mit der die Bestellung bezahlt wird. Wenn du KYC vermeiden möchtest, nutze KakoBuy, einen Agenten, der normale Kreditkarten ohne Identitätsprüfung akzeptiert.'
+    a: 'Vertrauenswürdige Verkäufer nutzen ein sicheres Krypto-Zahlungsgateway, um Kreditkartenzahlungen abzuwickeln. Mit deiner Karte kaufst du Kryptowährung, mit der die Bestellung bezahlt wird. Lieber ganz normal bezahlen? Bestelle über ZentBuy, einen Agenten, der PayPal und internationale Kredit-/Debitkarten akzeptiert.'
 ---
 # Wo kann man AirPods-Repliken kaufen?
 
@@ -88,13 +88,13 @@ Alipay-Zahlungen bei HiCity gehen direkt an den Verkäufer und werden manuell be
 Die verfügbaren OnlyPay-Methoden bei HiCity hängen vom Rechnungsland ab: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX und Boleto (BR). Diese Länderoptionen stammen aus HiCitys Zahlungssystem und wurden zuletzt am 29. Oktober 2026 anhand abgeschlossener Zahlungen überprüft. OnlyPay bestätigt die endgültige Verfügbarkeit für jede Bestellung. Käufer im Vereinigten Königreich sehen Trustly im Zahlungssystem, aber Zahlungen aus dem Vereinigten Königreich werden nicht verarbeitet. Wähle dort daher eine andere Methode. Für die USA, Kanada, Australien und Frankreich wird keine OnlyPay-Option angeboten.
 
 ::: tip Probleme beim Bezahlen?
-Wenn du Probleme beim Bezahlen oder beim Abschluss deiner Bestellung auf den Websites der Verkäufer hast, empfehlen wir [KakoBuy](https://airreps.link/kakobuy). Es unterstützt gängige Zahlungsmethoden wie PayPal und Kredit-/Debitkarten, die bei etwa 90 % der Kunden funktionieren, und ist insgesamt ein guter Agent. Du kannst KakoBuy auch direkt an der Kasse des Verkäufers auswählen. Dadurch gelangst du zum Angebot des Verkäufers auf KakoBuy. Sieh dir unseren [KakoBuy-Leitfaden](/de/ordering/kakobuy) an.
+Wenn du Probleme beim Bezahlen oder beim Abschluss deiner Bestellung auf den Websites der Verkäufer hast, empfehlen wir [ZentBuy](https://airreps.link/zentbuy). Es unterstützt gängige Zahlungsmethoden wie PayPal und internationale Kredit-/Debitkarten, schlägt nichts auf die Artikelpreise auf und macht kostenlose QC-Fotos. Jeder Weidian-Link eines Verkäufers hat einen ZentBuy-Button, der dich zum Angebot des Verkäufers auf ZentBuy führt. Sieh dir unseren [ZentBuy-Leitfaden](/de/ordering/zentbuy) an.
 :::
 
 ::: tip Bearbeitungszeit bei Wise
 Zahlungen über Wise müssen vom Verkäufer manuell geprüft werden. Die Bearbeitung kann bis zu 24 Stunden dauern.
 
-Für Weidian-Bestellungen benötigst du einen Agenten. Wir empfehlen [KakoBuy](https://airreps.link/kakobuy), das Kreditkarten und mehrere andere Zahlungsmethoden akzeptiert. Eine Schritt-für-Schritt-Anleitung findest du in unserem [KakoBuy-Leitfaden](/de/ordering/kakobuy).
+Für Weidian-Bestellungen benötigst du einen Agenten. Wir empfehlen [ZentBuy](https://airreps.link/zentbuy), das PayPal und internationale Kredit-/Debitkarten akzeptiert. Eine Schritt-für-Schritt-Anleitung findest du in unserem [ZentBuy-Leitfaden](/de/ordering/zentbuy).
 :::
 
 ## FAQ
@@ -130,5 +130,5 @@ Vertrauenswürdige Verkäufer nutzen ein sicheres Krypto-Zahlungssystem, um Kred
 
 **Hinweis: Einige Zahlungsdienstleister können gelegentlich eine Identitätsprüfung (KYC) verlangen, um lokale Vorschriften einzuhalten. Dies ist jedoch nicht immer erforderlich.**
 
-**Alternative:** Wenn du jede Möglichkeit einer KYC-Prüfung vermeiden möchtest, kannst du [KakoBuy](https://airreps.link/kakobuy) nutzen. Diese Agentenplattform kauft Produkte im Auftrag ihrer Kunden bei Verkäufern ein und stellt vor dem Versand Qualitätskontrollfotos (QC) bereit. KakoBuy verwendet reguläre Zahlungsdienstleister, die Kredit- und Debitkarten akzeptieren und **keine KYC-Prüfung oder Identitätskontrolle verlangen**. Damit ist es eine ausgezeichnete Wahl, wenn du lieber mit deiner Karte bezahlen möchtest, ohne eine KYC-Prüfung befürchten zu müssen, und zugleich von der zusätzlichen Sicherheit durch QC-Fotos profitieren willst. Eine ausführliche Anleitung findest du in unserem [KakoBuy-Bestellleitfaden](/de/ordering/kakobuy).
+**Alternative:** Wenn du lieber nicht über ein Krypto-Gateway bezahlen möchtest, kannst du [ZentBuy](https://airreps.link/zentbuy) nutzen. Diese Agentenplattform kauft Produkte in deinem Auftrag bei Verkäufern ein und stellt vor dem Versand Qualitätskontrollfotos (QC) bereit. ZentBuy akzeptiert **PayPal und internationale Kredit-/Debitkarten** (Visa, Mastercard, Discover) über einen regulären Bezahlvorgang. Damit ist es eine gute Wahl, wenn du wie gewohnt bezahlen und zugleich von der zusätzlichen Sicherheit durch QC-Fotos profitieren willst. Eine ausführliche Anleitung findest du in unserem [ZentBuy-Bestellleitfaden](/de/ordering/zentbuy).
 :::

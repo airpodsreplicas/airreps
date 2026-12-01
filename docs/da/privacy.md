@@ -9,7 +9,7 @@ sidebar: false
 
 Denne side forklarer, hvad AirReps-guiden måler om besøg, og hvad den ikke måler.
 
-**Sidst opdateret:** 22. oktober 2026
+**Sidst opdateret:** 1. december 2026
 
 ## Side- og linktællinger
 
@@ -17,7 +17,7 @@ Guiden fører enkle daglige totaler, så vi kan se, hvilke sider der hjælper l�
 
 - **Siden** som dens rene adresse, fx `/da/links/pro`, uden noget efter `?` eller `#`
 - **En bred kildekategori**, fx Google-søgning, Bing, en AI-assistent (ChatGPT, Gemini, Claude, Grok, Perplexity), Reddit/Discord, sociale medier, direkte eller andet. Kategorien bestemmes i din browser, og selve den henvisende adresse sendes aldrig til tælleren.
-- **Ved udgående klik** destinationen: en betroet sælger, KakoBuy, KakoGuide, Discord eller Reddit
+- **Ved udgående klik** destinationen: en betroet sælger, ZentBuy, Discord eller Reddit
 
 Intet andet indgår i tællingerne. De indeholder ingen personoplysninger: ingen IP-adresse, ingen browseroplysninger, ingen cookies eller enheds-id'er, ingen søgeord og intet, du skriver. De registrerer heller ikke enkelte besøg og forbinder ikke én side med den næste. Daglige totaler gemmes i omkring 90 dage.
 
@@ -41,6 +41,6 @@ Som på de fleste websites kan de tjenester, der hoster guiden og tælleren, fø
 
 ## Andre websites
 
-Sælgere, KakoBuy, Discord og Reddit har deres egne privatlivspolitikker. AirReps Discord-botten er dækket af sin egen [privatlivspolitik](/da/bot/privacy).
+Sælgere, ZentBuy, Discord og Reddit har deres egne privatlivspolitikker. AirReps Discord-botten er dækket af sin egen [privatlivspolitik](/da/bot/privacy).
 
 Spørgsmål? Skriv til staff på [AirReps Discord](https://airreps.link/discord).
