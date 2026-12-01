@@ -59,6 +59,6 @@ Anbefalinger verificeret af fællesskabet blandt de tre betroede sælgere (Earhi
 
 ## Gå på opdagelse i guiden
 
-[AirPods Pro-versioner](/da/version-info/pro) · [AirPods 4- og 2-versioner](/da/version-info/airpods) · [AirPods Max-versioner](/da/version-info/airpods-max) · [Generel versionsinfo](/da/version-info/general) · [Nyttige apps (FlyCC og StarFun)](/da/useful-apps) · [KakoBuy-agentguide](/da/ordering/kakobuy)
+[AirPods Pro-versioner](/da/version-info/pro) · [AirPods 4- og 2-versioner](/da/version-info/airpods) · [AirPods Max-versioner](/da/version-info/airpods-max) · [Generel versionsinfo](/da/version-info/general) · [Nyttige apps (FlyCC og StarFun)](/da/useful-apps) · [ZentBuy-agentguide](/da/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

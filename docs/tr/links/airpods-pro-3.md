@@ -152,5 +152,5 @@ AirPods Pro 3 replikaları, en yeni özellikleri farklı fiyat seçenekleriyle s
 
 
 ::: tip Weidian siparişleri aracı gerektirir
-Weidian bağlantısını seçmek, gönderim için bir aracı kullanılmasını gerektirir. Bu seçeneği yalnızca gönderiyi diğer ürünlerle birleştirmek istiyorsanız ve aracı platformlara aşinaysanız öneriyoruz. Güvenilir bir aracı olarak [KakoBuy'u](https://airreps.link/kakobuy) öneriyoruz. Aracılar hakkında yeni misiniz? [KakoBuy sipariş verme kılavuzumuza](/tr/ordering/kakobuy) göz atın.
+Weidian bağlantısını seçmek, gönderim için bir aracı kullanılmasını gerektirir. Bu seçeneği yalnızca gönderiyi diğer ürünlerle birleştirmek istiyorsanız ve aracı platformlara aşinaysanız öneriyoruz. Güvenilir bir aracı olarak [ZentBuy'u](https://airreps.link/zentbuy) öneriyoruz. Aracılar hakkında yeni misiniz? [ZentBuy sipariş verme kılavuzumuza](/tr/ordering/zentbuy) göz atın.
 :::

@@ -2,6 +2,7 @@ import { describe, expect, test } from 'bun:test';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { redirects } from '../docs/.vitepress/plugins/redirect';
 import {
     fixMistypedPath,
     injectNotFoundFix,
@@ -21,7 +22,7 @@ function fakeDist(): string {
         'useful-apps.html',
         'introduction/overview.html',
         'da/index.html',
-        'da/ordering/kakobuy.html',
+        'da/ordering/zentbuy.html',
         'articles/index.html',
         'version-info/airpods-pro-3.html',
         'version-info/airpods-pro-3/index.html',
@@ -42,7 +43,7 @@ describe('trailing-slash stubs', () => {
         const dir = fakeDist();
         try {
             expect(pagesNeedingSlashStub(dir)).toEqual([
-                '/da/ordering/kakobuy',
+                '/da/ordering/zentbuy',
                 '/introduction/overview',
                 '/useful-apps',
             ]);
@@ -174,5 +175,22 @@ describe('404 fallback for mistyped URLs', () => {
         };
         new Function('location', notFoundFixScript())(location);
         expect(replaced).toEqual(['/links/info?a=1#faq']);
+    });
+});
+
+describe('moved agent guide', () => {
+    test('the old agent guide URL forwards to the ZentBuy guide in every language', () => {
+        for (const locale of ['', '/da', '/de', '/es', '/fr', '/pl', '/pt', '/ru', '/tr']) {
+            expect(redirects[`${locale}/ordering/kakobuy`]).toBe(`${locale}/ordering/zentbuy`);
+        }
+    });
+
+    test('every forward points at a page that exists in the docs source', () => {
+        for (const target of new Set(Object.values(redirects))) {
+            expect([target, existsSync(path.join('docs', `${target.slice(1)}.md`))]).toEqual([
+                target,
+                true,
+            ]);
+        }
     });
 });

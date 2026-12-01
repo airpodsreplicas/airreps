@@ -1,6 +1,6 @@
 ---
 title: 'Hvor kan man købe AirPods-kopier: Pålidelige sælgere'
-description: 'Verificerede sælgere af AirPods-kopier (Earhive, HiCity, Jenny), typiske priser, betalingsmetoder, Weidian/KakoBuy-links og ofte stillede spørgsmål om bestilling.'
+description: 'Verificerede sælgere af AirPods-kopier (Earhive, HiCity, Jenny), typiske priser, betalingsmetoder, Weidian/ZentBuy-links og ofte stillede spørgsmål om bestilling.'
 faq:
   - q: Får jeg en enhed af god kvalitet?
     a: 'Det er ikke muligt at garantere kvaliteten af en enhed, da den kan variere selv blandt enheder fra samme sælger. Pålidelige sælgere er dog generelt kendt for at tilbyde produkter af god kvalitet.'
@@ -13,7 +13,7 @@ faq:
   - q: Mit kort virker ikke. Hvad skal jeg gøre?
     a: Kontakt sælgeren for at spørge om alternative betalingsmetoder. Nogle metoder som Wise tilbyder ikke køberbeskyttelse. Du kan også prøve et andet kort eller købe fra en anden sælger.
   - q: 'Hvorfor bliver jeg omdirigeret til et kryptowebsted, når jeg betaler med kreditkort?'
-    a: 'Pålidelige sælgere bruger en sikker kryptobetalingsgateway til at behandle kreditkortbetalinger. Dit kort køber kryptovaluta, som gennemfører bestillingen. Hvis du vil undgå KYC, kan du bruge KakoBuy, en agent, der accepterer almindelige kreditkort uden identitetskontrol.'
+    a: 'Pålidelige sælgere bruger en sikker kryptobetalingsgateway til at behandle kreditkortbetalinger. Dit kort køber kryptovaluta, som gennemfører bestillingen. Vil du hellere betale på almindelig vis? Bestil gennem ZentBuy, en agent, der accepterer PayPal og internationale kredit-/debetkort.'
 ---
 # Hvor kan man købe AirPods-replikaer?
 
@@ -88,13 +88,13 @@ Betalinger med Alipay hos HiCity går direkte til sælgeren og bekræftes manuel
 HiCitys OnlyPay-metoder afhænger af faktureringslandet: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX og Boleto (BR). Disse landebaserede muligheder stammer fra HiCitys betalingsside og blev senest kontrolleret mod gennemførte betalinger den 29. oktober 2026. OnlyPay bekræfter den endelige tilgængelighed for hver ordre. Købere i UK kan se Trustly på betalings siden, men betalinger fra UK går ikke igennem, så vælg en anden metode. Der tilbydes ingen OnlyPay-muligheder i USA, Canada, Australien eller Frankrig.
 
 ::: tip Problemer med betalingen?
-Hvis du har problemer med at betale eller gennemføre købet på sælgernes hjemmesider, anbefaler vi [KakoBuy](https://airreps.link/kakobuy). Tjenesten understøtter almindelige betalingsmetoder som PayPal og kredit-/debetkort, der fungerer for omkring 90 % af kunderne, og er generelt en god agent. Du kan også vælge KakoBuy direkte på sælgerens betalingsside; så kommer du videre til sælgerens opslag på KakoBuy. Se vores [KakoBuy-guide](/da/ordering/kakobuy).
+Hvis du har problemer med at betale eller gennemføre købet på sælgernes hjemmesider, anbefaler vi [ZentBuy](https://airreps.link/zentbuy). Tjenesten understøtter almindelige betalingsmetoder som PayPal og internationale kredit-/debetkort, lægger ingen avance på varepriserne og tager gratis QC-billeder. Hver sælgers Weidian-link har en ZentBuy-knap, der fører dig til sælgerens opslag på ZentBuy. Se vores [ZentBuy-guide](/da/ordering/zentbuy).
 :::
 
 ::: tip Behandlingstid for Wise
 Betalinger via Wise kræver manuel gennemgang hos sælgeren, hvilket kan tage op til 24 timer.
 
-For Weidian-ordrer skal du bruge en agent. Vi anbefaler [KakoBuy](https://airreps.link/kakobuy), som accepterer kreditkort og flere betalingsmetoder — se vores [KakoBuy-guide](/da/ordering/kakobuy) for en trinvis gennemgang.
+For Weidian-ordrer skal du bruge en agent. Vi anbefaler [ZentBuy](https://airreps.link/zentbuy), som accepterer PayPal og internationale kredit-/debetkort — se vores [ZentBuy-guide](/da/ordering/zentbuy) for en trinvis gennemgang.
 :::
 
 ## Ofte stillede spørgsmål
@@ -130,5 +130,5 @@ Betroede sælgere bruger en sikker kryptobetalingsløsning til at behandle kredi
 
 **Bemærk: Nogle betalingsformidlere kan lejlighedsvis bede om ID-kontrol (KYC) for at overholde lokale regler, men det er ikke altid påkrævet.**
 
-**Alternativ:** Hvis du vil undgå enhver risiko for KYC-kontrol, kan du overveje at bruge [KakoBuy](https://airreps.link/kakobuy), en agentplatform, der køber produkter fra sælgere på dine vegne og leverer billeder til kvalitetskontrol (QC), før de sendes. KakoBuy bruger almindelige betalingsformidlere, der accepterer kredit- og debetkort, og **kræver aldrig KYC-kontrol** eller identitetsbekræftelse. Det gør tjenesten til et glimrende valg, hvis du foretrækker at betale med kort uden KYC-krav og samtidig få den ekstra tryghed, som QC-billeder giver. Se vores [KakoBuy-bestillingsguide](/da/ordering/kakobuy) for en komplet gennemgang.
+**Alternativ:** Hvis du helst ikke vil betale gennem en kryptogateway, kan du overveje at bruge [ZentBuy](https://airreps.link/zentbuy), en agentplatform, der køber produkter fra sælgere på dine vegne og leverer kvalitetskontrol (QC)-billeder før forsendelse. ZentBuy tager imod **PayPal og internationale kredit-/debetkort** (Visa, Mastercard, Discover) i en almindelig betalingsproces. Det gør tjenesten til en god mulighed, hvis du foretrækker at betale på den sædvanlige måde og samtidig få den ekstra sikkerhed, som QC-billeder giver. Se vores [ZentBuy-bestillingsguide](/da/ordering/zentbuy) for en komplet gennemgang.
 :::

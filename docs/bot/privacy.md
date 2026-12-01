@@ -9,7 +9,7 @@ sidebar: false
 
 This page covers what the AirReps Discord bot collects, why we keep it, and how you can ask us to remove it.
 
-**Last updated:** August 23, 2026
+**Last updated:** December 1, 2026
 
 ## Introduction
 
@@ -27,7 +27,7 @@ The Bot keeps what it needs to run the features listed in the Terms. That includ
 - Feedback text you submit with `/feedback`
 - Giveaway entries: your Discord user ID and, if the giveaway requires it, the KakoBuy UID you type in
 - Member analytics: join and leave counts, join timestamps, tenure, hour-of-day of joins/leaves, and IDs used to tell a rejoin from a first join
-- Message content and attachments when a live feature needs them: anti-scam (text, image signatures, and a copy of the first image for the mod report), the KakoBuy converter (Weidian / Taobao / 1688 / Tmall URLs in a message), and the Reddit mirror (text and images from the configured announcement channel)
+- Message content and attachments when a live feature needs them: anti-scam (text, image signatures, and a copy of the first image for the mod report), the ZentBuy link converter (Weidian / Taobao / 1688 / Tmall URLs in a message), and the Reddit mirror (text and images from the configured announcement channel)
 
 This is stored against your Discord identity and the servers where the Bot is used. Persistent data lives in a local SQLite database on the machine that runs the Bot. Anti-scam matching uses a short in-memory window of recent messages.
 
@@ -46,7 +46,7 @@ We use this data to:
 - Update the voice-channel member count
 - Send a welcome DM when you join the configured AirReps guild
 - Flag cross-channel scam spam, time out the account, delete the burst, DM you, and report to mod chat
-- Reply to marketplace links with a KakoBuy checkout URL (affiliate code `airreps`)
+- Reply to marketplace links with a ZentBuy checkout URL (carrying the AirReps invite code)
 - Cross-post selected Discord announcements to [r/airreps](https://www.reddit.com/r/airreps)
 - Debug failures and keep a staff audit trail when logging is on
 
@@ -59,7 +59,8 @@ The Bot talks to several services to do the above:
 - **Discord** — the API that runs every command, event, DM, and timeout. Discord's terms and privacy policy apply. We do not control Discord.
 - **Frankfurter (ECB rates)** — `/convert` sends the amount and currency codes to fetch a rate. Rates are cached in memory for a few hours.
 - **Reddit** — when the mirror is on, announcement text and images are uploaded through Reddit's API to the configured subreddit.
-- **KakoBuy** — converted product URLs are sent to KakoBuy (including an AirReps affiliate code) so the reply can include a checkout link and thumbnail.
+- **ZentBuy** — marketplace links are rewritten into ZentBuy checkout links that carry the AirReps invite code. The Bot does not send your Discord details to ZentBuy.
+- **Marketplaces (Weidian, Taobao, 1688, Tmall)** — the Bot loads the linked product page to show a thumbnail in its reply.
 
 We only share data when it is required to operate those features, when the law requires it, or to prevent serious harm. We do not sell or rent data for advertising.
 

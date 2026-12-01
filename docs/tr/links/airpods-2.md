@@ -45,5 +45,5 @@ AirPods 2 replikaları ekosisteme girmenin en ucuz yoludur. Aşağıdan bir sür
 
 
 ::: tip Weidian siparişleri aracı gerektirir
-Weidian bağlantısını seçmek, gönderim için bir aracı kullanılmasını gerektirir. Bu seçeneği yalnızca gönderimi diğer ürünlerle birleştirmek istiyorsanız ve aracı platformlara aşina iseniz öneriyoruz. Güvenilir bir aracı için [KakoBuy](https://airreps.link/kakobuy)'ı öneriyoruz. Aracı kullanmaya yeni misiniz? [KakoBuy sipariş rehberimizi](/tr/ordering/kakobuy) inceleyin.
+Weidian bağlantısını seçmek, gönderim için bir aracı kullanılmasını gerektirir. Bu seçeneği yalnızca gönderimi diğer ürünlerle birleştirmek istiyorsanız ve aracı platformlara aşina iseniz öneriyoruz. Güvenilir bir aracı için [ZentBuy](https://airreps.link/zentbuy)'ı öneriyoruz. Aracı kullanmaya yeni misiniz? [ZentBuy sipariş rehberimizi](/tr/ordering/zentbuy) inceleyin.
 :::

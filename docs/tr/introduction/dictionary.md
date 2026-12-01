@@ -44,9 +44,9 @@ description: AirReps topluluğunda kullanılan yaygın terimlerin kısa bir söz
 
 ## Aracı: Nakliye Aracısı/Gönderim Aracısı
 
-"Aracı", satıcılardan (çoğunlukla Çin'de) alıcılara güvenli alışverişi kolaylaştıran üçüncü taraf kişidir. Temsilci olarak hareket eder, ürünlerin kusurlu olmadığından ve alıcıların sipariş ettiklerini teslim aldığından emin olur. [KakoBuy](https://airreps.link/kakobuy) kullanmanızı öneriyoruz — nasıl kullanacağınızı öğrenmek için [KakoBuy kılavuzumuza](/tr/ordering/kakobuy) bakın.
+"Aracı", satıcılardan (çoğunlukla Çin'de) alıcılara güvenli alışverişi kolaylaştıran üçüncü taraf kişidir. Temsilci olarak hareket eder, ürünlerin kusurlu olmadığından ve alıcıların sipariş ettiklerini teslim aldığından emin olur. [ZentBuy](https://airreps.link/zentbuy) kullanmanızı öneriyoruz — nasıl kullanacağınızı öğrenmek için [ZentBuy kılavuzumuza](/tr/ordering/zentbuy) bakın.
 
-**Örnek:** QC fotoğrafları istiyorsanız veya AirPods'ları başka ürünlerle tek bir gönderide birleştirmek istiyorsanız KakoBuy gibi bir aracı kullanın."
+**Örnek:** QC fotoğrafları istiyorsanız veya AirPods'ları başka ürünlerle tek bir gönderide birleştirmek istiyorsanız ZentBuy gibi bir aracı kullanın."
 
 ## İşaretler: Ürün Etiketleri
 

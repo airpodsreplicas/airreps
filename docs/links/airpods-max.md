@@ -99,5 +99,5 @@ AirPods Max replicas are the over-ear option, ranging from budget plastic builds
 > The AirPods Max replicas are available in a range of colors. For detailed options, please refer to the respective sellers' websites.
 
 ::: tip Weidian orders need an agent
-Choosing a Weidian link requires the use of an agent for shipping. We recommend this option only if you wish to consolidate shipping with other items and are familiar with agent platforms. For a reliable agent, we recommend [KakoBuy](https://airreps.link/kakobuy). New to agents? Check our [KakoBuy ordering guide](/ordering/kakobuy).
+Choosing a Weidian link requires the use of an agent for shipping. We recommend this option only if you wish to consolidate shipping with other items and are familiar with agent platforms. For a reliable agent, we recommend [ZentBuy](https://airreps.link/zentbuy). New to agents? Check our [ZentBuy ordering guide](/ordering/zentbuy).
 :::

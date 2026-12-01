@@ -9,7 +9,7 @@ sidebar: false
 
 Ta strona wyjaśnia, co przewodnik AirReps mierzy podczas wizyt, a czego nie.
 
-**Ostatnia aktualizacja:** 22 października 2026 r.
+**Ostatnia aktualizacja:** 1 grudnia 2026 r.
 
 ## Liczniki stron i linków
 
@@ -17,7 +17,7 @@ Przewodnik prowadzi proste dzienne sumy, dzięki którym widzimy, które strony 
 
 - **Strony** w postaci samego adresu, np. `/pl/links/pro`, bez niczego po `?` lub `#`
 - **Ogólnej kategorii źródła**, np. wyszukiwarka Google, Bing, asystent AI (ChatGPT, Gemini, Claude, Grok, Perplexity), Reddit/Discord, media społecznościowe, wejście bezpośrednie lub inne. Kategoria jest ustalana w twojej przeglądarce, a sam adres odsyłający nigdy nie jest wysyłany do licznika.
-- **Przy kliknięciach wychodzących** miejsca docelowego: zaufanego sprzedawcy, KakoBuy, KakoGuide, Discorda lub Reddita
+- **Przy kliknięciach wychodzących** miejsca docelowego: zaufanego sprzedawcy, ZentBuy, Discorda lub Reddita
 
 Nic więcej nie trafia do liczników. Nie zawierają one danych osobowych: adresu IP, informacji o przeglądarce, plików cookie ani identyfikatorów urządzeń, wyszukiwanych fraz ani niczego, co wpisujesz. Nie zapisują też pojedynczych wizyt i nie łączą jednej strony z kolejną. Dzienne sumy są przechowywane przez około 90 dni.
 
@@ -41,6 +41,6 @@ Jak w przypadku większości stron internetowych, usługi hostujące przewodnik 
 
 ## Inne strony
 
-Sprzedawcy, KakoBuy, Discord i Reddit mają własne polityki prywatności. Bot AirReps na Discordzie ma własną [politykę prywatności](/pl/bot/privacy).
+Sprzedawcy, ZentBuy, Discord i Reddit mają własne polityki prywatności. Bot AirReps na Discordzie ma własną [politykę prywatności](/pl/bot/privacy).
 
 Masz pytania? Napisz do administracji na [Discordzie AirReps](https://airreps.link/discord).

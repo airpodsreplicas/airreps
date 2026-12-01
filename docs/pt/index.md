@@ -59,6 +59,6 @@ Recomendações verificadas pela comunidade entre os três vendedores de confian
 
 ## Explore o guia
 
-[Versões dos AirPods Pro](/pt/version-info/pro) · [Versões dos AirPods 4 e 2](/pt/version-info/airpods) · [Versões dos AirPods Max](/pt/version-info/airpods-max) · [Informações gerais sobre versões](/pt/version-info/general) · [Aplicativos úteis (FlyCC e StarFun)](/pt/useful-apps) · [Guia do agente KakoBuy](/pt/ordering/kakobuy)
+[Versões dos AirPods Pro](/pt/version-info/pro) · [Versões dos AirPods 4 e 2](/pt/version-info/airpods) · [Versões dos AirPods Max](/pt/version-info/airpods-max) · [Informações gerais sobre versões](/pt/version-info/general) · [Aplicativos úteis (FlyCC e StarFun)](/pt/useful-apps) · [Guia do agente ZentBuy](/pt/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

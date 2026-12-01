@@ -86,7 +86,7 @@ if (array_key_exists('test', $event) && !is_bool($event['test'])) {
     finish(400);
 }
 $sources = ['ai_chatgpt', 'ai_gemini', 'ai_claude', 'ai_grok', 'ai_perplexity', 'search_google', 'search_bing', 'search_other', 'community', 'social', 'direct', 'other'];
-$targets = ['hicity', 'jenny', 'earhive', 'replicute', 'kakobuy', 'kakoguide', 'discord', 'reddit'];
+$targets = ['hicity', 'jenny', 'earhive', 'replicute', 'zentbuy', 'kakobuy', 'kakoguide', 'discord', 'reddit'];
 if (!in_array($event['source'], $sources, true) || !in_array($event['event'], ['view', 'outbound'], true)) {
     finish(400);
 }

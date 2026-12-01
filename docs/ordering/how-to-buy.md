@@ -1,11 +1,11 @@
 ---
 title: "How to Buy AirPods Replicas Safely"
-description: "How to buy AirPods replicas safely: trusted sellers, payment methods, Alipay, no-KYC KakoBuy checkout, box options, and EU VAT handled upfront."
+description: "How to buy AirPods replicas safely: trusted sellers, payment methods, Alipay, ZentBuy card and PayPal checkout, box options, and EU VAT handled upfront."
 faq:
   - q: "What payment methods do trusted sellers accept?"
-    a: "Trusted sellers accept Credit Cards, Alipay, Revolut, Wise, and Bitcoin. All sellers have Weidian storefronts accessible through agents like KakoBuy. PayPal is sometimes available at Earhive and HiCity, and the KakoBuy agent also accepts it."
+    a: "Trusted sellers accept Credit Cards, Alipay, Revolut, Wise, and Bitcoin. All sellers have Weidian storefronts accessible through agents like ZentBuy. PayPal is sometimes available at Earhive and HiCity, and the ZentBuy agent also accepts it."
   - q: "Why am I redirected to a crypto website when paying via Credit Card?"
-    a: "Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card buys crypto, which completes the order. To avoid KYC, use KakoBuy — an agent that accepts regular credit cards without identity checks."
+    a: "Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card buys crypto, which completes the order. Prefer a regular checkout? Order through ZentBuy — an agent that accepts PayPal and international credit/debit cards."
   - q: "Note on Alibaba links and packaging"
     a: "Apple cracks down on replica links on AliExpress and Alibaba. Orders through Alibaba always come with neutral packaging (no Apple logo box). Sellers' direct websites and Weidian stores offer more packaging options."
 ---
@@ -18,7 +18,7 @@ Looking to buy AirPods replicas? This guide covers safe sourcing, payment method
 
 ## How to Buy
 
-We recommend always purchasing from [trusted sellers](/links/info). Most sellers have their own websites that accept various payment methods including [Credit Card](#credit-card-note), [Alipay](#paying-with-alipay), Revolut, Wise, and Bitcoin. All sellers also have Weidian storefronts accessible through agents like [KakoBuy](https://airreps.link/kakobuy) — see our [KakoBuy guide](/ordering/kakobuy) for a full walkthrough.
+We recommend always purchasing from [trusted sellers](/links/info). Most sellers have their own websites that accept various payment methods including [Credit Card](#credit-card-note), [Alipay](#paying-with-alipay), Revolut, Wise, and Bitcoin. All sellers also have Weidian storefronts accessible through agents like [ZentBuy](https://airreps.link/zentbuy) — see our [ZentBuy guide](/ordering/zentbuy) for a full walkthrough.
 
 The AirReps community recommends multiple sellers to avoid a monopoly and encourage competition, which benefits users. Each seller offers unique services, quality control (QC), platforms, and pricing.
 
@@ -31,7 +31,8 @@ Payments via Wise require manual review by the seller, which can take up to 24 h
 ## Before You Check Out: Box, No-KYC & EU VAT
 
 - **Box choice & customs risk:** Choose a **no-logo** or **double/decoy box** rather than a bare Apple-logo box. The "with Apple box" option carries a higher risk of the package being seized at customs, and you may not receive a refund if it is. When you pick the Apple box option on a trusted seller's website, they ship it inside a decoy outer box; orders placed through Alibaba always ship in a neutral, no-logo box. See the [packaging guide](/introduction/packaging) for photos.
-- **No-KYC payment options:** Direct credit card gateways occasionally prompt for an ID check (KYC). To avoid KYC completely, pay with [Alipay](#paying-with-alipay) or order through [KakoBuy](/ordering/kakobuy) (which accepts regular credit/debit cards, PayPal, Apple Pay, and Google Pay without KYC).
+- **No-KYC payment option:** Direct credit card gateways occasionally prompt for an ID check (KYC). To avoid KYC, pay with [Alipay](#paying-with-alipay).
+- **Regular PayPal or card checkout:** If you would rather not use the sellers' crypto card gateway, order through [ZentBuy](/ordering/zentbuy), which accepts PayPal and international credit/debit cards.
 - **EU VAT & customs declarations:** Our trusted sellers take care of VAT/taxes beforehand for European buyers, so you won't have to pay VAT when the package arrives in the EU. On direct seller websites like HiCity and Jenny, customs declarations and decoy packaging are handled automatically. For the full customs breakdown, read [AirPods Replica Customs and VAT](/articles/airpods-replica-customs-and-vat).
 
 ## Paying with Alipay
@@ -47,7 +48,7 @@ All three trusted sellers accept Alipay, allowing easy card payments without KYC
 ## FAQ
 
 ::: details What payment methods do trusted sellers accept?
-Trusted sellers accept multiple payment methods including Credit Cards, Alipay, Revolut, Wise, and Bitcoin. All sellers have Weidian storefronts accessible through agents like [KakoBuy](https://airreps.link/kakobuy) — check out our [step-by-step KakoBuy guide](/ordering/kakobuy). PayPal is sometimes available at Earhive and HiCity, and the [KakoBuy](https://airreps.link/kakobuy) agent also accepts it. Payment options may vary by seller — see the [payment methods table](/links/info#payment-methods) for a detailed breakdown.
+Trusted sellers accept multiple payment methods including Credit Cards, Alipay, Revolut, Wise, and Bitcoin. All sellers have Weidian storefronts accessible through agents like [ZentBuy](https://airreps.link/zentbuy) — check out our [step-by-step ZentBuy guide](/ordering/zentbuy). PayPal is sometimes available at Earhive and HiCity, and the [ZentBuy](https://airreps.link/zentbuy) agent also accepts it. Payment options may vary by seller — see the [payment methods table](/links/info#payment-methods) for a detailed breakdown.
 :::
 <span id="credit-card-note"></span>
 ::: details Why am I redirected to a crypto website when paying via Credit Card?
@@ -55,7 +56,7 @@ Trusted sellers use a secure crypto payment gateway to process Credit Card payme
 
 **Note: Some payment processors may occasionally prompt for an ID check (KYC) to comply with local regulations, though this is not always required.**
 
-**Alternative:** If you want to avoid any possibility of KYC verification, consider using [KakoBuy](https://airreps.link/kakobuy), an agent platform that purchases products from sellers on your behalf and provides quality control (QC) pictures before shipping. KakoBuy uses regular payment processors that accept credit and debit cards and **never require KYC verification** or identity checks. This makes it an excellent option if you prefer to use your card without any KYC requirements while still getting the added assurance of QC pictures. See our [KakoBuy ordering guide](/ordering/kakobuy) for details.
+**Alternative:** If you would rather not pay through a crypto gateway, consider using [ZentBuy](https://airreps.link/zentbuy), an agent platform that purchases products from sellers on your behalf and provides quality control (QC) pictures before shipping. ZentBuy takes **PayPal and international credit/debit cards** (Visa, Mastercard, Discover) through a regular checkout. This makes it a good option if you prefer to pay the usual way while still getting the added assurance of QC pictures. See our [ZentBuy ordering guide](/ordering/zentbuy) for details.
 :::
 
 ::: details Note on Alibaba links and packaging
@@ -67,7 +68,7 @@ Buying replica AirPods for personal use is generally not something individuals a
 :::
 
 ::: details Is it safe to buy replica AirPods?
-Yes — when you buy from the [trusted sellers](/links/info) listed in this guide. They have a long track record in the community, ship reliable products, and offer buyer support. To stay safe: order through a seller's official website, Weidian, or a reputable agent like [KakoBuy](https://airreps.link/kakobuy); use a payment method with some buyer protection where possible; and avoid random listings or "too good to be true" deals outside the verified list. Always review QC photos before shipping when your seller or agent offers them.
+Yes — when you buy from the [trusted sellers](/links/info) listed in this guide. They have a long track record in the community, ship reliable products, and offer buyer support. To stay safe: order through a seller's official website, Weidian, or a reputable agent like [ZentBuy](https://airreps.link/zentbuy); use a payment method with some buyer protection where possible; and avoid random listings or "too good to be true" deals outside the verified list. Always review QC photos before shipping when your seller or agent offers them.
 :::
 
 

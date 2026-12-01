@@ -98,5 +98,5 @@ Les répliques d’AirPods Max sont le modèle circum-auriculaire, des versions 
 > Les répliques d’AirPods Max sont disponibles dans plusieurs coloris. Pour connaître les options détaillées, consultez les sites web des vendeurs concernés.
 
 ::: tip Les commandes Weidian nécessitent un agent
-Pour commander via un lien Weidian, vous devez faire appel à un agent pour l’expédition. Nous recommandons cette option uniquement si vous souhaitez regrouper l’expédition avec d’autres articles et que vous connaissez les plateformes d’agents. Nous recommandons [KakoBuy](https://airreps.link/kakobuy) comme agent fiable. Vous débutez avec les agents ? Consultez notre [guide de commande KakoBuy](/fr/ordering/kakobuy).
+Pour commander via un lien Weidian, vous devez faire appel à un agent pour l’expédition. Nous recommandons cette option uniquement si vous souhaitez regrouper l’expédition avec d’autres articles et que vous connaissez les plateformes d’agents. Nous recommandons [ZentBuy](https://airreps.link/zentbuy) comme agent fiable. Vous débutez avec les agents ? Consultez notre [guide de commande ZentBuy](/fr/ordering/zentbuy).
 :::

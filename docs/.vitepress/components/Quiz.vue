@@ -61,8 +61,8 @@ const i18n: Record<string, Record<string, string>> = {
         o_balanced_d: 'Even sound, best transparency mode',
         q_ordering: 'How do you want to order?',
         q_ordering_hint:
-            'Agents like KakoBuy let you order from Weidian stores, consolidate shipping, and get QC photos before shipping.',
-        o_agent: 'Through an agent (KakoBuy)',
+            'Agents like ZentBuy let you order from Weidian stores, consolidate shipping, and get QC photos before shipping.',
+        o_agent: 'Through an agent (ZentBuy)',
         o_agent_d: 'Consolidate shipping, QC photos, more options',
         o_direct: 'Direct from a trusted seller',
         o_direct_d: 'Order from seller websites directly',
@@ -96,7 +96,7 @@ const i18n: Record<string, Record<string, string>> = {
         readyToBuy: 'Ready to buy?',
         ourPick: 'Our Pick',
         fromEarhive: 'from Earhive',
-        orderViaKakoBuy: 'Order via KakoBuy',
+        orderViaZentBuy: 'Order via ZentBuy',
         viewWeidianLinks: 'View Weidian links',
         howToBuyGuide: 'How to Buy Guide',
         orderFrom: 'Order from',
@@ -108,10 +108,10 @@ const i18n: Record<string, Record<string, string>> = {
         bestPrices: 'Best prices',
         fastestShipping: 'Fastest shipping',
         bestSupport: 'Best support',
-        orUseKakoBuy: 'Or use KakoBuy (agent)',
+        orUseZentBuy: 'Or use ZentBuy (agent)',
         allLinksWeidian: 'All links & Weidian',
-        weidianStore: 'Weidian Store (via KakoBuy)',
-        kakobuySignup: 'Sign up for KakoBuy — coupon package included',
+        weidianStore: 'Weidian Store (via ZentBuy)',
+        zentbuySignup: 'Sign up for ZentBuy — 40% off shipping coupon',
         stillHaveQuestions: 'Still have questions?',
         joinDiscord: 'Join the Discord',
         askOwners: 'Unsure between two picks? Ask 73k owners on Discord',
@@ -165,8 +165,8 @@ const i18n: Record<string, Record<string, string>> = {
         o_balanced_d: 'Sonido uniforme, mejor modo transparencia',
         q_ordering: '\u00bfC\u00f3mo quieres hacer el pedido?',
         q_ordering_hint:
-            'Agentes como KakoBuy te permiten pedir en tiendas Weidian, consolidar env\u00edos y obtener fotos QC antes del env\u00edo.',
-        o_agent: 'A trav\u00e9s de un agente (KakoBuy)',
+            'Agentes como ZentBuy te permiten pedir en tiendas Weidian, consolidar env\u00edos y obtener fotos QC antes del env\u00edo.',
+        o_agent: 'A trav\u00e9s de un agente (ZentBuy)',
         o_agent_d: 'Consolidar env\u00edos, fotos QC, m\u00e1s opciones',
         o_direct: 'Directo de un vendedor',
         o_direct_d: 'Pedir directamente en sitios web de vendedores',
@@ -199,7 +199,7 @@ const i18n: Record<string, Record<string, string>> = {
         readyToBuy: '\u00bfListo para comprar?',
         ourPick: 'Nuestra Elecci\u00f3n',
         fromEarhive: 'en Earhive',
-        orderViaKakoBuy: 'Pedir v\u00eda KakoBuy',
+        orderViaZentBuy: 'Pedir v\u00eda ZentBuy',
         viewWeidianLinks: 'Ver enlaces Weidian',
         howToBuyGuide: 'Gu\u00eda de compra',
         orderFrom: 'Pedir en',
@@ -211,12 +211,12 @@ const i18n: Record<string, Record<string, string>> = {
         bestPrices: 'Mejores precios',
         fastestShipping: 'Env\u00edo m\u00e1s r\u00e1pido',
         bestSupport: 'Mejor soporte',
-        orUseKakoBuy: 'O usa KakoBuy (agente)',
+        orUseZentBuy: 'O usa ZentBuy (agente)',
         allLinksWeidian: 'Todos los enlaces y Weidian',
         back: 'Atr\u00e1s',
         changeLastAnswer: 'Cambiar \u00faltima respuesta',
-        weidianStore: 'Tienda Weidian (v\u00eda KakoBuy)',
-        kakobuySignup: 'Reg\u00edstrate en KakoBuy — paquete de cupones incluido',
+        weidianStore: 'Tienda Weidian (v\u00eda ZentBuy)',
+        zentbuySignup: 'Reg\u00edstrate en ZentBuy — cup\u00f3n de 40% de descuento en el env\u00edo',
         stillHaveQuestions: '\u00bfA\u00fan tienes preguntas?',
         joinDiscord: '\u00danete al Discord',
         askOwners: '\u00bfDudas entre dos opciones? Pregunta a 73 mil usuarios en Discord',
@@ -268,8 +268,8 @@ const i18n: Record<string, Record<string, string>> = {
         o_balanced_d: 'Som uniforme, melhor modo transpar\u00eancia',
         q_ordering: 'Como voc\u00ea quer fazer o pedido?',
         q_ordering_hint:
-            'Agentes como KakoBuy permitem encomendar em lojas Weidian, consolidar envios e receber fotos QC antes do envio.',
-        o_agent: 'Atrav\u00e9s de um agente (KakoBuy)',
+            'Agentes como ZentBuy permitem encomendar em lojas Weidian, consolidar envios e receber fotos QC antes do envio.',
+        o_agent: 'Atrav\u00e9s de um agente (ZentBuy)',
         o_agent_d: 'Consolidar envios, fotos QC, mais op\u00e7\u00f5es',
         o_direct: 'Direto de um vendedor',
         o_direct_d: 'Pedir diretamente nos sites dos vendedores',
@@ -302,7 +302,7 @@ const i18n: Record<string, Record<string, string>> = {
         readyToBuy: 'Pronto para comprar?',
         ourPick: 'Nossa Escolha',
         fromEarhive: 'na Earhive',
-        orderViaKakoBuy: 'Pedir via KakoBuy',
+        orderViaZentBuy: 'Pedir via ZentBuy',
         viewWeidianLinks: 'Ver links Weidian',
         howToBuyGuide: 'Guia de compra',
         orderFrom: 'Pedir na',
@@ -314,12 +314,12 @@ const i18n: Record<string, Record<string, string>> = {
         bestPrices: 'Melhores pre\u00e7os',
         fastestShipping: 'Envio mais r\u00e1pido',
         bestSupport: 'Melhor suporte',
-        orUseKakoBuy: 'Ou use KakoBuy (agente)',
+        orUseZentBuy: 'Ou use ZentBuy (agente)',
         allLinksWeidian: 'Todos os links e Weidian',
         back: 'Voltar',
         changeLastAnswer: 'Mudar \u00faltima resposta',
-        weidianStore: 'Loja Weidian (via KakoBuy)',
-        kakobuySignup: 'Cadastre-se no KakoBuy — pacote de cupons incluso',
+        weidianStore: 'Loja Weidian (via ZentBuy)',
+        zentbuySignup: 'Cadastre-se no ZentBuy — cupom de 40% de desconto no frete',
         stillHaveQuestions: 'Ainda com d\u00favidas?',
         joinDiscord: 'Entrar no Discord',
         askOwners: 'Em d\u00favida entre duas op\u00e7\u00f5es? Pergunte a 73 mil donos no Discord',
@@ -371,8 +371,8 @@ const i18n: Record<string, Record<string, string>> = {
         o_balanced_d: 'J\u00e6vn lyd, bedste transparency mode',
         q_ordering: 'Hvordan vil du bestille?',
         q_ordering_hint:
-            'Agenter som KakoBuy lader dig bestille fra Weidian-butikker, konsolidere forsendelser og f\u00e5 QC-billeder f\u00f8r afsendelse.',
-        o_agent: 'Gennem en agent (KakoBuy)',
+            'Agenter som ZentBuy lader dig bestille fra Weidian-butikker, konsolidere forsendelser og f\u00e5 QC-billeder f\u00f8r afsendelse.',
+        o_agent: 'Gennem en agent (ZentBuy)',
         o_agent_d: 'Konsolider forsendelser, QC-billeder, flere muligheder',
         o_direct: 'Direkte fra en s\u00e6lger',
         o_direct_d: 'Bestil direkte fra s\u00e6lgers hjemmesider',
@@ -405,7 +405,7 @@ const i18n: Record<string, Record<string, string>> = {
         readyToBuy: 'Klar til at k\u00f8be?',
         ourPick: 'Vores Valg',
         fromEarhive: 'fra Earhive',
-        orderViaKakoBuy: 'Bestil via KakoBuy',
+        orderViaZentBuy: 'Bestil via ZentBuy',
         viewWeidianLinks: 'Se Weidian-links',
         howToBuyGuide: 'K\u00f8bsguide',
         orderFrom: 'Bestil fra',
@@ -417,12 +417,12 @@ const i18n: Record<string, Record<string, string>> = {
         bestPrices: 'Bedste priser',
         fastestShipping: 'Hurtigste forsendelse',
         bestSupport: 'Bedste support',
-        orUseKakoBuy: 'Eller brug KakoBuy (agent)',
+        orUseZentBuy: 'Eller brug ZentBuy (agent)',
         allLinksWeidian: 'Alle links og Weidian',
         back: 'Tilbage',
         changeLastAnswer: '\u00c6ndr sidste svar',
-        weidianStore: 'Weidian-butik (via KakoBuy)',
-        kakobuySignup: 'Tilmeld dig KakoBuy — kuponpakke inkluderet',
+        weidianStore: 'Weidian-butik (via ZentBuy)',
+        zentbuySignup: 'Tilmeld dig ZentBuy — kupon med 40% rabat p\u00e5 fragten',
         stillHaveQuestions: 'Stadig sp\u00f8rgsm\u00e5l?',
         joinDiscord: 'Tilmeld dig Discord',
         askOwners: 'I tvivl mellem to valg? Sp\u00f8rg 73.000 ejere p\u00e5 Discord',
@@ -474,8 +474,8 @@ const i18n: Record<string, Record<string, string>> = {
         o_balanced_d: 'Son uniforme, meilleur mode transparence',
         q_ordering: 'Comment voulez-vous commander ?',
         q_ordering_hint:
-            "Les agents comme KakoBuy vous permettent de commander dans les boutiques Weidian, consolider les envois et recevoir des photos QC avant l'exp\u00e9dition.",
-        o_agent: 'Via un agent (KakoBuy)',
+            "Les agents comme ZentBuy vous permettent de commander dans les boutiques Weidian, consolider les envois et recevoir des photos QC avant l'exp\u00e9dition.",
+        o_agent: 'Via un agent (ZentBuy)',
         o_agent_d: "Consolider les envois, photos QC, plus d'options",
         o_direct: 'Direct chez un vendeur',
         o_direct_d: 'Commander directement sur les sites des vendeurs',
@@ -508,7 +508,7 @@ const i18n: Record<string, Record<string, string>> = {
         readyToBuy: 'Pr\u00eat \u00e0 acheter ?',
         ourPick: 'Notre Choix',
         fromEarhive: 'chez Earhive',
-        orderViaKakoBuy: 'Commander via KakoBuy',
+        orderViaZentBuy: 'Commander via ZentBuy',
         viewWeidianLinks: 'Voir les liens Weidian',
         howToBuyGuide: "Guide d'achat",
         orderFrom: 'Commander chez',
@@ -520,12 +520,12 @@ const i18n: Record<string, Record<string, string>> = {
         bestPrices: 'Meilleurs prix',
         fastestShipping: 'Livraison la plus rapide',
         bestSupport: 'Meilleur support',
-        orUseKakoBuy: 'Ou utilisez KakoBuy (agent)',
+        orUseZentBuy: 'Ou utilisez ZentBuy (agent)',
         allLinksWeidian: 'Tous les liens et Weidian',
         back: 'Retour',
         changeLastAnswer: 'Modifier la derni\u00e8re r\u00e9ponse',
-        weidianStore: 'Boutique Weidian (via KakoBuy)',
-        kakobuySignup: "S'inscrire sur KakoBuy — pack de coupons inclus",
+        weidianStore: 'Boutique Weidian (via ZentBuy)',
+        zentbuySignup: "S'inscrire sur ZentBuy — coupon de 40 % sur la livraison",
         stillHaveQuestions: 'Encore des questions ?',
         joinDiscord: 'Rejoindre le Discord',
         askOwners:
@@ -578,8 +578,8 @@ const i18n: Record<string, Record<string, string>> = {
         o_balanced_d: 'R\u00f3wny d\u017awi\u0119k, najlepszy tryb transparentno\u015bci',
         q_ordering: 'Jak chcesz zam\u00f3wi\u0107?',
         q_ordering_hint:
-            'Agenci jak KakoBuy pozwalaj\u0105 zam\u00f3wi\u0107 ze sklep\u00f3w Weidian, konsolidowa\u0107 wysy\u0142ki i otrzyma\u0107 zdj\u0119cia QC przed wys\u0142aniem.',
-        o_agent: 'Przez agenta (KakoBuy)',
+            'Agenci jak ZentBuy pozwalaj\u0105 zam\u00f3wi\u0107 ze sklep\u00f3w Weidian, konsolidowa\u0107 wysy\u0142ki i otrzyma\u0107 zdj\u0119cia QC przed wys\u0142aniem.',
+        o_agent: 'Przez agenta (ZentBuy)',
         o_agent_d: 'Konsolidacja wysy\u0142ek, zdj\u0119cia QC, wi\u0119cej opcji',
         o_direct: 'Bezpo\u015brednio od sprzedawcy',
         o_direct_d: 'Zam\u00f3w bezpo\u015brednio na stronach sprzedawc\u00f3w',
@@ -612,7 +612,7 @@ const i18n: Record<string, Record<string, string>> = {
         readyToBuy: 'Gotowy do zakupu?',
         ourPick: 'Nasz Wyb\u00f3r',
         fromEarhive: 'w Earhive',
-        orderViaKakoBuy: 'Zam\u00f3w przez KakoBuy',
+        orderViaZentBuy: 'Zam\u00f3w przez ZentBuy',
         viewWeidianLinks: 'Zobacz linki Weidian',
         howToBuyGuide: 'Poradnik zakupowy',
         orderFrom: 'Zam\u00f3w w',
@@ -624,12 +624,12 @@ const i18n: Record<string, Record<string, string>> = {
         bestPrices: 'Najlepsze ceny',
         fastestShipping: 'Najszybsza wysy\u0142ka',
         bestSupport: 'Najlepsze wsparcie',
-        orUseKakoBuy: 'Lub u\u017cyj KakoBuy (agent)',
+        orUseZentBuy: 'Lub u\u017cyj ZentBuy (agent)',
         allLinksWeidian: 'Wszystkie linki i Weidian',
         back: 'Wstecz',
         changeLastAnswer: 'Zmie\u0144 ostatni\u0105 odpowied\u017a',
-        weidianStore: 'Sklep Weidian (przez KakoBuy)',
-        kakobuySignup: 'Zarejestruj si\u0119 w KakoBuy — pakiet kupon\u00f3w w zestawie',
+        weidianStore: 'Sklep Weidian (przez ZentBuy)',
+        zentbuySignup: 'Zarejestruj si\u0119 w ZentBuy — kupon 40% zni\u017cki na wysy\u0142k\u0119',
         stillHaveQuestions: 'Masz pytania?',
         joinDiscord: 'Do\u0142\u0105cz do Discorda',
         askOwners:
@@ -716,8 +716,8 @@ const i18n: Record<string, Record<string, string>> = {
         q_ordering:
             '\u041a\u0430\u043a \u0432\u044b \u0445\u043e\u0442\u0438\u0442\u0435 \u0437\u0430\u043a\u0430\u0437\u0430\u0442\u044c?',
         q_ordering_hint:
-            '\u0410\u0433\u0435\u043d\u0442\u044b \u043a\u0430\u043a KakoBuy \u043f\u043e\u0437\u0432\u043e\u043b\u044f\u044e\u0442 \u0437\u0430\u043a\u0430\u0437\u044b\u0432\u0430\u0442\u044c \u0438\u0437 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u043e\u0432 Weidian, \u043a\u043e\u043d\u0441\u043e\u043b\u0438\u0434\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u0438 \u0438 \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u044c \u0444\u043e\u0442\u043e QC \u043f\u0435\u0440\u0435\u0434 \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u043e\u0439.',
-        o_agent: '\u0427\u0435\u0440\u0435\u0437 \u0430\u0433\u0435\u043d\u0442\u0430 (KakoBuy)',
+            '\u0410\u0433\u0435\u043d\u0442\u044b \u043a\u0430\u043a ZentBuy \u043f\u043e\u0437\u0432\u043e\u043b\u044f\u044e\u0442 \u0437\u0430\u043a\u0430\u0437\u044b\u0432\u0430\u0442\u044c \u0438\u0437 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u043e\u0432 Weidian, \u043a\u043e\u043d\u0441\u043e\u043b\u0438\u0434\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u0438 \u0438 \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u044c \u0444\u043e\u0442\u043e QC \u043f\u0435\u0440\u0435\u0434 \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u043e\u0439.',
+        o_agent: '\u0427\u0435\u0440\u0435\u0437 \u0430\u0433\u0435\u043d\u0442\u0430 (ZentBuy)',
         o_agent_d:
             '\u041a\u043e\u043d\u0441\u043e\u043b\u0438\u0434\u0430\u0446\u0438\u044f \u043e\u0442\u043f\u0440\u0430\u0432\u043e\u043a, \u0444\u043e\u0442\u043e QC, \u0431\u043e\u043b\u044c\u0448\u0435 \u0432\u0430\u0440\u0438\u0430\u043d\u0442\u043e\u0432',
         o_direct:
@@ -768,8 +768,8 @@ const i18n: Record<string, Record<string, string>> = {
         readyToBuy: '\u0413\u043e\u0442\u043e\u0432\u044b \u043a\u0443\u043f\u0438\u0442\u044c?',
         ourPick: '\u041d\u0430\u0448 \u0412\u044b\u0431\u043e\u0440',
         fromEarhive: '\u0432 Earhive',
-        orderViaKakoBuy:
-            '\u0417\u0430\u043a\u0430\u0437\u0430\u0442\u044c \u0447\u0435\u0440\u0435\u0437 KakoBuy',
+        orderViaZentBuy:
+            '\u0417\u0430\u043a\u0430\u0437\u0430\u0442\u044c \u0447\u0435\u0440\u0435\u0437 ZentBuy',
         viewWeidianLinks:
             '\u0421\u043c\u043e\u0442\u0440\u0435\u0442\u044c \u0441\u0441\u044b\u043b\u043a\u0438 Weidian',
         howToBuyGuide:
@@ -786,16 +786,16 @@ const i18n: Record<string, Record<string, string>> = {
             '\u0411\u044b\u0441\u0442\u0440\u0435\u0439\u0448\u0430\u044f \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0430',
         bestSupport:
             '\u041b\u0443\u0447\u0448\u0430\u044f \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0430',
-        orUseKakoBuy:
-            '\u0418\u043b\u0438 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u0439\u0442\u0435 KakoBuy (\u0430\u0433\u0435\u043d\u0442)',
+        orUseZentBuy:
+            '\u0418\u043b\u0438 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u0439\u0442\u0435 ZentBuy (\u0430\u0433\u0435\u043d\u0442)',
         allLinksWeidian: '\u0412\u0441\u0435 \u0441\u0441\u044b\u043b\u043a\u0438 \u0438 Weidian',
         back: '\u041d\u0430\u0437\u0430\u0434',
         changeLastAnswer:
             '\u0418\u0437\u043c\u0435\u043d\u0438\u0442\u044c \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0439 \u043e\u0442\u0432\u0435\u0442',
         weidianStore:
-            '\u041c\u0430\u0433\u0430\u0437\u0438\u043d Weidian (\u0447\u0435\u0440\u0435\u0437 KakoBuy)',
-        kakobuySignup:
-            '\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u0432 KakoBuy — \u043f\u0430\u043a\u0435\u0442 \u043a\u0443\u043f\u043e\u043d\u043e\u0432 \u0432\u043a\u043b\u044e\u0447\u0451\u043d',
+            '\u041c\u0430\u0433\u0430\u0437\u0438\u043d Weidian (\u0447\u0435\u0440\u0435\u0437 ZentBuy)',
+        zentbuySignup:
+            '\u0420\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044f \u0432 ZentBuy — \u043a\u0443\u043f\u043e\u043d \u043d\u0430 \u0441\u043a\u0438\u0434\u043a\u0443 40% \u043d\u0430 \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0443',
         stillHaveQuestions:
             '\u041e\u0441\u0442\u0430\u043b\u0438\u0441\u044c \u0432\u043e\u043f\u0440\u043e\u0441\u044b?',
         joinDiscord:
@@ -851,8 +851,8 @@ const i18n: Record<string, Record<string, string>> = {
         o_balanced_d: 'Gleichm\u00e4\u00dfiger Klang, bester Transparenzmodus',
         q_ordering: 'Wie m\u00f6chtest du bestellen?',
         q_ordering_hint:
-            'Agenten wie KakoBuy erm\u00f6glichen Bestellungen aus Weidian-Shops, geb\u00fcndelten Versand und QC-Fotos vor dem Versand.',
-        o_agent: '\u00dcber einen Agenten (KakoBuy)',
+            'Agenten wie ZentBuy erm\u00f6glichen Bestellungen aus Weidian-Shops, geb\u00fcndelten Versand und QC-Fotos vor dem Versand.',
+        o_agent: '\u00dcber einen Agenten (ZentBuy)',
         o_agent_d: 'Versand b\u00fcndeln, QC-Fotos, mehr Auswahl',
         o_direct: 'Direkt beim Verk\u00e4ufer',
         o_direct_d: 'Direkt auf den Websites der Verk\u00e4ufer bestellen',
@@ -885,7 +885,7 @@ const i18n: Record<string, Record<string, string>> = {
         readyToBuy: 'Bereit zum Kauf?',
         ourPick: 'Unsere Empfehlung',
         fromEarhive: 'bei Earhive',
-        orderViaKakoBuy: '\u00dcber KakoBuy bestellen',
+        orderViaZentBuy: '\u00dcber ZentBuy bestellen',
         viewWeidianLinks: 'Weidian-Links ansehen',
         howToBuyGuide: 'Kaufanleitung',
         orderFrom: 'Bestellen bei',
@@ -897,12 +897,12 @@ const i18n: Record<string, Record<string, string>> = {
         bestPrices: 'Beste Preise',
         fastestShipping: 'Schnellster Versand',
         bestSupport: 'Bester Support',
-        orUseKakoBuy: 'Oder KakoBuy nutzen (Agent)',
+        orUseZentBuy: 'Oder ZentBuy nutzen (Agent)',
         allLinksWeidian: 'Alle Links & Weidian',
         back: 'Zur\u00fcck',
         changeLastAnswer: 'Letzte Antwort \u00e4ndern',
-        weidianStore: 'Weidian-Shop (\u00fcber KakoBuy)',
-        kakobuySignup: 'Bei KakoBuy registrieren \u2014 Gutscheinpaket inklusive',
+        weidianStore: 'Weidian-Shop (\u00fcber ZentBuy)',
+        zentbuySignup: 'Bei ZentBuy registrieren \u2014 40 % Versandrabatt-Gutschein',
         stillHaveQuestions: 'Noch Fragen?',
         joinDiscord: 'Discord beitreten',
         askOwners: 'Unsicher zwischen zwei Modellen? Frag 73.000 Besitzer auf Discord',
@@ -954,8 +954,8 @@ const i18n: Record<string, Record<string, string>> = {
         o_balanced_d: 'D\u00fczg\u00fcn ses, en iyi \u015feffafl\u0131k modu',
         q_ordering: 'Nas\u0131l sipari\u015f vermek istersin?',
         q_ordering_hint:
-            'KakoBuy gibi arac\u0131lar Weidian ma\u011fazalar\u0131ndan sipari\u015f vermeyi, kargolar\u0131 birle\u015ftirmeyi ve g\u00f6nderi \u00f6ncesi QC foto\u011fraflar\u0131 almay\u0131 sa\u011flar.',
-        o_agent: 'Arac\u0131 \u00fczerinden (KakoBuy)',
+            'ZentBuy gibi arac\u0131lar Weidian ma\u011fazalar\u0131ndan sipari\u015f vermeyi, kargolar\u0131 birle\u015ftirmeyi ve g\u00f6nderi \u00f6ncesi QC foto\u011fraflar\u0131 almay\u0131 sa\u011flar.',
+        o_agent: 'Arac\u0131 \u00fczerinden (ZentBuy)',
         o_agent_d: 'Kargo birle\u015ftirme, QC foto\u011fraflar\u0131, daha fazla se\u00e7enek',
         o_direct: 'Do\u011frudan sat\u0131c\u0131dan',
         o_direct_d: 'Sat\u0131c\u0131 web sitelerinden do\u011frudan sipari\u015f ver',
@@ -988,7 +988,7 @@ const i18n: Record<string, Record<string, string>> = {
         readyToBuy: 'Sat\u0131n almaya haz\u0131r m\u0131s\u0131n?',
         ourPick: 'Bizim Tercihimiz',
         fromEarhive: "Earhive'den",
-        orderViaKakoBuy: 'KakoBuy ile sipari\u015f ver',
+        orderViaZentBuy: 'ZentBuy ile sipari\u015f ver',
         viewWeidianLinks: 'Weidian linklerini g\u00f6r',
         howToBuyGuide: 'Sat\u0131n Alma Rehberi',
         orderFrom: 'Sipari\u015f ver:',
@@ -1000,12 +1000,12 @@ const i18n: Record<string, Record<string, string>> = {
         bestPrices: 'En iyi fiyatlar',
         fastestShipping: 'En h\u0131zl\u0131 kargo',
         bestSupport: 'En iyi destek',
-        orUseKakoBuy: 'Veya KakoBuy kullan (arac\u0131)',
+        orUseZentBuy: 'Veya ZentBuy kullan (arac\u0131)',
         allLinksWeidian: 'T\u00fcm linkler ve Weidian',
         back: 'Geri',
         changeLastAnswer: 'Son cevab\u0131 de\u011fi\u015ftir',
-        weidianStore: 'Weidian Ma\u011fazas\u0131 (KakoBuy ile)',
-        kakobuySignup: "KakoBuy'a kaydol \u2014 kupon paketi dahil",
+        weidianStore: 'Weidian Ma\u011fazas\u0131 (ZentBuy ile)',
+        zentbuySignup: "ZentBuy'a kaydol \u2014 %40 kargo indirimi kuponu",
         stillHaveQuestions: 'Sorular\u0131n\u0131z var m\u0131?',
         joinDiscord: "Discord'a kat\u0131l",
         askOwners:
@@ -1901,8 +1901,8 @@ function restart() {
           </a>
           <p v-if="directProductLink" class="quiz-seller-note">{{ isOnlySeller ? t('onlySeller') : t(recommendedSeller.strengthKey) }}</p>
           <p v-else class="quiz-seller-note">{{ t('sellerUnavailable') }}</p>
-          <a href="https://airreps.link/kakobuy" target="_blank" rel="noopener noreferrer" class="quiz-buy-link kakobuy">
-            {{ t('kakobuySignup') }}
+          <a href="https://airreps.link/zentbuy" target="_blank" rel="noopener noreferrer" class="quiz-buy-link zentbuy">
+            {{ t('zentbuySignup') }}
           </a>
           <a :href="localeUrl(`/links/${productToLinksPage()}`)" class="quiz-buy-link secondary">
             {{ t('allSellerLinks') }} &rarr;
@@ -1971,8 +1971,8 @@ function restart() {
           >
             {{ s.seller.name }} — {{ t(s.labelKey) }}
           </a>
-          <a href="https://airreps.link/kakobuy" target="_blank" rel="noopener noreferrer" class="quiz-buy-link kakobuy">
-            {{ t('kakobuySignup') }}
+          <a href="https://airreps.link/zentbuy" target="_blank" rel="noopener noreferrer" class="quiz-buy-link zentbuy">
+            {{ t('zentbuySignup') }}
           </a>
           <a :href="localeUrl(`/links/${productToLinksPage()}`)" class="quiz-buy-link secondary">
             {{ t('allLinksWeidian') }} &rarr;
@@ -2321,7 +2321,7 @@ function restart() {
     0 8px 18px -8px color-mix(in srgb, var(--vp-c-brand-1) 42%, transparent);
 }
 
-.quiz-buy-link.kakobuy {
+.quiz-buy-link.zentbuy {
   background: var(--vp-c-bg-soft);
   border: 1px solid var(--vp-c-brand-1);
   color: var(--vp-c-brand-1);
@@ -2340,7 +2340,7 @@ function restart() {
 .quiz-back:active,
 .quiz-restart:active,
 .quiz-buy-link.secondary:active,
-.quiz-buy-link.kakobuy:active {
+.quiz-buy-link.zentbuy:active {
   box-shadow: var(--depth-press);
   transform: translateY(1px);
 }

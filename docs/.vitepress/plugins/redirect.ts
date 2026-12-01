@@ -21,7 +21,7 @@ export function writeProductRedirects(outDir: string): void {
 }
 
 // Redirect mappings for old dictionary pages
-const redirects: Record<string, string> = {
+export const redirects: Record<string, string> = {
     '/dictionary/agent': '/introduction/dictionary',
     '/dictionary/fake-airpods': '/introduction/dictionary',
     '/dictionary/guinea-pig': '/introduction/dictionary',
@@ -32,6 +32,13 @@ const redirects: Record<string, string> = {
     '/dictionary/reps-clones': '/introduction/dictionary',
     '/dictionary/w2c': '/introduction/dictionary',
 };
+
+// The agent ordering guide moved from /ordering/kakobuy to /ordering/zentbuy
+// on 1 Dec 2026. Old bookmarks, search results and shared links keep working
+// in every language.
+for (const locale of ['', '/da', '/de', '/es', '/fr', '/pl', '/pt', '/ru', '/tr']) {
+    redirects[`${locale}/ordering/kakobuy`] = `${locale}/ordering/zentbuy`;
+}
 
 const redirectHTML = (to: string) => `<!DOCTYPE html>
 <html>
@@ -86,6 +93,9 @@ export function redirectPlugin(): Plugin {
 
                 // Write redirect HTML file
                 writeFileSync(indexPath, redirectHTML(to), 'utf-8');
+                // GitHub Pages serves `page.html` for the clean URL /page, so the
+                // twin answers /page directly instead of a 301 to /page/ first.
+                writeFileSync(join(outDir, `${cleanPath}.html`), redirectHTML(to), 'utf-8');
             });
         },
     };

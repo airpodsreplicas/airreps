@@ -41,7 +41,7 @@ and `Content-Type: text/plain`. Sending never delays or alters navigation.
 | `event` | `view` or `outbound` |
 | `route` | A canonical guide path from `allowed-routes.json`: no query, `#`, dots or escapes, ≤ 180 chars |
 | `source` | `ai_chatgpt`, `ai_gemini`, `ai_claude`, `ai_grok`, `ai_perplexity`, `search_google`, `search_bing`, `search_other`, `community`, `social`, `direct`, `other` |
-| `target` | `''` for views. For outbound: `hicity`, `jenny`, `earhive`, `replicute`, `kakobuy`, `kakoguide`, `discord`, `reddit` |
+| `target` | `''` for views. For outbound: `hicity`, `jenny`, `earhive`, `replicute`, `zentbuy`, `discord`, `reddit`. The endpoint still accepts the retired `kakobuy` and `kakoguide` from cached copies of the site; the client no longer sends them |
 
 Optional `test: true` validates a request without writing counts, files or
 rate-limit state. The production client never sends it.
@@ -89,11 +89,11 @@ rewrites anything. Counted destinations:
   or `hc` (HiCity) plus a product code (`prov54hl`, `4v2tb`, `maxv3p`,
   `gen2v3e`, `pro3se`, …), and the Weidian landing aliases `earhivew`,
   `jennyw`, `hicityw`, and the Alibaba store aliases `ehali` and `jennyali`.
-- `airreps.link/kakobuy`, `/discord`, `/reddit`, and the per-placement Discord
+- `airreps.link/zentbuy`, `/discord`, `/reddit`, and the per-placement Discord
   invites `/dghelp`, `/dgcomm`, `/dghome`, `/dgnav` and `/dgquiz` (all counted
   as `discord`).
 - Direct hosts: `hicitypods.com`, `jenny.airreps.info`, `earhive.com`,
-  `replicute.com`, `kakobuy.com`, `kakoguide.com`, `discord.gg`,
+  `replicute.com`, `zentbuy.com`, `discord.gg`,
   `discord.com/invite/…`, `reddit.com/r/airreps…`.
 
 App downloads (`flycc`, `kkx`, …), `wise`, GitHub and everything else are

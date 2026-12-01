@@ -9,13 +9,13 @@ sidebar: false
 
 These rules apply whenever you invite, run, or interact with the AirReps Discord bot. Using the Bot means you accept them.
 
-**Last updated:** August 23, 2026
+**Last updated:** December 1, 2026
 
 ## Introduction
 
 The AirReps Discord bot ("the Bot") is the community bot for [AirReps](https://airpodsreplicas.com). The AirReps staff team operates it. Inviting it, running its commands, or otherwise interacting with it in any Discord server means you accept these Terms of Service ("Terms") and that you will follow applicable law plus [Discord's Terms of Service](https://discord.com/terms) and Developer Policy.
 
-The Bot is built to help the AirReps server: seller catalogs, ordering pointers, currency conversion, language roles, feedback, giveaways, member stats, welcome DMs, anti-scam, scheduled community posts, KakoBuy link conversion, and mirroring selected announcements to Reddit.
+The Bot is built to help the AirReps server: seller catalogs, ordering pointers, currency conversion, language roles, feedback, giveaways, member stats, welcome DMs, anti-scam, scheduled community posts, ZentBuy link conversion, and mirroring selected announcements to Reddit.
 
 If any part of these Terms does not work for you, remove the Bot from your server and stop using it. Keeping it around after we update this page counts as accepting the current version.
 
@@ -39,7 +39,7 @@ We can ignore commands, restrict access, time you out, or remove the Bot from a 
 
 The Bot and every feature are offered **"as is"** and **"as available"**. We do not warrant that seller links, prices, currency rates, giveaway draws, or anti-scam actions are complete or correct, that commands will always work, or that the Bot will stay online.
 
-Seller catalogs, KakoBuy / Wise / AliPay pointers, and converted marketplace links are convenience tools. They are not an offer to sell, a guarantee of stock, or a warranty on any product. Affiliate or referral links (including KakoBuy) may be attached when the Bot rewrites a shopping URL. Currency amounts come from public ECB-backed rates and can be stale or wrong.
+Seller catalogs, ZentBuy / Wise / AliPay pointers, and converted marketplace links are convenience tools. They are not an offer to sell, a guarantee of stock, or a warranty on any product. Affiliate or referral links (including ZentBuy) may be attached when the Bot rewrites a shopping URL. Currency amounts come from public ECB-backed rates and can be stale or wrong.
 
 To the fullest extent the law allows, AirReps, its staff, and contributors are not liable for indirect, incidental, special, consequential, or punitive losses from using the Bot — including a bad giveaway result, a converted link, a false anti-scam timeout, a welcome DM, a Reddit cross-post, lost logs, or downtime.
 
@@ -47,7 +47,7 @@ Staff and contributors are volunteers. Nothing the Bot says is legal, profession
 
 ## Intellectual Property
 
-The Bot's source is published under the [GPL-3.0-or-later](https://spdx.org/licenses/GPL-3.0-or-later.html) license. The AirReps name and branding still belong to AirReps. Do not use them to suggest we endorse or are tied to another project without permission. The Bot is not affiliated with Apple, Discord Inc., KakoBuy, Reddit, or any seller.
+The Bot's source is published under the [GPL-3.0-or-later](https://spdx.org/licenses/GPL-3.0-or-later.html) license. The AirReps name and branding still belong to AirReps. Do not use them to suggest we endorse or are tied to another project without permission. The Bot is not affiliated with Apple, Discord Inc., ZentBuy, KakoBuy, Reddit, or any seller.
 
 Content you send through the Bot (commands, feedback, giveaway UIDs, marketplace links, and similar) stays yours. Using the Bot gives us a license to process and store that content only as needed to run the service, as described in the [Privacy Policy](/bot/privacy).
 

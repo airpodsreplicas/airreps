@@ -44,9 +44,9 @@ Una «verificación de autenticidad» comprueba que un producto sea auténtico; 
 
 ## Agente: agente de carga/transportista
 
-Un «agente» es un tercero que facilita las compras seguras a vendedores (a menudo en China) para los compradores. Actúa como representante y se asegura de que los productos no tengan defectos y de que los compradores reciban lo que pidieron. Recomendamos [KakoBuy](https://airreps.link/kakobuy); consulta nuestra [guía de KakoBuy](/es/ordering/kakobuy) para saber cómo usarlo.
+Un «agente» es un tercero que facilita las compras seguras a vendedores (a menudo en China) para los compradores. Actúa como representante y se asegura de que los productos no tengan defectos y de que los compradores reciban lo que pidieron. Recomendamos [ZentBuy](https://airreps.link/zentbuy); consulta nuestra [guía de ZentBuy](/es/ordering/zentbuy) para saber cómo usarlo.
 
-**Ejemplo:** «Usa un agente como KakoBuy si quieres fotos de QC o combinar AirPods con otros artículos en un solo envío».
+**Ejemplo:** «Usa un agente como ZentBuy si quieres fotos de QC o combinar AirPods con otros artículos en un solo envío».
 
 ## Inscripciones: etiquetado del producto
 

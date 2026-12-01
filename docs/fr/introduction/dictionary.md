@@ -44,9 +44,9 @@ Une « vérification d’authenticité » permet de vérifier si un produit est 
 
 ## Agent : agent de fret/transitaire
 
-Un « agent » est un tiers qui facilite les achats auprès de vendeurs (souvent en Chine) et leur acheminement en toute sécurité jusqu’aux acheteurs. Il sert d’intermédiaire, vérifie que les produits ne sont pas défectueux et que les acheteurs reçoivent bien ce qu’ils ont commandé. Nous recommandons [KakoBuy](https://airreps.link/kakobuy) — consultez notre [guide KakoBuy](/fr/ordering/kakobuy) pour savoir comment l’utiliser.
+Un « agent » est un tiers qui facilite les achats auprès de vendeurs (souvent en Chine) et leur acheminement en toute sécurité jusqu’aux acheteurs. Il sert d’intermédiaire, vérifie que les produits ne sont pas défectueux et que les acheteurs reçoivent bien ce qu’ils ont commandé. Nous recommandons [ZentBuy](https://airreps.link/zentbuy) — consultez notre [guide ZentBuy](/fr/ordering/zentbuy) pour savoir comment l’utiliser.
 
-**Exemple :** « Utilise un agent comme KakoBuy si tu veux des photos QC ou si tu veux regrouper des AirPods avec d’autres articles dans un seul envoi. »
+**Exemple :** « Utilise un agent comme ZentBuy si tu veux des photos QC ou si tu veux regrouper des AirPods avec d’autres articles dans un seul envoi. »
 
 ## Marquages : étiquetage du produit
 

@@ -98,5 +98,5 @@ Repliki AirPods Max to opcja nauszna — od budżetowych modeli z plastikową ko
 > Repliki AirPods Max są dostępne w wielu kolorach. Szczegółowe informacje o dostępnych opcjach znajdziesz na stronach poszczególnych sprzedawców.
 
 ::: tip Do zamówień na Weidian potrzebny jest pośrednik
-Wybór linku do Weidian wymaga skorzystania z pośrednika w organizacji wysyłki. Polecamy tę opcję tylko wtedy, gdy chcesz połączyć wysyłkę z innymi przedmiotami i znasz platformy pośredników. Jako sprawdzonego pośrednika polecamy [KakoBuy](https://airreps.link/kakobuy). Nie masz jeszcze doświadczenia z pośrednikami? Zajrzyj do naszego [poradnika zamawiania przez KakoBuy](/pl/ordering/kakobuy).
+Wybór linku do Weidian wymaga skorzystania z pośrednika w organizacji wysyłki. Polecamy tę opcję tylko wtedy, gdy chcesz połączyć wysyłkę z innymi przedmiotami i znasz platformy pośredników. Jako sprawdzonego pośrednika polecamy [ZentBuy](https://airreps.link/zentbuy). Nie masz jeszcze doświadczenia z pośrednikami? Zajrzyj do naszego [poradnika zamawiania przez ZentBuy](/pl/ordering/zentbuy).
 :::

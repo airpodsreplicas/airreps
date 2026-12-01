@@ -9,7 +9,7 @@ sidebar: false
 
 Diese Seite erklärt, was der AirReps-Leitfaden bei Besuchen misst – und was nicht.
 
-**Zuletzt aktualisiert:** 22. Oktober 2026
+**Zuletzt aktualisiert:** 1. Dezember 2026
 
 ## Seiten- und Linkzählungen
 
@@ -17,7 +17,7 @@ Der Leitfaden führt einfache Tagessummen, damit wir sehen, welche Seiten Lesern
 
 - **Der Seite** als reine Adresse wie `/de/links/pro`, ohne alles nach `?` oder `#`
 - **Einer groben Herkunftskategorie**, etwa Google-Suche, Bing, ein KI-Assistent (ChatGPT, Gemini, Claude, Grok, Perplexity), Reddit/Discord, soziale Medien, direkt oder sonstige. Die Kategorie wird in deinem Browser bestimmt; die verweisende Adresse selbst wird nie an den Zähler gesendet.
-- **Bei ausgehenden Klicks** dem Ziel: ein vertrauenswürdiger Verkäufer, KakoBuy, KakoGuide, Discord oder Reddit
+- **Bei ausgehenden Klicks** dem Ziel: ein vertrauenswürdiger Verkäufer, ZentBuy, Discord oder Reddit
 
 Sonst fließt nichts in die Zählungen ein. Sie enthalten keine personenbezogenen Daten: keine IP-Adresse, keine Browserdetails, keine Cookies oder Geräte-IDs, keine Suchbegriffe und nichts, was du eingibst. Sie speichern auch keine einzelnen Besuche und verknüpfen keine Seite mit der nächsten. Tagessummen werden etwa 90 Tage aufbewahrt.
 
@@ -41,6 +41,6 @@ Wie bei den meisten Websites können die Dienste, die den Leitfaden und den Zäh
 
 ## Andere Websites
 
-Verkäufer, KakoBuy, Discord und Reddit haben eigene Datenschutzrichtlinien. Für den AirReps-Discord-Bot gilt seine eigene [Datenschutzrichtlinie](/de/bot/privacy).
+Verkäufer, ZentBuy, Discord und Reddit haben eigene Datenschutzrichtlinien. Für den AirReps-Discord-Bot gilt seine eigene [Datenschutzrichtlinie](/de/bot/privacy).
 
 Fragen? Wende dich an das Team im [AirReps Discord](https://airreps.link/discord).

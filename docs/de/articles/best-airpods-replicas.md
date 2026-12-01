@@ -81,7 +81,7 @@ Keine AirPods-Nachbildung funktioniert – unabhängig vom Preis – mit **Apple
 
 1. **Meide Betrugsseiten mit nachgeahmten Shops:** In Suchergebnissen tauchen regelmäßig inoffizielle, ähnlich gestaltete Websites auf, die sich als Earhive, HiCity oder Jenny ausgeben. Öffne die verifizierten Shop-URLs immer über unser [Verzeichnis der Kauflinks](/de/links/info) – oder mach das [1-Minuten-Quiz](/de/quiz), um direkt das passende Modell und den Link zum Verkäufer zu erhalten.
 2. Lies [So kaufst du AirPods-Nachbildungen sicher](/de/ordering/how-to-buy) mit Tipps zu Karte, Alipay, Revolut, Wise und Kryptowährungen.
-3. Möchtest du mit PayPal oder Karte ohne KYC bezahlen, QC-Fotos erhalten oder China-Sendungen zusammenfassen lassen? Folge unserem [KakoBuy-Bestellratgeber](/de/ordering/kakobuy) (neue KakoBuy-Nutzer können bei der Registrierung den Anmeldecode `airreps` für Versandgutscheine eingeben) – alle drei Verkäufer führen die Modelle Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 und Max auf Weidian.
+3. Möchtest du mit PayPal oder ganz normal mit Karte bezahlen, QC-Fotos erhalten oder China-Sendungen zusammenfassen lassen? Folge unserem [ZentBuy-Bestellratgeber](/de/ordering/zentbuy) (neue Konten, die sich über [airreps.link/zentbuy](https://airreps.link/zentbuy) registrieren, erhalten einen Gutschein über 40 % Rabatt auf den Versand) – alle drei Verkäufer führen die Modelle Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 und Max auf Weidian.
 
 ## Weiterführende Lektüre
 
@@ -109,7 +109,7 @@ Nur fünf Modelle auf Huilian-Basis unterstützen iCloud Connect: AirPods Pro 3 
 :::
 
 ::: details Wo kann man AirPods-Nachbildungen am sichersten kaufen?
-Bestelle bei einem der drei von der Community verifizierten Verkäufer – **Earhive**, **HiCity** oder **Jenny** – über das [Verzeichnis der Kauflinks](/de/links/info) oder in ihren Weidian-Shops über den [KakoBuy](/de/ordering/kakobuy)-Einkaufsagenten, um QC-Fotos zu erhalten und ohne KYC mit Karte oder PayPal zu bezahlen.
+Bestelle bei einem der drei von der Community verifizierten Verkäufer – **Earhive**, **HiCity** oder **Jenny** – über das [Verzeichnis der Kauflinks](/de/links/info) oder in ihren Weidian-Shops über den [ZentBuy](/de/ordering/zentbuy)-Einkaufsagenten, um QC-Fotos zu erhalten und mit Karte oder PayPal zu bezahlen.
 :::
 
 ::: details Funktionieren AirPods-Nachbildungen mit Apples „Wo ist?“?

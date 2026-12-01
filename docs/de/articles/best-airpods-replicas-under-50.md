@@ -64,7 +64,7 @@ Keine Nachbildung bietet, unabhängig vom Preis, Apples **„Wo ist?“-Netzwerk
 Im Preissegment unter 50 $ finden sich auch besonders zweifelhafte Angebote. So bist du auf der sicheren Seite:
 
 1. Wähle deine Version anhand der [Versionsübersicht](/de/version-info/general) oder mach das [Quiz](/de/quiz) und lass dir ein Modell empfehlen.
-2. Kaufe nur bei einem [vertrauenswürdigen Verkäufer](/de/links/info) — alle drei liefern weltweit und akzeptieren Karten, Revolut, Wise und Kryptowährungen. Bei knappem Budget funktioniert [KakoBuy](/de/ordering/kakobuy) auch als Vermittler, ohne KYC-Prüfung.
+2. Kaufe nur bei einem [vertrauenswürdigen Verkäufer](/de/links/info) — alle drei liefern weltweit und akzeptieren Karten, Revolut, Wise und Kryptowährungen. Bei knappem Budget funktioniert [ZentBuy](/de/ordering/zentbuy) auch als Agent, mit Bezahlung per PayPal oder Karte.
 3. Folge dem [Bestellleitfaden](/de/ordering/how-to-buy), um mehr über Zahlung und Versand zu erfahren — vertrauenswürdige Verkäufer berechnen die EU-Mehrwertsteuer im Voraus, sodass keine unerwarteten Zollgebühren anfallen.
 
 Zufällige Angebote auf Marktplätzen zu „unschlagbaren“ Preisen sind der Grund, warum Leute am Ende die Klone der niedrigsten Qualitätsstufe erhalten. Dasselbe Produkt kostet bei einem verifizierten Verkäufer ein paar Dollar mehr und entspricht tatsächlich der angegebenen Version.

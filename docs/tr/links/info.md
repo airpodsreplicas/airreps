@@ -1,6 +1,6 @@
 ---
 title: 'AirPods Kopyalarını Nereden Satın Alabilirsiniz: Güvenilir Satıcılar'
-description: 'Doğrulanmış AirPods kopyası satıcıları (Earhive, HiCity, Jenny), ortalama fiyatlar, ödeme yöntemleri, Weidian/KakoBuy bağlantıları ve siparişle ilgili sık sorulan sorular.'
+description: 'Doğrulanmış AirPods kopyası satıcıları (Earhive, HiCity, Jenny), ortalama fiyatlar, ödeme yöntemleri, Weidian/ZentBuy bağlantıları ve siparişle ilgili sık sorulan sorular.'
 faq:
   - q: Kaliteli bir ürün alacak mıyım?
     a: Bir ürünün kalitesini garanti etmek mümkün değildir; aynı satıcıdan alınan ürünler arasında bile kalite değişebilir. Ancak güvenilir satıcıların genellikle kaliteli ürünler sunduğu bilinir.
@@ -13,7 +13,7 @@ faq:
   - q: Kartım çalışmıyor. Ne yapmalıyım?
     a: Alternatif ödeme yöntemlerini sormak için satıcıyla iletişime geçin. Wise gibi bazı yöntemler alıcı koruması sunmaz. Farklı bir kart deneyebilir veya başka bir satıcıdan satın alabilirsiniz.
   - q: Kredi Kartıyla ödeme yaparken neden bir kripto para web sitesine yönlendiriliyorum?
-    a: 'Güvenilir satıcılar, Kredi Kartı ödemelerini işlemek için güvenli bir kripto ödeme ağ geçidi kullanır. Kartınızla kripto para satın alınır ve bu işlem siparişinizi tamamlar. KYC''den kaçınmak istiyorsanız, kimlik doğrulaması olmadan normal kredi kartlarını kabul eden bir aracı olan KakoBuy''u kullanın.'
+    a: 'Güvenilir satıcılar, Kredi Kartı ödemelerini işlemek için güvenli bir kripto ödeme ağ geçidi kullanır. Kartınızla kripto para satın alınır ve bu işlem siparişinizi tamamlar. Normal bir ödeme mi tercih ediyorsunuz? PayPal ve uluslararası kredi/banka kartlarını kabul eden bir aracı olan ZentBuy üzerinden sipariş verin.'
 ---
 # AirPods Replikaları Nereden Satın Alınır
 
@@ -88,13 +88,13 @@ HiCity'nin Alipay ödemeleri doğrudan satıcıya gider ve elle onaylanır; bu n
 HiCity'nin OnlyPay yöntemleri fatura ülkesine bağlıdır: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX ve Boleto (BR). Bu ülke seçenekleri HiCity'nin ödeme sayfasından alınmıştır ve en son 29 Ekim 2026'da tamamlanan ödemelerle karşılaştırılarak kontrol edilmiştir. Her sipariş için nihai kullanılabilirliği OnlyPay belirler. Birleşik Krallık'taki alıcılar ödeme sayfasında Trustly seçeneğini görür, ancak Birleşik Krallık'tan yapılan ödemeler tamamlanmadığından başka bir yöntem seçin. ABD, Kanada, Avustralya veya Fransa için OnlyPay seçeneği sunulmaz.
 
 ::: tip Ödeme yaparken sorun mu yaşıyorsunuz?
-Satıcıların web sitelerinde ödeme yapmakta veya siparişi tamamlamakta sorun yaşıyorsanız [KakoBuy](https://airreps.link/kakobuy) kullanmanızı öneririz. Yaklaşık %90 müşterinin kullanabildiği PayPal ve kredi/banka kartı gibi yaygın ödeme yöntemlerini destekler ve genel olarak iyi bir alışveriş aracısıdır. Satıcının ödeme sayfasında doğrudan KakoBuy'u da seçebilirsiniz; bu sizi satıcının KakoBuy'daki ilanına yönlendirir. [KakoBuy kılavuzumuza](/tr/ordering/kakobuy) göz atın.
+Satıcıların web sitelerinde ödeme yapmakta veya siparişi tamamlamakta sorun yaşıyorsanız [ZentBuy](https://airreps.link/zentbuy) kullanmanızı öneririz. PayPal ve uluslararası kredi/banka kartı gibi yaygın ödeme yöntemlerini destekler, ürün fiyatlarına ek ücret eklemez ve QC fotoğraflarını ücretsiz çeker. Her satıcının Weidian bağlantısında, sizi satıcının ZentBuy'daki ilanına götüren bir ZentBuy düğmesi bulunur. [ZentBuy kılavuzumuza](/tr/ordering/zentbuy) göz atın.
 :::
 
 ::: tip Wise ödemelerinin incelenmesi
 Wise üzerinden yapılan ödemeler satıcı tarafından elle incelenir; işlemin tamamlanması 24 saate kadar sürebilir.
 
-Weidian siparişleri için bir aracı kullanmanız gerekir. Kredi kartlarını ve çeşitli ödeme yöntemlerini kabul eden [KakoBuy'u](https://airreps.link/kakobuy) öneririz — adım adım anlatım için [KakoBuy kılavuzumuza](/tr/ordering/kakobuy) göz atın.
+Weidian siparişleri için bir aracı kullanmanız gerekir. PayPal ve uluslararası kredi/banka kartlarını kabul eden [ZentBuy'ı](https://airreps.link/zentbuy) öneririz — adım adım anlatım için [ZentBuy kılavuzumuza](/tr/ordering/zentbuy) göz atın.
 :::
 
 ## SSS
@@ -130,5 +130,5 @@ Güvenilir satıcılar, kredi kartı ödemelerini işlemek için güvenli bir kr
 
 **Not: Bazı ödeme işlemcileri yerel düzenlemelere uymak için zaman zaman kimlik doğrulaması (KYC) isteyebilir; ancak bu her zaman gerekli değildir.**
 
-**Alternatif:** KYC doğrulaması ihtimalini tamamen ortadan kaldırmak istiyorsanız satıcılardan sizin adınıza ürün satın alan ve gönderimden önce kalite kontrol (QC) fotoğrafları sağlayan bir aracı platform olan [KakoBuy'u](https://airreps.link/kakobuy) kullanmayı düşünebilirsiniz. KakoBuy, kredi ve banka kartlarını kabul eden standart ödeme işlemcilerini kullanır ve **KYC doğrulaması veya kimlik kontrolü gerektirmez**. Bu sayede, QC fotoğraflarının sağladığı ek güvenceyle birlikte kartınızı KYC şartı olmadan kullanabilirsiniz. Baştan sona anlatım için [KakoBuy sipariş kılavuzumuza](/tr/ordering/kakobuy) göz atın.
+**Alternatif:** Kripto ödeme ağ geçidi üzerinden ödeme yapmak istemiyorsanız satıcılardan sizin adınıza ürün satın alan ve gönderimden önce kalite kontrol (QC) fotoğrafları sağlayan bir aracı platform olan [ZentBuy'ı](https://airreps.link/zentbuy) kullanmayı düşünebilirsiniz. ZentBuy, normal bir ödeme adımıyla **PayPal ve uluslararası kredi/banka kartlarını** (Visa, Mastercard, Discover) kabul eder. Bu sayede, QC fotoğraflarının sağladığı ek güvenceyle birlikte alışık olduğunuz şekilde ödeme yapabilirsiniz. Baştan sona anlatım için [ZentBuy sipariş kılavuzumuza](/tr/ordering/zentbuy) göz atın.
 :::

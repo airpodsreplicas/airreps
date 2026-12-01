@@ -64,6 +64,6 @@ Community-verified recommendations across the three trusted sellers (Earhive, Hi
 
 ## Explore the guide
 
-[AirPods Pro Versions](/version-info/pro) · [AirPods 4 &amp; 2 Versions](/version-info/airpods) · [AirPods Max Versions](/version-info/airpods-max) · [General Version Info](/version-info/general) · [Useful Apps (FlyCC &amp; StarFun)](/useful-apps) · [KakoBuy Agent Guide](/ordering/kakobuy)
+[AirPods Pro Versions](/version-info/pro) · [AirPods 4 &amp; 2 Versions](/version-info/airpods) · [AirPods Max Versions](/version-info/airpods-max) · [General Version Info](/version-info/general) · [Useful Apps (FlyCC &amp; StarFun)](/useful-apps) · [ZentBuy Agent Guide](/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

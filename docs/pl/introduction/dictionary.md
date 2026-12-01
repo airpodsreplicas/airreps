@@ -44,9 +44,9 @@ description: Zwięzły słownik popularnych terminów używanych w społecznośc
 
 ## Agent: Pośrednik transportowy/Spedytor
 
-„Agent” to podmiot pośredniczący, który ułatwia bezpieczne zakupy od sprzedawców (często w Chinach). Reprezentuje kupujących, sprawdza, czy produkty nie są wadliwe, oraz czy kupujący otrzymają zamówione produkty. Polecamy [KakoBuy](https://airreps.link/kakobuy) — zobacz nasz [poradnik KakoBuy](/pl/ordering/kakobuy), aby dowiedzieć się, jak z niego korzystać.
+„Agent” to podmiot pośredniczący, który ułatwia bezpieczne zakupy od sprzedawców (często w Chinach). Reprezentuje kupujących, sprawdza, czy produkty nie są wadliwe, oraz czy kupujący otrzymają zamówione produkty. Polecamy [ZentBuy](https://airreps.link/zentbuy) — zobacz nasz [poradnik ZentBuy](/pl/ordering/zentbuy), aby dowiedzieć się, jak z niego korzystać.
 
-**Przykład:** „Skorzystaj z usług agenta, takiego jak KakoBuy, jeśli chcesz otrzymać zdjęcia QC lub połączyć AirPods z innymi produktami w jednej przesyłce.”
+**Przykład:** „Skorzystaj z usług agenta, takiego jak ZentBuy, jeśli chcesz otrzymać zdjęcia QC lub połączyć AirPods z innymi produktami w jednej przesyłce.”
 
 ## Oznaczenia: Etykiety produktu
 

@@ -8,7 +8,7 @@ sidebar: false
 
 Esta página explica qué recopila el bot de Discord de AirReps, por qué lo conservamos y cómo puedes solicitarnos que lo eliminemos.
 
-**Última actualización:** 23 de agosto de 2026
+**Última actualización:** 1 de diciembre de 2026
 
 ## Introducción
 
@@ -26,7 +26,7 @@ El Bot conserva lo necesario para ejecutar las funciones enumeradas en las Condi
 - El texto de los comentarios que envías con `/feedback`
 - Participaciones en sorteos: tu ID de usuario de Discord y, si el sorteo lo requiere, el UID de KakoBuy que introduzcas
 - Análisis de miembros: recuentos de incorporaciones y salidas, marcas de tiempo de incorporación, antigüedad, hora del día de las incorporaciones y salidas, e ID utilizados para distinguir una reincorporación de una primera incorporación
-- Contenido de mensajes y archivos adjuntos cuando una función activa los necesita: antiestafas (texto, firmas de imágenes y una copia de la primera imagen para el informe de moderación), el conversor de KakoBuy (URL de Weidian / Taobao / 1688 / Tmall en un mensaje) y el espejo de Reddit (texto e imágenes del canal de anuncios configurado)
+- Contenido de mensajes y archivos adjuntos cuando una función activa los necesita: antiestafas (texto, firmas de imágenes y una copia de la primera imagen para el informe de moderación), el conversor de enlaces de ZentBuy (URL de Weidian / Taobao / 1688 / Tmall en un mensaje) y el espejo de Reddit (texto e imágenes del canal de anuncios configurado)
 
 Esto se almacena asociado a tu identidad de Discord y a los servidores donde se utiliza el Bot. Los datos persistentes se guardan en una base de datos SQLite local en la máquina que ejecuta el Bot. La coincidencia antiestafas utiliza una ventana breve en memoria de los mensajes recientes.
 
@@ -45,7 +45,7 @@ Usamos estos datos para:
 - Actualizar el recuento de miembros del canal de voz
 - Enviar un mensaje directo de bienvenida cuando te unes al guild de AirReps configurado
 - Marcar spam de estafas entre canales, poner la cuenta en tiempo de espera, eliminar la ráfaga, enviarte un mensaje directo e informar al chat de moderación
-- Responder a enlaces de marketplaces con una URL de compra de KakoBuy (código de afiliado `airreps`)
+- Responder a enlaces de marketplaces con una URL de compra de ZentBuy (con el código de invitación de AirReps)
 - Publicar anuncios seleccionados de Discord en [r/airreps](https://www.reddit.com/r/airreps)
 - Depurar fallos y mantener un registro de auditoría del personal cuando el registro está activado
 
@@ -58,7 +58,8 @@ El Bot se comunica con varios servicios para realizar lo anterior:
 - **Discord** — la API que ejecuta cada comando, evento, mensaje directo y tiempo de espera. Se aplican las condiciones y la política de privacidad de Discord. No controlamos Discord.
 - **Frankfurter (tasas del BCE)** — `/convert` envía el importe y los códigos de divisa para obtener una tasa. Las tasas se almacenan en caché en memoria durante unas horas.
 - **Reddit** — cuando el espejo está activado, el texto y las imágenes de los anuncios se suben mediante la API de Reddit al subreddit configurado.
-- **KakoBuy** — las URL de productos convertidas se envían a KakoBuy (incluido un código de afiliado de AirReps) para que la respuesta pueda incluir un enlace de compra y una miniatura.
+- **ZentBuy** — los enlaces de marketplaces se reescriben como enlaces de compra de ZentBuy que incluyen el código de invitación de AirReps. El Bot no envía tus datos de Discord a ZentBuy.
+- **Marketplaces (Weidian, Taobao, 1688, Tmall)** — el Bot carga la página del producto enlazado para mostrar una miniatura en su respuesta.
 
 Solo compartimos datos cuando es necesario para operar esas funciones, cuando la ley lo exige o para prevenir daños graves. No vendemos ni alquilamos datos con fines publicitarios.
 

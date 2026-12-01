@@ -36,8 +36,7 @@ export type Target =
     | 'hicity'
     | 'jenny'
     | 'earhive'
-    | 'kakobuy'
-    | 'kakoguide'
+    | 'zentbuy'
     | 'discord'
     | 'reddit';
 
@@ -241,8 +240,8 @@ const SHORTLINK_ALIASES: Record<string, Target> = {
     hicityw: 'hicity',
     jennyali: 'jenny',
     jennyw: 'jenny',
-    kakobuy: 'kakobuy',
     reddit: 'reddit',
+    zentbuy: 'zentbuy',
 };
 
 // Seller product shortlinks: seller prefix (e = Earhive, j = Jenny, hc = HiCity)
@@ -257,8 +256,7 @@ const SALE_SHORTLINK = /^(jenny|hicity|earhive)(?:bf|easter|summer)\d{2}$/;
 const DESTINATION_DOMAINS: [string, Target][] = [
     ['hicitypods.com', 'hicity'],
     ['earhive.com', 'earhive'],
-    ['kakobuy.com', 'kakobuy'],
-    ['kakoguide.com', 'kakoguide'],
+    ['zentbuy.com', 'zentbuy'],
     ['discord.gg', 'discord'],
 ];
 

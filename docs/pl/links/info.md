@@ -1,6 +1,6 @@
 ---
 title: 'Gdzie kupić podróbki AirPods: zaufani sprzedawcy'
-description: 'Sprawdzeni sprzedawcy podróbek AirPods (Earhive, HiCity, Jenny), typowe ceny, metody płatności, linki do Weidian/KakoBuy oraz odpowiedzi na najczęstsze pytania dotyczące zamawiania.'
+description: 'Sprawdzeni sprzedawcy podróbek AirPods (Earhive, HiCity, Jenny), typowe ceny, metody płatności, linki do Weidian/ZentBuy oraz odpowiedzi na najczęstsze pytania dotyczące zamawiania.'
 faq:
   - q: Czy dostanę egzemplarz dobrej jakości?
     a: 'Nie można zagwarantować jakości egzemplarza, ponieważ może się ona różnić nawet w przypadku egzemplarzy od tego samego sprzedawcy. Zaufani sprzedawcy są jednak zazwyczaj znani z oferowania produktów dobrej jakości.'
@@ -13,7 +13,7 @@ faq:
   - q: Moja karta nie działa. Co zrobić?
     a: 'Skontaktuj się ze sprzedawcą i zapytaj o alternatywne metody płatności. Niektóre metody, takie jak Wise, nie oferują ochrony kupującego. Możesz też spróbować użyć innej karty lub kupić produkt u innego sprzedawcy.'
   - q: Dlaczego podczas płatności kartą kredytową następuje przekierowanie na stronę kryptowalutową?
-    a: 'Zaufani sprzedawcy korzystają z bezpiecznej bramki płatniczej obsługującej kryptowaluty do realizacji płatności kartą kredytową. Twoja karta służy do zakupu kryptowaluty, która umożliwia sfinalizowanie zamówienia. Jeśli chcesz uniknąć KYC, skorzystaj z KakoBuy — agenta, który akceptuje zwykłe karty kredytowe bez weryfikacji tożsamości.'
+    a: 'Zaufani sprzedawcy korzystają z bezpiecznej bramki płatniczej obsługującej kryptowaluty do realizacji płatności kartą kredytową. Twoja karta służy do zakupu kryptowaluty, która umożliwia sfinalizowanie zamówienia. Wolisz zwykłą płatność? Zamów przez ZentBuy — agenta, który przyjmuje PayPal oraz międzynarodowe karty kredytowe i debetowe.'
 ---
 # Gdzie kupić repliki AirPods
 
@@ -88,13 +88,13 @@ Płatności Alipay w HiCity trafiają bezpośrednio do sprzedawcy i są potwierd
 Metody płatności OnlyPay w HiCity zależą od kraju rozliczeniowego: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX i Boleto (BR). Te opcje krajowe pochodzą z kasy HiCity i ostatnio zweryfikowano je na podstawie zrealizowanych płatności 29 października 2026 roku. OnlyPay potwierdza ostateczną dostępność dla każdego zamówienia. Kupujący z UK zobaczą Trustly w kasie, ale płatności z UK nie przechodzą, więc wybierz tam inną metodę. Opcja OnlyPay nie jest dostępna w USA, Kanadzie, Australii ani Francji.
 
 ::: tip Problemy z płatnością?
-Jeśli masz problem z płatnością lub finalizacją zamówienia na stronach sprzedawców, polecamy [KakoBuy](https://airreps.link/kakobuy). Obsługuje standardowe metody płatności, takie jak PayPal oraz karty kredytowe i debetowe, które działają u około 90% klientów, a także jest dobrym agentem. Możesz też wybrać KakoBuy bezpośrednio przy finalizacji zamówienia u sprzedawcy; przejdziesz wtedy do oferty sprzedawcy na KakoBuy. Zobacz nasz [przewodnik po KakoBuy](/pl/ordering/kakobuy).
+Jeśli masz problem z płatnością lub finalizacją zamówienia na stronach sprzedawców, polecamy [ZentBuy](https://airreps.link/zentbuy). Obsługuje standardowe metody płatności, takie jak PayPal oraz międzynarodowe karty kredytowe i debetowe, nie dolicza marży do cen produktów i robi darmowe zdjęcia QC. Link Weidian każdego sprzedawcy ma przycisk ZentBuy, który prowadzi do oferty sprzedawcy na ZentBuy. Zobacz nasz [przewodnik po ZentBuy](/pl/ordering/zentbuy).
 :::
 
 ::: tip Czas weryfikacji płatności Wise
 Płatności przez Wise wymagają ręcznej weryfikacji przez sprzedawcę, która może potrwać do 24 godzin.
 
-W przypadku zamówień na Weidian musisz skorzystać z agenta. Polecamy [KakoBuy](https://airreps.link/kakobuy), który akceptuje karty kredytowe i wiele innych metod płatności — szczegółową instrukcję znajdziesz w naszym [przewodniku po KakoBuy](/pl/ordering/kakobuy).
+W przypadku zamówień na Weidian musisz skorzystać z agenta. Polecamy [ZentBuy](https://airreps.link/zentbuy), który przyjmuje PayPal oraz międzynarodowe karty kredytowe i debetowe — szczegółową instrukcję znajdziesz w naszym [przewodniku po ZentBuy](/pl/ordering/zentbuy).
 :::
 
 ## FAQ
@@ -130,5 +130,5 @@ Zaufani sprzedawcy korzystają z bezpiecznej bramki płatności kryptowalutowych
 
 **Uwaga: niektóre podmioty obsługujące płatności mogą czasami poprosić o weryfikację tożsamości (KYC) w celu spełnienia lokalnych wymogów, choć nie zawsze jest ona wymagana.**
 
-**Alternatywa:** Jeśli chcesz uniknąć ryzyka weryfikacji KYC, rozważ skorzystanie z [KakoBuy](https://airreps.link/kakobuy), platformy agentowej, która kupuje produkty od sprzedawców w Twoim imieniu i udostępnia zdjęcia do kontroli jakości (QC) przed wysyłką. KakoBuy korzysta ze standardowych operatorów płatności akceptujących karty kredytowe i debetowe, którzy **nigdy nie wymagają weryfikacji KYC ani potwierdzania tożsamości**. To świetna opcja, jeśli wolisz płacić kartą bez żadnych wymogów KYC, a jednocześnie chcesz mieć dodatkową pewność dzięki zdjęciom QC. Szczegółową instrukcję znajdziesz w naszym [przewodniku zamawiania przez KakoBuy](/pl/ordering/kakobuy).
+**Alternatywa:** Jeśli wolisz nie płacić przez bramkę kryptowalutową, rozważ skorzystanie z [ZentBuy](https://airreps.link/zentbuy), platformy agentowej, która kupuje produkty od sprzedawców w Twoim imieniu i udostępnia zdjęcia do kontroli jakości (QC) przed wysyłką. ZentBuy przyjmuje **PayPal oraz międzynarodowe karty kredytowe i debetowe** (Visa, Mastercard, Discover) w zwykłym procesie płatności. To dobra opcja, jeśli wolisz zapłacić w tradycyjny sposób, a jednocześnie chcesz mieć dodatkową pewność dzięki zdjęciom QC. Szczegółową instrukcję znajdziesz w naszym [przewodniku zamawiania przez ZentBuy](/pl/ordering/zentbuy).
 :::

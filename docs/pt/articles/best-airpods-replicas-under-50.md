@@ -64,7 +64,7 @@ Nenhuma réplica, seja qual for o preço, tem a **rede Buscar** da Apple, então
 O mercado abaixo de US$ 50 também é onde se encontram os anúncios mais suspeitos. A forma segura de comprar:
 
 1. Escolha sua versão usando a página de [comparação de versões](/pt/version-info/general), ou responda ao [questionário](/pt/quiz) e deixe que ele escolha por você.
-2. Compre somente de um [vendedor confiável](/pt/links/info) — os três enviam para o mundo todo e aceitam cartões, Revolut, Wise e criptomoedas. Se o orçamento estiver apertado, o [KakoBuy](/pt/ordering/kakobuy) também funciona como agente sem exigir verificações KYC.
+2. Compre somente de um [vendedor confiável](/pt/links/info) — os três enviam para o mundo todo e aceitam cartões, Revolut, Wise e criptomoedas. Se o orçamento estiver apertado, o [ZentBuy](/pt/ordering/zentbuy) também funciona como agente, com pagamento por PayPal ou cartão.
 3. Siga o [guia de pedidos](/pt/ordering/how-to-buy) para conferir os detalhes de pagamento e envio — os vendedores confiáveis cobram o IVA da UE antecipadamente, então você não terá taxas alfandegárias inesperadas.
 
 Anúncios aleatórios em marketplaces com preços “bons demais para ser verdade” são como as pessoas acabam comprando clones de nível inferior. O mesmo produto de um vendedor verificado custa alguns dólares a mais e é realmente a versão anunciada.

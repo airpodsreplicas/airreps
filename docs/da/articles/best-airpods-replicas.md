@@ -81,7 +81,7 @@ Ingen AirPods-kopi, uanset pris, fungerer med **Apples krypterede Find My-netvæ
 
 1. **Undgå svindelsider med kopier:** Uofficielle hjemmesider, der ligner de ægte, udgiver sig jævnligt for at være Earhive, HiCity og Jenny i søgeresultaterne. Åbn altid de verificerede butiksadresser fra vores [Purchase Links-katalog](/da/links/info) — eller tag [quizzen på 1 minut](/da/quiz) for at finde den rigtige model og det rette sælgerlink.
 2. Læs [Sådan køber du AirPods-kopier sikkert](/da/ordering/how-to-buy) for tips om kort, Alipay, Revolut, Wise og kryptovaluta.
-3. Vil du bruge PayPal, betale med kort uden KYC, få QC-billeder eller samle flere forsendelser fra Kina? Følg vores [bestillingsguide til KakoBuy](/da/ordering/kakobuy) (nye KakoBuy-brugere kan indtaste tilmeldingskoden `airreps` ved registrering for at få fragtkuponger) — alle tre sælgere har modellerne Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 og Max på lager på Weidian.
+3. Vil du bruge PayPal, betale med almindeligt kort, få QC-billeder eller samle flere forsendelser fra Kina? Følg vores [bestillingsguide til ZentBuy](/da/ordering/zentbuy) (nye konti, der opretter sig via [airreps.link/zentbuy](https://airreps.link/zentbuy), får en kupon med 40% rabat på fragten) — alle tre sælgere har modellerne Pro 3 V7 TB, V7 Huilian, Pro 2, AirPods 4 og Max på lager på Weidian.
 
 ## Relateret læsning
 
@@ -109,7 +109,7 @@ Kun fem Huilian-baserede modeller understøtter iCloud Connect: AirPods Pro 3 V7
 :::
 
 ::: details Hvor er det sikrest at købe AirPods-kopier?
-Bestil hos en af de tre sælgere, der er verificeret af fællesskabet — **Earhive**, **HiCity** eller **Jenny** — via [Purchase Links-kataloget](/da/links/info), eller gennem deres Weidian-butikker ved hjælp af indkøbstjenesten [KakoBuy](/da/ordering/kakobuy), hvor du kan få QC-billeder og betale med kort eller PayPal uden KYC.
+Bestil hos en af de tre sælgere, der er verificeret af fællesskabet — **Earhive**, **HiCity** eller **Jenny** — via [Purchase Links-kataloget](/da/links/info), eller gennem deres Weidian-butikker ved hjælp af indkøbstjenesten [ZentBuy](/da/ordering/zentbuy), hvor du kan få QC-billeder og betale med kort eller PayPal.
 :::
 
 ::: details Fungerer nogen AirPods-kopier med Apple Find My?

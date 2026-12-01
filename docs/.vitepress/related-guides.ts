@@ -55,12 +55,12 @@ export const RELATED_GUIDES: Record<string, string[]> = {
         'best-airpods-replicas-under-50',
     ],
     'ordering/how-to-buy': ['airpods-replica-customs-and-vat', 'are-airpods-replicas-safe'],
-    'ordering/kakobuy': ['airpods-replica-customs-and-vat', 'are-airpods-replicas-safe'],
     'ordering/qc-lc': [
         'how-to-spot-fake-airpods',
         'do-fake-airpods-work-with-find-my',
         'can-people-tell-airpods-are-fake',
     ],
+    'ordering/zentbuy': ['airpods-replica-customs-and-vat', 'are-airpods-replicas-safe'],
     quiz: [
         'best-airpods-replicas',
         'airpods-pro-2-vs-airpods-pro-3',
