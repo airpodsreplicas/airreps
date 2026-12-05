@@ -23,7 +23,6 @@ AirPods Max-replikaer er modellen med over-ear-design og fås i alt fra budgetve
       <div class="link-column">
         <a href="https://airreps.link/emaxv3tb">Hjemmeside</a>
         <a href="https://airreps.link/earhivew">Weidian</a>
-        <a href="https://airreps.link/ehali">Alibaba</a>
       </div>
     </td>
     <td>
@@ -47,7 +46,6 @@ AirPods Max-replikaer er modellen med over-ear-design og fås i alt fra budgetve
       <div class="link-column">
         <a href="https://airreps.link/emaxv3p">Hjemmeside</a>
         <a href="https://airreps.link/earhivew">Weidian</a>
-        <a href="https://airreps.link/ehali">Alibaba</a>
       </div>
     </td>
     <td style="text-align: center;">-</td>
@@ -66,7 +64,6 @@ AirPods Max-replikaer er modellen med over-ear-design og fås i alt fra budgetve
       <div class="link-column">
         <a href="https://airreps.link/emaxv25">Hjemmeside</a>
         <a href="https://airreps.link/earhivew">Weidian</a>
-        <a href="https://airreps.link/ehali">Alibaba</a>
       </div>
     </td>
     <td style="text-align: center;">-</td>
@@ -79,7 +76,6 @@ AirPods Max-replikaer er modellen med over-ear-design og fås i alt fra budgetve
       <div class="link-column">
         <a href="https://airreps.link/emaxv2tb">Hjemmeside</a>
         <a href="https://airreps.link/earhivew">Weidian</a>
-        <a href="https://airreps.link/ehali">Alibaba</a>
       </div>
     </td>
     <td style="text-align: center;">-</td>

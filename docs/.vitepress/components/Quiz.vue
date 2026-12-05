@@ -1115,7 +1115,6 @@ const sellers = {
         name: 'Earhive',
         url: 'https://earhive.com',
         weidian: 'https://airreps.link/earhivew',
-        alibaba: 'https://airreps.link/ehali',
         strength: 'Best prices',
         strengthKey: 'bestPrices',
         payments: [
@@ -1126,7 +1125,6 @@ const sellers = {
             'Cash App',
             'Bitcoin/Crypto',
             'Bank Transfer',
-            'Alibaba',
         ],
     },
     jenny: {
@@ -1321,7 +1319,7 @@ const preferredSeller = computed(() => {
     const { ordering, sellerPriority, payment } = answers.value;
 
     if (ordering === 'alibaba') {
-        return sellers.earhive;
+        return sellers.jenny;
     }
 
     if (ordering === 'agent' || ordering === 'direct') {
@@ -1770,11 +1768,9 @@ const directProductLink = computed(() =>
     sellerHasPick(recommendedSeller.value) ? sellerLink(recommendedSeller.value) : null
 );
 
-// Alibaba answer: the sellers with an Alibaba store (Earhive first, then Jenny)
-// that list the recommended pick
-const alibabaSellers = computed(() =>
-    [sellers.earhive, sellers.jenny].filter((seller) => sellerHasPick(seller))
-);
+// Alibaba answer: the sellers with an Alibaba store (only Jenny now; Earhive's
+// Alibaba store no longer takes payments) that list the recommended pick
+const alibabaSellers = computed(() => [sellers.jenny].filter((seller) => sellerHasPick(seller)));
 
 // Sellers that stock the recommended pick directly (in today's rotation order).
 // Used for the "Unsure" ordering branch and as an Alibaba fallback when empty.

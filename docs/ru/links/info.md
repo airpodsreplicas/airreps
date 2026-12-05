@@ -56,7 +56,7 @@ faq:
 - **HiCity**: https://hicitypods.com
 - **Jenny**: https://jenny.airreps.info
 
-У Earhive и Jenny также есть магазины на Alibaba ([Earhive](https://airreps.link/ehali), [Jenny](https://airreps.link/jennyali), если вы предпочитаете заказывать через Alibaba.
+У Jenny также есть [магазин на Alibaba](https://airreps.link/jennyali), если вы предпочитаете заказывать через Alibaba.
 
 ## Способы оплаты {#payment-methods}
 
