@@ -56,7 +56,7 @@ Her modelde daha yüksek bir sürüm numarası genellikle daha pahalıdır ve da
 - **HiCity**: https://hicitypods.com
 - **Jenny**: https://jenny.airreps.info
 
-Alibaba üzerinden sipariş vermeyi tercih ederseniz Earhive ve Jenny'nin Alibaba mağazaları da var ([Earhive](https://airreps.link/ehali), [Jenny](https://airreps.link/jennyali).
+Alibaba üzerinden sipariş vermeyi tercih ederseniz Jenny'nin bir [Alibaba mağazası](https://airreps.link/jennyali) da var.
 
 ## Ödeme yöntemleri {#payment-methods}
 

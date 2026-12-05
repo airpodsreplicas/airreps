@@ -236,7 +236,6 @@ const SHORTLINK_ALIASES: Record<string, Target> = {
     dgquiz: 'discord',
     discord: 'discord',
     earhivew: 'earhive',
-    ehali: 'earhive',
     hicityw: 'hicity',
     jennyali: 'jenny',
     jennyw: 'jenny',

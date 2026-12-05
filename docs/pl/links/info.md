@@ -56,7 +56,7 @@ W obrębie każdego modelu wyższy numer wersji zwykle oznacza wyższą cenę i 
 - **HiCity**: https://hicitypods.com
 - **Jenny**: https://jenny.airreps.info
 
-Earhive i Jenny mają również sklepy na Alibaba ([Earhive](https://airreps.link/ehali), [Jenny](https://airreps.link/jennyali), jeśli wolisz zamówić przez Alibaba.
+Jenny ma również [sklep na Alibaba](https://airreps.link/jennyali), jeśli wolisz zamówić przez Alibaba.
 
 ## Metody płatności {#payment-methods}
 

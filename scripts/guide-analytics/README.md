@@ -88,7 +88,7 @@ rewrites anything. Counted destinations:
 - `airreps.link` seller product shortlinks: prefix `e` (Earhive), `j` (Jenny)
   or `hc` (HiCity) plus a product code (`prov54hl`, `4v2tb`, `maxv3p`,
   `gen2v3e`, `pro3se`, …), and the Weidian landing aliases `earhivew`,
-  `jennyw`, `hicityw`, and the Alibaba store aliases `ehali` and `jennyali`.
+  `jennyw`, `hicityw`, and the Alibaba store alias `jennyali`.
 - `airreps.link/zentbuy`, `/discord`, `/reddit`, and the per-placement Discord
   invites `/dghelp`, `/dgcomm`, `/dghome`, `/dgnav` and `/dgquiz` (all counted
   as `discord`).

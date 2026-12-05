@@ -56,7 +56,7 @@ Pour chaque modèle, une version supérieure coûte généralement plus cher et 
 - **HiCity** : https://hicitypods.com
 - **Jenny** : https://jenny.airreps.info
 
-Earhive et Jenny ont également des boutiques Alibaba ([Earhive](https://airreps.link/ehali), [Jenny](https://airreps.link/jennyali) si vous préférez commander via Alibaba.
+Jenny a également une [boutique Alibaba](https://airreps.link/jennyali) si vous préférez commander via Alibaba.
 
 ## Modes de paiement {#payment-methods}
 
