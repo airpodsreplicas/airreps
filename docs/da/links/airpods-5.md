@@ -30,5 +30,5 @@ Den første AirPods 5-kopi, **5.1 Huilian**, sælges af HiCity for $43. Earhive 
 </table>
 
 ::: tip Kun via webstedet indtil videre
-HiCitys Weidian-annonce har endnu ikke 5.1 Huilian, så bestil den på HiCitys websted. Se [links til AirPods 4](/da/links/airpods-4) for andre åbne versioner.
+HiCitys Weidian-opslag bør snart tilføje 5.1 Huilian, så du også kan bestille den via ZentBuy. Indtil da kan du bestille den på HiCitys hjemmeside. Se [links til AirPods 4](/da/links/airpods-4) for andre versioner med åbent design.
 :::

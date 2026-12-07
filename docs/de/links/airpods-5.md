@@ -30,5 +30,5 @@ Der erste AirPods-5-Nachbau, der **5.1 Huilian**, wird von HiCity für $43 verka
 </table>
 
 ::: tip Vorerst nur auf der Website
-HiCitys Weidian-Angebot umfasst den 5.1 Huilian noch nicht. Bestelle ihn daher auf der HiCity-Website. Weitere Open-Ear-Versionen findest du unter den [AirPods-4-Links](/de/links/airpods-4).
+Der Weidian-Eintrag von HiCity sollte die 5.1 Huilian bald hinzufügen, sodass du sie auch über ZentBuy bestellen kannst. Bis dahin kannst du sie auf der Website von HiCity bestellen. Weitere Open-Ear-Versionen findest du unter [AirPods-4-Links](/de/links/airpods-4).
 :::

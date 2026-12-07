@@ -30,5 +30,5 @@ La première réplique des AirPods 5, la **5.1 Huilian**, est vendue par HiCity 
 </table>
 
 ::: tip Site web uniquement pour le moment
-L’annonce de HiCity sur Weidian ne propose pas encore la 5.1 Huilian : commandez-la donc sur le site web de HiCity. Pour les autres versions à conception ouverte, consultez les [liens des AirPods 4](/fr/links/airpods-4).
+L’annonce de HiCity sur Weidian devrait bientôt proposer la 5.1 Huilian, afin que vous puissiez aussi la commander via ZentBuy. En attendant, commandez-la sur le site web de HiCity. Pour d’autres versions à oreilles libres, consultez les [liens vers les AirPods 4](/fr/links/airpods-4).
 :::

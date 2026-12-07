@@ -30,5 +30,5 @@ description: 'AirPods 5 taklitleri için güvenilir satıcı bağlantıları. İ
 </table>
 
 ::: tip Şimdilik yalnızca web sitesinde
-HiCity'nin Weidian ilanında henüz 5.1 Huilian yok, bu nedenle HiCity'nin web sitesinden sipariş verin. Diğer açık kulak sürümleri için [AirPods 4 bağlantılarına](/tr/links/airpods-4) bakın.
+HiCity'nin Weidian ilanına yakında 5.1 Huilian eklenmeli; böylece ZentBuy üzerinden de sipariş verebilirsiniz. O zamana kadar HiCity'nin web sitesinden sipariş verin. Diğer açık kulaklı sürümler için [AirPods 4 bağlantılarına](/tr/links/airpods-4) bakın.
 :::
