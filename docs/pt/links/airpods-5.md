@@ -1,10 +1,10 @@
 ---
-title: 'Compre réplicas de AirPods 5: links dos vendedores'
-description: 'Status dos vendedores de réplicas de AirPods 5. A primeira versão, 5.1 Huilian, chegará primeiro à HiCity.'
+title: 'Compre réplicas de AirPods 5: links de vendedores'
+description: 'Links de vendedores confiáveis de réplicas de AirPods 5. A primeira versão, 5.1 Huilian, custa US$ 43 na HiCity.'
 ---
 # Comprar réplicas dos AirPods 5
 
-A primeira réplica dos AirPods 5, a **5.1 Huilian**, será lançada primeiro na HiCity. Ainda não há preço nem link de compra; esta página será atualizada assim que estiver à venda. Consulte as [informações sobre as versões dos AirPods 5](/pt/version-info/airpods-5) para conhecer os recursos.
+A primeira réplica dos AirPods 5, a **5.1 Huilian**, é vendida pela HiCity por US$ 43. A Earhive e a Jenny ainda não a listam. Consulte as [informações sobre versões dos AirPods 5](/pt/version-info/airpods-5) para ver os recursos.
 
 ## Versões e vendedores
 
@@ -18,13 +18,17 @@ A primeira réplica dos AirPods 5, a **5.1 Huilian**, será lançada primeiro na
   </tr>
   <tr>
     <td><span class="version-badge">5.1 Huilian</span><br>Primeiros AirPods 5</td>
-    <td style="white-space: nowrap;">Ainda não listado</td>
+    <td style="white-space: nowrap;">$43</td>
     <td>Ainda não</td>
-    <td>Em breve</td>
+    <td>
+      <div class="link-column">
+        <a href="https://airreps.link/hc51hl">Site</a>
+      </div>
+    </td>
     <td>Ainda não</td>
   </tr>
 </table>
 
-::: tip Enquanto isso
-Os [links dos AirPods 4](/pt/links/airpods-4) incluem as versões mais parecidas que você pode comprar hoje. Entre na nossa [comunidade do Discord](https://airreps.link/discord) para receber atualizações.
+::: tip Por enquanto, apenas pelo site
+O anúncio da HiCity no Weidian ainda não inclui a 5.1 Huilian, então faça o pedido pelo site da HiCity. Para outras versões open-ear, consulte os [links dos AirPods 4](/pt/links/airpods-4).
 :::

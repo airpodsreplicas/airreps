@@ -17,10 +17,11 @@ export function productFamiliesPlugin(md: MarkdownRenderer): void {
             for (let generation = 1; generation < titles.length; generation += 1) {
                 const start = titles[generation];
                 const end = titles[generation + 1] ?? state.tokens.length;
+                // Translated titles may hyphenate the model ("AirPods-5-Nachbildungen").
                 const model = state.tokens[start + 1].content
-                    .match(/AirPods(?:\s+Pro)?(?:\s+\d+)?/i)?.[0]
+                    .match(/AirPods(?:[\s-]+Pro)?(?:[\s-]+\d+)?/i)?.[0]
                     .toLowerCase()
-                    .replace(/\s+/g, '-');
+                    .replace(/[\s-]+/g, '-');
                 if (!model) {
                     continue;
                 }

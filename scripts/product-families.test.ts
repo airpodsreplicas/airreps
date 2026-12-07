@@ -47,6 +47,30 @@ describe('product family pages', () => {
         expect(new Set(ids).size).toBe(ids.length);
     });
 
+    test('anchors a translated generation title that hyphenates the model', async () => {
+        const html = await md.renderAsync(`<!-- product-family -->
+
+# AirPods
+
+# AirPods-5-Nachbauten kaufen
+
+## Versionen und Verkäufer
+
+# AirPods 4-Nachbildungen kaufen
+
+## Versionen und Verkäufer
+`);
+
+        for (const id of [
+            'airpods-5',
+            'airpods-4',
+            'airpods-5-versionen-und-verkaufer',
+            'airpods-4-versionen-und-verkaufer',
+        ]) {
+            expect(html).toContain(`id="${id}"`);
+        }
+    });
+
     test('keeps links in the right language and family, preserving detail anchors', async () => {
         const html = await md.renderAsync(`<!-- product-family -->
 
