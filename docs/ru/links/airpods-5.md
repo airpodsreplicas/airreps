@@ -17,7 +17,7 @@ description: 'Надёжные ссылки на продавцов реплик
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">5.1 Huilian</span><br>Первая версия AirPods 5</td>
+    <td><span class="version-badge">5.1 Huilian</span><br>Первые AirPods 5</td>
     <td style="white-space: nowrap;">$43</td>
     <td>Пока нет</td>
     <td>
@@ -29,6 +29,6 @@ description: 'Надёжные ссылки на продавцов реплик
   </tr>
 </table>
 
-::: tip Пока только на сайте
+::: tip Пока доступны только на сайте
 Скоро в магазине HiCity на Weidian должна появиться версия 5.1 Huilian, и тогда её можно будет заказать и через ZentBuy. А пока закажите её на сайте HiCity. Другие версии с открытой конструкцией ищите в [ссылках на AirPods 4](/ru/links/airpods-4).
 :::

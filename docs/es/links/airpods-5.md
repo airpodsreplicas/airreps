@@ -1,10 +1,10 @@
 ---
 title: 'Comprar réplicas de AirPods 5: enlaces de vendedores'
-description: 'Enlaces de vendedores de confianza para réplicas de AirPods 5. La primera versión, 5.1 Huilian, cuesta 43 $ en HiCity.'
+description: 'Enlaces de vendedores de confianza para réplicas de AirPods 5. La primera versión, 5.1 Huilian, cuesta $43 en HiCity.'
 ---
 # Comprar réplicas de AirPods 5
 
-La primera réplica de AirPods 5, la **5.1 Huilian**, la vende HiCity por $43. Earhive y Jenny aún no la incluyen en su catálogo. Consulta la [información sobre las versiones de AirPods 5](/es/version-info/airpods-5) para conocer sus características.
+La primera réplica de AirPods 5, la **5.1 Huilian**, la vende HiCity por $43. Earhive y Jenny aún no la ofrecen. Consulta la [información sobre las versiones de AirPods 5](/es/version-info/airpods-5) para conocer sus características.
 
 ## Versiones y vendedores
 
