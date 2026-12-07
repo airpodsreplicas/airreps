@@ -1,10 +1,10 @@
 ---
 title: Wersje replik AirPods 5 i specyfikacja
-description: 'Wersje replik AirPods 5: pierwsza z nich, 5.1 Huilian (Huilian 247, 43 USD w HiCity), dodaje przesuwanie palcem po trzonku do regulacji głośności i IP57. Układ i funkcje.'
+description: 'Wersje replik AirPods 5: pierwsza z nich, 5.1 Huilian (Huilian 247, $43 w HiCity), dodaje przesuwanie palcem po trzonku do regulacji głośności i IP57. Układ i funkcje.'
 ---
 # AirPods 5
 
-Pierwszą repliką AirPods 5 jest **5.1 Huilian**, sprzedawana przez HiCity za 43 USD ([kup w HiCity](https://airreps.link/hc51hl)). Z zewnątrz AirPods 5 Apple wyglądają tak samo jak AirPods 4, więc zmiany dotyczą funkcji: regulacji głośności przez przesuwanie palcem po nóżce, odporności na wodę IP57 i skuteczniejszej redukcji hałasu.
+Pierwszą repliką AirPods 5 jest **5.1 Huilian**, sprzedawana przez HiCity za $43 ([kup w HiCity](https://airreps.link/hc51hl)). Z zewnątrz AirPods 5 Apple wyglądają tak samo jak AirPods 4, więc zmiany dotyczą funkcji: regulacji głośności przez przesuwanie palcem po nóżce, odporności na wodę IP57 i skuteczniejszej redukcji hałasu.
 
 ::: warning Społeczność jeszcze ich nie przetestowała
 Poniższe funkcje pochodzą z karty produktu HiCity dla tej wersji. Zaktualizujemy tę stronę, gdy społeczność ją przetestuje.
@@ -14,7 +14,7 @@ Poniższe funkcje pochodzą z karty produktu HiCity dla tej wersji. Zaktualizuje
 
 | | [<span class="version-badge">5.1 Huilian</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=AirPods5) |
 |:---|:---:|
-| **Cena** | 43 USD |
+| **Cena** | $43 |
 | **Sprzedawca** | HiCity |
 | **Redukcja hałasu** | Do 20% skuteczniejsza niż w wersji AirPods 4 Huilian¹ |
 | **Dźwięk przestrzenny ze śledzeniem ruchów głowy** | ✅ |
