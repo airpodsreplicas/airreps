@@ -1,22 +1,30 @@
 ---
-title: "AirPods 5-kopier: Sælgerlinks — Kommer snart"
-description: "Denne guide har endnu ingen verificerede købslinks til AirPods 5-kopier. Siden opdateres, når pålidelige sælgere har bekræftede versioner til salg."
+title: 'Køb AirPods 5-replikaer: Sælgerlinks'
+description: 'Sælgerstatus for AirPods 5-replikaer. Den første version, 5.1 Huilian, kommer først til HiCity.'
 ---
+# Køb AirPods 5-kopier
 
-# Køb AirPods 5-replikaer
+Den første AirPods 5-kopi, **5.1 Huilian**, kommer først til HiCity. Der er endnu ingen pris eller købslink. Denne side opdateres, så snart den bliver sat til salg. Se [oplysninger om AirPods 5-versionen](/da/version-info/airpods-5) for at få oplysninger om dens funktioner.
 
-::: warning Kommer snart
-Denne guide har endnu ingen verificerede købslinks til AirPods 5-kopier. Siden opdateres, når pålidelige sælgere har bekræftede versioner til salg.
-:::
+## Versioner og sælgere
 
-| Version | Earhive | HiCity | Jenny |
-| --- | --- | --- | --- |
-| Kommer snart | Kommer snart | Kommer snart | Kommer snart |
-
-[AirPods 5 versionsinfo](/da/version-info/airpods-5)
+<table>
+  <tr>
+    <th>Version</th>
+    <th>Pris</th>
+    <th>Earhive</th>
+    <th>HiCity</th>
+    <th>Jenny</th>
+  </tr>
+  <tr>
+    <td><span class="version-badge">5.1 Huilian</span><br>Første AirPods 5</td>
+    <td style="white-space: nowrap;">Endnu ikke opført</td>
+    <td>Ikke endnu</td>
+    <td>Kommer snart</td>
+    <td>Ikke endnu</td>
+  </tr>
+</table>
 
 ::: tip Mens du venter
-Se i mellemtiden vores [AirPods 4-guide](/da/links/airpods-4).
-
-Bliv medlem af vores [Discord-fællesskab](https://airreps.link/discord) for opdateringer.
+[AirPods 4-links](/da/links/airpods-4) dækker de nærmeste versioner, du kan købe i dag. Deltag i vores [Discord-fællesskab](https://airreps.link/discord) for at få opdateringer.
 :::

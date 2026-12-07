@@ -1,22 +1,30 @@
 ---
-title: "AirPods 5 Replikas: Händlerlinks — Demnächst"
-description: "Dieser Guide enthält noch keine verifizierten Kauflinks für AirPods 5 Replikas. Die Seite wird aktualisiert, sobald vertrauenswürdige Händler bestätigte Versionen anbieten."
+title: 'AirPods-5-Nachbildungen kaufen: Verkäuferlinks'
+description: 'Verkäuferstatus für AirPods-5-Nachbildungen. Die erste Version, 5.1 Huilian, kommt zuerst zu HiCity.'
 ---
-
 # AirPods 5-Nachbildungen kaufen
 
-::: warning Demnächst
-Dieser Guide enthält noch keine verifizierten Kauflinks für AirPods 5 Replikas. Die Seite wird aktualisiert, sobald vertrauenswürdige Händler bestätigte Versionen anbieten.
-:::
+Die erste AirPods-5-Nachbildung, die **5.1 Huilian**, kommt zuerst zu HiCity. Es gibt noch keinen Preis und keinen Kauflink; diese Seite wird aktualisiert, sobald sie gelistet ist. Informationen zu den Funktionen findest du unter [AirPods-5-Versionsinfos](/de/version-info/airpods-5).
 
-| Version | Earhive | HiCity | Jenny |
-| --- | --- | --- | --- |
-| Demnächst | Demnächst | Demnächst | Demnächst |
+## Versionen und Händler
 
-[AirPods 5 Versionsinfo](/de/version-info/airpods-5)
+<table>
+  <tr>
+    <th>Version</th>
+    <th>Preis</th>
+    <th>Earhive</th>
+    <th>HiCity</th>
+    <th>Jenny</th>
+  </tr>
+  <tr>
+    <td><span class="version-badge">5.1 Huilian</span><br>Erste AirPods 5</td>
+    <td style="white-space: nowrap;">Noch nicht gelistet</td>
+    <td>Noch nicht</td>
+    <td>Demnächst</td>
+    <td>Noch nicht</td>
+  </tr>
+</table>
 
 ::: tip Während du wartest
-In der Zwischenzeit findest du Informationen in unserem [AirPods 4 Guide](/de/links/airpods-4).
-
-Tritt unserer [Discord-Community](https://airreps.link/discord) bei, um Updates zu erhalten.
+Die [AirPods-4-Links](/de/links/airpods-4) umfassen die ähnlichsten Versionen, die du heute kaufen kannst. Tritt unserer [Discord-Community](https://airreps.link/discord) bei, um auf dem Laufenden zu bleiben.
 :::

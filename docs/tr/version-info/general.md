@@ -1,103 +1,103 @@
 ---
-title: AirPods Replikalarının Sürümleri Karşılaştırıldı
-description: '2026''daki tüm AirPods replikası sürümlerini karşılaştırın: modele göre öne çıkanlar, güncel fiyatlar, ortak özellikler, eksik özellikler ve çipinizi nasıl tanıyacağınız.'
+title: AirPods Taklit Sürümlerinin Karşılaştırması
+description: '2026''da tüm AirPods taklit sürümlerini karşılaştırın: modele göre öne çıkanlar, güncel fiyatlar, ortak özellikler, eksik özellikler ve çipinizi nasıl belirleyeceğiniz.'
 ---
 # Genel
 
-::: info AirPods 5 — Çok Yakında
-AirPods 5 replikalarıyla ilgili güncellemeler için [AirPods 5 sayfasına](/tr/version-info/airpods#airpods-5) bakın.
+::: info AirPods 5 — ilk sürüm duyuruldu
+İlk AirPods 5 replikası **5.1 Huilian**, yakında HiCity’de satışa sunulacak. [AirPods 5 sayfasına](/tr/version-info/airpods#airpods-5) göz atın.
 :::
 
 ::: tip Sürüm numaraları hakkında
-Bu sürüm numaralandırma sistemi, farklı üreticilerin ürünlerini tanımlamayı kolaylaştırmak için AirReps topluluğu tarafından tasarlanmıştır. Yeni AirPods modelleri piyasaya sürüldüğünde (AirPods Pro 2 veya Pro 3 gibi), sürüm numaralandırması baştan başlamak yerine önceki numaralardan devam eder.
+Bu sürüm numaralandırma sistemi, farklı üreticilerin ürünlerini tanımlamayı kolaylaştırmak için AirReps topluluğu tarafından tasarlandı. AirPods Pro 3’e kadar yeni modeller, sıfırdan başlamak yerine önceki modellerin numaralandırmasını devam ettirdi. AirPods 5’ten itibaren her yeni model kendi numaralarını kullanmaya başlıyor: İlk AirPods 5 sürümü **5.1**, sonraki 5.2 olacak ve böyle devam edecek. Eski sürümlerin adları değişmeyecek.
 
-TigerBuilder ve Huilian gibi üreticiler kendi ürün adlarını kullanır (ör. "377super"). Bu da farklı üreticilerin ürünlerini karşılaştırmayı zorlaştırabilir. Topluluğumuzun adlandırma düzeni, farklı üreticilerin benzer ürünlerini bulmayı kolaylaştıran standart bir sürüm numarası sağlayarak bu sorunu çözer; böylece onlarca farklı adı hatırlamanıza gerek kalmaz.
+TigerBuilder ve Huilian gibi üreticiler kendi ürün adlarını (ör. "377super") kullanıyor; bu da farklı üreticilerin ürünlerini karşılaştırmayı zorlaştırabiliyor. Topluluğumuzun adlandırma sistemi, üreticiler arasında karşılaştırılabilir ürünleri bulmayı kolaylaştıran standart bir sürüm numarası sunarak onlarca farklı adı akılda tutma gereğini ortadan kaldırıyor.
 
-**Not:** Üreticiler ve satıcılar aynı şey değildir. Üreticilerden doğrudan alışveriş yapamazsınız; ürünleri bu üreticilerden temin eden satıcılardan satın alırsınız.
+**Not:** Üreticiler satıcılarla aynı şey değildir. Üreticilerden doğrudan satın alamazsınız; bu üreticilerden ürün tedarik eden satıcılardan satın alırsınız.
 :::
 
 ::: tip Hangi modeli seçeceğinizden emin değil misiniz?
-Birkaç soruyu yanıtlayıp size özel bir öneri almak için [kısa testimizi](/tr/quiz) yapın.
+[Kısa testimizi](/tr/quiz) yanıtlayın — birkaç soruyu cevaplayın ve size özel bir öneri alın.
 :::
 
-## Modele göre en iyi seçenekler (Kasım 2026)
+## Modele Göre En İyi Seçimler (Kasım 2026)
 
-| Kategori | Önerilen sürüm | Tipik fiyat | Güvenilir satıcılardan satın alın |
+| Kategori | Önerilen Sürüm | Tipik Fiyat | Güvenilir Satıcılardan Satın Alın |
 | :--- | :--- | :---: | :--- |
-| **En iyi genel seçenek (Pro 3)** | [Pro 3 V7 Huilian](/tr/version-info/airpods-pro-3#v7-huilian) | $67–68 | <span class="pick-buy">[Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> |
+| **Genel kullanım için en iyi seçim (Pro 3)** | [Pro 3 V7 Huilian](/tr/version-info/airpods-pro-3#v7-huilian) | $67–68 | <span class="pick-buy">[Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> |
 | **En iyi ANC ve 3 cihaz desteği (Pro 3)** | [Pro 3 V7 TB](/tr/version-info/airpods-pro-3#v7-tb) | $67–68 | <span class="pick-buy">[Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> |
-| **$50 altındaki en iyi seçenek** | [Pro 3 SE](/tr/version-info/airpods-pro-3#se-overview) | $48 | <span class="pick-buy">[Jenny](https://airreps.link/jpro3se)</span> |
+| **50 dolar altındaki en iyi fiyat-performans seçeneği** | [Pro 3 SE](/tr/version-info/airpods-pro-3#se-overview) | $48 | <span class="pick-buy">[Jenny](https://airreps.link/jpro3se)</span> |
 | **En iyi AirPods Pro 2** | [Pro 2 V5.3 TB](/tr/version-info/airpods-pro-2) | $55–57 | <span class="pick-buy">[Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> |
-| **En iyi açık tasarım (AirPods 4)** | [AirPods 4 V3 TB](/tr/version-info/airpods-4) | $52–53 | <span class="pick-buy">[Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span> |
+| **En iyi açık tasarımlı model (AirPods 4)** | [AirPods 4 V3 TB](/tr/version-info/airpods-4) | $52–53 | <span class="pick-buy">[Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span> |
 | **En iyi kulak üstü model (AirPods Max)** | [Max V3 TB](/tr/version-info/airpods-max) | $126–127 | <span class="pick-buy">[Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span> |
 | **En ucuz başlangıç seçeneği** | [AirPods 2 V3E](/tr/version-info/airpods-2) | $26 | <span class="pick-buy">[Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span> |
 
-## Modele göre eksik özellikler
+## Modele Göre Eksik Özellikler
 
-Bu tabloda, belirli sürümlere dayalı olarak çeşitli AirPods modellerinde bulunmayan en dikkat çekici özellikler özetlenmiştir.
+Bu tablo, belirli sürümlere göre çeşitli AirPods modellerinde bulunmayan en dikkat çekici özellikleri özetlemektedir.
 
-| AirPods modeli | Dayandığı sürüm | Eksik özellikler                                                                                                                                         |
+| AirPods Modeli | Esas Alınan Sürüm | Eksik Özellikler                                                                                                                                         |
 |---------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [AirPods Pro 3](/tr/version-info/airpods-pro-3) | [<span class="version-badge">V7</span>](https://www.reddit.com/r/AirReps/search?q=v7&restrict_sr=1) | Bul Ağı; TigerBuilder V7'de FlyCC uygulamasıyla yapılan ürün yazılımı güncellemesinden sonra iOS açılır penceresi ve seri numarası kaybolur, bunların yeniden eklenmesi gerekir |
-| [AirPods Pro 3](/tr/version-info/airpods-pro-3) | [<span class="version-badge">SE</span>](https://www.reddit.com/r/AirReps/search?q=%22pro+3+se%22&restrict_sr=1) | Bul Ağı, iCloud geçişi, Konuşma Farkındalığı, kafa hareketleriyle arama denetimleri; kalp atış hızı ölçümleri hatalıdır |
-| [AirPods Gen 4](/tr/version-info/airpods-4) | [<span class="version-badge">V3</span>](https://www.reddit.com/r/AirReps/search?q=AirPods4V3&restrict_sr=1) | Bul Ağı ve perakende ürünlerdeki ince işçilik ayrıntıları |
-| [AirPods Pro 2](/tr/version-info/airpods-pro-2) | [<span class="version-badge">V5.4</span>](https://www.reddit.com/r/AirReps/search?q=v5.4&restrict_sr=1) | Kusursuz Uzamsal Ses, Bul Ağı |
-| [AirPods Gen 3](/tr/version-info/airpods-3) | [<span class="version-badge">V1E</span>](https://www.reddit.com/r/AirReps/search?q=V1E&restrict_sr=1) | iCloud Connect, Bul Ağı |
-| [AirPods Max](/tr/version-info/airpods-max) | [<span class="version-badge">V3</span>](https://www.reddit.com/r/AirReps/search?q=max%20v3&restrict_sr=1) | iCloud Connect, orijinal AirPods Max ANC'si, daha iyi Şeffaf Mod ve perakende ürünlerdeki ince işçilik ayrıntıları |
-| [AirPods Pro](/tr/version-info/airpods-pro) | [<span class="version-badge">V4.9</span>](https://www.reddit.com/r/AirReps/search?q=v4.9&restrict_sr=1) | 1:1 gürültü engelleme (şimdiden oldukça yakın), Bul Ağı |
-| [AirPods Gen 2](/tr/version-info/airpods-2) | [<span class="version-badge">V3E</span>](https://www.reddit.com/r/AirReps/search?q=v3e&restrict_sr=1) | iCloud Connect, Bul Ağı |
+| [AirPods Pro 3](/tr/version-info/airpods-pro-3) | [<span class="version-badge">V7</span>](https://www.reddit.com/r/AirReps/search?q=v7&restrict_sr=1) | Find My ağı; TigerBuilder V7’de FlyCC ürün yazılımı güncellemesinden sonra iOS açılır penceresi ve seri numarası kaybolur ve yeniden eklenmesi gerekir (FlyCC uygulamasını kullanır) |
+| [AirPods Pro 3](/tr/version-info/airpods-pro-3) | [<span class="version-badge">SE</span>](https://www.reddit.com/r/AirReps/search?q=%22pro+3+se%22&restrict_sr=1) | Find My ağı, iCloud cihazlar arası geçiş, Konuşma Farkındalığı, baş hareketleriyle arama kontrolleri; kalp atış hızı ölçümleri hatalıdır |
+| [AirPods Gen 4](/tr/version-info/airpods-4) | [<span class="version-badge">V3</span>](https://www.reddit.com/r/AirReps/search?q=AirPods4V3&restrict_sr=1) | Find My ağı ve perakende ürünlerdeki ince işçilik ayrıntıları |
+| [AirPods Pro 2](/tr/version-info/airpods-pro-2) | [<span class="version-badge">V5.4</span>](https://www.reddit.com/r/AirReps/search?q=v5.4&restrict_sr=1) | Kusursuz Uzamsal Ses, Find My ağı |
+| [AirPods Gen 3](/tr/version-info/airpods-3) | [<span class="version-badge">V1E</span>](https://www.reddit.com/r/AirReps/search?q=V1E&restrict_sr=1) | iCloud bağlantısı, Find My ağı |
+| [AirPods Max](/tr/version-info/airpods-max) | [<span class="version-badge">V3</span>](https://www.reddit.com/r/AirReps/search?q=max%20v3&restrict_sr=1) | iCloud bağlantısı, orijinal AirPods Max düzeyinde ANC, daha iyi Şeffaf Mod, perakende ürünlerdeki ince işçilik ayrıntıları |
+| [AirPods Pro](/tr/version-info/airpods-pro) | [<span class="version-badge">V4.9</span>](https://www.reddit.com/r/AirReps/search?q=v4.9&restrict_sr=1) | 1:1 gürültü engelleme (zaten oldukça yakın), Find My ağı |
+| [AirPods Gen 2](/tr/version-info/airpods-2) | [<span class="version-badge">V3E</span>](https://www.reddit.com/r/AirReps/search?q=v3e&restrict_sr=1) | iCloud bağlantısı, Find My ağı |
 
-**Hepsinde bulunanlar:**
+**Tüm Modellerde Bulunanlar:**
 
 - Aktif Gürültü Engelleme (ANC) ve Şeffaf Mod (Pro, AirPods 4 ve Max modelleri); Uzamsal Ses (Pro, AirPods 4, AirPods 3 ve Max modelleri)
-- Force Touch / Dokunmatik Denetimler
-- Kulak İçi / Optik Algılama
-- USB-C (yeni modeller) veya Lightning
-- Hakkında sayfası, ad değiştirme, GPS takibi (iOS Ayarları üzerinden)
-- iOS'ta açılır pencere animasyonu
+- Force Touch / Dokunmatik Kontroller
+- Kulakta / Optik Algılama
+- USB-C (daha yeni modeller) veya Lightning
+- Hakkında Sayfası, Ad Değiştirme, GPS ile Takip (iOS Ayarları üzerinden)
+- iOS’ta Açılır Pencere Animasyonu
 
-**Hiçbirinde bulunmayanlar:**
+**Tüm Modellerde Eksik Olanlar:**
 
 Tüm modellerde şu özellik eksiktir:
 
-- Bul Ağı (cihazlarınızdan uzaktayken hassas konum takibi)
+- Find My ağı (cihazlarınızdan uzaktayken hassas konum takibi)
 
-**Not:** Bu liste yeni modellerden eski modellere doğru sıralanmıştır. Daha yüksek bir numara çoğu zaman, ancak her zaman değil, daha iyi bir modele işaret eder. Satın almaya hazır mısınız? [Güvenilir satıcılarımızdan](/tr/links/info) [nasıl sipariş vereceğinizi](/tr/ordering/how-to-buy) öğrenin.
+**Not:** Bu liste yeni modellerden eski modellere doğru sıralanmıştır. Daha yüksek bir numara çoğu zaman daha iyi bir modele işaret etse de bu her zaman geçerli değildir. Satın almaya hazır mısınız? [Güvenilir satıcılarımızdan](/tr/links/info) [nasıl sipariş vereceğinizi](/tr/ordering/how-to-buy) öğrenin.
 
 ## SSS
 
 ::: details AirPods 5 replikaları mevcut mu?
-Henüz değil; ancak AirPods 4'ten çok az farkı olduğundan çok yakında piyasaya sürülmesini bekliyoruz.
+İlk sürüm olan **5.1 Huilian** (Huilian 247) yakında HiCity’de satışa sunulacak; henüz fiyatı belli değil. Sap kısmında kaydırarak ses düzeyini ayarlama ve IP57 suya dayanıklılık özellikleri sunuyor. [AirPods 5 sayfasına](/tr/version-info/airpods-5) göz atın.
 :::
 
 ::: details AirPods Max replikaları mevcut mu?
-AirPods Max replikaları mevcut ve olgunlaşmış durumda. Amiral gemisi V3 Metal modeller Airoha 1562AE ve alüminyum kapaklar kullanırken, bütçe dostu V3P modeller Airoha 1561M ve plastik kapaklar kullanır. Fiyatlar sabitlendi. Güncellemeler için [r/AirReps subreddit'ini](https://www.reddit.com/r/AirReps/) ve [AirReps Discord sunucusunu](https://airreps.link/discord) ziyaret edin.
+AirPods Max replikaları mevcut ve olgunlaşmış durumda. Amiral gemisi V3 Metal modeller, alüminyum kulaklık kaplarıyla Airoha 1562AE kullanırken bütçe dostu V3P modeller, plastik kulaklık kaplarıyla Airoha 1561M kullanıyor. Fiyatlar istikrara kavuştu. Güncellemeler için [r/AirReps subreddit’ini](https://www.reddit.com/r/AirReps/) ve [AirReps Discord sunucusunu](https://airreps.link/discord) ziyaret edin.
 :::
 
 ::: details AirPods Pro 3 replikaları mevcut mu?
-AirPods Pro 3 replikaları mevcut. Genel kullanım için başlıca önerimiz; iCloud Connect, Canlı Çeviri, optik kalp atış hızı takibi, AI Hybrid ANC ve kafa hareketi denetimleri sunan **V7 Huilian** (Huilian 377H3, $67–68). **V7 TigerBuilder** (Airoha 1571AM, $67–68), 3 cihazlı çoklu bağlantı ve FlyCC desteğiyle **en iyi ANC** seçeneğimizdir; TigerBuilder V7'de FlyCC uygulamasından yapılan ürün yazılımı güncellemesinden sonra iOS açılır penceresi ve seri numarası kaybolur, bunların yeniden eklenmesi gerekir. Yalnızca Jenny'de bulunan **SE** (XiaoBai, $48), fiyatına göre güçlü ANC'siyle $50 altındaki en iyi seçenektir. V6 (Huilian/TB) orta segmenti, V5.5 ($27–28) ise bütçe dostu giriş modelini oluşturur. Daha fazla bilgi için [AirPods Pro 3 sürüm bilgileri](/tr/version-info/airpods-pro-3) sayfasına bakın.
+AirPods Pro 3 replikaları mevcut. Genel kullanım için başlıca önerimiz; iCloud Connect, Canlı Çeviri, optik kalp atış hızı takibi, AI Hybrid ANC ve baş hareketi kontrolleri sunan **V7 Huilian** (Huilian 377H3, $67–68). **V7 TigerBuilder** (Airoha 1571AM, $67–68), 3 cihazlı çok noktalı bağlantı ve FlyCC özellikleriyle **En İyi ANC** seçimimizdir; TigerBuilder V7’de FlyCC uygulamasından yapılan ürün yazılımı güncellemesinden sonra iOS açılır penceresi ve seri numarası kaybolduğunu ve yeniden eklenmeleri gerektiğini unutmayın. Yalnızca Jenny’de bulunan **SE** (XiaoBai, $48), fiyatına göre güçlü ANC sunan 50 dolar altındaki en iyi fiyat-performans seçeneğidir. V6 (Huilian/TB) orta segmenti, V5.5 ($27–28) ise giriş seviyesi seçeneğini oluşturur. Daha fazla bilgi için [AirPods Pro 3 sürüm bilgileri](/tr/version-info/airpods-pro-3) sayfasına bakın.
 :::
 
-::: details Benzer topluluklarda neden bu rehberdekilerden daha yeni ürünler bulunabilir?
-Bu rehberde listelenen ürünler en yüksek kalitedeki ürünlerdir ve standartlarımızı karşılamaları için özenle seçilmiştir. Yalnızca en iyi ürünlerin yer almasını sağlamak için listeyi her gün güncelliyoruz. Diğer toplulukların standartları daha düşük olabilir ve listelerinde aynı kalitede olmayan ürünlere yer verebilirler. Ayrıca ürünleri için farklı bir adlandırma düzeni kullanıyor olabilirler; bu da rehberdekilerden daha yeni ürünleri varmış gibi görünmelerine yol açabilir.
+::: details Benzer topluluklarda neden bu rehberdekilerden daha yeni ürünler bulunabiliyor?
+Bu rehberde listelenen ürünler en yüksek kalitedeki ürünlerdir ve standartlarımızı karşılamaları için özenle seçilmiştir. Yalnızca en iyi ürünlerin listede yer aldığından emin olmak için listeyi her gün güncelliyoruz. Diğer toplulukların standartları daha düşük olabilir ve daha düşük kaliteli ürünleri listeleyebilir. Ürünleri için farklı bir adlandırma sistemi kullanmaları da bu rehberdekilerden daha yeni ürünleri varmış gibi görünmelerine neden olabilir.
 :::
 
-::: details Hangi model en iyisi?
-Listede en üstte yer alan model en yeni modeldir; diğerleri ise önceki sürümlerdir. Size en uygun olanı bulmak için bütçeniz, kargo seçenekleri ve aradığınız özellikler gibi etkenleri göz önünde bulundurun. Farklı modellerle ilgili yorumları araştırıp edindiğiniz bilgilere göre karar vermeniz de iyi bir fikirdir.
+::: details En iyi model hangisi?
+Listenin başındaki model en yeni modeldir; diğerleri önceki sürümlerdir. Size en uygun olanı bulmak için bütçeniz, kargo seçenekleri ve istediğiniz özellikler gibi etkenleri göz önünde bulundurun. Farklı modellerin incelemelerini araştırıp bu bilgilere dayanarak kendi kararınızı vermeniz de iyi bir fikirdir.
 :::
 
-::: details Bulduğum klonun sürümünü nasıl belirleyebilirim?
-Bir klonun sürümünü gerçekten kullanmadan belirlemek mümkün değildir. Satıcıların verdiği çip numaraları ve paylaştığı görseller, klonun sürümünü güvenilir biçimde göstermez. Satıcılara belirli bir klonun belli bir sürüm olup olmadığını sormak da işe yaramaz; çünkü soruyu anlamayabilirler. Riski göze alıyorsanız rastgele bir klon satın alabilirsiniz. Ancak tam olarak hangi modeli aldığınızdan emin olmak için doğrulanmış satıcılardan satın almanız en iyisidir.
+::: details Bulduğum bir klonun sürümünü nasıl belirleyebilirim?
+Bir klonu gerçekten kullanmadan sürümünü belirlemek mümkün değildir. Satıcıların verdiği çip numaraları ve görseller, klonun sürümünü güvenilir biçimde göstermez. Satıcılara belirli bir klonun belirli bir sürüm olup olmadığını sormak işe yaramaz; çünkü soruyu anlamayabilirler. Riski göze alıyorsanız rastgele bir klon satın alabilirsiniz. Ancak hangi modeli aldığınızdan emin olmak için doğrulanmış satıcılardan alışveriş yapmanız en iyisidir.
 :::
 
-::: details AirPods'umda hangi çipin bulunduğunu nasıl belirleyebilirim?
-AirPods klonlarınızdaki çipi belirlemek için [yararlı uygulamalar](/tr/useful-apps) listesine bakın. AirPods'unuzun hangisine bağlandığını görmek için her uygulamayı ayrı ayrı deneyin. Bu, üreticiyi ve yonga setini hızla belirlemenize yardımcı olur. AirPods'unuz çok düşük segmentteyse hiçbir uygulamaya bağlanmayabilir. Bu durumda muhtemelen Jieli yonga seti kullanıyordur.
+::: details AirPods’umdaki çipi nasıl belirleyebilirim?
+AirPods klonlarınızdaki çipi belirlemek için [kullanışlı uygulamalar](/tr/useful-apps) listesine göz atın. AirPods’unuzun hangi uygulamaya bağlandığını bulmak için her uygulamayı ayrı ayrı deneyin. Bu, üreticiyi ve yonga setini hızla belirlemenize yardımcı olur. AirPods’unuz çok düşük segmentliyse hiçbir uygulamaya bağlanmayabileceğini unutmayın. Bu durumda muhtemelen Jieli yonga seti kullanıyordur.
 :::
 
-::: details AirPods'umun orijinal olup olmadığını nasıl anlayabilirim?
-AirPods'unuzun orijinal olup olmadığını hızlıca kontrol etmek için iPhone'a bağlayın ve Ayarlar > Genel > Hakkında bölümüne gidin. Orijinal bir çiftte "AirPods" bölümü görünür ve buradaki seri numarası kapağın iç kısmında yazan numarayla eşleşmelidir ([Buradan kontrol edin](https://airreps.info/aboutsection)). AirPods bölümünün görünmemesi, ürünün neredeyse kesinlikle sahte olduğu anlamına gelir; ancak Hakkında sayfasının çalışması tek başına orijinal olduğunu kanıtlamaz, çünkü yeni replikalar bu özelliği taklit edebilir. Ürün yazılımı, Uzamsal Ses, ambalaj ve çip algılama uygulamalarını içeren tam kontrol listesi için [AirPods'un sahte olduğu nasıl anlaşılır](/tr/articles/how-to-spot-fake-airpods) rehberimizi okuyun.
+::: details AirPods’umun orijinal olup olmadığını nasıl anlayabilirim?
+AirPods’unuzun orijinal olup olmadığını hızlıca kontrol etmek için iPhone’a bağlayın ve Ayarlar > Genel > Hakkında bölümüne gidin. Orijinal bir çiftte "AirPods" bölümü görünür ve buradaki seri numarası kapağın iç kısmında yazan numarayla eşleşmelidir ([Buradan kontrol edin](https://airreps.info/aboutsection)). AirPods bölümünün görünmemesi, kulaklıkların neredeyse kesin olarak sahte olduğu anlamına gelir — ancak yeni replikalar bu sayfayı taklit edebildiğinden, Hakkında sayfasının çalışması tek başına orijinal olduğunu kanıtlamaz. Tam kontrol listesi (ürün yazılımı, Uzamsal Ses, ambalaj ve çip algılama uygulamaları) için [AirPods’un sahte olup olmadığını anlama](/tr/articles/how-to-spot-fake-airpods) rehberimizi okuyun.
 :::
 
-::: details i9999, Superpods ve benzeri ürünler Supercopy'den ya da rehberde listelenen ürünlerden daha mı iyi?
-Geçmişte bu adlar, replika AirPods'larda yükseltme veya iyileştirme yapıldığını belirtmek için kullanılırdı. Ancak Çinli satıcılar, aslında önceki ürünlerin aynısını satarken daha yeni ya da daha iyi ürünler sunuyormuş gibi görünmek için bu adları kullanmaya başladı. Bu nedenle söz konusu adların artık bir anlamı yoktur ve dikkate alınmamalıdır. Bunun yerine satın alma kararı verirken ürünlerin gerçek özelliklerine ve kalitesine odaklanın.
+::: details i9999, Superpods vb. ürünler Supercopy’den veya rehberde listelenen ürünlerden daha mı iyi?
+Geçmişte bu adlar, replika AirPods’lardaki yükseltme veya iyileştirmeleri belirtmek için kullanılıyordu. Ancak Çinli satıcılar, aslında eskisiyle aynı ürünleri satarken daha yeni veya daha iyi ürünler sunuyormuş gibi görünmek için bu adları kullanmaya başladı. Sonuç olarak bu adlar artık bir anlam taşımıyor ve dikkate alınmamalı. Bunun yerine, satın alma kararı verirken ürünlerin gerçek özelliklerine ve kalitesine odaklanın.
 :::

@@ -1,22 +1,30 @@
 ---
-title: "Repliki AirPods 5: Linki do sprzedawców — Wkrótce"
-description: "W tym poradniku nie ma jeszcze zweryfikowanych linków do zakupu replik AirPods 5. Strona zostanie zaktualizowana, gdy zaufani sprzedawcy będą oferować potwierdzone wersje."
+title: 'Kup repliki AirPods 5: linki do sprzedawców'
+description: 'Status sprzedawców replik AirPods 5. Pierwsza wersja, 5.1 Huilian, pojawi się najpierw w HiCity.'
 ---
+# Kup repliki AirPods 5
 
-# Zakup replik AirPods 5
+Pierwsza replika AirPods 5, **5.1 Huilian**, trafi najpierw do HiCity. Cena ani link do zakupu nie są jeszcze dostępne; ta strona zostanie zaktualizowana, gdy tylko produkt będzie dostępny. Informacje o jej funkcjach znajdziesz na stronie [informacje o wersjach AirPods 5](/pl/version-info/airpods-5).
 
-::: warning Wkrótce
-W tym poradniku nie ma jeszcze zweryfikowanych linków do zakupu replik AirPods 5. Strona zostanie zaktualizowana, gdy zaufani sprzedawcy będą oferować potwierdzone wersje.
-:::
+## Wersje i sprzedawcy
 
-| Wersja | Earhive | HiCity | Jenny |
-| --- | --- | --- | --- |
-| Wkrótce | Wkrótce | Wkrótce | Wkrótce |
-
-[Informacje o wersjach AirPods 5](/pl/version-info/airpods-5)
+<table>
+  <tr>
+    <th>Wersja</th>
+    <th>Cena</th>
+    <th>Earhive</th>
+    <th>HiCity</th>
+    <th>Jenny</th>
+  </tr>
+  <tr>
+    <td><span class="version-badge">5.1 Huilian</span><br>Pierwsze AirPods 5</td>
+    <td style="white-space: nowrap;">Jeszcze niedostępna</td>
+    <td>Jeszcze nie</td>
+    <td>Wkrótce</td>
+    <td>Jeszcze nie</td>
+  </tr>
+</table>
 
 ::: tip W międzyczasie
-W międzyczasie sprawdź nasz [poradnik AirPods 4](/pl/links/airpods-4).
-
-Dołącz do naszej [społeczności na Discordzie](https://airreps.link/discord), aby śledzić aktualności.
+[Linki do AirPods 4](/pl/links/airpods-4) obejmują najbliższe wersje, które możesz kupić już dziś. Dołącz do naszej [społeczności Discord](https://airreps.link/discord), aby otrzymywać aktualizacje.
 :::
