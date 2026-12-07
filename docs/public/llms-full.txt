@@ -325,7 +325,7 @@ Note: First-gen AirPods Pro replicas (V4.9, V4.8, V4.7, V4.5, V4, V3.9, V3.8) ar
 Note: From AirPods 5 on, each new model starts its own version numbers (first AirPods 5 version = 5.1, next = 5.2). Older versions keep their names.
 
 5.1 Huilian | Chip: Huilian 247 | No price yet | Coming to HiCity first (first AirPods 5 replica)
-Listed by HiCity (not yet community-tested): Bluetooth 5.4, Open-Ear ANC up to 20% deeper than the AirPods 4 V2 Huilian (seller's figure), Transparency Mode, Adaptive Audio, Conversation Awareness, Head-Tracking Spatial Audio (6-axis gyroscope), Force Touch + Stem Volume Swipe, IP57 earbuds and case, Voice Isolation, Live Translation, Camera Remote, Head Gestures, Hey Siri, iCloud Connect, Case Speaker, Tap Pairing, Wireless Charging, 5 h battery (case recharges 3 times), iOS 26/27 Support
+Listed by HiCity (not yet community-tested): Bluetooth 5.4, Open-Ear ANC up to 20% deeper than the AirPods 4 V2 Huilian (seller's figure), Transparency Mode, Adaptive Audio, Conversation Awareness, Head-Tracking Spatial Audio (6-axis gyroscope), Force Touch + Stem Volume Swipe, IP57 earbuds and case, Voice Isolation, Live Translation, Camera Remote, Head Gestures, Hey Siri, iCloud Connect, Case Speaker, Tap Pairing, Wireless Charging, 5 h battery (case recharges 3 times), iOS 27 Support
 Factory name: Huilian A15
 
 ---
