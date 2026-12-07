@@ -31,5 +31,5 @@ The first AirPods 5 replica, the **5.1 Huilian**, is sold by HiCity for $43. Ear
 </table>
 
 ::: tip Website only for now
-HiCity's Weidian listing doesn't have the 5.1 Huilian yet, so order it on HiCity's website. For other open-ear versions, see the [AirPods 4 links](/links/airpods-4).
+HiCity's Weidian listing should add the 5.1 Huilian soon, so you can order it through ZentBuy too. Until then, order it on HiCity's website. For other open-ear versions, see the [AirPods 4 links](/links/airpods-4).
 :::
