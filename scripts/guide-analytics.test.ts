@@ -283,6 +283,7 @@ describe('outbound targets', () => {
             ['https://airreps.link/hcprov6tb', 'hicity'],
             ['https://airreps.link/hcgen2v3e', 'hicity'],
             ['https://airreps.link/hcmaxv3tb', 'hicity'],
+            ['https://airreps.link/hc51hl', 'hicity'],
             ['https://airreps.link/earhivew', 'earhive'],
             ['https://airreps.link/jennyw', 'jenny'],
             ['https://airreps.link/jennyali', 'jenny'],
