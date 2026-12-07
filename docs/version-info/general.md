@@ -5,8 +5,8 @@ description: "Compare every AirPods replica version in 2026: top picks by model,
 
 # General
 
-::: info AirPods 5 — first version announced
-The first AirPods 5 replica, the **5.1 Huilian**, is coming to HiCity soon. See the [AirPods 5 page](/version-info/airpods#airpods-5).
+::: info AirPods 5 — first version out
+The first AirPods 5 replica, the **5.1 Huilian**, is $43 at HiCity. See the [AirPods 5 page](/version-info/airpods#airpods-5).
 :::
 
 ::: tip About Version Numbers
@@ -68,7 +68,7 @@ All models are missing the following feature:
 ## FAQ
 
 ::: details Are AirPods 5 reps available?
-The first version, the **5.1 Huilian** (Huilian 247), is coming to HiCity soon; there is no price yet. It adds volume swipe on the stem and IP57 water resistance. See the [AirPods 5 page](/version-info/airpods-5).
+Yes. The first version, the **5.1 Huilian** (Huilian 247), is $43 at HiCity. It adds volume swipe on the stem and IP57 water resistance; the community hasn't tested it yet. See the [AirPods 5 page](/version-info/airpods-5).
 :::
 
 ::: details Are AirPods Max reps available?

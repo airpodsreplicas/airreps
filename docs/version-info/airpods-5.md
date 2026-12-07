@@ -1,11 +1,11 @@
 ---
 title: "AirPods 5 Replica Versions & Specs"
-description: "AirPods 5 replica versions: the first one, 5.1 Huilian (Huilian 247), adds stem volume swipe and IP57. Chip, features and seller status."
+description: "AirPods 5 replica versions: the first one, 5.1 Huilian (Huilian 247, $43 at HiCity), adds stem volume swipe and IP57. Chip and features."
 ---
 
 # AirPods 5
 
-The first AirPods 5 replica is the **5.1 Huilian**. HiCity will list it first; there is no price yet. Apple's AirPods 5 look the same as the AirPods 4 on the outside, so the changes are in the features: volume swipe on the stem, IP57 water resistance and stronger noise cancelling.
+The first AirPods 5 replica is the **5.1 Huilian**, sold by HiCity for $43 ([buy at HiCity](https://airreps.link/hc51hl)). Apple's AirPods 5 look the same as the AirPods 4 on the outside, so the changes are in the features: volume swipe on the stem, IP57 water resistance and stronger noise cancelling.
 
 ::: warning Not tested by the community yet
 The features below come from HiCity's spec sheet for this version. We will update this page once the community has tested it.
@@ -15,8 +15,8 @@ The features below come from HiCity's spec sheet for this version. We will updat
 
 | | [<span class="version-badge">5.1 Huilian</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=AirPods5) |
 |:---|:---:|
-| **Price** | Not listed yet |
-| **Sold by** | HiCity (coming soon) |
+| **Price** | $43 |
+| **Sold by** | HiCity |
 | **Noise cancelling** | Up to 20% deeper than Huilian's AirPods 4 version¹ |
 | **Head-tracking spatial audio** | ✅ |
 | **Conversation awareness** | ✅ |
@@ -68,4 +68,4 @@ It also keeps what the Huilian line is known for: iCloud Connect between your Ap
 From AirPods 5 on, each new model starts its own version numbers: the first AirPods 5 version is **5.1**, the next one will be 5.2, and so on. Older versions keep their names.
 :::
 
-See the [AirPods 5 seller links](/links/airpods-5) for availability. Until the 5.1 is listed, the [AirPods 4 guide](/version-info/airpods-4) covers the closest versions you can buy today.
+Ready to buy? See the [AirPods 5 purchase links](/links/airpods-5). For other open-ear versions, see the [AirPods 4 guide](/version-info/airpods-4).

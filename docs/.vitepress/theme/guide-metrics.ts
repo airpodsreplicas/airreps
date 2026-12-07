@@ -244,10 +244,11 @@ const SHORTLINK_ALIASES: Record<string, Target> = {
 };
 
 // Seller product shortlinks: seller prefix (e = Earhive, j = Jenny, hc = HiCity)
-// followed by a product code such as prov54hl, 4v2tb, maxv3p, gen2v3e or pro3se.
+// followed by a product code such as prov54hl, 4v2tb, maxv3p, gen2v3e or pro3se, or a
+// new-style version code (from AirPods 5 on: model.version + chip) such as 51hl.
 // App downloads (flycc, kkx, …) and other aliases (wise, …) don't fit.
 const SELLER_SHORTLINK =
-    /^(e|j|hc)(?:(?:gen)?2v\d{1,2}e?|4v\d{1,2}(?:tb|hl)|maxv\d{1,2}(?:p|tb)?|pro3se|prov\d{1,2}(?:tb|hl|hr\d?)?)$/;
+    /^(e|j|hc)(?:(?:gen)?2v\d{1,2}e?|4v\d{1,2}(?:tb|hl)|maxv\d{1,2}(?:p|tb)?|pro3se|prov\d{1,2}(?:tb|hl|hr\d?)?|\d{2}(?:tb|hl))$/;
 const SELLER_PREFIXES: Record<string, Target> = { e: 'earhive', hc: 'hicity', j: 'jenny' };
 // Sale links that apply a seller's coupon (theme/sales.ts), e.g. jennybf26.
 const SALE_SHORTLINK = /^(jenny|hicity|earhive)(?:bf|easter|summer)\d{2}$/;
