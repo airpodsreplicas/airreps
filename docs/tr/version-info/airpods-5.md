@@ -1,10 +1,10 @@
 ---
 title: AirPods 5 Replica Sürümleri ve Teknik Özellikleri
-description: 'AirPods 5 replica sürümleri: ilki olan 5.1 Huilian (HiCity''de 43 $, Huilian 247), sap üzerinden kaydırarak ses düzeyini ayarlama özelliği ve IP57 ekliyor. Çip ve özellikler.'
+description: 'AirPods 5 replica sürümleri: ilki olan 5.1 Huilian (HiCity''de $43, Huilian 247), sap üzerinden kaydırarak ses düzeyini ayarlama özelliği ve IP57 ekliyor. Çip ve özellikler.'
 ---
 # AirPods 5
 
-İlk AirPods 5 replikası, HiCity tarafından 43 $'a satılan **5.1 Huilian** modelidir ([HiCity'den satın al](https://airreps.link/hc51hl)). Apple'ın AirPods 5 modeli dışarıdan AirPods 4 ile aynı görünür; bu nedenle değişiklikler özelliklerdedir: sapta kaydırarak ses düzeyini ayarlama, IP57 suya dayanıklılık ve daha güçlü gürültü engelleme.
+İlk AirPods 5 replikası, HiCity tarafından $43'a satılan **5.1 Huilian** modelidir ([HiCity'den satın al](https://airreps.link/hc51hl)). Apple'ın AirPods 5 modeli dışarıdan AirPods 4 ile aynı görünür; bu nedenle değişiklikler özelliklerdedir: sapta kaydırarak ses düzeyini ayarlama, IP57 suya dayanıklılık ve daha güçlü gürültü engelleme.
 
 ::: warning Topluluk tarafından henüz test edilmedi
 Aşağıdaki özellikler, HiCity'nin bu sürüme ait teknik özellikler listesinden alınmıştır. Topluluk test ettikten sonra bu sayfayı güncelleyeceğiz.
@@ -14,7 +14,7 @@ Aşağıdaki özellikler, HiCity'nin bu sürüme ait teknik özellikler listesin
 
 | | [<span class="version-badge">5.1 Huilian</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=AirPods5) |
 |:---|:---:|
-| **Fiyat** | 43 $ |
+| **Fiyat** | $43 |
 | **Satıcı** | HiCity |
 | **Gürültü engelleme** | Huilian'ın AirPods 4 sürümüne kıyasla %20'ye kadar daha derin¹ |
 | **Kafa takibi özellikli uzamsal ses** | ✅ |

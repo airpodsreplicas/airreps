@@ -5,7 +5,7 @@ description: '2026''da tüm AirPods replika sürümlerini karşılaştırın: mo
 # Genel
 
 ::: info AirPods 5 — ilk sürüm çıktı
-İlk AirPods 5 replikası olan **5.1 Huilian**, HiCity'de 43 $. [AirPods 5 sayfasına](/tr/version-info/airpods#airpods-5) göz atın.
+İlk AirPods 5 replikası olan **5.1 Huilian**, HiCity'de $43. [AirPods 5 sayfasına](/tr/version-info/airpods#airpods-5) göz atın.
 :::
 
 ::: tip Sürüm numaraları hakkında
@@ -67,7 +67,7 @@ Tüm modellerde aşağıdaki özellik eksiktir:
 ## SSS
 
 ::: details AirPods 5 replikaları mevcut mu?
-Evet. İlk sürüm olan **5.1 Huilian** (Huilian 247), HiCity'de 43 $. Sapta kaydırarak ses düzeyini ayarlama ve IP57 suya dayanıklılık özellikleri eklenmiştir; topluluk henüz test etmedi. [AirPods 5 sayfasına](/tr/version-info/airpods-5) göz atın.
+Evet. İlk sürüm olan **5.1 Huilian** (Huilian 247), HiCity'de $43. Sapta kaydırarak ses düzeyini ayarlama ve IP57 suya dayanıklılık özellikleri eklenmiştir; topluluk henüz test etmedi. [AirPods 5 sayfasına](/tr/version-info/airpods-5) göz atın.
 :::
 
 ::: details AirPods Max replikaları mevcut mu?

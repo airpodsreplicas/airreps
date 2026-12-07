@@ -1,10 +1,10 @@
 ---
 title: 'Køb AirPods 5-kopier: Sælgerlinks'
-description: 'Pålidelige links til sælgere af AirPods 5-kopier. Den første version, 5.1 Huilian, koster 43 $ hos HiCity.'
+description: 'Pålidelige links til sælgere af AirPods 5-kopier. Den første version, 5.1 Huilian, koster $43 hos HiCity.'
 ---
 # Køb AirPods 5-kopier
 
-Den første AirPods 5-kopi, **5.1 Huilian**, sælges af HiCity for 43 $. Earhive og Jenny har den ikke på listen endnu. Se [oplysninger om AirPods 5-versionen](/da/version-info/airpods-5) for dens funktioner.
+Den første AirPods 5-kopi, **5.1 Huilian**, sælges af HiCity for $43. Earhive og Jenny har den ikke på listen endnu. Se [oplysninger om AirPods 5-versionen](/da/version-info/airpods-5) for dens funktioner.
 
 ## Versioner og sælgere
 

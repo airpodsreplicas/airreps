@@ -5,7 +5,7 @@ description: 'Porównaj wszystkie wersje replik AirPods w 2026 roku: najlepsze m
 # Ogólne
 
 ::: info AirPods 5 — pierwsza wersja już dostępna
-Pierwsza replika AirPods 5, **5.1 Huilian**, kosztuje 43 $ w HiCity. Zobacz [stronę AirPods 5](/pl/version-info/airpods#airpods-5).
+Pierwsza replika AirPods 5, **5.1 Huilian**, kosztuje $43 w HiCity. Zobacz [stronę AirPods 5](/pl/version-info/airpods#airpods-5).
 :::
 
 ::: tip Informacje o numerach wersji
@@ -67,7 +67,7 @@ Wszystkim modelom brakuje następującej funkcji:
 ## FAQ
 
 ::: details Czy są dostępne repliki AirPods 5?
-Tak. Pierwsza wersja, **5.1 Huilian** (Huilian 247), kosztuje 43 $ w HiCity. Dodaje regulację głośności przez przesuwanie palcem po pałąku i wodoodporność IP57; społeczność jeszcze jej nie przetestowała. Zobacz [stronę AirPods 5](/pl/version-info/airpods-5).
+Tak. Pierwsza wersja, **5.1 Huilian** (Huilian 247), kosztuje $43 w HiCity. Dodaje regulację głośności przez przesuwanie palcem po pałąku i wodoodporność IP57; społeczność jeszcze jej nie przetestowała. Zobacz [stronę AirPods 5](/pl/version-info/airpods-5).
 :::
 
 ::: details Czy są dostępne repliki AirPods Max?
