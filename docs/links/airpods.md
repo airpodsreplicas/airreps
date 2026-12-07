@@ -7,9 +7,9 @@ description: "Trusted seller links and live prices for AirPods 4 (V3 TB, V2 Huil
 
 # Buy AirPods Replicas
 
-Trusted seller links for every standard AirPods replica generation: AirPods 4, AirPods 3 and AirPods 2, with AirPods 5 to follow. Choose a generation to jump to its versions, prices and sellers.
+Trusted seller links for every standard AirPods replica generation: AirPods 5, AirPods 4, AirPods 3 and AirPods 2. Choose a generation to jump to its versions, prices and sellers.
 
-[AirPods 5 (Coming Soon)](#airpods-5) · [AirPods 4](#airpods-4) · [AirPods 3](#airpods-3) · [AirPods 2](#airpods-2)
+[AirPods 5](#airpods-5) · [AirPods 4](#airpods-4) · [AirPods 3](#airpods-3) · [AirPods 2](#airpods-2)
 
 <!-- @include: ./airpods-5.md -->
 

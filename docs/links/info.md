@@ -20,7 +20,7 @@ faq:
 
 ## Choose the product you want to view links for
 
-- [AirPods](/links/airpods) — AirPods 5 (Coming Soon), 4, 3, 2
+- [AirPods](/links/airpods) — AirPods 5, 4, 3, 2
 - [AirPods Pro](/links/pro) — Pro 3, Pro 2, Pro 1
 - [AirPods Max](/links/airpods-max)
 

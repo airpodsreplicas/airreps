@@ -5,12 +5,12 @@ description: "Compare every AirPods replica version in 2026: top picks by model,
 
 # General
 
-::: info AirPods 5 — Coming Soon
-For AirPods 5 replica updates, see the [AirPods 5 page](/version-info/airpods#airpods-5).
+::: info AirPods 5 — first version announced
+The first AirPods 5 replica, the **5.1 Huilian**, is coming to HiCity soon. See the [AirPods 5 page](/version-info/airpods#airpods-5).
 :::
 
 ::: tip About Version Numbers
-This version numbering system was designed by the AirReps community to simplify product identification across different manufacturers. When new AirPods models are released (like AirPods Pro 2 or Pro 3), the version numbering continues from previous numbers rather than starting from scratch.
+This version numbering system was designed by the AirReps community to simplify product identification across different manufacturers. Up to AirPods Pro 3, new models continued the numbering from previous models rather than starting from scratch. From AirPods 5 on, each new model starts its own numbers: the first AirPods 5 version is **5.1**, the next will be 5.2, and so on. Older versions keep their names.
 
 Manufacturers like TigerBuilder and Huilian use their own product names (such as "377super"), which can make it difficult to compare products across different manufacturers. Our community naming scheme solves this by providing a standardized version number that makes it easy to find comparable products across manufacturers without having to remember dozens of different names.
 
@@ -68,7 +68,7 @@ All models are missing the following feature:
 ## FAQ
 
 ::: details Are AirPods 5 reps available?
-Not yet, but we expect them to release very soon since there is very little change from the AirPods 4.
+The first version, the **5.1 Huilian** (Huilian 247), is coming to HiCity soon; there is no price yet. It adds volume swipe on the stem and IP57 water resistance. See the [AirPods 5 page](/version-info/airpods-5).
 :::
 
 ::: details Are AirPods Max reps available?
