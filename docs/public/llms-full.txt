@@ -74,7 +74,7 @@ Android users can make touch settings changes on an iPhone at https://airreps.in
 
 In-Ear Sensors: The in-ear sensors pause music almost instantly (around 1 second delay) when removed from ears. The beep sound when inserting matches the original Apple sound on most current models.
 
-Tap and Force Touch Controls: Functional but might take some getting used to. For 2nd gen replicas, a firm tap is required. For Pro and AirPods 4 models, a light pinch/squeeze (Force Touch) is needed. Stem slide volume control is available on AirPods Pro 2 and Pro 3 replicas (not AirPods 4).
+Tap and Force Touch Controls: Functional but might take some getting used to. For 2nd gen replicas, a firm tap is required. For Pro and AirPods 4 models, a light pinch/squeeze (Force Touch) is needed. Stem slide volume control is available on AirPods Pro 2 and Pro 3 replicas and on the AirPods 5.1 Huilian (not AirPods 4).
 
 Microphone Quality: Usable and very comparable to original AirPods. Good enough for calls. Current AirPods Pro 2 and Pro 3 replicas have microphone quality comparable to original AirPods.
 
@@ -232,7 +232,7 @@ All Models Missing: Apple's encrypted "Find My Network" (Precision Finding)
 FAQ:
 - Are AirPods Max reps available? Yes. Earhive, HiCity, and Jenny sell the flagship V3 Metal (Max V3 TB, Airoha 1562AE, $126–127); Earhive and Jenny also sell the plastic-steel V3P (Airoha 1561M, $85–94).
 - Are AirPods Pro 3 reps available? Yes. The flagship V7 comes in two builds at $67–68: V7 Huilian (Huilian 377H3 — main all-round pick with iCloud Connect, Live Translation, StarFun, smooth Mac use) and V7 TigerBuilder (Airoha 1571AM — best ANC pick with 3-device multipoint and FlyCC; note after a FlyCC firmware update the iOS popup and serial number disappear and must be re-added). Also available: SE ($48, Jenny only, best value under $50 with strong ANC for the price), V6 (Huilian $43–45 / TB $37–38), and V5.5 ($27–28).
-- Are AirPods 5 reps available? Not yet.
+- Are AirPods 5 reps available? The first version, AirPods 5.1 Huilian (Huilian 247), is coming to HiCity soon; no price yet. It adds stem volume swipe and IP57. Its features come from HiCity's spec sheet and are not yet community-tested.
 - Why might similar communities have newer products? Other communities may use different naming schemes or lower quality standards.
 - How can I determine the version of a clone I found? Not possible from listing photos or claimed chip numbers alone. Buy from verified sellers to know what version you receive.
 - How can I determine the chip in my AirPods? Test the companion apps on Useful Apps (FlyCC for Airoha/TB, StarFun for Huilian, BullSuper for HR, etc.). If no app connects, the pair is either a low-tier Jieli clone or genuine Apple AirPods.
@@ -317,6 +317,16 @@ Discontinued Pro 2 models: V5.2 Huilian, V5.1 (Lightning), V5.0 (Lightning)
 ## AirPods Pro (1st Gen) Version Comparison
 
 Note: First-gen AirPods Pro replicas (V4.9, V4.8, V4.7, V4.5, V4, V3.9, V3.8) are discontinued and no longer stocked by trusted sellers. Buy AirPods Pro 2 or AirPods Pro 3 replicas instead.
+
+---
+
+## AirPods 5 Version Comparison
+
+Note: From AirPods 5 on, each new model starts its own version numbers (first AirPods 5 version = 5.1, next = 5.2). Older versions keep their names.
+
+5.1 Huilian | Chip: Huilian 247 | No price yet | Coming to HiCity first (first AirPods 5 replica)
+Listed by HiCity (not yet community-tested): Bluetooth 5.4, Open-Ear ANC up to 20% deeper than the AirPods 4 V2 Huilian (seller's figure), Transparency Mode, Adaptive Audio, Conversation Awareness, Head-Tracking Spatial Audio (6-axis gyroscope), Force Touch + Stem Volume Swipe, IP57 earbuds and case, Voice Isolation, Live Translation, Camera Remote, Head Gestures, Hey Siri, iCloud Connect, Case Speaker, Tap Pairing, Wireless Charging, 5 h battery (case recharges 3 times), iOS 26/27 Support
+Factory name: Huilian A15
 
 ---
 
