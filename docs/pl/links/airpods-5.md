@@ -1,10 +1,10 @@
 ---
 title: 'Kup repliki AirPods 5: linki do sprzedawców'
-description: 'Status sprzedawców replik AirPods 5. Pierwsza wersja, 5.1 Huilian, pojawi się najpierw w HiCity.'
+description: 'Zaufane linki do sprzedawców replik AirPods 5. Pierwsza wersja, 5.1 Huilian, kosztuje 43 USD w HiCity.'
 ---
 # Kup repliki AirPods 5
 
-Pierwsza replika AirPods 5, **5.1 Huilian**, trafi najpierw do HiCity. Cena ani link do zakupu nie są jeszcze dostępne; ta strona zostanie zaktualizowana, gdy tylko produkt będzie dostępny. Informacje o jej funkcjach znajdziesz na stronie [informacje o wersjach AirPods 5](/pl/version-info/airpods-5).
+Pierwsza replika AirPods 5, **5.1 Huilian**, jest sprzedawana przez HiCity za 43 $. Earhive i Jenny jeszcze jej nie oferują. Więcej informacji o jej funkcjach znajdziesz w [informacjach o wersji AirPods 5](/pl/version-info/airpods-5).
 
 ## Wersje i sprzedawcy
 
@@ -17,14 +17,18 @@ Pierwsza replika AirPods 5, **5.1 Huilian**, trafi najpierw do HiCity. Cena ani 
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">5.1 Huilian</span><br>Pierwsze AirPods 5</td>
-    <td style="white-space: nowrap;">Jeszcze niedostępna</td>
+    <td><span class="version-badge">5.1 Huilian</span><br>Pierwsza replika AirPods 5</td>
+    <td style="white-space: nowrap;">$43</td>
     <td>Jeszcze nie</td>
-    <td>Wkrótce</td>
+    <td>
+      <div class="link-column">
+        <a href="https://airreps.link/hc51hl">Strona</a>
+      </div>
+    </td>
     <td>Jeszcze nie</td>
   </tr>
 </table>
 
-::: tip W międzyczasie
-[Linki do AirPods 4](/pl/links/airpods-4) obejmują najbliższe wersje, które możesz kupić już dziś. Dołącz do naszej [społeczności Discord](https://airreps.link/discord), aby otrzymywać aktualizacje.
+::: tip Na razie tylko przez stronę internetową
+Oferta HiCity na Weidian nie obejmuje jeszcze wersji 5.1 Huilian, więc zamów ją na stronie internetowej HiCity. Inne wersje z otwartą konstrukcją znajdziesz w [linkach do AirPods 4](/pl/links/airpods-4).
 :::

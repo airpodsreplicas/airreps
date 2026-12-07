@@ -1,10 +1,10 @@
 ---
-title: 'Køb AirPods 5-replikaer: Sælgerlinks'
-description: 'Sælgerstatus for AirPods 5-replikaer. Den første version, 5.1 Huilian, kommer først til HiCity.'
+title: 'Køb AirPods 5-kopier: Sælgerlinks'
+description: 'Pålidelige links til sælgere af AirPods 5-kopier. Den første version, 5.1 Huilian, koster 43 $ hos HiCity.'
 ---
 # Køb AirPods 5-kopier
 
-Den første AirPods 5-kopi, **5.1 Huilian**, kommer først til HiCity. Der er endnu ingen pris eller købslink. Denne side opdateres, så snart den bliver sat til salg. Se [oplysninger om AirPods 5-versionen](/da/version-info/airpods-5) for at få oplysninger om dens funktioner.
+Den første AirPods 5-kopi, **5.1 Huilian**, sælges af HiCity for 43 $. Earhive og Jenny har den ikke på listen endnu. Se [oplysninger om AirPods 5-versionen](/da/version-info/airpods-5) for dens funktioner.
 
 ## Versioner og sælgere
 
@@ -18,13 +18,17 @@ Den første AirPods 5-kopi, **5.1 Huilian**, kommer først til HiCity. Der er en
   </tr>
   <tr>
     <td><span class="version-badge">5.1 Huilian</span><br>Første AirPods 5</td>
-    <td style="white-space: nowrap;">Endnu ikke opført</td>
+    <td style="white-space: nowrap;">$43</td>
     <td>Ikke endnu</td>
-    <td>Kommer snart</td>
+    <td>
+      <div class="link-column">
+        <a href="https://airreps.link/hc51hl">Hjemmeside</a>
+      </div>
+    </td>
     <td>Ikke endnu</td>
   </tr>
 </table>
 
-::: tip Mens du venter
-[AirPods 4-links](/da/links/airpods-4) dækker de nærmeste versioner, du kan købe i dag. Deltag i vores [Discord-fællesskab](https://airreps.link/discord) for at få opdateringer.
+::: tip Kun via webstedet indtil videre
+HiCitys Weidian-annonce har endnu ikke 5.1 Huilian, så bestil den på HiCitys websted. Se [links til AirPods 4](/da/links/airpods-4) for andre åbne versioner.
 :::

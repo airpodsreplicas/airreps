@@ -1,10 +1,10 @@
 ---
-title: 'AirPods 5 replikalarını satın alın: Satıcı bağlantıları'
-description: 'AirPods 5 replikalarının satıcı durumu. İlk sürüm olan 5.1 Huilian, önce HiCity''ye geliyor.'
+title: 'AirPods 5 Taklitlerini Satın Al: Satıcı Bağlantıları'
+description: 'AirPods 5 taklitleri için güvenilir satıcı bağlantıları. İlk sürüm olan 5.1 Huilian, HiCity''de 43 $.'
 ---
-# AirPods 5 Replikalarını Satın Alma
+# AirPods 5 Taklitlerini Satın Alın
 
-İlk AirPods 5 replikası olan **5.1 Huilian**, önce HiCity’de satışa çıkacak. Henüz fiyatı veya satın alma bağlantısı yok; listelendiğinde bu sayfa güncellenecek. Özellikleri için [AirPods 5 sürüm bilgilerine](/tr/version-info/airpods-5) bakın.
+İlk AirPods 5 taklidi olan **5.1 Huilian**, HiCity'de 43 dolara satılıyor. Earhive ve Jenny henüz listelemedi. Özellikleri için [AirPods 5 sürüm bilgilerine](/tr/version-info/airpods-5) bakın.
 
 ## Sürümler ve Satıcılar
 
@@ -18,13 +18,17 @@ description: 'AirPods 5 replikalarının satıcı durumu. İlk sürüm olan 5.1 
   </tr>
   <tr>
     <td><span class="version-badge">5.1 Huilian</span><br>İlk AirPods 5</td>
-    <td style="white-space: nowrap;">Henüz listelenmedi</td>
+    <td style="white-space: nowrap;">$43</td>
     <td>Henüz yok</td>
-    <td>Yakında</td>
+    <td>
+      <div class="link-column">
+        <a href="https://airreps.link/hc51hl">Web sitesi</a>
+      </div>
+    </td>
     <td>Henüz yok</td>
   </tr>
 </table>
 
-::: tip Beklerken
-[AirPods 4 bağlantıları](/tr/links/airpods-4), bugün satın alabileceğiniz en yakın sürümleri kapsıyor. Güncellemeler için [Discord topluluğumuza](https://airreps.link/discord) katılın.
+::: tip Şimdilik yalnızca web sitesinde
+HiCity'nin Weidian ilanında henüz 5.1 Huilian yok, bu nedenle HiCity'nin web sitesinden sipariş verin. Diğer açık kulak sürümleri için [AirPods 4 bağlantılarına](/tr/links/airpods-4) bakın.
 :::

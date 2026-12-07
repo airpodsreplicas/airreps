@@ -1,10 +1,10 @@
 ---
 title: AirPods 5 Replica-Versionen & technische Daten
-description: 'AirPods 5 Replica-Versionen: die erste, 5.1 Huilian (Huilian 247), bietet Lautstärkeregelung durch Wischen am Stiel und IP57. Chip, Funktionen und Verkäuferstatus.'
+description: 'AirPods 5 Replica-Versionen: Die erste, 5.1 Huilian (Huilian 247, $43 bei HiCity), ergänzt die Lautstärkeregelung per Wischgeste am Bügel und IP57. Chip und Funktionen.'
 ---
 # AirPods 5
 
-Die erste AirPods-5-Kopie ist die **5.1 Huilian**. HiCity wird sie als Erstes anbieten; einen Preis gibt es noch nicht. Apples AirPods 5 sehen von außen genauso aus wie die AirPods 4, die Änderungen betreffen also die Funktionen: Lautstärkeregelung durch Wischen am Stiel, IP57-Wasserbeständigkeit und eine stärkere Geräuschunterdrückung.
+Die erste AirPods-5-Kopie ist die **5.1 Huilian**, die HiCity für 43 $ verkauft ([bei HiCity kaufen](https://airreps.link/hc51hl)). Apples AirPods 5 sehen von außen genauso aus wie die AirPods 4, die Änderungen betreffen also die Funktionen: Lautstärkeregelung durch Wischen am Stiel, IP57-Wasserbeständigkeit und stärkere Geräuschunterdrückung.
 
 ::: warning Noch nicht von der Community getestet
 Die unten aufgeführten Funktionen stammen aus dem Datenblatt von HiCity für diese Version. Wir aktualisieren diese Seite, sobald die Community sie getestet hat.
@@ -14,23 +14,23 @@ Die unten aufgeführten Funktionen stammen aus dem Datenblatt von HiCity für di
 
 | | [<span class="version-badge">5.1 Huilian</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=AirPods5) |
 |:---|:---:|
-| **Preis** | Noch nicht angegeben |
-| **Verkauft von** | HiCity (demnächst) |
+| **Preis** | 43 $ |
+| **Verkauft von** | HiCity |
 | **Geräuschunterdrückung** | Bis zu 20 % stärker als bei Huilians AirPods-4-Version¹ |
-| **Räumliches Audio mit Kopfbewegungserfassung** | ✅ |
+| **Räumliches Audio mit dynamischer Kopferfassung** | ✅ |
 | **Gesprächserkennung** | ✅ |
 | **Adaptives Audio** | ✅ |
 | **Zwischen Geräten wechseln** | iCloud Connect |
-| **Bedienung am Stiel** | Force Touch + Lautstärkeregelung durch Wischen |
+| **Bedienelemente am Stiel** | Force Touch + Lautstärkeregelung durch Wischen |
 | **Wasserbeständigkeit** | IP57 (Ohrhörer und Case) |
 | **Kabelloses Laden** | ✅ |
-| **Akku** | 5 h, Case lädt 3-mal nach |
+| **Akku** | 5 Std., Case lädt 3-mal auf |
 
 </div>
 
 <div class="compare-notes">
 
-¹ Angabe des Verkäufers, verglichen mit Huilians vorheriger Version mit offenem Ohrdesign (den AirPods 4 V2 Huilian).
+¹ Angabe des Verkäufers im Vergleich zu Huilians vorheriger Open-Ear-Version (den AirPods 4 V2 Huilian).
 
 </div>
 
@@ -42,12 +42,12 @@ Die unten aufgeführten Funktionen stammen aus dem Datenblatt von HiCity für di
 |:---|:---:|
 | **Chipsatz** | Huilian 247 |
 | **Bluetooth** | 5.4 |
-| **Treiber für die Geräuschunterdrückung** | F13-ANC-Lautsprecher |
-| **Kopfbewegungserfassung** | 6-Achsen-Gyroskop |
-| **Mikrofone** | Goertek-Silikonmikrofone, Rauschunterdrückung bei Anrufen mit zwei Mikrofonen |
-| **Trageerkennung** | Hauterkennung an beiden Ohrhörern |
+| **Treiber für die Geräuschunterdrückung** | F13 ANC-Lautsprecher |
+| **Kopferfassung** | 6-Achsen-Gyroskop |
+| **Mikrofone** | Goertek-Silikonmikrofone, Geräuschreduzierung bei Anrufen mit zwei Mikrofonen |
+| **Ohr-Erkennung** | Hauterkennung, bei beiden Ohrhörern |
 | **Akku** | 35 mAh Ohrhörer / 350 mAh Case |
-| **Werksname** | Huilian A15 (慧联九代) |
+| **Werksbezeichnung** | Huilian A15 (慧联九代) |
 
 </div>
 
@@ -55,16 +55,16 @@ Die unten aufgeführten Funktionen stammen aus dem Datenblatt von HiCity für di
 
 ## Überblick über 5.1 {#v5-1-overview}
 
-Die **5.1 Huilian** ist die erste AirPods-5-Kopie. Sie verwendet denselben **Huilian 247**-Chip wie die AirPods 4 V2 Huilian, basiert aber auf einer neueren Hardwareplattform. Neu bei dieser Version:
+Die **5.1 Huilian** ist die erste AirPods-5-Kopie. Sie verwendet denselben Chip **Huilian 247** wie die AirPods 4 V2 Huilian, jedoch auf einer neueren Hardwareplattform. Neu bei dieser Version:
 
-- **Lautstärkeregelung durch Wischen:** Am Stiel nach oben oder unten wischen, um die Lautstärke zu ändern – wie bei Apples AirPods 5 mit Ladecase.
-- **IP57:** Schutz vor Staub, Schweiß und Wasser für die Ohrhörer und das Case.
-- **Sprachisolation** bei Anrufen, **Live-Übersetzung** (erfordert ein iPhone mit Apple Intelligence) und **Kamerasteuerung** durch Drücken des Stiels.
+- **Lautstärkeregelung durch Wischen:** Wische am Stiel nach oben oder unten, um die Lautstärke zu ändern – wie bei Apples AirPods 5 mit Ladecase.
+- **IP57:** Schutz der Ohrhörer und des Case vor Staub, Schweiß und Wasser.
+- **Stimmisolation** bei Anrufen, **Live-Übersetzung** (erfordert ein iPhone mit Apple Intelligence) und **Kamerasteuerung** durch Drücken des Stiels.
 
-Die Version bietet außerdem weiterhin die bekannten Funktionen der Huilian-Reihe: iCloud Connect zwischen deinen Apple-Geräten, adaptives Audio, Gesprächserkennung, Anrufannahme durch Kopfgesten und „Hey Siri“. Das Case hat einen Lautsprecher für Kopplungs- und Suchsignale, unterstützt die Kopplung durch Antippen und kann kabellos geladen werden.
+Außerdem bietet sie weiterhin die bekannten Funktionen der Huilian-Produktlinie: iCloud Connect zwischen deinen Apple-Geräten, adaptives Audio, Gesprächserkennung, Kopfgesten zum Annehmen von Anrufen und „Hey Siri“. Das Case verfügt über einen Lautsprecher für Kopplungs- und „Wo ist?“-Töne, unterstützt die Kopplung durch Antippen und lässt sich kabellos laden.
 
-::: tip Zum Namen
-Ab den AirPods 5 erhält jedes neue Modell eine eigene Versionsnummer: Die erste AirPods-5-Version ist **5.1**, die nächste wird 5.2 heißen und so weiter. Ältere Versionen behalten ihre Namen.
+::: tip Über die Bezeichnung
+Ab den AirPods 5 erhält jedes neue Modell eine eigene Versionsnummer: Die erste AirPods-5-Version ist **5.1**, die nächste wird 5.2 sein und so weiter. Ältere Versionen behalten ihre Bezeichnungen.
 :::
 
-Unter [Verkaufslinks für die AirPods 5](/de/links/airpods-5) findest du Angaben zur Verfügbarkeit. Bis die 5.1 gelistet ist, findest du im [AirPods-4-Leitfaden](/de/version-info/airpods-4) die ähnlichsten Versionen, die du derzeit kaufen kannst.
+Möchtest du sie kaufen? Hier findest du die [Kauflinks für die AirPods 5](/de/links/airpods-5). Weitere Open-Ear-Versionen findest du im [AirPods-4-Leitfaden](/de/version-info/airpods-4).

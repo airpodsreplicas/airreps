@@ -1,10 +1,10 @@
 ---
-title: 'Compra réplicas de AirPods 5: enlaces de vendedores'
-description: 'Estado de los vendedores de réplicas de AirPods 5. La primera versión, 5.1 Huilian, llegará primero a HiCity.'
+title: 'Comprar réplicas de AirPods 5: enlaces de vendedores'
+description: 'Enlaces de vendedores de confianza para réplicas de AirPods 5. La primera versión, 5.1 Huilian, cuesta $43 en HiCity.'
 ---
 # Comprar réplicas de AirPods 5
 
-La primera réplica de AirPods 5, la **5.1 Huilian**, llegará primero a HiCity. Todavía no hay precio ni enlace de compra; esta página se actualizará en cuanto esté disponible. Consulta la [información sobre las versiones de AirPods 5](/es/version-info/airpods-5) para conocer sus características.
+La primera réplica de AirPods 5, la **5.1 Huilian**, la vende HiCity por $43. Earhive y Jenny aún no la ofrecen. Consulta la [información sobre las versiones de AirPods 5](/es/version-info/airpods-5) para conocer sus características.
 
 ## Versiones y vendedores
 
@@ -18,13 +18,17 @@ La primera réplica de AirPods 5, la **5.1 Huilian**, llegará primero a HiCity.
   </tr>
   <tr>
     <td><span class="version-badge">5.1 Huilian</span><br>Primeros AirPods 5</td>
-    <td style="white-space: nowrap;">Aún no disponible</td>
-    <td>Aún no</td>
-    <td>Próximamente</td>
-    <td>Aún no</td>
+    <td style="white-space: nowrap;">$43</td>
+    <td>Todavía no</td>
+    <td>
+      <div class="link-column">
+        <a href="https://airreps.link/hc51hl">Sitio web</a>
+      </div>
+    </td>
+    <td>Todavía no</td>
   </tr>
 </table>
 
-::: tip Mientras esperas
-Los [enlaces de AirPods 4](/es/links/airpods-4) incluyen las versiones más parecidas que puedes comprar hoy. Únete a nuestra [comunidad de Discord](https://airreps.link/discord) para recibir novedades.
+::: tip Por ahora, solo en el sitio web
+La publicación de HiCity en Weidian todavía no ofrece los 5.1 Huilian, así que pídelo en el sitio web de HiCity. Para otras versiones de diseño abierto, consulta los [enlaces de AirPods 4](/es/links/airpods-4).
 :::
