@@ -5,7 +5,7 @@ description: 'Sammenlign alle AirPods-replikaudgaver i 2026: de bedste valg efte
 # Generelt
 
 ::: info AirPods 5 — første version ude
-Den første AirPods 5-replika, **5.1 Huilian**, koster $43 hos HiCity. Se [AirPods 5-siden](/da/version-info/airpods#airpods-5).
+Den første AirPods 5-replika, **5.1 Huilian**, koster $42–43 hos Earhive, HiCity og Jenny. Se [AirPods 5-siden](/da/version-info/airpods#airpods-5).
 :::
 
 ::: tip Om versionsnumre
@@ -67,7 +67,7 @@ Alle modeller mangler følgende funktion:
 ## Ofte stillede spørgsmål
 
 ::: details Kan man få AirPods 5-replikaer?
-Ja. Den første version, **5.1 Huilian** (Huilian 247), koster $43 hos HiCity. Den tilføjer lydstyrkestyring med et swipe på stilken og IP57-vandafvisning; fællesskabet har endnu ikke testet den. Se [AirPods 5-siden](/da/version-info/airpods-5).
+Ja. Den første version, **5.1 Huilian** (Huilian 247), koster $42–43 hos Earhive, HiCity og Jenny. Den tilføjer lydstyrkestyring med et swipe på stilken og IP57-vandafvisning; fællesskabet har endnu ikke testet den. Se [AirPods 5-siden](/da/version-info/airpods-5).
 :::
 
 ::: details Kan man få AirPods Max-replikaer?

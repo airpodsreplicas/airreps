@@ -1,21 +1,21 @@
 ---
 title: Versiones réplica y especificaciones de AirPods 5
-description: 'Versiones réplica de AirPods 5: la primera, 5.1 Huilian (Huilian 247, $43 en HiCity), añade control de volumen deslizando el dedo por el vástago e IP57. Chip y funciones.'
+description: 'Versiones réplica de AirPods 5: la primera, 5.1 Huilian (Huilian 247, $42–43 en Earhive, HiCity y Jenny), añade control de volumen deslizando el dedo por el vástago e IP57. Chip y funciones.'
 ---
 # AirPods 5
 
-La primera réplica de los AirPods 5 es la **5.1 Huilian**, que HiCity vende por $43 ([comprar en HiCity](https://airreps.link/hc51hl)). Por fuera, los AirPods 5 de Apple tienen el mismo aspecto que los AirPods 4, así que los cambios están en las funciones: deslizar el dedo por el vástago para ajustar el volumen, resistencia al agua IP57 y una cancelación de ruido más potente.
+La primera réplica de los AirPods 5 es la **5.1 Huilian**, que venden Earhive, HiCity y Jenny por $42–43 ([dónde comprarla](/es/links/airpods-5)). Por fuera, los AirPods 5 de Apple tienen el mismo aspecto que los AirPods 4, así que los cambios están en las funciones: deslizar el dedo por el vástago para ajustar el volumen, resistencia al agua IP57 y una cancelación de ruido más potente.
 
 ::: warning Aún no probados por la comunidad
-Las funciones que aparecen a continuación provienen de la ficha técnica de HiCity para esta versión. Actualizaremos esta página cuando la comunidad la haya probado.
+Las funciones que aparecen a continuación provienen de la ficha técnica de los vendedores para esta versión. Actualizaremos esta página cuando la comunidad la haya probado.
 :::
 
 <div class="compare-table">
 
 | | [<span class="version-badge">5.1 Huilian</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=AirPods5) |
 |:---|:---:|
-| **Precio** | $43 |
-| **Vendido por** | HiCity |
+| **Precio** | $42–43 |
+| **Vendido por** | Los 3 |
 | **Cancelación de ruido** | Hasta un 20 % más profunda que la versión de AirPods 4 de Huilian¹ |
 | **Audio espacial con seguimiento de la cabeza** | ✅ |
 | **Detección de conversación** | ✅ |
