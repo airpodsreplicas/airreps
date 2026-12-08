@@ -1,21 +1,21 @@
 ---
 title: AirPods 5 Replica-Versionen & technische Daten
-description: 'AirPods 5 Replica-Versionen: Die erste, 5.1 Huilian (Huilian 247, $43 bei HiCity), ergänzt die Lautstärkeregelung per Wischgeste am Bügel und IP57. Chip und Funktionen.'
+description: 'AirPods 5 Replica-Versionen: Die erste, 5.1 Huilian (Huilian 247, $42–43 bei Earhive, HiCity und Jenny), ergänzt die Lautstärkeregelung per Wischgeste am Bügel und IP57. Chip und Funktionen.'
 ---
 # AirPods 5
 
-Die erste AirPods-5-Kopie ist die **5.1 Huilian**, die HiCity für $43 verkauft ([bei HiCity kaufen](https://airreps.link/hc51hl)). Apples AirPods 5 sehen von außen genauso aus wie die AirPods 4, die Änderungen betreffen also die Funktionen: Lautstärkeregelung durch Wischen am Stiel, IP57-Wasserbeständigkeit und stärkere Geräuschunterdrückung.
+Die erste AirPods-5-Kopie ist die **5.1 Huilian**, die Earhive, HiCity und Jenny für $42–43 verkaufen ([wo du sie kaufen kannst](/de/links/airpods-5)). Apples AirPods 5 sehen von außen genauso aus wie die AirPods 4, die Änderungen betreffen also die Funktionen: Lautstärkeregelung durch Wischen am Stiel, IP57-Wasserbeständigkeit und stärkere Geräuschunterdrückung.
 
 ::: warning Noch nicht von der Community getestet
-Die unten aufgeführten Funktionen stammen aus dem Datenblatt von HiCity für diese Version. Wir aktualisieren diese Seite, sobald die Community sie getestet hat.
+Die unten aufgeführten Funktionen stammen aus dem Datenblatt der Verkäufer für diese Version. Wir aktualisieren diese Seite, sobald die Community sie getestet hat.
 :::
 
 <div class="compare-table">
 
 | | [<span class="version-badge">5.1 Huilian</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=AirPods5) |
 |:---|:---:|
-| **Preis** | $43 |
-| **Verkauft von** | HiCity |
+| **Preis** | $42–43 |
+| **Verkauft von** | Allen 3 |
 | **Geräuschunterdrückung** | Bis zu 20 % stärker als bei Huilians AirPods-4-Version¹ |
 | **Räumliches Audio mit dynamischer Kopferfassung** | ✅ |
 | **Gesprächserkennung** | ✅ |

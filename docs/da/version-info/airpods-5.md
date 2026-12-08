@@ -1,21 +1,21 @@
 ---
 title: AirPods 5-replikaversioner og specifikationer
-description: 'AirPods 5-replikaversioner: den første, 5.1 Huilian (Huilian 247, $43 hos HiCity), tilføjer lydstyrkestryg på stilken og IP57. Chip og funktioner.'
+description: 'AirPods 5-replikaversioner: den første, 5.1 Huilian (Huilian 247, $42–43 hos Earhive, HiCity og Jenny), tilføjer lydstyrkestryg på stilken og IP57. Chip og funktioner.'
 ---
 # AirPods 5
 
-Den første AirPods 5-kopi er **5.1 Huilian**, som sælges af HiCity for $43 ([køb hos HiCity](https://airreps.link/hc51hl)). Apples AirPods 5 ser ens ud som AirPods 4 udefra, så ændringerne handler om funktionerne: lydstyrkestryg på stilken, IP57-vandafvisning og kraftigere støjreduktion.
+Den første AirPods 5-kopi er **5.1 Huilian**, som sælges af Earhive, HiCity og Jenny for $42–43 ([se hvor du kan købe den](/da/links/airpods-5)). Apples AirPods 5 ser ens ud som AirPods 4 udefra, så ændringerne handler om funktionerne: lydstyrkestryg på stilken, IP57-vandafvisning og kraftigere støjreduktion.
 
 ::: warning Endnu ikke testet af fællesskabet
-Funktionerne nedenfor stammer fra HiCitys specifikationsark for denne version. Vi opdaterer denne side, når fællesskabet har testet den.
+Funktionerne nedenfor stammer fra sælgernes specifikationsark for denne version. Vi opdaterer denne side, når fællesskabet har testet den.
 :::
 
 <div class="compare-table">
 
 | | [<span class="version-badge">5.1 Huilian</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=AirPods5) |
 |:---|:---:|
-| **Pris** | $43 |
-| **Sælges af** | HiCity |
+| **Pris** | $42–43 |
+| **Sælges af** | Alle 3 |
 | **Støjreduktion** | Op til 20 % kraftigere end i Huilians AirPods 4-version¹ |
 | **Rumlig lyd med hovedsporing** | ✅ |
 | **Samtalebevidsthed** | ✅ |

@@ -1,22 +1,22 @@
 ---
 title: "AirPods 5 Replica Versions & Specs"
-description: "AirPods 5 replica versions: the first one, 5.1 Huilian (Huilian 247, $43 at HiCity), adds stem volume swipe and IP57. Chip and features."
+description: "AirPods 5 replica versions: the first one, 5.1 Huilian (Huilian 247, $42–43 at Earhive, HiCity and Jenny), adds stem volume swipe and IP57. Chip and features."
 ---
 
 # AirPods 5
 
-The first AirPods 5 replica is the **5.1 Huilian**, sold by HiCity for $43 ([buy at HiCity](https://airreps.link/hc51hl)). Apple's AirPods 5 look the same as the AirPods 4 on the outside, so the changes are in the features: volume swipe on the stem, IP57 water resistance and stronger noise cancelling.
+The first AirPods 5 replica is the **5.1 Huilian**, sold by Earhive, HiCity and Jenny for $42–43 ([see where to buy](/links/airpods-5)). Apple's AirPods 5 look the same as the AirPods 4 on the outside, so the changes are in the features: volume swipe on the stem, IP57 water resistance and stronger noise cancelling.
 
 ::: warning Not tested by the community yet
-The features below come from HiCity's spec sheet for this version. We will update this page once the community has tested it.
+The features below come from the sellers' spec sheet for this version. We will update this page once the community has tested it.
 :::
 
 <div class="compare-table">
 
 | | [<span class="version-badge">5.1 Huilian</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=AirPods5) |
 |:---|:---:|
-| **Price** | $43 |
-| **Sold by** | HiCity |
+| **Price** | $42–43 |
+| **Sold by** | All 3 |
 | **Noise cancelling** | Up to 20% deeper than Huilian's AirPods 4 version¹ |
 | **Head-tracking spatial audio** | ✅ |
 | **Conversation awareness** | ✅ |

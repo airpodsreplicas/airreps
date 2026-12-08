@@ -5,7 +5,7 @@ description: 'Comparez toutes les versions de répliques d’AirPods en 2026 : l
 # Général
 
 ::: info AirPods 5 — première version disponible
-La première réplique des AirPods 5, la **5.1 Huilian**, coûte $43 chez HiCity. Consultez la [page des AirPods 5](/fr/version-info/airpods#airpods-5).
+La première réplique des AirPods 5, la **5.1 Huilian**, coûte $42–43 chez Earhive, HiCity et Jenny. Consultez la [page des AirPods 5](/fr/version-info/airpods#airpods-5).
 :::
 
 ::: tip À propos des numéros de version
@@ -67,7 +67,7 @@ Tous les modèles sont dépourvus de la fonctionnalité suivante :
 ## FAQ
 
 ::: details Existe-t-il des répliques des AirPods 5 ?
-Oui. La première version, la **5.1 Huilian** (Huilian 247), coûte $43 chez HiCity. Elle ajoute le réglage du volume par balayage sur la tige et une résistance à l’eau IP57 ; la communauté ne l’a pas encore testée. Consultez la [page des AirPods 5](/fr/version-info/airpods-5).
+Oui. La première version, la **5.1 Huilian** (Huilian 247), coûte $42–43 chez Earhive, HiCity et Jenny. Elle ajoute le réglage du volume par balayage sur la tige et une résistance à l’eau IP57 ; la communauté ne l’a pas encore testée. Consultez la [page des AirPods 5](/fr/version-info/airpods-5).
 :::
 
 ::: details Existe-t-il des répliques des AirPods Max ?
