@@ -34,7 +34,7 @@ If FlyCC scans indefinitely and never detects your earbuds, your pair uses a dif
 
 Because FlyCC communicates with non-MFi Bluetooth hardware, it is distributed directly as an APK rather than through Google Play.
 
-1. Download the latest verified APK directly from the [Useful Apps directory](/useful-apps).
+1. Download the latest verified APK directly from the [Useful Apps directory](/useful-apps#tigerbuilder).
 2. On your Android device, navigate to **Settings → Security** and enable **"Install unknown apps"** for your browser or file manager.
 3. Open the downloaded `.apk` file and tap **Install**.
 4. Grant the requested **Bluetooth / Nearby Devices** and **Location** permissions. (Android requires location permissions to scan for Low Energy Bluetooth peripherals; FlyCC does not track GPS data).
@@ -68,7 +68,7 @@ FlyCC can flash updated firmware binaries to fix iOS handshake bugs or improve c
 5. Once complete, leave the earbuds in the closed case for 60 seconds before re-pairing.
 
 ::: warning Pro 3 V7 TB note
-On the **AirPods Pro 3 V7 TB**, after a firmware update in FlyCC, the iOS popup and serial number disappear and need to be re-added inside the FlyCC app. The V7 Huilian (StarFun) is not affected.
+On the **AirPods Pro 3 V7 TB**, after a firmware update in FlyCC, the iOS popup and serial number disappear and need to be re-added. On Android, turn the popup back on in FlyCC; no Android? Use the free Mac/Windows tool. Both are covered in [Turn the iOS popup on or off](/articles/airpods-popup-toggle). The serial number is re-added inside the FlyCC app. The V7 Huilian (StarFun) is not affected.
 :::
 
 For a comprehensive guide on flashing all replica chipsets safely, read [How to Update Fake AirPods Firmware](/articles/how-to-update-fake-airpods-firmware).

@@ -26,7 +26,7 @@ Click a version name to read community reviews.
 | **Switch between devices** | 2 devices | 2 devices | 1 device | 1 device |
 | **Battery** | ~7–8 h | ~7–8 h | ~7–8 h | ~8–9 h |
 | **Wireless charging** | ✅ MagSafe | ✅ MagSafe | ✅ MagSafe | Basic Qi |
-| **App for EQ & settings** | FlyCC / CloudCC | — | StarFun | — |
+| **App for EQ & settings** | [FlyCC](/useful-apps#tigerbuilder) / CloudCC | — | StarFun | — |
 | **Hinge** | Metal | 1:1 frosted | Metal | Plastic |
 
 </div>

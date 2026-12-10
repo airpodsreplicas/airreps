@@ -25,7 +25,7 @@ AirPods 4 replicas are the open-ear alternative to AirPods Pro clones — no sil
 | **Device switching** | 3 devices (multipoint) | iCloud Connect | 2 devices (multipoint) |
 | **Stem controls** | Force Touch | Force Touch | Force Touch |
 | **Case speaker & USB-C** | ✅ | ✅ | ✅ |
-| **Companion app (EQ & OTA)** | FlyCC (Android & iOS) | StarFun (Android & iOS) | FlyCC (Android & iOS) |
+| **Companion app (EQ & OTA)** | [FlyCC](/useful-apps#tigerbuilder) (Android & iOS) | StarFun (Android & iOS) | FlyCC (Android & iOS) |
 
 Prices reflect trusted-seller listings as of November 2026. See [AirPods 4 purchase links](/links/airpods#airpods-4) for live prices and [AirPods 4 version info](/version-info/airpods#airpods-4) for full specs.
 

@@ -27,7 +27,7 @@ Click a version name to read community reviews. The V4.9 came in TB and HR build
 | **Transparency mode** | Natural | Improved | Basic | Basic |
 | **Head-tracking spatial audio** | ✅ | ❌ | ✅ | ❌ |
 | **Switch between devices** | 2 devices | 1 device | 1 device | 1 device |
-| **App for EQ & updates** | FlyCC / CloudCC | — | Depends on chip | — |
+| **App for EQ & updates** | [FlyCC](/useful-apps#tigerbuilder) / CloudCC | — | Depends on chip | — |
 | **iOS support** | iOS 27 | iOS 27 | Basic | Basic |
 
 </div>

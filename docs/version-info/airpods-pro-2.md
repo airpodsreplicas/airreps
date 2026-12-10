@@ -31,7 +31,7 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 | **Conversation awareness** | ✅ | ✅ | ✅ | ✅ | Huilian build² |
 | **Head gestures (nod / shake)** | ✅ | ❌ | Listed¹ | ❌ | ❌ |
 | **Switch between devices** | iCloud Connect | 3 devices | iCloud Connect | 1 device | 1 device |
-| **App for EQ & settings** | StarFun | FlyCC / CloudCC | StarFun | FlyCC / CloudCC | Depends on chip |
+| **App for EQ & settings** | StarFun | [FlyCC](/useful-apps#tigerbuilder) / CloudCC | StarFun | FlyCC / CloudCC | Depends on chip |
 
 </div>
 

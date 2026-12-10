@@ -56,7 +56,7 @@ Some "not connecting" reports are just platform differences. On **Android**, rep
 
 ## 5. Identify the chip with the community apps
 
-If pairing is inconsistent, it helps to know what you're holding. The community maintains free [companion apps](/useful-apps) for each chipset — **FlyCC** (TigerBuilder/Airoha), **StarFun** (Huilian), **BullSuper** / **G&Link** (HR), and legacy tools like CloudCC (workaround only) and KKX — and installing them is the standard way to identify your chip. Try them one at a time and see which connects.
+If pairing is inconsistent, it helps to know what you're holding. The community maintains free [companion apps](/useful-apps) for each chipset — **[FlyCC](/useful-apps#tigerbuilder)** (TigerBuilder/Airoha), **StarFun** (Huilian), **BullSuper** / **G&Link** (HR), and legacy tools like CloudCC (workaround only) and KKX — and installing them is the standard way to identify your chip. Try them one at a time and see which connects.
 
 Important caveat: **very low-tier clones use a Jieli chipset and won't connect to any of these apps.** Genuine AirPods won't connect either, so "no app connects" means a cheap fake or a real pair — it never confirms a real pair on its own. If none of the apps see the buds, you likely have a low-tier clone.
 

@@ -9,7 +9,7 @@ order: 1
 
 Fake AirPods (replicas) have gotten good — the best clones have working ANC, Spatial Audio, and the iOS popup. That also means the old advice like "fakes feel cheap" or "the popup gives them away" doesn't cut it anymore. Here's what actually works, ordered from quickest to most conclusive.
 
-> **Quick Answer:** The fastest, most conclusive way to spot fake AirPods is checking Apple's **Find My network** (no clone at any price connects to native Find My tracking), verifying that the serial number in **Settings → General → About** matches the microscopic text inside the lid, or connecting to community chip-detection apps like **FlyCC** (Airoha/TigerBuilder) or **StarFun** (Huilian), which genuine AirPods ignore completely.
+> **Quick Answer:** The fastest, most conclusive way to spot fake AirPods is checking Apple's **Find My network** (no clone at any price connects to native Find My tracking), verifying that the serial number in **Settings → General → About** matches the microscopic text inside the lid, or connecting to community chip-detection apps like **[FlyCC](/useful-apps#tigerbuilder)** (Airoha/TigerBuilder) or **StarFun** (Huilian), which genuine AirPods ignore completely.
 
 ::: tip Bought second-hand?
 This is where most people get burned: the listing looked genuine, the box looked genuine, and the price was "too good to refuse". Run the checks below **before** money changes hands — or buy from a [verified seller](/links/info) instead and skip the guessing game.

@@ -7,7 +7,7 @@ order: 16
 
 # How to Update Fake AirPods Firmware: Step-by-Step Guide
 
-Unlike genuine Apple AirPods, which update silently in the background via iOS, AirPods replicas update through community companion apps. Both **FlyCC** and **StarFun** are available on Android and the iOS App Store, though Android APKs remain the most reliable path for full OTA flashing across every chipset. Updating firmware can resolve iOS handshake bugs, improve Active Noise Cancellation (ANC) stability, or fix connection drops.
+Unlike genuine Apple AirPods, which update silently in the background via iOS, AirPods replicas update through community companion apps. Both **[FlyCC](/useful-apps#tigerbuilder)** and **StarFun** are available on Android and the iOS App Store, though Android APKs remain the most reliable path for full OTA flashing across every chipset. Updating firmware can resolve iOS handshake bugs, improve Active Noise Cancellation (ANC) stability, or fix connection drops.
 
 However, flashing firmware writes directly to the earbud's internal flash storage. An interrupted update can permanently brick a controller. This guide covers the safe, community-tested flashing procedures for every major replica chipset.
 
@@ -50,7 +50,7 @@ Flashing a firmware binary intended for an Airoha chip onto a Huilian board will
 7. Close the charging case lid and leave it undisturbed for 60 seconds to allow the microcontrollers to reboot.
 
 ::: warning Pro 3 V7 TB firmware note
-After a firmware update in FlyCC on the **AirPods Pro 3 V7 TB**, the iOS popup and serial number disappear and need to be re-added inside the FlyCC app. The V7 Huilian (StarFun) is not affected.
+After a firmware update in FlyCC on the **AirPods Pro 3 V7 TB**, the iOS popup and serial number disappear and need to be re-added. Turn the popup back on with [FlyCC](/useful-apps#tigerbuilder) on Android, or with a free Mac/Windows tool if you don't have Android: [Turn the iOS popup on or off](/articles/airpods-popup-toggle). The serial number is re-added inside the FlyCC app. The V7 Huilian (StarFun) is not affected.
 :::
 
 ### Method B: CloudCC workaround (TigerBuilder)

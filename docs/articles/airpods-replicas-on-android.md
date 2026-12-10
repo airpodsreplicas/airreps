@@ -7,7 +7,7 @@ order: 4
 
 # Do AirPods Replicas Work With Android?
 
-Yes. AirPods replicas pair with Android like any Bluetooth earbuds — connect, play music, take calls, adjust volume. The iOS-only parts of the experience are the ones tied to Apple software, and a few of them have workarounds. Android also supports every community companion APK — from FlyCC and StarFun to legacy tools like CloudCC and BullSuper. Here's the full picture.
+Yes. AirPods replicas pair with Android like any Bluetooth earbuds — connect, play music, take calls, adjust volume. The iOS-only parts of the experience are the ones tied to Apple software, and a few of them have workarounds. Android also supports every community companion APK — from [FlyCC](/useful-apps#tigerbuilder) and StarFun to legacy tools like CloudCC and BullSuper. Here's the full picture.
 
 > **Quick Answer:** Yes, replica AirPods work completely on Android as standard Bluetooth earbuds. Core playback, phone calls, in-ear detection, and Active Noise Cancelling (ANC) function natively. Android also supports every community chipset companion APK (including FlyCC for TigerBuilder/Airoha, StarFun for Huilian, and legacy tools like CloudCC and BullSuper) for custom EQ and OTA firmware updates.
 
