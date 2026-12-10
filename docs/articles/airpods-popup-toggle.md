@@ -69,7 +69,7 @@ curl -fsSL https://raw.githubusercontent.com/airpodsreplicas/airreps-popup/main/
 irm https://raw.githubusercontent.com/airpodsreplicas/airreps-popup/main/install.ps1 | iex
 ```
 
-It installs everything it needs, including Python, on its own. In the menu choose **1** to remove the popup or **2** to bring it back. On Windows it will ask for the earbuds' Bluetooth address once (find it under Settings > Bluetooth & devices) and remembers it.
+It installs everything it needs, including Python, on its own. In the menu choose **1** to remove the popup or **2** to bring it back. It lists your paired earbuds and you pick yours.
 
 You can skip the menu with a command:
 
