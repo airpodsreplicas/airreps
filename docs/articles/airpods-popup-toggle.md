@@ -17,6 +17,10 @@ This page is about the **AirPods Pro 3 V7 TB** (TigerBuilder / YFY firmware). Th
 
 Because the flag lives on the earbuds, you only change it once, on any device, then use the buds on iOS as normal. You don't need to toggle it per phone.
 
+::: warning This is not permanent
+A firmware update can reset the popup setting, so a pair you set up won't stay that way forever — you'll need to re-apply it after any update. Apply it again the same way you first did: the **"Popup Off"** switch in the [FlyCC app](/articles/flycc-app-guide), or with the free [Mac/Windows tool](#no-android-a-free-mac-or-pc-tool) below.
+:::
+
 ## Turn it off or on in FlyCC
 
 FlyCC is the TigerBuilder/Airoha companion app; on this chipset it exposes the popup switch directly.
@@ -49,43 +53,38 @@ FlyCC is Android-only, and some people don't own an Android phone. The community
 
 It talks to the same firmware flag, so the result is identical to the FlyCC switch and carries to your iPhone.
 
-### Set it up
+### Run it
 
-1. Pair the earbuds to your computer (Mac or Windows).
-2. Install [Python 3.10+](https://www.python.org/downloads/).
-3. In a terminal, from the tool folder:
+Pair the earbuds to your computer first, with them **out of the case**. Then paste the one-liner for your OS into a terminal and pick from the menu:
 
-   ```sh
-   python3 -m venv .venv && source .venv/bin/activate
-   pip install -e .
-   ```
-
-   On Windows PowerShell use `py -m venv .venv`, then `.venv\Scripts\activate`, then `pip install -e .`.
-
-### Use it
-
-On a Mac it lists your paired earbuds and lets you pick one:
+**macOS (Terminal):**
 
 ```sh
-airreps-popup off
-airreps-popup on
-airreps-popup status
+curl -fsSL https://raw.githubusercontent.com/airpodsreplicas/airreps-popup/main/install.sh | bash
 ```
 
-You can also pass the address directly:
+**Windows (PowerShell):**
+
+```powershell
+irm https://raw.githubusercontent.com/airpodsreplicas/airreps-popup/main/install.ps1 | iex
+```
+
+It installs everything it needs, including Python, on its own. In the menu choose **1** to remove the popup or **2** to bring it back. On Windows it will ask for the earbuds' Bluetooth address once (find it under Settings > Bluetooth & devices) and remembers it.
+
+You can skip the menu with a command:
 
 ```sh
-airreps-popup off --address 07:11:31:10:81:90
+curl -fsSL https://raw.githubusercontent.com/airpodsreplicas/airreps-popup/main/install.sh | bash -s -- off
 ```
 
-On Windows the tool finds the buds over Bluetooth LE; pass `--name "AirPods"` if several are nearby.
+On Windows, set the command first, then paste the line: `$env:AIRREPS_POPUP_CMD='off'`.
 
 Download and full instructions live in the project: **[airreps-popup on GitHub](https://github.com/airpodsreplicas/airreps-popup)**.
 
 ## Things to know
 
-- **It's reversible.** If you suppress the popup and change your mind, run `on` (or flip the FlyCC switch back). Nothing is permanent.
-- **It follows the buds, not the phone.** Set it once; it applies on iPhone, Mac, another phone — everywhere.
+- **It's reversible.** If you suppress the popup and change your mind, run `on` (or flip the FlyCC switch back). It doesn't stick for good.
+- **It applies to the buds, not one phone.** Once set it holds on iPhone, Mac and any other phone — until a firmware update resets it and you re-apply.
 - **One app at a time.** The control channel is exclusive — disconnect FlyCC before using the PC tool, and vice-versa.
 - **Not every model has it.** It's a flag on the **Pro 3 V7 TB** (YFY firmware). Budget Jieli clones don't expose it, and other Airoha chipsets use a different settings layout — the PC tool checks and refuses to write if the unit doesn't answer the YFY channel.
 
