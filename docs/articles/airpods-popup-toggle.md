@@ -9,6 +9,10 @@ order: 18
 
 The animated "AirPods connected" popup on iPhone is real on most replicas — but it's not to everyone's taste. Some people want it gone (it draws attention, or it keeps firing on a device they don't want it on), and others are stuck because a previous owner turned it off and they can't get it back. Good news: **it's just a firmware setting you can flip**, and it works in both directions.
 
+::: info Which models this covers
+This page is about the **AirPods Pro 3 V7 TB** (TigerBuilder / YFY firmware). The popup toggle there is a firmware flag. Other replica models expose it differently or not at all — don't assume the same switch or tool works on them.
+:::
+
 > **Quick Answer:** The popup is a flag stored in the earbuds' firmware (setting `id 3`), not a phone or app setting. Turn it **off** with the **"Popup Off"** switch in FlyCC, or with the free [airreps-popup](#no-android-a-free-mac-or-pc-tool) tool on a Mac or Windows PC. Turn it back **on** the same way. The change is saved on the buds and follows them to every phone, including iPhone.
 
 Because the flag lives on the earbuds, you only change it once, on any device, then use the buds on iOS as normal. You don't need to toggle it per phone.
@@ -83,7 +87,7 @@ Download and full instructions live in the project: **[airreps-popup on GitHub](
 - **It's reversible.** If you suppress the popup and change your mind, run `on` (or flip the FlyCC switch back). Nothing is permanent.
 - **It follows the buds, not the phone.** Set it once; it applies on iPhone, Mac, another phone — everywhere.
 - **One app at a time.** The control channel is exclusive — disconnect FlyCC before using the PC tool, and vice-versa.
-- **Not every model has it.** The flag is on Airoha/YFY firmware such as the **AirPods Pro 3 V7 TB**. Budget Jieli clones don't expose it.
+- **Not every model has it.** It's a flag on the **Pro 3 V7 TB** (YFY firmware). Budget Jieli clones don't expose it, and other Airoha chipsets use a different settings layout — the PC tool checks and refuses to write if the unit doesn't answer the YFY channel.
 
 ## FAQ
 
