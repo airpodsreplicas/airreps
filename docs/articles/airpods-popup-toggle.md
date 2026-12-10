@@ -7,23 +7,23 @@ order: 18
 
 # Turn the iOS AirPods Popup On or Off
 
-The animated "AirPods connected" popup on iPhone is real on most replicas — but it's not to everyone's taste. Some people want it gone (it draws attention, or it keeps firing on a device they don't want it on), and others are stuck because a previous owner turned it off and they can't get it back. Good news: **it's just a firmware setting you can flip**, and it works in both directions.
+The animated "AirPods connected" popup on iPhone is real on most replicas — but it's not to everyone's taste. Some people want it gone (it draws attention, or it keeps firing on a device they don't want it on). Others lost it after a FlyCC firmware update, got a pair without it, or are stuck because a previous owner turned it off and they can't get it back. Good news: **it's just a firmware setting you can flip**, and it works in both directions.
 
 ::: info Which models this covers
 This page is about the **AirPods Pro 3 V7 TB** (TigerBuilder / YFY firmware). The popup toggle there is a firmware flag. Other replica models expose it differently or not at all — don't assume the same switch or tool works on them.
 :::
 
-> **Quick Answer:** The popup is a flag stored in the earbuds' firmware (setting `id 3`), not a phone or app setting. Turn it **off** with the **"Popup Off"** switch in FlyCC, or with the free [airreps-popup](#no-android-a-free-mac-or-pc-tool) tool on a Mac or Windows PC. Turn it back **on** the same way. The change is saved on the buds and follows them to every phone, including iPhone.
+> **Quick Answer:** The popup is a flag stored in the earbuds' firmware (setting `id 3`), not a phone or app setting. Turn it **off** with the **"Popup Off"** switch in [FlyCC](/useful-apps#tigerbuilder) on Android, or with the free [airreps-popup](#no-android-a-free-mac-or-pc-tool) tool on a Mac or Windows PC. Turn it back **on** the same way. The change is saved on the buds and follows them to every phone, including iPhone.
 
 Because the flag lives on the earbuds, you only change it once, on any device, then use the buds on iOS as normal. You don't need to toggle it per phone.
 
 ::: warning This is not permanent
-A firmware update can reset the popup setting, so a pair you set up won't stay that way forever — you'll need to re-apply it after any update. Apply it again the same way you first did: the **"Popup Off"** switch in the [FlyCC app](/articles/flycc-app-guide), or with the free [Mac/Windows tool](#no-android-a-free-mac-or-pc-tool) below.
+A firmware update can reset the popup setting, so a pair you set up won't stay that way forever — you'll need to re-apply it after any update. Apply it again the same way you first did: the **"Popup Off"** switch in the [FlyCC app](/useful-apps#tigerbuilder), or with the free [Mac/Windows tool](#no-android-a-free-mac-or-pc-tool) below.
 :::
 
 ## Turn it off or on in FlyCC
 
-FlyCC is the TigerBuilder/Airoha companion app; on this chipset it exposes the popup switch directly.
+FlyCC is the TigerBuilder/Airoha companion app; on this chipset it exposes the popup switch directly. Get the Android APK from [Useful Apps](/useful-apps#tigerbuilder) if you don't have it yet; the [FlyCC guide](/articles/flycc-app-guide) covers installing it.
 
 1. Open **FlyCC** and connect your earbuds (out of the case, lid open).
 2. On the device page, scroll to the bottom.
@@ -45,7 +45,7 @@ Three reasons, in order:
 
 ## No Android? A free Mac or PC tool
 
-FlyCC is Android-only, and some people don't own an Android phone. The community tool **airreps-popup** does the same job from a **Mac or Windows PC** over Bluetooth:
+The popup switch is in FlyCC on Android, and some people don't own an Android phone. The community tool **airreps-popup** does the same job from a **Mac or Windows PC** over Bluetooth:
 
 - `off` — remove the popup.
 - `on` — bring it back.

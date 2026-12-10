@@ -28,7 +28,7 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 | **Switch between devices** | 3 devices | iCloud Connect | 2 devices | 1 device |
 | **Case speaker** | ✅ | ✅ | ✅ | Basic |
 | **Stem controls** | Force Touch | Force Touch | Force Touch | Touch |
-| **App for EQ & settings** | FlyCC | StarFun | FlyCC / CloudCC | — |
+| **App for EQ & settings** | [FlyCC](/useful-apps#tigerbuilder) | StarFun | FlyCC / CloudCC | — |
 
 </div>
 

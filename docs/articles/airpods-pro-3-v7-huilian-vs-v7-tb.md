@@ -9,7 +9,7 @@ order: 18
 
 The V7 is the newest AirPods Pro 3 replica, and it comes in two builds from two manufacturers. The **V7 Huilian** (Huilian 377H3) is our main all-round recommendation. The **V7 TigerBuilder (TB)** (Airoha 1571AM) is the newest TigerBuilder build. Both cost $67–68, both are sold by Earhive, HiCity and Jenny, and most of the feature list is shared. They differ in how they switch between devices, live translation, the companion app, and what happens after a firmware update.
 
-> **Quick Answer:** Both V7 builds cost $67–68 and share heart rate, head gestures, conversation awareness, and head-tracking spatial audio. The **V7 Huilian** is our main all-round / Apple-ecosystem pick — especially if you use an iPhone with a Mac or iPad, want live translation, or prefer StarFun without the FlyCC popup caveat. Pick the **V7 TB** if you want the **best ANC** overall, 3-device Bluetooth multipoint (including non-Apple devices), and FlyCC (note: after a FlyCC firmware update its iOS popup and serial number disappear and have to be re-added).
+> **Quick Answer:** Both V7 builds cost $67–68 and share heart rate, head gestures, conversation awareness, and head-tracking spatial audio. The **V7 Huilian** is our main all-round / Apple-ecosystem pick — especially if you use an iPhone with a Mac or iPad, want live translation, or prefer StarFun without the FlyCC popup caveat. Pick the **V7 TB** if you want the **best ANC** overall, 3-device Bluetooth multipoint (including non-Apple devices), and [FlyCC](/useful-apps#tigerbuilder) (note: after a FlyCC firmware update its iOS popup and serial number disappear and have to be re-added; [get the popup back](/articles/airpods-popup-toggle) with FlyCC on Android or a free Mac/Windows tool).
 
 ## V7 Huilian vs V7 TB at a glance
 
@@ -18,7 +18,7 @@ The V7 is the newest AirPods Pro 3 replica, and it comes in two builds from two 
 | **Chipset** | Huilian 377H3 | Airoha 1571AM |
 | **Price (26 Nov 2026)** | $67–68 | $67–68 |
 | **Sold by** | Earhive, HiCity, Jenny | Earhive, HiCity, Jenny |
-| **iOS popup** | ✅ | ✅ (re-add after a FlyCC firmware update) |
+| **iOS popup** | ✅ | ✅ ([re-add](/articles/airpods-popup-toggle) after a FlyCC firmware update) |
 | **Noise cancelling** | Very strong (~38–42 dB) | **Best ANC** (adaptive) |
 | **Head-tracking spatial audio** | ✅ | ✅ |
 | **Heart rate** | ✅ | ✅ |
@@ -64,9 +64,9 @@ The V7 Huilian supports live translation. The V7 TB doesn't. If real-time transl
 ## Difference 4: the app and firmware updates
 
 - **V7 Huilian → StarFun.** Huilian chipsets, including the 377H3, use StarFun for EQ and firmware updates. It's on Android and the iOS App Store. See the [StarFun guide](/articles/starfun-app-guide).
-- **V7 TB → FlyCC.** TigerBuilder models use FlyCC, which is also on Android and the iOS App Store. See the [FlyCC guide](/articles/flycc-app-guide).
+- **V7 TB → FlyCC.** TigerBuilder models use [FlyCC](/useful-apps#tigerbuilder), which is also on Android and the iOS App Store. See the [FlyCC guide](/articles/flycc-app-guide).
 
-The TB comes with the iOS popup and a serial number. After a firmware update in the FlyCC app, both disappear and need to be re-added, which you do in the FlyCC app. That isn't for everyone. The V7 Huilian isn't affected.
+The TB comes with the iOS popup and a serial number. After a firmware update in the FlyCC app, both disappear and need to be re-added. The popup comes back with FlyCC on Android, or with a free Mac/Windows tool if you don't have Android: see [Turn the iOS popup on or off](/articles/airpods-popup-toggle). The serial number is re-added in FlyCC. The V7 Huilian isn't affected.
 
 Either way, the community's firmware rule applies: if your earbuds work well, don't update. Updates are released mainly to fix breakage from major iOS updates or serious hardware bugs. The [firmware update guide](/articles/how-to-update-fake-airpods-firmware) covers the safe procedure for both apps.
 
@@ -94,7 +94,7 @@ The TB figures come from the sellers and the Huilian's runtime is a rating, so d
 
 - You want the **best ANC** overall on any AirPods replica right now.
 - You switch between up to 3 devices, including ones that aren't Apple.
-- You're comfortable using FlyCC, including re-adding the popup and serial number after a firmware update.
+- You're comfortable using [FlyCC](/useful-apps#tigerbuilder), including re-adding the popup ([FlyCC on Android or a free Mac/Windows tool](/articles/airpods-popup-toggle)) and serial number after a firmware update.
 
 <span class="pick-buy">Buy the V7 TB at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 
@@ -130,7 +130,7 @@ The V7 Huilian. The guide recommends Huilian models for MacBooks and iMacs becau
 :::
 
 ::: details What happens to the V7 TB's iOS popup after a firmware update?
-After a firmware update in the FlyCC app, the V7 TB's iOS popup and serial number disappear and need to be re-added in the FlyCC app. The V7 Huilian isn't affected.
+After a firmware update in the FlyCC app, the V7 TB's iOS popup and serial number disappear. Turn the popup back on with [FlyCC](/useful-apps#tigerbuilder) on Android, or with a free Mac/Windows tool if you don't have Android: see [Turn the iOS popup on or off](/articles/airpods-popup-toggle). Re-add the serial number in FlyCC. The V7 Huilian isn't affected.
 :::
 
 ::: details Which app does each V7 build use?

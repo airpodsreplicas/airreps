@@ -75,7 +75,7 @@ macOS does not have an animated connection pop-up like iOS. However, replica Air
 :::
 
 ::: details Can I use the community firmware apps on a Mac?
-Yes, certain tools (including web-based flashers and macOS builds of FlyCC) exist for Airoha chipsets. However, the vast majority of community apps run most smoothly on an inexpensive Android phone.
+Yes, certain tools (including web-based flashers and macOS builds of [FlyCC](/useful-apps#tigerbuilder)) exist for Airoha chipsets. However, the vast majority of community apps run most smoothly on an inexpensive Android phone.
 :::
 
 ::: details Does Spatial Audio work on a Mac with replica AirPods?

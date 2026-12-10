@@ -28,6 +28,10 @@ Match your app to your chipset using the table below. On Android, non-Play Store
 |---|---|
 | [![CloudCC (Android)](/app_icon/cloudcc.png)](https://airreps.link/cloudcc) CloudCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/cloudcc" aria-label="Download APK for CloudCC (Android)" target="_blank" rel="noreferrer">Download APK</a></span> | ![Airoha156x (Android)](/app_icon/airoha156x.png) Airoha156x (Android) — Download unavailable |
 
+::: tip iOS popup missing on a Pro 3 V7 TB?
+After a FlyCC firmware update, or on some pairs out of the box, the iOS popup can be missing. Turn it back on with FlyCC on Android, or with our free Mac/Windows tool if you don't have Android: [Turn the iOS popup on or off](/articles/airpods-popup-toggle).
+:::
+
 ::: warning CloudCC is deprecated
 **CloudCC** has been deprecated since TigerBuilder integrated OTA functionality into FlyCC. Only use it as a workaround if FlyCC runs into a storage permission issue.
 :::
@@ -75,5 +79,5 @@ First make sure the earbuds are already paired in your phone's Bluetooth setting
 :::
 
 ::: details Should I update my replica AirPods firmware?
-Only if something is broken — for example, after a major iOS update causes compatibility issues. If your earbuds already connect cleanly and work well, leave the firmware alone to avoid unnecessary bricking risk. Note that on the Pro 3 V7 TB, a FlyCC firmware update clears the iOS popup and serial number until you re-add them in FlyCC.
+Only if something is broken — for example, after a major iOS update causes compatibility issues. If your earbuds already connect cleanly and work well, leave the firmware alone to avoid unnecessary bricking risk. Note that on the Pro 3 V7 TB, a FlyCC firmware update clears the iOS popup and serial number until you re-add them. The popup comes back with FlyCC on Android or a free Mac/Windows tool (see [Turn the iOS popup on or off](/articles/airpods-popup-toggle)); the serial number is re-added in FlyCC.
 :::

@@ -30,5 +30,5 @@ None of our trusted sellers currently stock AirPods 3 replicas. For a similar op
 :::
 
 ::: details What is the cheapest standard AirPods replica worth buying?
-The **AirPods 2 V3E** ($26, Airoha 1562E) is the lowest-priced replica recommended by the community, with dual-device switching, wireless charging, and FlyCC app support.
+The **AirPods 2 V3E** ($26, Airoha 1562E) is the lowest-priced replica recommended by the community, with dual-device switching, wireless charging, and [FlyCC](/useful-apps#tigerbuilder) app support.
 :::

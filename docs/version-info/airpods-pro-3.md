@@ -8,7 +8,7 @@ description: "Compare AirPods Pro 3 replica versions (V7, SE, V6, V5.5) by chip,
 <div class="pick-cards">
 
 - <span class="pick-label">Main pick</span> **V7 Huilian** · $67–68<br>Our main all-round recommendation: iCloud Connect, Live Translation, heart rate, head gestures, AI Hybrid ANC and the StarFun app. [V7 Huilian](#v7-huilian)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-- <span class="pick-label">Best ANC & 3-device</span> **V7 TB** · $67–68<br>Our Best ANC pick: newest TigerBuilder build with heart rate, head gestures, conversation awareness, FlyCC and switching between 3 devices. [V7 TB](#v7-tb)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+- <span class="pick-label">Best ANC & 3-device</span> **V7 TB** · $67–68<br>Our Best ANC pick: newest TigerBuilder build with heart rate, head gestures, conversation awareness, [FlyCC](/useful-apps#tigerbuilder) and switching between 3 devices. [V7 TB](#v7-tb)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 - <span class="pick-label">Best value under $50</span> **SE** · $48 · Jenny only<br>Strong noise cancelling for under $50, working head tracking and live translation. Connects to one device at a time. [SE overview](#se-overview)<span class="pick-buy">Buy at [Jenny](https://airreps.link/jpro3se)</span>
 - <span class="pick-label">Budget iCloud switching</span> **V6 Huilian** · $43–45<br>Switches between your iPhone, iPad and Mac with iCloud Connect, for less than a V7.<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov6hl) [HiCity](https://airreps.link/hcprov6hl) [Jenny](https://airreps.link/jprov6hl)</span>
 - <span class="pick-label">Lowest price</span> **V5.5** · $27–28<br>The Pro 3 look and decent noise cancelling. No head tracking.<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov55) [HiCity](https://airreps.link/hcprov55) [Jenny](https://airreps.link/jprov55)</span>
@@ -37,7 +37,7 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 
 <div class="compare-notes">
 
-¹ The V7 TB comes with the iOS popup and a serial number. Note: after a firmware update in the FlyCC app, the iOS popup and serial number disappear and need to be re-added. You set it up in the FlyCC app, so it isn't for everyone.
+¹ The V7 TB comes with the iOS popup and a serial number. Note: after a firmware update in the [FlyCC app](/useful-apps#tigerbuilder), the iOS popup and serial number disappear and need to be re-added. If your popup is missing, turn it back on with FlyCC on Android or a free Mac/Windows tool: [get the popup back](/articles/airpods-popup-toggle). The serial number is re-added in FlyCC.
 
 ² The SE's heart rate read 15–20 bpm off a medical-grade sensor in our testing: fine for casual curiosity. The V7 tracks much closer.
 
@@ -73,7 +73,7 @@ The **V7 Huilian** is our main all-round recommendation, based on the Huilian 37
 
 ### V7 TigerBuilder {#v7-tb}
 
-**V7 TigerBuilder** is our **Best ANC** pick and the newest TigerBuilder V7 build, based on the Airoha 1571AM chipset ($67–68). Seller-listed features include a heart rate sensor, top-tier adaptive ANC, conversation awareness, head-tracking spatial audio, head gestures, swipe volume control, dual-mic ENC, a 10mm driver, 45mAh earbuds with a 550mAh Qi case, a case speaker, and multipoint for 3 devices. It has the iOS popup and a serial number across all three sellers. ⚠️ Note: after a firmware update in the FlyCC app, the iOS popup and serial number disappear and need to be re-added. It uses the FlyCC app (Android & iOS) — the V7 Huilian is not affected. It's sold by Earhive, HiCity and Jenny — see the [purchase links](/links/airpods-pro-3).
+**V7 TigerBuilder** is our **Best ANC** pick and the newest TigerBuilder V7 build, based on the Airoha 1571AM chipset ($67–68). Seller-listed features include a heart rate sensor, top-tier adaptive ANC, conversation awareness, head-tracking spatial audio, head gestures, swipe volume control, dual-mic ENC, a 10mm driver, 45mAh earbuds with a 550mAh Qi case, a case speaker, and multipoint for 3 devices. It has the iOS popup and a serial number across all three sellers. ⚠️ Note: after a firmware update in the FlyCC app, the iOS popup and serial number disappear and need to be re-added. The popup comes back with FlyCC on Android or a free Mac/Windows tool ([how to get the popup back](/articles/airpods-popup-toggle)); the serial number is re-added in FlyCC. It uses the [FlyCC app](/useful-apps#tigerbuilder) (Android & iOS) — the V7 Huilian is not affected. It's sold by Earhive, HiCity and Jenny — see the [purchase links](/links/airpods-pro-3).
 
 <span class="pick-buy">Buy the V7 TB at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 

@@ -28,7 +28,7 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 | **Head-tracking spatial audio** | ✅ | ❌ | ✅² | ❌ |
 | **Battery** | 20 h¹ | 20 h¹ | Not verified | Not verified |
 | **Switch between devices** | 2 devices | 1 device | 2 devices² | 1 device |
-| **App for EQ & updates** | FlyCC | FlyCC | Depends on chip | FlyCC |
+| **App for EQ & updates** | [FlyCC](/useful-apps#tigerbuilder) | FlyCC | Depends on chip | FlyCC |
 | **Charging port** | USB-C | USB-C | USB-C or Lightning | Lightning or USB-C |
 
 </div>

@@ -1505,7 +1505,7 @@ const product = computed<ProductRec | null>(() => {
             reasons: [
                 'Newest AirPods Pro 3 form factor with almost 1:1 hinge',
                 'Heart rate sensor, head gestures, conversation awareness, adaptive ANC, multipoint for 3 devices',
-                'iOS popup and serial number (they disappear after a FlyCC firmware update and need to be re-added; uses the FlyCC app)',
+                'iOS popup and serial number (a FlyCC firmware update removes them; the popup comes back with FlyCC on Android or our free Mac/Windows tool, see the popup guide)',
                 ...v7UseCaseReasons,
                 `Also consider: V7 Huilian ($${prices['pro3-v7-huilian']}) for iCloud Connect & Live Translation, or Pro 3 SE ($${prices['pro3-se']}, Jenny-exclusive) — strong ANC and best value under $50`,
             ],
@@ -1618,7 +1618,7 @@ const product = computed<ProductRec | null>(() => {
             reasons: [
                 'Strongest overall ANC in the current lineup with adaptive noise cancelling',
                 'Newest AirPods Pro 3 form factor with almost 1:1 hinge, heart rate sensor & head gestures',
-                'Multipoint for 3 devices, conversation awareness, FlyCC app (iOS popup & serial need re-adding after FlyCC firmware updates)',
+                'Multipoint for 3 devices, conversation awareness, FlyCC app (iOS popup & serial need re-adding after FlyCC firmware updates; the popup comes back with FlyCC on Android or our free Mac/Windows tool)',
                 ...v7UseCaseReasons,
                 `Also consider: Pro 3 V7 Huilian ($${prices['pro3-v7-huilian']}) for iCloud Connect & Live Translation, or Pro 3 SE ($${prices['pro3-se']}, Jenny-exclusive) for strong ANC under $50`,
             ],
