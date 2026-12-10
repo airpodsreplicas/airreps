@@ -1,11 +1,11 @@
 ---
-title: "Turn the iOS AirPods Popup On or Off (FlyCC & Mac/PC Tool)"
+title: "Turn the iOS AirPods Popup On or Off, or Change the Serial"
 description: "The iOS pairing popup is a firmware flag, not an app feature. Here's how to remove it or get it back — with FlyCC, or with a free Mac/Windows tool if you don't have Android."
 category: "Using your reps"
 order: 18
 ---
 
-# Turn the iOS AirPods Popup On or Off
+# Turn the iOS AirPods Popup On or Off (or Change the Serial)
 
 The animated "AirPods connected" popup on iPhone is real on most replicas — but it's not to everyone's taste. Some people want it gone (it draws attention, or it keeps firing on a device they don't want it on). Others lost it after a FlyCC firmware update, got a pair without it, or are stuck because a previous owner turned it off and they can't get it back. Good news: **it's just a firmware setting you can flip**, and it works in both directions.
 
@@ -18,7 +18,7 @@ This page is about the **AirPods Pro 3 V7 TB** (TigerBuilder / YFY firmware). Th
 Because the flag lives on the earbuds, you only change it once, on any device, then use the buds on iOS as normal. You don't need to toggle it per phone.
 
 ::: warning This is not permanent
-A firmware update can reset the popup setting, so a pair you set up won't stay that way forever — you'll need to re-apply it after any update. Apply it again the same way you first did: the **"Popup Off"** switch in the [FlyCC app](/useful-apps#tigerbuilder), or with the free [Mac/Windows tool](#no-android-a-free-mac-or-pc-tool) below.
+A firmware update can reset the popup setting (and the serial), so a pair you set up won't stay that way forever — you'll need to re-apply it after any update. Apply it again the same way you first did: the **"Popup Off"** switch in the [FlyCC app](/useful-apps#tigerbuilder), or with the free [Mac/Windows tool](#no-android-a-free-mac-or-pc-tool) below.
 :::
 
 ## Turn it off or on in FlyCC
@@ -80,6 +80,24 @@ curl -fsSL https://raw.githubusercontent.com/airpodsreplicas/airreps-popup/main/
 On Windows, set the command first, then paste the line: `$env:AIRREPS_POPUP_CMD='off'`.
 
 Download and full instructions live in the project: **[airreps-popup on GitHub](https://github.com/airpodsreplicas/airreps-popup)**.
+
+## Change the serial number
+
+The serial number (the one in Settings → General → About and in Bluetooth settings) is the same kind of firmware data as the popup — and the same tool changes it. Like the popup, a firmware update wipes it and you re-add it.
+
+Show the current serial:
+
+```sh
+airreps-popup serial
+```
+
+Set a new one (10 ASCII characters is the usual AirPods format, max 30):
+
+```sh
+airreps-popup serial QXNRHHYXP6
+```
+
+It writes to both earbuds and reads back. The new value shows once you reconnect or re-pair. Note the left/right per-bud serials are baked per unit and don't change.
 
 ## Things to know
 
