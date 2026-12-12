@@ -23,7 +23,7 @@ Le V7 est la réplique la plus récente des AirPods Pro 3 et existe en deux vers
 | **Fréquence cardiaque** | ✅ | ✅ |
 | **Gestes de la tête (hochement / secouement)** | ✅ | ✅ |
 | **Détection des conversations** | ✅ | ✅ |
-| **Traduction en direct** | ✅ | ✅ (firmware `865.10` / `ULTRA`) |
+| **Traduction en direct** | ✅ | ✅ <InfoTip text="Nécessite de flasher le firmware 865.10 / ULTRA avec AirReps Studio (et un iPhone compatible Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Ouvrir AirReps Studio" /> (firmware `865.10` / `ULTRA`) |
 | **Basculement entre appareils** | iCloud Connect | 3 appareils (multipoint) |
 | **Application pour l’égaliseur et les réglages** | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 

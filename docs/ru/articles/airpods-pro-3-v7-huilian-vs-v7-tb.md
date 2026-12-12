@@ -23,7 +23,7 @@ V7 — новейшая реплика AirPods Pro 3, выпускаемая в 
 | **Измерение пульса** | ✅ | ✅ |
 | **Жесты головой (кивок / покачивание)** | ✅ | ✅ |
 | **Распознавание разговоров** | ✅ | ✅ |
-| **Синхронный перевод** | ✅ | ✅ (прошивка `865.10` / `ULTRA`) |
+| **Синхронный перевод** | ✅ | ✅ <InfoTip text="Требуется прошивка 865.10 / ULTRA через AirReps Studio (и iPhone с поддержкой Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Открыть AirReps Studio" /> (прошивка `865.10` / `ULTRA`) |
 | **Переключение между устройствами** | iCloud Connect | 3 устройства (Multipoint) |
 | **Приложение для эквалайзера и настроек** | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 

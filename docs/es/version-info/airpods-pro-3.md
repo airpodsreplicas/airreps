@@ -22,13 +22,13 @@ Estos son los precios que cobraban los vendedores el 26 de noviembre de 2026; co
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
 | **Precio** | $67–68 | $67–68 | $48 | $43–45 | $37–38 | $27–28 |
 | **Vendido por** | Los 3 | Los 3 | Jenny | Los 3 | Los 3 | Los 3 |
-| **Ventana emergente de iOS** | ✅¹ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Ventana emergente de iOS** | ✅¹ <InfoTip text="Incluye popup de iOS. Si una actualización de FlyCC lo elimina, restáuralo con un clic (o flashea el firmware ULTRA) en AirReps Studio." href="https://studio.airpodsreplicas.com" linkLabel="Abrir AirReps Studio" /> | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Cancelación de ruido** | Mejor ANC | Muy intensa | Muy intensa | Buena | Buena | Decente |
 | **Audio espacial con seguimiento de cabeza** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Ritmo cardíaco** | ✅ | ✅ | ✅ Informal² | ❌ | ❌ | ❌ |
 | **Gestos con la cabeza (asentir / negar)** | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | **Detección de conversaciones** | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| **Traducción en tiempo real** | ✅³ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| **Traducción en tiempo real** | ✅³ <InfoTip text="Requiere flashear el firmware 865.10 / ULTRA con AirReps Studio (y un iPhone con Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Abrir AirReps Studio" /> | ✅ | ✅ | ✅ | ❌ | ❌ |
 | **Cambio entre dispositivos** | 3 dispositivos | iCloud Connect | 1 dispositivo | iCloud Connect | 2 dispositivos | 1 dispositivo |
 | **App para ecualización y ajustes** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/es/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/es/useful-apps#huilian) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
