@@ -12,10 +12,10 @@ description: 'Обзор функций: ANC, пространственный �
 
 Более новые модели обладают дополнительными возможностями:
 - **Зарядка через USB-C** (AirPods Pro 2 V5.2+, AirPods Pro 3, AirPods 4, AirPods Max V3)
-- **iCloud Connect** (AirPods Pro 2 V5.3 Huilian и V5.4 Huilian, AirPods Pro 3 V6 Huilian и V7 Huilian, AirPods 4 V2 Huilian)
+- **iCloud Connect** (из коробки на AirPods Pro 2 V5.3 Huilian и V5.4 Huilian, AirPods Pro 3 V6 Huilian и V7 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian; а также на **AirPods Pro 3 V7 TB** и **AirPods Pro 2 V5.3 TB** через [AirReps Studio](https://studio.airpodsreplicas.com) `ULTRA v1.5.0`)
 - **Адаптивное аудио** (AirPods Pro 2 V5.2+, AirPods 4 V2 Huilian и V3 TB)
 - **Распознавание разговора** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 Huilian, V7 TB и V6 Huilian, AirPods 4 V2 Huilian и V3 TB)
-- **Перевод в реальном времени** (AirPods Pro 3 V7 Huilian, V7 TB на прошивке `865.10` / `ULTRA`, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
+- **Перевод в реальном времени** (AirPods Pro 3 V7 Huilian, V7 TB на прошивке `865.10` / `ULTRA v1.5.0`, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
 - **Мониторинг пульса** (AirPods Pro 3 V7 Huilian и V7 TB, Pro 3 SE)
 - **Управление жестами головы** (AirPods Pro 2 V5.4 Huilian, AirPods Pro 3 V7 Huilian и V7 TB)
 

@@ -24,10 +24,10 @@ Niektóre repliki AirPods mogą mieć mniejsze opóźnienie niż oryginalne AirP
 
 ## Łączność z wieloma urządzeniami
 
-Obecnie większość replik obsługuje jednoczesne połączenie z wieloma urządzeniami. Jednak tylko modele Huilian mogą łączyć się z kilkoma urządzeniami Apple za pomocą iCloud Connect.
+Obecnie większość replik obsługuje jednoczesne połączenie z wieloma urządzeniami. Modele Huilian mają **iCloud Connect** od razu po wyjęciu z pudełka, a **AirPods Pro 3 V7 TB** i **AirPods Pro 2 V5.3 TB** obsługują teraz również prawdziwe Apple **iCloud Connect** po wgraniu oprogramowania `ULTRA v1.5.0` w **[AirReps Studio](https://studio.airpodsreplicas.com)**.
 
 ::: tip iCloud Connect a Multipoint
-Łączność z wieloma urządzeniami za pośrednictwem **iCloud Connect** (płynna synchronizacja urządzeń z Apple ID) jest dostępna wyłącznie w pięciu modelach opartych na Huilian: AirPods Pro 2 V5.3 Huilian i V5.4 Huilian, AirPods Pro 3 V6 Huilian i V7 Huilian oraz AirPods 4 V2 Huilian. Inne zaawansowane chipsety (takie jak Airoha 1562AE/1571AM, w tym Pro 3 V7 TB i Pro 2 V5.3 TB) obsługują standardowy **Bluetooth Multipoint** dla 2–3 urządzeń, umożliwiając przełączanie między urządzeniami bez integracji z Apple ID.
+Łączność z wieloma urządzeniami za pośrednictwem **iCloud Connect** (płynna synchronizacja urządzeń z Apple ID) działa od razu po wyjęciu z pudełka w modelach opartych na Huilian (AirPods Pro 2 V5.3 Huilian i V5.4 Huilian, AirPods Pro 3 V6 Huilian i V7 Huilian, AirPods 4 V2 Huilian oraz AirPods 5.1 Huilian) — a teraz także w **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) i **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`) za pośrednictwem **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`**. Modele TigerBuilder / Airoha (takie jak 1562AE/1571AM) obsługują ponadto standardowy **Bluetooth Multipoint** dla 2–3 urządzeń, umożliwiając przełączanie również z urządzeniami Windows i Android.
 :::
 
 ## Pierwsze połączenie z urządzeniami iOS

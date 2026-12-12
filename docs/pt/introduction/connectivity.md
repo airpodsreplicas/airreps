@@ -24,10 +24,10 @@ Algumas réplicas de AirPods podem ter latência menor do que os AirPods origina
 
 ## Conectividade com vários dispositivos
 
-Atualmente, a maioria das réplicas permite conexão com vários dispositivos ao mesmo tempo. Porém, apenas os modelos Huilian podem se conectar a vários dispositivos Apple usando o iCloud Connect.
+Atualmente, a maioria das réplicas permite conexão com vários dispositivos ao mesmo tempo. Os modelos Huilian já vêm com **iCloud Connect** de fábrica, e os **AirPods Pro 3 V7 TB** e **AirPods Pro 2 V5.3 TB** agora também oferecem Apple **iCloud Connect** real após instalar o firmware `ULTRA v1.5.0` no **[AirReps Studio](https://studio.airpodsreplicas.com)**.
 
 ::: tip iCloud Connect vs Multipoint
-A conectividade com vários dispositivos por meio do **iCloud Connect** (sincronização perfeita de dispositivos com o ID Apple) é exclusiva de cinco modelos com base Huilian: AirPods Pro 2 V5.3 Huilian e V5.4 Huilian, AirPods Pro 3 V6 Huilian e V7 Huilian, e AirPods 4 V2 Huilian. Outros chipsets avançados (como Airoha 1562AE/1571AM, incluindo o Pro 3 V7 TB e o Pro 2 V5.3 TB) são compatíveis com o **Bluetooth Multipoint** padrão em 2–3 dispositivos, permitindo alternar entre dispositivos sem integração com o ID Apple.
+A conectividade com vários dispositivos por meio do **iCloud Connect** (sincronização perfeita de dispositivos com o ID Apple) funciona de fábrica nos modelos com base Huilian (AirPods Pro 2 V5.3 Huilian e V5.4 Huilian, AirPods Pro 3 V6 Huilian e V7 Huilian, AirPods 4 V2 Huilian e AirPods 5.1 Huilian) — e agora também funciona nos **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) e **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`) pelo **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`**. Os modelos TigerBuilder / Airoha (como 1562AE/1571AM) também são compatíveis com o **Bluetooth Multipoint** padrão em 2–3 dispositivos, permitindo alternar entre dispositivos inclusive no Windows e no Android.
 :::
 
 ## Conectividade inicial com dispositivos iOS

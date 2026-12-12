@@ -11,8 +11,8 @@ Manufacturers are slowly transitioning development focus to newer models. AirPod
 
 <div class="pick-cards">
 
-- <span class="pick-label">Best overall</span> **V5.3 TB** · $55–57<br>The strongest ANC in the Pro 2 line, head tracking and switching between 3 devices. [V5.3 details](#v5-3-version-differences)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
-- <span class="pick-label">Best for iCloud switching</span> **V5.4 Huilian** · $58<br>iCloud Connect, adaptive audio and close-to-retail noise cancelling, with strong all-round performance. [V5.4 details](#v5-4-version-differences)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span>
+- <span class="pick-label">Best overall</span> **V5.3 TB** · $55–57<br>The strongest ANC in the Pro 2 line, head tracking, 3-device multipoint, and real Apple iCloud Connect (via AirReps Studio `ULTRA v1.5.0`). [V5.3 details](#v5-3-version-differences)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-label">Out-of-the-box iCloud</span> **V5.4 Huilian** · $58<br>iCloud Connect out of the box without flashing, adaptive audio and close-to-retail noise cancelling, with strong all-round performance. [V5.4 details](#v5-4-version-differences)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span>
 - <span class="pick-label">Lowest price</span> **V5.2 TB** · $49–52<br>Strong noise cancelling and head tracking for less, on one device at a time. [V5.2 details](#v5-2-version-differences)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov52tb) [HiCity](https://airreps.link/hcprov52tb) [Jenny](https://airreps.link/jprov52tb)</span>
 
 </div>
@@ -30,7 +30,8 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 | **Adaptive audio** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Conversation awareness** | ✅ | ✅ | ✅ | ✅ | Huilian build² |
 | **Head gestures (nod / shake)** | ✅ | ❌ | Listed¹ | ❌ | ❌ |
-| **Switch between devices** | iCloud Connect | 3 devices | iCloud Connect | 1 device | 1 device |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Requires flashing ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) via AirReps Studio for real Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Open AirReps Studio" /> | ✅ | ❌ | ❌ |
+| **Switch between devices** | iCloud Connect | 3 devices + iCloud³ | iCloud Connect | 1 device | 1 device |
 | **App for EQ & settings** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / depends on chip |
 
 </div>
@@ -40,6 +41,8 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 ¹ The V5.3 Huilian is a separate variant from TB and HR. [Jenny's product listing](https://jenny.airreps.info/product/v5-3-huilian/) specifies the Huilian 277 Pro Max chipset, head tracking, adaptive audio, conversation awareness, and iCloud connectivity; advertised gesture features can depend on firmware. Listing checked September 22, 2026.
 
 ² Only the Huilian build of the V5.3 Lite has this.
+
+³ Real Apple **iCloud Connect** (`MagicPairing`) works on the V5.3 TB after flashing **`V310.1.705.59.ULTRA.v1.5.0`** via **[AirReps Studio](https://studio.airpodsreplicas.com)** (Huilian models include iCloud Connect out of the box without flashing).
 
 The V5.3 and V5.2 also come in an HR build, covered in the details below. The trusted sellers currently list the TB builds.
 
@@ -82,7 +85,7 @@ This version is only an upgrade for Huilian models; it has a few improvements. [
 
 ## V5.3 Version Differences: {#v5-3-version-differences}
 
-**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has the best ANC among the 5.3 (average 34.5 dB, peak 41 dB).
+**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has the best ANC among the 5.3 (average 34.5 dB, peak 41 dB), and with **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`** (`V310.1.705.59.ULTRA.v1.5.0`) it now also supports real Apple **iCloud Connect** (`MagicPairing`) alongside 3-device multipoint and padded 48 kHz AirPods Pro chimes.
 
 **HR** - The HR earbuds have a yellowish, softer case that is less sweatproof than the TB model. The battery life of the HR model is 7.5 hours without ANC and 5.5 hours with ANC turned on. Tuned to be balanced with a slight emphasis on bass. HR also has the best transparency. ANC is second to TB due to the older 1562AE chipset (34.4 dB, peak 39 dB).
 

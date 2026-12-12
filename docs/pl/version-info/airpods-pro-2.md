@@ -10,8 +10,8 @@ Producenci powoli przenoszą uwagę na nowsze modele. Repliki AirPods Pro 2 nada
 
 <div class="pick-cards">
 
-- <span class="pick-label">Najlepszy ogólnie</span> **V5.3 TB** · $55–57<br>Najskuteczniejsza redukcja hałasu wśród modeli Pro 2, śledzenie ruchów głowy i przełączanie między 3 urządzeniami. [Szczegóły V5.3](#v5-3-version-differences)<span class="pick-buy">Kup w [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
-- <span class="pick-label">Najlepszy do przełączania przez iCloud</span> **V5.4 Huilian** · $58<br>iCloud Connect, dźwięk adaptacyjny i redukcja hałasu zbliżona do oryginału, a do tego świetne osiągi w każdej kategorii. [Szczegóły V5.4](#v5-4-version-differences)<span class="pick-buy">Kup w [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span>
+- <span class="pick-label">Najlepszy ogólnie</span> **V5.3 TB** · $55–57<br>Najskuteczniejsza redukcja hałasu wśród modeli Pro 2, śledzenie ruchów głowy, multipoint dla 3 urządzeń i prawdziwe Apple iCloud Connect (przez AirReps Studio `ULTRA v1.5.0`). [Szczegóły V5.3](#v5-3-version-differences)<span class="pick-buy">Kup w [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-label">iCloud prosto z pudełka</span> **V5.4 Huilian** · $58<br>iCloud Connect od razu po wyjęciu z pudełka bez wgrywania firmware, dźwięk adaptacyjny i redukcja hałasu zbliżona do oryginału, a do tego świetne osiągi w każdej kategorii. [Szczegóły V5.4](#v5-4-version-differences)<span class="pick-buy">Kup w [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span>
 - <span class="pick-label">Najniższa cena</span> **V5.2 TB** · $49–52<br>Skuteczna redukcja hałasu i śledzenie ruchów głowy w niższej cenie, ale tylko na jednym urządzeniu naraz. [Szczegóły V5.2](#v5-2-version-differences)<span class="pick-buy">Kup w [Earhive](https://airreps.link/eprov52tb) [HiCity](https://airreps.link/hcprov52tb) [Jenny](https://airreps.link/jprov52tb)</span>
 
 </div>
@@ -29,7 +29,8 @@ Ceny obowiązujące u sprzedawców 26 listopada 2026 r.; aktualne ceny znajdzies
 | **Dźwięk adaptacyjny** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Wykrywanie rozmów** | ✅ | ✅ | ✅ | ✅ | Wersja Huilian² |
 | **Gesty głową (kiwanie / potrząsanie)** | ✅ | ❌ | Wymienione¹ | ❌ | ❌ |
-| **Przełączanie między urządzeniami** | iCloud Connect | 3 urządzenia | iCloud Connect | 1 urządzenie | 1 urządzenie |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Wymaga wgrania ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) w AirReps Studio dla prawdziwego Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Otwórz AirReps Studio" /> | ✅ | ❌ | ❌ |
+| **Przełączanie między urządzeniami** | iCloud Connect | 3 urządzenia + iCloud³ | iCloud Connect | 1 urządzenie | 1 urządzenie |
 | **Aplikacja do korektora i ustawień** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/pl/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pl/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / zależy od chipsetu |
 
 </div>
@@ -39,6 +40,8 @@ Ceny obowiązujące u sprzedawców 26 listopada 2026 r.; aktualne ceny znajdzies
 ¹ V5.3 Huilian to osobny wariant, różniący się od TB i HR. [Oferta Jenny](https://jenny.airreps.info/product/v5-3-huilian/) wymienia chipset Huilian 277 Pro Max, śledzenie ruchów głowy, dźwięk adaptacyjny, wykrywanie rozmów i łączność iCloud; dostępność reklamowanych funkcji gestów może zależeć od oprogramowania sprzętowego. Ofertę sprawdzono 22 września 2026 r.
 
 ² Tę funkcję ma tylko wersja Huilian modelu V5.3 Lite.
+
+³ Prawdziwe Apple **iCloud Connect** (`MagicPairing`) działa w modelu V5.3 TB po wgraniu **`V310.1.705.59.ULTRA.v1.5.0`** w **[AirReps Studio](https://studio.airpodsreplicas.com)** (modele Huilian mają iCloud Connect od razu po wyjęciu z pudełka, bez wgrywania firmware).
 
 V5.3 i V5.2 są również dostępne w wersji HR, opisanej poniżej. Zaufani sprzedawcy mają obecnie w ofercie wersje TB.
 
@@ -81,7 +84,7 @@ Ta wersja stanowi ulepszenie tylko w przypadku modeli Huilian; wprowadza kilka u
 
 ## Różnice między wersjami V5.3: {#v5-3-version-differences}
 
-**TB** — Słuchawki TB mają białe, twardsze etui, które jest bardziej odporne na pot niż etui modelu HR. Wyposażono je również w żyroskop ST, podobnie jak modele V4.7 i wersje oryginalne, co zapewnia doskonały dźwięk przestrzenny. Bateria modelu TB działa 8 godzin bez ANC i 6 godzin przy włączonym ANC. Strojone z naciskiem na basy. TB oferuje najlepsze ANC spośród modeli 5.3 (średnio 34,5 dB, szczytowo 41 dB).
+**TB** — Słuchawki TB mają białe, twardsze etui, które jest bardziej odporne na pot niż etui modelu HR. Wyposażono je również w żyroskop ST, podobnie jak modele V4.7 i wersje oryginalne, co zapewnia doskonały dźwięk przestrzenny. Bateria modelu TB działa 8 godzin bez ANC i 6 godzin przy włączonym ANC. Strojone z naciskiem na basy. TB oferuje najlepsze ANC spośród modeli 5.3 (średnio 34,5 dB, szczytowo 41 dB), a z **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`** (`V310.1.705.59.ULTRA.v1.5.0`) obsługuje teraz również prawdziwe Apple **iCloud Connect** (`MagicPairing`) obok multipointu dla 3 urządzeń i dźwięków AirPods Pro 48 kHz bez ucinania.
 
 **HR** — Słuchawki HR mają żółtawe, bardziej miękkie etui, które jest mniej odporne na pot niż etui modelu TB. Bateria modelu HR działa 7,5 godziny bez ANC i 5,5 godziny przy włączonym ANC. Strojone zrównoważenie, z lekkim podbiciem basów. HR oferuje również najlepszy tryb kontaktu. ANC jest słabsze niż w TB ze względu na starszy chipset 1562AE (34,4 dB, szczytowo 39 dB).
 

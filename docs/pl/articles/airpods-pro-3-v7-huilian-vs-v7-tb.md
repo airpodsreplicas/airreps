@@ -1,14 +1,14 @@
 ---
 title: 'AirPods Pro 3 V7 Huilian vs V7 TB: którą replikę V7 kupić?'
-description: 'Porównanie Pro 3 V7 Huilian i V7 TB ($67–68): iCloud Connect i płynna obsługa Maca kontra najlepsze ANC, multipoint dla 3 urządzeń, tłumaczenie na żywo w obu wersjach oraz AirReps Studio / FlyCC.'
+description: 'Porównanie Pro 3 V7 Huilian i V7 TB ($67–68): iCloud Connect prosto z pudełka i płynna obsługa Maca kontra najlepsze ANC, multipoint dla 3 urządzeń, tłumaczenie na żywo i iCloud Connect przez AirReps Studio v1.5.0.'
 category: Porównanie
 order: 18
 ---
 # AirPods Pro 3 V7 Huilian vs V7 TB: którą replikę V7 kupić?
 
-V7 to najnowsza replika AirPods Pro 3, dostępna w dwóch wersjach od dwóch producentów. **V7 Huilian** (Huilian 377H3) to nasza główna, wszechstronna rekomendacja. **V7 TigerBuilder (TB)** (Airoha 1571AM) to nasz wybór z **najlepszym ANC**. Obie kosztują $67–68, obie są sprzedawane przez Earhive, HiCity i Jenny, a większość funkcji jest w nich taka sama — łącznie z **tłumaczeniem na żywo** (działa od razu po wyjęciu z pudełka w V7 Huilian oraz na oprogramowaniu `865.10` / `ULTRA` w V7 TB). Różnią się głównie sposobem przełączania między urządzeniami, integracją z macOS, mobilną aplikacją towarzyszącą i tym, co dzieje się po standardowej aktualizacji oprogramowania układowego w FlyCC.
+V7 to najnowsza replika AirPods Pro 3, dostępna w dwóch wersjach od dwóch producentów w tej samej cenie $67–68. Wraz z dodaniem w **AirReps Studio `v1.5.0`** prawdziwego Apple **iCloud Connect (`MagicPairing`)** oraz **tłumaczenia na żywo** do TigerBuilder, **V7 TigerBuilder (TB)** (Airoha 1571AM) jest teraz naszą **rekomendacją nr 1 ogółem** w całym przewodniku — wygrywa z **V7 Huilian** (Huilian 377H3) pod względem ANC, dodaje multipoint dla 3 urządzeń spoza ekosystemu Apple i dorównuje mu w zakresie iCloud Connect, tłumaczenia na żywo, pomiaru tętna i gestów głową. Jedynymi powodami, aby wybrać V7 Huilian, są sytuacje, gdy stanowczo nie chcesz wgrywać firmware dla iCloud Connect prosto z pudełka lub używasz starszego Maca z procesorem Intel.
 
-> **Krótka odpowiedź:** Obie wersje V7 kosztują $67–68 i dzielą pomiar tętna, gesty głową, wykrywanie rozmowy, dźwięk przestrzenny ze śledzeniem ruchu głowy oraz **tłumaczenie na żywo** (na oprogramowaniu `865.10` / `ULTRA` w V7 TB z iPhonem zgodnym z Apple Intelligence). **V7 Huilian** to nasza główna, wszechstronna propozycja dla ekosystemu Apple — szczególnie jeśli używasz iPhone’a z komputerem Mac lub iPadem (**iCloud Connect** i płynna integracja z macOS) lub chcesz uniknąć zastrzeżenia dotyczącego wyskakującego okienka FlyCC. Wybierz **V7 TB**, jeśli zależy Ci na **najlepszym ANC** ogółem, multipoincie Bluetooth dla 3 urządzeń (w tym spoza ekosystemu Apple) oraz **[AirReps Studio](https://studio.airpodsreplicas.com)** / [FlyCC](/pl/useful-apps#tigerbuilder) (uwaga: standardowa aktualizacja oprogramowania w FlyCC usuwa okienko iOS i numer seryjny, ale **[AirReps Studio](https://studio.airpodsreplicas.com)** przywraca oba jednym kliknięciem prosto w Chrome/Edge i zawiera firmware `V310.1.865.10.ULTRA` z tłumaczeniem na żywo, przywróconym okienkiem i dźwiękami AirPods Pro 48 kHz).
+> **Krótka odpowiedź:** **Kup V7 TB ($67–68)** — to teraz nasz **wybór nr 1 ogółem**. Wgraj **`V310.1.865.10.ULTRA.v1.5.0`** w **[AirReps Studio](https://studio.airpodsreplicas.com)**, a zyskasz **najlepsze ANC** spośród wszystkich replik, **prawdziwe Apple iCloud Connect**, **tłumaczenie na żywo**, **multipoint dla 3 urządzeń** (w tym Windows i Android), pomiar tętna, gesty głową, bezwarunkowo odblokowane okienko iOS oraz o 15% łagodniejsze dźwięki AirPods Pro 48 kHz bez ucinania. Wybierz **V7 Huilian** ($67–68) tylko wtedy, gdy nie chcesz wgrywać firmware dla iCloud Connect lub używasz starszego Maca z procesorem Intel.
 
 ## V7 Huilian i V7 TB w skrócie
 
@@ -23,8 +23,9 @@ V7 to najnowsza replika AirPods Pro 3, dostępna w dwóch wersjach od dwóch pro
 | **Pomiar tętna** | ✅ | ✅ |
 | **Gesty głową (kiwanie / potrząsanie)** | ✅ | ✅ |
 | **Wykrywanie rozmowy** | ✅ | ✅ |
-| **Tłumaczenie na żywo** | ✅ | ✅ (oprogramowanie `865.10` / `ULTRA`) |
-| **Przełączanie między urządzeniami** | iCloud Connect | 3 urządzenia (multipoint) |
+| **Tłumaczenie na żywo** | ✅ | ✅ <InfoTip text="Zweryfikowane działanie na oprogramowaniu 865.10 / ULTRA v1.5.0 przez AirReps Studio (oraz iPhone'a z Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Otwórz AirReps Studio" /> (`865.10` / `ULTRA v1.5.0`) |
+| **iCloud Connect** | ✅ (prosto z pudełka) | ✅ <InfoTip text="Wymaga wgrania ULTRA v1.5.0 (V310.1.865.10.ULTRA.v1.5.0) w AirReps Studio dla prawdziwego Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Otwórz AirReps Studio" /> (`ULTRA v1.5.0`) |
+| **Przełączanie między urządzeniami** | iCloud Connect | 3 urządzenia (multipoint) + iCloud Connect (`ULTRA v1.5.0`) |
 | **Aplikacja do korektora i ustawień** | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 
 Ceny są zgodne z kwotami podanymi przez sprzedawców 26 listopada 2026 r. Aktualne ceny znajdziesz na stronie [linki do zakupu AirPods Pro 3](/pl/links/pro#airpods-pro-3), a pełną ofertę modeli Pro 3 — w [informacjach o wersjach AirPods Pro 3](/pl/version-info/pro#v7-overview).
@@ -35,7 +36,7 @@ W obu wersjach otrzymujesz ten sam podstawowy sprzęt Pro 3:
 
 - **Czujnik tętna.** Obie wersje V7 są w niego wyposażone. Optyczny czujnik w V7 mierzy znacznie dokładniej niż w SE, ale jego odczyty nadal są opóźnione względem dedykowanych monitorów aktywności.
 - **Gesty głową.** Kiwnij głową, aby odebrać połączenie przychodzące, albo potrząśnij nią, aby je odrzucić.
-- **Wykrywanie rozmowy, tłumaczenie na żywo i dźwięk przestrzenny ze śledzeniem ruchu głowy** w obu wersjach (V7 TB używa oprogramowania `865.10` / `ULTRA` do tłumaczenia na żywo na iPhonie zgodnym z Apple Intelligence).
+- **Wykrywanie rozmowy, tłumaczenie na żywo, dźwięk przestrzenny ze śledzeniem ruchu głowy i iCloud Connect** w obu wersjach (V7 Huilian ma je od razu po wyjęciu z pudełka; V7 TB dodaje tłumaczenie na żywo i prawdziwe Apple iCloud Connect po wgraniu `V310.1.865.10.ULTRA.v1.5.0` w [AirReps Studio](https://studio.airpodsreplicas.com)).
 - **Skuteczna redukcja szumów** w obu wersjach (~38–42 dB), z **V7 TB** jako naszym wyborem z najlepszym ANC ogółem.
 - **Podstawowe funkcje Pro 3** dostępne w każdej wersji: ładowanie przez USB-C, regulacja głośności przesunięciem palca po nóżce, aktywna redukcja szumów, tryb kontaktu, wykrywanie w uchu, okienko iOS Pro 3 i obsługa iOS 27.
 
@@ -43,27 +44,29 @@ W obu wersjach otrzymujesz ten sam podstawowy sprzęt Pro 3:
 
 ## Różnica 1: przełączanie między urządzeniami
 
-To główny powód, dla którego warto wybrać jedną z tych wersji.
+Wcześniej iCloud Connect było dostępne wyłącznie w modelach Huilian — **AirReps Studio `v1.5.0`** to zmieniło:
 
-- **V7 Huilian: iCloud Connect.** iCloud Connect jest dostępne wyłącznie w modelach opartych na Huilian. Synchronizuje słuchawki między urządzeniami Apple zalogowanymi na to samo konto Apple ID, więc po sparowaniu z iPhonem słuchawki pojawią się na komputerze Mac lub iPadzie bez ponownego parowania.
-- **V7 TB: multipoint dla 3 urządzeń.** Chipsety Airoha, takie jak 1571AM, korzystają ze standardowego Bluetooth Multipoint. TB łączy się z maksymalnie 3 urządzeniami bez integracji z Apple ID. Aby przełączyć je z telefonu na komputer Mac, kliknij **Połącz** w menu Bluetooth komputera Mac.
+- **V7 Huilian: iCloud Connect prosto z pudełka.** Działa natychmiast po wyjęciu z pudełka, bez wgrywania firmware. Synchronizuje słuchawki między urządzeniami Apple zalogowanymi na to samo konto Apple ID, więc po sparowaniu z iPhonem słuchawki pojawią się automatycznie na komputerze Mac lub iPadzie.
+- **V7 TB: multipoint dla 3 urządzeń + prawdziwe Apple iCloud Connect (`ULTRA v1.5.0`).** Prosto z pudełka chipset Airoha 1571AM łączy się z maksymalnie 3 urządzeniami (w tym Windows i Android) przez standardowy Bluetooth Multipoint. Wgranie **`V310.1.865.10.ULTRA.v1.5.0`** w **[AirReps Studio](https://studio.airpodsreplicas.com)** dodaje **prawdziwe Apple iCloud Connect (`MagicPairing CID 0x0030`)** obok multipointu dla 3 urządzeń, zapewniając płynne przełączanie przez Apple ID między iPhonem, iPadem i Makiem *oraz* multipoint dla urządzeń spoza Apple w jednej parze.
 
-iCloud Connect łączy wyłącznie urządzenia Apple. Jeśli nie wszystkie Twoje urządzenia są od Apple (na przykład używasz iPhone’a i laptopa z systemem Windows), w praktyce będziesz korzystać z multipoint obsługującego 3 urządzenia w TB.
+Jeśli nigdy nie chcesz wgrywać firmware, V7 Huilian daje iCloud Connect od pierwszego dnia. Jeśli nie przeszkadzają Ci dwie minuty w Chrome lub Edge z AirReps Studio, V7 TB zapewnia zarówno **multipoint dla 3 urządzeń**, jak i **iCloud Connect**.
 
 ## Różnica 2: używanie z komputerem Mac
 
-Poradnik poleca modele Huilian, jeśli planujesz używać replik z MacBookiem lub iMakiem. Inne klony nie obsługują przełączania przez iCloud albo mają głośność ustawioną na 100% w systemie macOS. Ten drugi problem dotyczy modeli TB. Bezpłatna aplikacja innego producenta częściowo go rozwiązuje, ale w modelach TB po zastosowaniu tej poprawki nie działają gesty regulacji głośności na słuchawkach. Zobacz [jak naprawić suwak głośności w macOS](/pl/troubleshooting/macOS-volume-slider-fixup) oraz [Czy fałszywe AirPods działają z komputerem Mac?](/pl/articles/fake-airpods-on-mac)
+Z oprogramowaniem **`V310.1.865.10.ULTRA.v1.5.0`** model **V7 TB** obsługuje teraz prawdziwe Apple **iCloud Connect** i płynne przełączanie na macOS tak samo jak V7 Huilian — szczególnie sprawnie na Macach z Apple Silicon.
 
-Jeśli komputer Mac jest częścią Twojego codziennego zestawu urządzeń, V7 Huilian będzie prostszym wyborem.
+Jedna przypadłość macOS pozostaje na starszych **Macach z procesorem Intel**: w wersjach innych niż Huilian (w tym TB) suwak głośności w Intel macOS może utknąć na 100%. Bezpłatna aplikacja innego producenta (`proxy-audio-device`) częściowo to naprawia, choć w modelach TB gesty regulacji głośności na trzonkach nie będą wtedy działać. Zobacz [jak naprawić suwak głośności w macOS](/pl/troubleshooting/macOS-volume-slider-fixup) oraz [Czy fałszywe AirPods działają z komputerem Mac?](/pl/articles/fake-airpods-on-mac).
+
+Jeśli używasz Maca z procesorem Intel albo chcesz bezproblemową obsługę Maca bez wgrywania firmware, **V7 Huilian** pozostaje najprostszym wyborem. Na Macach z Apple Silicon V7 TB z wgranym `ULTRA v1.5.0` dorównuje przełączaniu iCloud, zachowując mocniejsze ANC i multipoint dla 3 urządzeń.
 
 ## Różnica 3: tłumaczenie na żywo
 
-**Obie wersje V7 obsługują teraz tłumaczenie na żywo** (wymaga iPhone’a zgodnego z Apple Intelligence):
+**Obie wersje V7 obsługują tłumaczenie na żywo** (wymaga iPhone’a zgodnego z Apple Intelligence):
 
 - **V7 Huilian:** działa od razu po wyjęciu z pudełka.
-- **V7 TB:** działa na oprogramowaniu **`865.10` / `ULTRA`**. Aktualizacja do dołączonej kompilacji **`V310.1.865.10.ULTRA`** w **[AirReps Studio](https://studio.airpodsreplicas.com)** daje tłumaczenie na żywo, przywrócone okienko iOS oraz dźwięki AirPods Pro 48 kHz w jednym wgraniu.
+- **V7 TB:** zweryfikowane działanie na oprogramowaniu **`865.10` / `ULTRA`**. Aktualizacja do dołączonej kompilacji **`V310.1.865.10.ULTRA.v1.5.0`** w **[AirReps Studio](https://studio.airpodsreplicas.com)** daje tłumaczenie na żywo, prawdziwe Apple iCloud Connect, przywrócone okienko iOS oraz o 15% łagodniejsze dźwięki AirPods Pro 48 kHz bez ucinania w jednym wgraniu.
 
-Ponieważ obie wersje V7 obsługują tłumaczenie na żywo, realny wybór między nimi sprowadza się do **iCloud Connect i płynnej integracji z macOS (V7 Huilian)** kontra **najlepsze ANC i multipoint dla 3 urządzeń (V7 TB)**.
+Ponieważ obie wersje V7 obsługują tłumaczenie na żywo oraz iCloud Connect, realny wybór między nimi sprowadza się do **iCloud Connect prosto z pudełka bez wgrywania firmware i płynnej obsługi Intel Mac (V7 Huilian)** kontra **najlepsze ANC + multipoint dla 3 urządzeń + iCloud Connect przez AirReps Studio `v1.5.0` (V7 TB)**.
 
 ## Różnica 4: aplikacja i aktualizacje oprogramowania układowego
 
@@ -72,9 +75,9 @@ Obie wersje działają w **[AirReps Studio](https://studio.airpodsreplicas.com)*
 - **V7 Huilian → StarFun.** Chipsety Huilian, w tym 377H3, korzystają z aplikacji StarFun do korektora i aktualizacji oprogramowania układowego na Androidzie i w App Store na iOS. Zobacz [poradnik StarFun](/pl/articles/starfun-app-guide).
 - **V7 TB → FlyCC.** Modele TigerBuilder korzystają z [FlyCC](/pl/useful-apps#tigerbuilder) na Androidzie i w App Store na iOS. Zobacz [poradnik FlyCC](/pl/articles/flycc-app-guide).
 
-TB ma okienko iOS i numer seryjny. Po standardowej aktualizacji oprogramowania układowego w aplikacji FlyCC oba znikają i trzeba dodać je ponownie. Najszybszym rozwiązaniem jest **[AirReps Studio](https://studio.airpodsreplicas.com)** w Chrome lub Edge — przywraca ono zarówno okienko iOS, jak i numer seryjny jednym kliknięciem oraz zawiera społecznościowy firmware **`V310.1.865.10.ULTRA`** z tłumaczeniem na żywo, przywróconym okienkiem i dźwiękami AirPods Pro 48 kHz. Jako alternatywa działają też FlyCC na Androidzie lub bezpłatne narzędzie CLI dla Mac/Windows: zobacz [Włącz lub wyłącz wyskakujące okienko iOS](/pl/articles/airpods-popup-toggle). V7 Huilian nie ma tego problemu.
+TB ma okienko iOS i numer seryjny. Po standardowej aktualizacji oprogramowania układowego w aplikacji FlyCC oba znikają i trzeba dodać je ponownie. Najszybszym rozwiązaniem jest **[AirReps Studio](https://studio.airpodsreplicas.com)** w Chrome lub Edge — przywraca ono zarówno okienko iOS, jak i numer seryjny jednym kliknięciem oraz zawiera społecznościowy firmware **`V310.1.865.10.ULTRA.v1.5.0`** z prawdziwym Apple iCloud Connect, tłumaczeniem na żywo, przywróconym okienkiem, weryfikacją SHA-256 `0x0431` na słuchawkach i o 15% łagodniejszymi dźwiękami AirPods Pro 48 kHz bez ucinania. Jako alternatywa do przywrócenia okienka działają też FlyCC na Androidzie lub bezpłatne narzędzie CLI dla Mac/Windows: zobacz [Włącz lub wyłącz wyskakujące okienko iOS](/pl/articles/airpods-popup-toggle). V7 Huilian nie ma tego problemu.
 
-Tak czy inaczej, obowiązuje zasada społeczności dotycząca oprogramowania układowego: jeśli słuchawki działają dobrze, nie aktualizuj ich. Aktualizacje są wydawane głównie po to, by naprawić problemy spowodowane dużymi aktualizacjami iOS lub poważne błędy sprzętowe. [Poradnik aktualizacji oprogramowania układowego](/pl/articles/how-to-update-fake-airpods-firmware) opisuje bezpieczną procedurę dla obu aplikacji.
+Tak czy inaczej, obowiązuje zasada społeczności dotycząca oprogramowania układowego: jeśli słuchawki działają dobrze i nie potrzebujesz funkcji `ULTRA v1.5.0`, nie aktualizuj ich bez potrzeby. [Poradnik aktualizacji oprogramowania układowego](/pl/articles/how-to-update-fake-airpods-firmware) opisuje bezpieczną procedurę dla obu aplikacji.
 
 ## Różnica 5: specyfikacja sprzętowa
 
@@ -87,21 +90,18 @@ Dane dotyczące TB pochodzą od sprzedawców, a czas pracy Huilian jest wartośc
 
 ## Którą wersję V7 kupić?
 
-### Wybierz V7 Huilian, jeśli:
+### Wybierz V7 TB (nasza rekomendacja nr 1):
 
-- Używasz iPhone’a z komputerem Mac lub iPadem i chcesz korzystać z **iCloud Connect**.
-- Komputer Mac jest Twoim głównym komputerem (płynna integracja z macOS bez problemów z suwakiem głośności).
-- Chcesz mieć tłumaczenie na żywo od razu po wyjęciu z pudełka bez wgrywania firmware i wolisz uniknąć zastrzeżenia dotyczącego wyskakującego okienka po standardowej aktualizacji w FlyCC.
-
-<span class="pick-buy">Kup V7 Huilian w sklepach [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-
-### Wybierz V7 TB, jeśli:
-
-- Zależy Ci na **najlepszym ANC** spośród wszystkich obecnych replik AirPods.
-- Przełączasz się między maksymalnie 3 urządzeniami, w tym urządzeniami innych producentów niż Apple.
-- Chcesz korzystać z **[AirReps Studio](https://studio.airpodsreplicas.com)** (przywracanie okienka i numeru seryjnego jednym kliknięciem, wbudowany firmware `V310.1.865.10.ULTRA` z tłumaczeniem na żywo i dźwiękami AirPods Pro 48 kHz) oraz [FlyCC](/pl/useful-apps#tigerbuilder) na telefonie.
+- Chcesz **jedną najlepszą replikę AirPods ogółem** — łączącą **najlepsze ANC** spośród wszystkich replik z **prawdziwym Apple iCloud Connect**, **tłumaczeniem na żywo**, **multipointem dla 3 urządzeń** (w tym Windows/Android), pomiarem tętna, gestami głową i o 15% łagodniejszymi dźwiękami AirPods Pro 48 kHz bez ucinania przez **`V310.1.865.10.ULTRA.v1.5.0`** w **[AirReps Studio](https://studio.airpodsreplicas.com)** (oraz [FlyCC](/pl/useful-apps#tigerbuilder) na telefonie).
 
 <span class="pick-buy">Kup V7 TB w sklepach [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+
+### Wybierz V7 Huilian tylko wtedy, jeśli:
+
+- Stanowczo chcesz mieć **iCloud Connect** i tłumaczenie na żywo **od razu po wyjęciu z pudełka** bez wgrywania firmware w Chrome/Edge.
+- Używasz starszego **Maca z procesorem Intel** (natywna regulacja głośności bez obejść).
+
+<span class="pick-buy">Kup V7 Huilian w sklepach [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
 
 ### Możesz też zrezygnować z V7 i wybrać Pro 3 SE
 
@@ -118,24 +118,24 @@ Jeśli najważniejsze jest zmieszczenie się poniżej $50, sprawdź dostępny wy
 
 ## Zapytaj społeczność
 
-Nadal nie możesz się zdecydować? Opisz swój zestaw urządzeń na kanale **#replica-discussion** na [serwerze Discord AirReps](https://airreps.link/dghelp). Napisz, jakiego telefonu i komputera używasz oraz czy priorytetem jest dla Ciebie iCloud Connect / integracja z Makiem, czy najlepsze ANC i przełączanie między 3 urządzeniami, i zapytaj właścicieli V7, jak ich wersja sprawdza się w takim zestawie.
+Nadal nie możesz się zdecydować? Opisz swój zestaw urządzeń na kanale **#replica-discussion** na [serwerze Discord AirReps](https://airreps.link/dghelp). Napisz, jakiego telefonu i komputera używasz oraz czy wolisz iCloud Connect prosto z pudełka (V7 Huilian), czy najlepsze ANC + multipoint dla 3 urządzeń + iCloud Connect przez AirReps Studio `v1.5.0` (V7 TB), i zapytaj właścicieli V7, jak ich wersja sprawdza się w takim zestawie.
 
 ## FAQ
 
 ::: details Czy V7 Huilian jest lepszy od V7 TB?
-Obie wersje kosztują $67–68 i dzielą czujnik tętna, gesty głową, wykrywanie rozmowy oraz tłumaczenie na żywo (w V7 TB na oprogramowaniu `865.10` / `ULTRA`). Naszą główną, wszechstronną rekomendacją jest **V7 Huilian** ze względu na **iCloud Connect**, płynną obsługę macOS i brak zastrzeżenia dotyczącego okienka po standardowej aktualizacji w FlyCC. Wybierz **V7 TB**, jeśli zależy Ci na **najlepszym ANC** ogółem, multipoincie dla 3 urządzeń między różnymi ekosystemami i oprogramowaniu `V310.1.865.10.ULTRA` w AirReps Studio.
+Prawie każdemu polecamy **V7 TB** ($67–68) zamiast V7 Huilian. Z **`V310.1.865.10.ULTRA.v1.5.0`** w AirReps Studio model V7 TB dorównuje teraz V7 Huilian pod względem prawdziwego Apple **iCloud Connect** i **tłumaczenia na żywo**, a jednocześnie wygrywa pod względem **ANC**, dodaje **multipoint dla 3 urządzeń** w mieszanych ekosystemach i oferuje o 15% łagodniejsze dźwięki AirPods Pro 48 kHz bez ucinania. Wybierz **V7 Huilian** tylko wtedy, gdy nie chcesz wgrywać firmware lub używasz starszego Maca z procesorem Intel.
 :::
 
-::: details Czy AirPods Pro 3 V7 TB obsługują tłumaczenie na żywo?
-Tak — tłumaczenie na żywo działa w V7 TB na oprogramowaniu **`865.10` / `ULTRA`** z iPhonem zgodnym z Apple Intelligence. Aktualizacja do `V310.1.865.10.ULTRA` w **[AirReps Studio](https://studio.airpodsreplicas.com)** daje tłumaczenie na żywo, przywrócone okienko iOS i dźwięki AirPods Pro 48 kHz. Tłumaczenie na żywo obsługują także V7 Huilian, V6 Huilian i Pro 3 SE.
+::: details Czy AirPods Pro 3 V7 TB obsługują tłumaczenie na żywo i iCloud Connect?
+Tak — zarówno **tłumaczenie na żywo** (z iPhonem zgodnym z Apple Intelligence), jak i **prawdziwe Apple iCloud Connect (`MagicPairing`)** działają w V7 TB po wgraniu **`V310.1.865.10.ULTRA.v1.5.0`** w **[AirReps Studio](https://studio.airpodsreplicas.com)**, co przywraca też okienko iOS i dodaje o 15% łagodniejsze dźwięki AirPods Pro 48 kHz bez ucinania. V7 Huilian ma obie funkcje od razu po wyjęciu z pudełka, bez wgrywania firmware.
 :::
 
 ::: details Która wersja V7 najlepiej współpracuje z komputerem Mac?
-V7 Huilian. Poradnik poleca modele Huilian do MacBooków i iMaków, ponieważ obsługują przełączanie przez iCloud. W modelach TB w systemie macOS głośność może być ustawiona na 100%, a poprawka innego producenta rozwiązuje ten problem tylko częściowo.
+**V7 Huilian** to najprostszy wybór do Maca prosto z pudełka, ponieważ oferuje iCloud Connect bez wgrywania firmware i unika błędu z głośnością 100% na Macach z procesorem Intel. Na **Macach z Apple Silicon** model **V7 TB** z wgranym **`V310.1.865.10.ULTRA.v1.5.0`** w AirReps Studio obsługuje teraz także prawdziwe Apple iCloud Connect i płynne przełączanie w macOS, zachowując mocniejsze ANC i multipoint dla 3 urządzeń.
 :::
 
 ::: details Co dzieje się z okienkiem iOS w V7 TB po aktualizacji oprogramowania układowego?
-Po standardowej aktualizacji oprogramowania układowego w aplikacji FlyCC okienko iOS i numer seryjny V7 TB znikają. Przywróć oba jednym kliknięciem bezpośrednio w Chrome/Edge za pomocą **[AirReps Studio](https://studio.airpodsreplicas.com)** — albo wgraj tam dołączony społecznościowy firmware `V310.1.865.10.ULTRA` (który zawiera tłumaczenie na żywo, przywrócone okienko i dźwięki AirPods Pro 48 kHz). Jako alternatywa działają też FlyCC na Androidzie i bezpłatne narzędzie CLI dla Mac/Windows: zobacz [Włącz lub wyłącz wyskakujące okienko iOS](/pl/articles/airpods-popup-toggle). V7 Huilian nie ma tego problemu.
+Po standardowej aktualizacji oprogramowania układowego w aplikacji FlyCC okienko iOS i numer seryjny V7 TB znikają. Przywróć oba jednym kliknięciem bezpośrednio w Chrome/Edge za pomocą **[AirReps Studio](https://studio.airpodsreplicas.com)** — albo wgraj tam dołączony społecznościowy firmware `V310.1.865.10.ULTRA.v1.5.0` (który zawiera prawdziwe Apple iCloud Connect, tłumaczenie na żywo, przywrócone okienko i dźwięki AirPods Pro 48 kHz bez ucinania). Jako alternatywa działają też FlyCC na Androidzie i bezpłatne narzędzie CLI dla Mac/Windows: zobacz [Włącz lub wyłącz wyskakujące okienko iOS](/pl/articles/airpods-popup-toggle). V7 Huilian nie ma tego problemu.
 :::
 
 ::: details Z jakiej aplikacji korzysta każda wersja V7?
