@@ -19,7 +19,7 @@ Como los AirPods Pro se ajustan al oído con almohadillas de silicona, suelen of
 La calidad del sonido puede variar según la [versión y el chip](/es/version-info/general), así como el lote. Muchos modelos enfatizan los graves sin que resulten abrumadores. Los medios son pronunciados, pero los agudos podrían mejorar. Ten en cuenta que el ecualizador puede variar según el vendedor y que puedes ajustarlo desde la configuración de tu reproductor de música o con aplicaciones del fabricante. Consulta [aplicaciones útiles](/es/useful-apps) para ver los enlaces de descarga.
 
 ::: tip Ajuste del ecualizador
-El ecualizador puede variar según el vendedor. Usa **FlyCC**, **BullSuper** o **StarFun** para ajustarlo en dispositivos **TigerBuilder**, **HR** y **Huilian**, respectivamente.
+El ecualizador puede variar según el vendedor. En ordenador, sin instalar nada, usa **[AirReps Studio](https://studio.airpodsreplicas.com)** en Chrome o Edge (ecualizador paramétrico de 10 bandas y Sound Check Lab para **TigerBuilder**, **Huilian** y **HR**). En móvil, usa **FlyCC**, **BullSuper** o **StarFun** en dispositivos **TigerBuilder**, **HR** y **Huilian**, respectivamente.
 :::
 
 ## Ajustes personalizados del ecualizador

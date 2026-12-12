@@ -4,7 +4,22 @@ description: 'Lade FlyCC, CloudCC, StarFun, BullSuper, HBluetooth und KKX für A
 ---
 # Nützliche Apps
 
-Ein Firmware-Update für deine Reps kann oft neue Funktionen wie räumliches Audio hinzufügen oder ihre Stabilität verbessern. Dafür kannst du verschiedene Apps verwenden, die zum Download verfügbar sind. Beachte jedoch, dass **die meisten dieser Apps nur für Android-Geräte verfügbar sind**. In den [Versionsvergleichstabellen](/de/version-info/general) erfährst du, welchen Chipsatz deine Reps verwenden.
+## **AirReps Studio** (Web — Empfohlen)
+
+**[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
+
+Konfiguriere und flashe deine AirPods-Klone direkt in **Chrome oder Edge am Desktop** — **ganz ohne App-Installation**. **[AirReps Studio](https://studio.airpodsreplicas.com)** unterstützt **TigerBuilder**, **Huilian** und **HR** an einem Ort:
+
+- **Benutzerdefinierte Firmware** — inkl. **Ultra** mit AirPods Pro-Tönen und iOS-Pop-up-Fix
+- **Parametrischer 10-Band-EQ** und **Sound Check Lab** für präzises Klang-Tuning
+- **ANC, Gesten und Hörhilfe**-Einstellungen
+- **Experimentelles OTA-Flashen für Huilian** direkt im Browser
+
+<p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">AirReps Studio öffnen</a></p>
+
+---
+
+Lieber eine Handy-App? Ein Firmware-Update für deine Reps kann oft neue Funktionen wie räumliches Audio hinzufügen oder ihre Stabilität verbessern. Dafür kannst du verschiedene Apps verwenden, die zum Download verfügbar sind. Beachte jedoch, dass **die meisten dieser Apps nur für Android-Geräte verfügbar sind**. In den [Versionsvergleichstabellen](/de/version-info/general) erfährst du, welchen Chipsatz deine Reps verwenden.
 
 Im Folgenden findest du Apps, die du herunterladen kannst, sowie Informationen dazu, welche Versionen und Chipsätze von Reps sie unterstützen. Wenn du Probleme bei der Installation von Apps verwendest, die nicht aus dem Play Store stammen, aktiviere in den Einstellungen den Eintrag „Installation aus unbekannten Quellen“ (im Bereich „Sicherheit“ oder „Bedienungshilfen“). Mit diesen Apps kannst du außerdem über EQ-Einstellungen die [Klangqualität](/de/introduction/sound-quality) anpassen. Weitere Informationen zur Verwendung dieser Apps und dazu, wie du Probleme vermeidest, findest du auf unserem [Discord](https://airreps.link/discord).
 

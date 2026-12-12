@@ -24,6 +24,11 @@ hero:
       text: Zapytaj społeczność
       link: 'https://airreps.link/dghome'
 features:
+  - icon: "🎛️"
+    title: AirReps Studio
+    details: 'Konfiguruj TigerBuilder, Huilian i HR prosto w Chrome lub Edge — firmware Ultra, 10-pasmowy EQ, Sound Check Lab, ANC i gesty bez instalacji.'
+    link: https://studio.airpodsreplicas.com
+    linkText: Otwórz AirReps Studio
   - icon: "🤝"
     title: Zespół pomocników
     details: Zaangażowani pomocnicy gotowi odpowiedzieć na niemal każde Twoje pytanie.
@@ -42,6 +47,10 @@ features:
 ---
 <Contributor></Contributor>
 
+::: tip Nowość: AirReps Studio (aplikacja webowa)
+Konfiguruj repliki **TigerBuilder**, **Huilian** i **HR** bezpośrednio w Chrome lub Edge na komputerze — **bez instalowania aplikacji**. Wgrywaj niestandardowe oprogramowanie (w tym **Ultra** z dźwiękami AirPods Pro i poprawką pop-up), dostrajaj 10-pasmowy korektor parametryczny i Sound Check Lab, ustawiaj ANC, gesty i wspomaganie słuchu oraz wypróbuj eksperymentalne wgrywanie OTA dla Huilian: **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 ## Aktualne najlepsze wybory
 
 Rekomendacje zweryfikowane przez społeczność, obejmujące trzech zaufanych sprzedawców (Earhive, HiCity, Jenny). Porównaj wszystkie generacje w [Informacjach ogólnych o wersjach](/pl/version-info/general) lub pozwól, by [quiz](/pl/quiz) wybrał za Ciebie.
@@ -59,6 +68,6 @@ Rekomendacje zweryfikowane przez społeczność, obejmujące trzech zaufanych sp
 
 ## Odkryj przewodnik
 
-[Wersje AirPods Pro](/pl/version-info/pro) · [Wersje AirPods 4 i 2](/pl/version-info/airpods) · [Wersje AirPods Max](/pl/version-info/airpods-max) · [Informacje ogólne o wersjach](/pl/version-info/general) · [Przydatne aplikacje (FlyCC i StarFun)](/pl/useful-apps) · [Przewodnik po agencie ZentBuy](/pl/ordering/zentbuy)
+[AirReps Studio](https://studio.airpodsreplicas.com) · [Wersje AirPods Pro](/pl/version-info/pro) · [Wersje AirPods 4 i 2](/pl/version-info/airpods) · [Wersje AirPods Max](/pl/version-info/airpods-max) · [Informacje ogólne o wersjach](/pl/version-info/general) · [Przydatne aplikacje (AirReps Studio, FlyCC i StarFun)](/pl/useful-apps) · [Przewodnik po agencie ZentBuy](/pl/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

@@ -4,7 +4,22 @@ description: 'AirPods taklitleri için FlyCC, CloudCC, StarFun, BullSuper, HBlue
 ---
 # Yararlı uygulamalar
 
-Replikalarınızın aygıt yazılımını güncellemek, uzamsal ses gibi yeni özellikler ekleyebilir veya kararlılıklarını artırabilir. Bunun için indirilebilen çeşitli uygulamaları kullanabilirsiniz. Ancak **bu uygulamaların çoğunun yalnızca Android cihazlarda kullanılabildiğini** unutmayın. Replikalarınızın hangi yonga setini kullandığını öğrenmek için [sürüm karşılaştırma tablolarına](/tr/version-info/general) bakın.
+## **AirReps Studio** (Web — Önerilen)
+
+**[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
+
+AirPods replikalarınızı **masaüstünde doğrudan Chrome veya Edge'de** yapılandırın ve güncelleyin — **uygulama yüklemeden**. **[AirReps Studio](https://studio.airpodsreplicas.com)**, **TigerBuilder**, **Huilian** ve **HR** yonga setlerini tek bir yerde destekler:
+
+- **Özel yazılım (Custom Firmware)** — AirPods Pro sesleri ve iOS açılır pencere düzeltmesi içeren **Ultra** dahil
+- **10 bantlı parametrik EQ** ve hassas ses ayarı için **Sound Check Lab**
+- **ANC, hareketler ve işitme desteği** kontrolleri
+- Doğrudan tarayıcı üzerinden **Huilian deneysel OTA yüklemesi**
+
+<p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">AirReps Studio'yu Aç</a></p>
+
+---
+
+Mobil uygulama mı tercih ediyorsunuz? Replikalarınızın aygıt yazılımını güncellemek, uzamsal ses gibi yeni özellikler ekleyebilir veya kararlılıklarını artırabilir. Bunun için indirilebilen çeşitli uygulamaları kullanabilirsiniz. Ancak **bu uygulamaların çoğunun yalnızca Android cihazlarda kullanılabildiğini** unutmayın. Replikalarınızın hangi yonga setini kullandığını öğrenmek için [sürüm karşılaştırma tablolarına](/tr/version-info/general) bakın.
 
 Aşağıda, indirebileceğiniz uygulamalar ve destekledikleri replika sürümleri ile yonga setleri listelenmiştir. Play Store dışındaki uygulamaları yüklemekte sorun yaşıyorsanız, ayarlarınızın Güvenlik veya Erişilebilirlik bölümünden “Bilinmeyen kaynaklardan yükle” seçeneğini etkinleştirdiğinizden emin olun. Bu uygulamalar, EQ ayarları aracılığıyla [ses kalitesini](/tr/introduction/sound-quality) ayarlamanıza da yardımcı olabilir. Bu uygulamaların nasıl kullanılacağı ve sorunlardan nasıl kaçınılacağı hakkında daha fazla bilgi için [Discord](https://airreps.link/discord) sunucumuzu ziyaret edin.
 

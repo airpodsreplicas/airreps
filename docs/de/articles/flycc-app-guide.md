@@ -6,6 +6,10 @@ order: 13
 ---
 # FlyCC-APK-Anleitung: Airoha-AirPods-Repliken konfigurieren und optimieren
 
+::: tip Probiere AirReps Studio — direkt im Browser ohne Installation
+Kein APK-Sideloading am PC nötig: **[AirReps Studio](https://studio.airpodsreplicas.com)** läuft direkt in **Chrome oder Edge** für **TigerBuilder**, **Huilian** und **HR** — mit benutzerdefinierter Firmware (inkl. **Ultra** mit AirPods Pro-Tönen & Pop-up-Fix), parametrischem 10-Band-EQ, Sound Check Lab sowie ANC-, Gesten- und Hörhilfe-Einstellungen. **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
+:::
+
 FlyCC ist die unverzichtbare Begleit-App für AirPods-Repliken mit **Airoha-Chipsätzen** (darunter Airoha 1562AE, 1562E, 1562F und 1571AM). Da Apples native iOS-Einstellungen nur grundlegende Optionen bieten, ermöglicht FlyCC den direkten Zugriff auf den Chip: individuelle parametrische EQ-Einstellungen, Kalibrierung der Berührungssensoren, Anpassung der aktiven Geräuschunterdrückung (ANC) und das Flashen von OTA-Firmware.
 
 > **Kurzantwort:** FlyCC ist ein kostenloses Drittanbieter-Dienstprogramm für Android, iOS und macOS, das speziell für AirPods-Repliken mit Airoha-Chips entwickelt wurde. Damit kannst du Klangprofile über einen integrierten Equalizer anpassen, die Empfindlichkeit für Drücken und Tippen ändern und Firmware-Updates drahtlos installieren. Repliken mit Huilian-, BES- oder günstigen Jieli-Chips werden nicht erkannt.

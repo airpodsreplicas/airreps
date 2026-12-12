@@ -192,6 +192,11 @@ function getArticlesForSchema(locale: string): Array<{ name: string; url: string
 }
 
 const USEFUL_APPS_SCHEMA: Array<{ name: string; operatingSystem: string; url: string }> = [
+    {
+        name: 'AirReps Studio',
+        operatingSystem: 'Web (Chrome, Edge)',
+        url: 'https://studio.airpodsreplicas.com',
+    },
     { name: 'FlyCC', operatingSystem: 'Android, iOS', url: 'https://airreps.link/flycc' },
     { name: 'StarFun', operatingSystem: 'Android, iOS', url: 'https://airreps.link/starfun' },
     { name: 'CloudCC', operatingSystem: 'Android', url: 'https://airreps.link/cloudcc' },
@@ -326,6 +331,10 @@ function getSidebar(lang: string): DefaultTheme.SidebarItem[] {
         {
             items: [
                 {
+                    link: 'https://studio.airpodsreplicas.com',
+                    text: 'AirReps Studio',
+                },
+                {
                     link: `${lang === 'en' ? '' : `/${lang}`}/useful-apps`,
                     text: t.sidebar.usefulApps,
                 },
@@ -362,6 +371,7 @@ function getNav(lang: string): DefaultTheme.NavItem[] {
             ],
             text: t.nav.links,
         },
+        { link: 'https://studio.airpodsreplicas.com', text: 'AirReps Studio' },
         { link: communityPath(lang), text: t.nav.community },
     ];
 }

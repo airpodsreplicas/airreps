@@ -6,6 +6,10 @@ order: 16
 ---
 # Comment mettre à jour le micrologiciel de faux AirPods : guide étape par étape
 
+::: tip Flashez directement depuis Chrome ou Edge avec AirReps Studio
+**[AirReps Studio](https://studio.airpodsreplicas.com)** s’exécute directement dans Chrome ou Edge sur ordinateur **sans installer d’application** : flashez un micrologiciel personnalisé sur **TigerBuilder** (dont **Ultra** avec les sons AirPods Pro et le correctif pop-up), testez le **flashage OTA expérimental pour Huilian** et réglez l’égaliseur paramétrique 10 bandes, Sound Check Lab, ANC, gestes et assistance auditive sur TigerBuilder, Huilian et HR. **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 Contrairement aux vrais AirPods d’Apple, qui se mettent à jour silencieusement en arrière-plan via iOS, les répliques d’AirPods se mettent à jour à l’aide d’applications compagnons communautaires. **FlyCC** et **StarFun** sont toutes deux disponibles sur Android et dans l’App Store iOS, bien que les APK Android restent la solution la plus fiable pour effectuer un flash OTA complet sur tous les chipsets. Une mise à jour du micrologiciel peut corriger des problèmes de synchronisation avec iOS, améliorer la stabilité de la réduction active du bruit (ANC) ou résoudre les déconnexions.
 
 Cependant, le flash du micrologiciel écrit directement dans la mémoire flash interne des écouteurs. Une mise à jour interrompue peut rendre définitivement un contrôleur inutilisable. Ce guide présente les procédures de flash sûres, testées par la communauté, pour les principaux chipsets de répliques.

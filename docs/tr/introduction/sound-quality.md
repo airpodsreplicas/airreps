@@ -19,7 +19,7 @@ AirPods Pro silikon uçlarla kulağa oturduğundan, genellikle AirPods 4 (ve dah
 Ses kalitesi [sürüme, çipe](/tr/version-info/general) ve partiye bağlı olarak değişebilir. Birçok model, aşırıya kaçmadan basları öne çıkarır. Orta frekanslar belirgindir, ancak tizler iyileştirilebilir. EQ'nun satıcıya göre değişebileceğini unutmayın; müzik çalarınızın ayarlarını veya üretici uygulamalarını kullanarak ayarlayabilirsiniz — indirme bağlantıları için [yararlı uygulamalara](/tr/useful-apps) bakın.
 
 ::: tip EQ'yu ayarlama
-EQ satıcıya göre değişebilir. **TigerBuilder**, **HR** ve **Huilian** cihazlarında EQ'yu ayarlamak için sırasıyla **FlyCC**, **BullSuper** veya **StarFun** kullanın.
+EQ satıcıya göre değişebilir. Masaüstünde uygulama yüklemeden ayar yapmak için Chrome veya Edge'de **[AirReps Studio](https://studio.airpodsreplicas.com)** kullanın (**TigerBuilder**, **Huilian** ve **HR** için 10 bantlı parametrik EQ ve Sound Check Lab). Mobilde ise **TigerBuilder**, **HR** ve **Huilian** cihazları için sırasıyla **FlyCC**, **BullSuper** veya **StarFun** kullanın.
 :::
 
 ## Özel EQ ayarları

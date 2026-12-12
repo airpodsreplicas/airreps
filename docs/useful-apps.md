@@ -5,7 +5,22 @@ description: "Download FlyCC, CloudCC, StarFun, BullSuper, HBluetooth and KKX fo
 
 # Useful Apps
 
-Updating the firmware or adjusting EQ on your AirPods replicas can improve stability, tune the sound, or fix compatibility after major iOS updates. The two main companion apps — **FlyCC** (TigerBuilder / Airoha) and **StarFun** (Huilian) — are available on **both Android and the iOS App Store**, while older or secondary utilities (CloudCC, BullSuper, KKX) are Android-only.
+## **AirReps Studio** (Web — Recommended)
+
+**[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
+
+Configure and flash your AirPods replicas straight in **Chrome or Edge on desktop** — **zero app installs**. **[AirReps Studio](https://studio.airpodsreplicas.com)** supports **TigerBuilder**, **Huilian**, and **HR** chipsets in one place:
+
+- **Custom firmware** — including **Ultra** with AirPods Pro chimes and the iOS popup fix
+- **10-band parametric EQ** & **Sound Check Lab** for live audio tuning
+- **ANC, gestures, and hearing assistance** controls
+- **Huilian experimental OTA flashing** directly from your browser
+
+<p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Open AirReps Studio</a></p>
+
+---
+
+Prefer a phone app? Updating the firmware or adjusting EQ on your AirPods replicas can improve stability, tune the sound, or fix compatibility after major iOS updates. The two main mobile companion apps — **FlyCC** (TigerBuilder / Airoha) and **StarFun** (Huilian) — are available on **both Android and the iOS App Store**, while older or secondary utilities (CloudCC, BullSuper, KKX) are Android-only.
 
 Match your app to your chipset using the table below. On Android, non-Play Store APKs require enabling **"Install from unknown sources"** (under Security or Accessibility settings). These apps also let you tune [sound quality](/introduction/sound-quality) with custom EQ presets — see our [FlyCC guide](/articles/flycc-app-guide), [StarFun guide](/articles/starfun-app-guide), or [firmware update guide](/articles/how-to-update-fake-airpods-firmware), or ask for help on [Discord](https://airreps.link/discord).
 
@@ -15,6 +30,7 @@ Match your app to your chipset using the table below. On Android, non-Play Store
 
 | Chipset / Manufacturer | Models | Android App | iOS App | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **TigerBuilder, Huilian & HR** (Desktop Web) | All major TB, Huilian & HR replicas | [AirReps Studio (Chrome/Edge)](https://studio.airpodsreplicas.com) | [AirReps Studio (Desktop Web)](https://studio.airpodsreplicas.com) | **Recommended (zero install)** |
 | **TigerBuilder / Airoha** (1562AE, 1562E, 1563E, 1571AM) | Pro 3 V7 TB, V6 TB, Pro 2 V5.3 TB, V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods 2 V3E, Max V3 TB / V3P | [FlyCC APK](https://airreps.link/flycc) | [FlyCC (App Store)](https://airreps.link/iflycc) | Active (primary) |
 | **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Active (primary) |
 | **HR** (Airoha 1562AE/E HR builds) | Older Pro 2 V5.3 HR / V5.2 HR | [BullSuper APK](https://airreps.link/bullsuperhr) | [G&Link (App Store)](https://airreps.link/gnlink) | Active (legacy models) |
@@ -29,7 +45,7 @@ Match your app to your chipset using the table below. On Android, non-Play Store
 | [![CloudCC (Android)](/app_icon/cloudcc.png)](https://airreps.link/cloudcc) CloudCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/cloudcc" aria-label="Download APK for CloudCC (Android)" target="_blank" rel="noreferrer">Download APK</a></span> | ![Airoha156x (Android)](/app_icon/airoha156x.png) Airoha156x (Android) — Download unavailable |
 
 ::: tip iOS popup missing on a Pro 3 V7 TB?
-After a FlyCC firmware update, or on some pairs out of the box, the iOS popup can be missing. Turn it back on with FlyCC on Android, or with our free Mac/Windows tool if you don't have Android: [Turn the iOS popup on or off](/articles/airpods-popup-toggle).
+After a FlyCC firmware update, or on some pairs out of the box, the iOS popup can be missing. Fix it straight in Chrome/Edge with **[AirReps Studio](https://studio.airpodsreplicas.com)** (including **Ultra** custom firmware with AirPods Pro chimes & popup fix), or turn it back on with FlyCC on Android / our free Mac/Windows tool: [Turn the iOS popup on or off](/articles/airpods-popup-toggle).
 :::
 
 ::: warning CloudCC is deprecated
@@ -67,7 +83,7 @@ If none of these apps detect your earbuds, you likely have a low-tier Jieli clon
 ## FAQ
 
 ::: details Which app should I use for my AirPods replicas?
-Match the app to your chipset: **FlyCC** for TigerBuilder / Airoha models (Pro 3 V7 TB, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB), **StarFun** for Huilian models (Pro 3 V7/V6 Huilian, Pro 2 V5.4/V5.3 Huilian, AirPods 4 V2 Huilian), and **BullSuper / G&Link** for HR models. If you aren't sure which chip you have, test FlyCC and StarFun one at a time.
+Start with **[AirReps Studio](https://studio.airpodsreplicas.com)** in Chrome or Edge on desktop — it supports **TigerBuilder**, **Huilian**, and **HR** with zero app installs (custom firmware including Ultra, 10-band parametric EQ, Sound Check Lab, ANC/gestures/hearing assistance, and Huilian experimental OTA flashing). On mobile, match the app to your chipset: **FlyCC** for TigerBuilder / Airoha models (Pro 3 V7 TB, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB), **StarFun** for Huilian models (Pro 3 V7/V6 Huilian, Pro 2 V5.4/V5.3 Huilian, AirPods 4 V2 Huilian), and **BullSuper / G&Link** for HR models. If you aren't sure which chip you have, test AirReps Studio, FlyCC, and StarFun one at a time.
 :::
 
 ::: details Are FlyCC and StarFun available on iPhone (iOS)?

@@ -6,6 +6,10 @@ order: 16
 ---
 # Sådan opdaterer du firmwaren på falske AirPods: trinvis vejledning
 
+::: tip Flash direkte i Chrome eller Edge med AirReps Studio
+**[AirReps Studio](https://studio.airpodsreplicas.com)** kører direkte i Chrome eller Edge på computeren **uden app-installation** — flash tilpasset firmware på **TigerBuilder** (inkl. **Ultra** med AirPods Pro-lyde og pop op-rettelse), prøv **eksperimentel OTA-flashing til Huilian**, og finjuster 10-bånds parametrisk EQ, Sound Check Lab, ANC, bevægelser og hørehjælp til TigerBuilder, Huilian og HR. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 I modsætning til ægte Apple AirPods, der opdateres lydløst i baggrunden via iOS, opdateres AirPods-kopier via ledsagerapps fra fællesskabet. Både **FlyCC** og **StarFun** findes til Android og i iOS App Store, selvom Android-APK'er stadig er den mest pålidelige løsning til fuld OTA-flashing på tværs af alle chipsets. Firmwareopdateringer kan løse iOS-forbindelsesproblemer, forbedre stabiliteten af aktiv støjreduktion (ANC) eller afhjælpe forbindelsesafbrydelser.
 
 Firmwareflashning skriver dog direkte til øretelefonernes interne flashlager. En afbrudt opdatering kan gøre en controller permanent ubrugelig. Denne vejledning gennemgår sikre, afprøvede flashprocedurer fra fællesskabet for alle større chipsets til kopier.

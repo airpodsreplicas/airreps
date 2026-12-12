@@ -19,7 +19,7 @@ Da AirPods Pro slutter tæt i øret med silikonepropper, leverer de normalt dybe
 Lydkvaliteten kan variere afhængigt af [versionen og chippen](/da/version-info/general) samt batchen. Mange modeller fremhæver bassen uden at gøre den overvældende. Mellemtonerne er tydelige, men diskanten kunne være bedre. Bemærk, at EQ-indstillingerne kan variere fra sælger til sælger, og at du kan justere dem via musikafspillerens indstillinger eller producentens apps — se [nyttige apps](/da/useful-apps) for downloadlinks.
 
 ::: tip Justering af EQ
-EQ-indstillingerne kan variere fra sælger til sælger. Brug **FlyCC**, **BullSuper** eller **StarFun** til at justere dem for henholdsvis **TigerBuilder**-, **HR**- og **Huilian**-enheder.
+EQ-indstillingerne kan variere fra sælger til sælger. På computeren kan du bruge **[AirReps Studio](https://studio.airpodsreplicas.com)** direkte i Chrome eller Edge uden installation (10-bånds parametrisk EQ og Sound Check Lab til **TigerBuilder**, **Huilian** og **HR**). På mobilen kan du bruge **FlyCC**, **BullSuper** eller **StarFun** til henholdsvis **TigerBuilder**-, **HR**- og **Huilian**-enheder.
 :::
 
 ## Brugerdefinerede EQ-indstillinger

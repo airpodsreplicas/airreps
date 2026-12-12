@@ -24,6 +24,11 @@ hero:
       text: Спросить сообщество
       link: 'https://airreps.link/dghome'
 features:
+  - icon: "🎛️"
+    title: AirReps Studio
+    details: 'Настраивайте TigerBuilder, Huilian и HR прямо в Chrome или Edge — прошивка Ultra, 10-полосный EQ, Sound Check Lab, ANC и жесты без установки.'
+    link: https://studio.airpodsreplicas.com
+    linkText: Открыть AirReps Studio
   - icon: "🤝"
     title: Команда помощников
     details: Помощники готовы ответить практически на любой ваш вопрос.
@@ -42,6 +47,10 @@ features:
 ---
 <Contributor></Contributor>
 
+::: tip Новинка: AirReps Studio (веб-приложение)
+Настраивайте реплики **TigerBuilder**, **Huilian** и **HR** прямо в Chrome или Edge на компьютере — **без установки приложений**. Устанавливайте кастомную прошивку (включая **Ultra** со звуками AirPods Pro и исправлением всплывающего окна), настраивайте 10-полосный параметрический EQ и Sound Check Lab, управляйте ANC, жестами и помощью слуху и пробуйте экспериментальную OTA-прошивку для Huilian: **[Открыть AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 ## Лучшие варианты на данный момент
 
 Рекомендации, проверенные сообществом, от трёх надёжных продавцов (Earhive, HiCity, Jenny). Сравните все поколения в [Общей информации о версиях](/ru/version-info/general) или пройдите [тест](/ru/quiz), чтобы подобрать вариант.
@@ -59,6 +68,6 @@ features:
 
 ## Изучите руководство
 
-[Версии AirPods Pro](/ru/version-info/pro) · [Версии AirPods 4 и 2](/ru/version-info/airpods) · [Версии AirPods Max](/ru/version-info/airpods-max) · [Общая информация о версиях](/ru/version-info/general) · [Полезные приложения (FlyCC и StarFun)](/ru/useful-apps) · [Руководство по агенту ZentBuy](/ru/ordering/zentbuy)
+[AirReps Studio](https://studio.airpodsreplicas.com) · [Версии AirPods Pro](/ru/version-info/pro) · [Версии AirPods 4 и 2](/ru/version-info/airpods) · [Версии AirPods Max](/ru/version-info/airpods-max) · [Общая информация о версиях](/ru/version-info/general) · [Полезные приложения (AirReps Studio, FlyCC и StarFun)](/ru/useful-apps) · [Руководство по агенту ZentBuy](/ru/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

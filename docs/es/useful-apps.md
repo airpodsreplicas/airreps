@@ -4,7 +4,22 @@ description: 'Descarga FlyCC, CloudCC, StarFun, BullSuper, HBluetooth y KKX para
 ---
 # Aplicaciones útiles
 
-Actualizar el firmware de tus réplicas puede añadir nuevas funciones, como el audio espacial, o mejorar su estabilidad. Para ello, puedes usar varias aplicaciones disponibles para descargar. Sin embargo, ten en cuenta que **la mayoría de estas aplicaciones solo están disponibles para dispositivos Android**. Para identificar qué chipset utilizan tus réplicas, consulta las [tablas comparativas de versiones](/es/version-info/general).
+## **AirReps Studio** (Web — Recomendado)
+
+**[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+
+Configura y flashea tus réplicas de AirPods directamente en **Chrome o Edge en tu ordenador** — **sin instalar aplicaciones**. **[AirReps Studio](https://studio.airpodsreplicas.com)** es compatible con **TigerBuilder**, **Huilian** y **HR** en un solo lugar:
+
+- **Firmware personalizado** — incluido **Ultra** con los sonidos de AirPods Pro y la corrección de la ventana emergente de iOS
+- **Ecualizador paramétrico de 10 bandas** y **Sound Check Lab** para ajustar el sonido con precisión
+- **Controles de ANC, gestos y asistencia auditiva**
+- **Flasheo OTA experimental para Huilian** directamente desde el navegador
+
+<p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Abrir AirReps Studio</a></p>
+
+---
+
+¿Prefieres una aplicación móvil? Actualizar el firmware de tus réplicas puede añadir nuevas funciones, como el audio espacial, o mejorar su estabilidad. Para ello, puedes usar varias aplicaciones disponibles para descargar. Sin embargo, ten en cuenta que **la mayoría de estas aplicaciones solo están disponibles para dispositivos Android**. Para identificar qué chipset utilizan tus réplicas, consulta las [tablas comparativas de versiones](/es/version-info/general).
 
 A continuación encontrarás aplicaciones que puedes descargar para ayudarte, junto con las versiones y los chipsets de réplicas compatibles. Si tienes problemas para instalar aplicaciones que no proceden de Play Store, asegúrate de activar «Instalar aplicaciones de fuentes desconocidas» en los ajustes (en la sección de Seguridad o Accesibilidad). Estas aplicaciones también pueden ayudarte a ajustar la [calidad del sonido](/es/introduction/sound-quality) mediante la configuración del ecualizador. Para obtener más información sobre cómo usar estas aplicaciones y evitar problemas, visita nuestro [Discord](https://airreps.link/discord).
 
