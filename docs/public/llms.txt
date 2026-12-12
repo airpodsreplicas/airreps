@@ -48,6 +48,7 @@ Last updated: 2026-11-26
 
 ## Articles
 
+- [AirReps Studio: Free Browser App for AirPods Replicas](https://airpodsreplicas.com/articles/airreps-studio): Free, open-source browser app in desktop Chrome or Edge (`https://studio.airpodsreplicas.com`) replacing FlyCC, StarFun, and BullSuper — custom Ultra firmware (`V310.1.865.10.ULTRA` with 48 kHz AirPods Pro chimes & iOS popup restore), 10-band live parametric EQ, Acoustic Sound Check Lab, ANC/gestures/hearing assistance, and experimental Huilian `.up` OTA flashing.
 - [Best AirPods Replicas (2026)](https://airpodsreplicas.com/articles/best-airpods-replicas): Top community-verified picks across every model and budget — Pro 3 V7 Huilian, V7 TB, SE, Pro 2 V5.3 TB, AirPods 4 V3 TB, and Max V3 TB.
 - [AirPods 4 Replicas: V3 TB vs V2 Huilian vs V2 TB](https://airpodsreplicas.com/articles/airpods-4-v3-vs-v2): Side-by-side comparison of every stocked AirPods 4 replica by open-ear ANC, iCloud Connect, spatial audio, and price.
 - [AirPods Pro 3 V7 Huilian vs V7 TB](https://airpodsreplicas.com/articles/airpods-pro-3-v7-huilian-vs-v7-tb): Same price ($67–68), ANC and sensors, but iCloud Connect, Live Translation and StarFun on Huilian vs 3-device multipoint and FlyCC (with firmware popup caveat, fixable with FlyCC on Android or a free Mac/Windows tool) on TB.
@@ -80,7 +81,8 @@ Last updated: 2026-11-26
 
 ## Tools
 
-- [Useful Apps](https://airpodsreplicas.com/useful-apps): Download FlyCC (Android & iOS, TigerBuilder/Airoha), StarFun (Android & iOS, Huilian), CloudCC (deprecated workaround), BullSuper & G&Link (HR), HBluetooth (BES), and KKX.
+- [AirReps Studio](https://studio.airpodsreplicas.com): Free, open-source desktop browser companion app (Chrome/Edge) for TigerBuilder (Airoha), Huilian, and HR replicas — custom firmware, iOS popup restore, 10-band parametric EQ, Sound Check Lab, ANC, gestures, and hearing assistance with zero installs.
+- [Useful Apps](https://airpodsreplicas.com/useful-apps): Launch AirReps Studio or download FlyCC (Android & iOS, TigerBuilder/Airoha), StarFun (Android & iOS, Huilian), CloudCC (deprecated workaround), BullSuper & G&Link (HR), HBluetooth (BES), and KKX.
 - [Quiz](https://airpodsreplicas.com/quiz): Interactive quiz to find the best replica for your needs, devices, and budget.
 
 ## Community
