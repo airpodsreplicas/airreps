@@ -24,6 +24,11 @@ hero:
       text: Die Community fragen
       link: 'https://airreps.link/dghome'
 features:
+  - icon: "🎛️"
+    title: AirReps Studio
+    details: 'Konfiguriere TigerBuilder, Huilian & HR direkt in Chrome oder Edge — Ultra-Firmware, 10-Band-EQ, Sound Check Lab, ANC & Gesten ganz ohne Installation.'
+    link: https://studio.airpodsreplicas.com
+    linkText: AirReps Studio öffnen
   - icon: "🤝"
     title: Team aus Helfern
     details: 'Engagierte Helfer, die bereit sind, fast alle Fragen zu beantworten, die du vielleicht hast.'
@@ -42,6 +47,10 @@ features:
 ---
 <Contributor></Contributor>
 
+::: tip Neu: AirReps Studio (Web-Begleit-App)
+Konfiguriere **TigerBuilder**-, **Huilian**- und **HR**-Klone direkt in Chrome oder Edge am Desktop — **ganz ohne App-Installation**. Flashe benutzerdefinierte Firmware (inkl. **Ultra** mit AirPods Pro-Tönen & Pop-up-Fix), nutze den parametrischen 10-Band-EQ & Sound Check Lab, passe ANC, Gesten und Hörhilfe an und teste experimentelles OTA-Flashen für Huilian: **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
+:::
+
 ## Aktuelle Top-Empfehlungen
 
 Von der Community geprüfte Empfehlungen von den drei vertrauenswürdigen Verkäufern (Earhive, HiCity, Jenny). Vergleiche alle Generationen in [Allgemeine Versionsinformationen](/de/version-info/general) oder lass das [Quiz](/de/quiz) für dich entscheiden.
@@ -59,6 +68,6 @@ Von der Community geprüfte Empfehlungen von den drei vertrauenswürdigen Verkä
 
 ## Ratgeber entdecken
 
-[AirPods-Pro-Versionen](/de/version-info/pro) · [AirPods-4- und -2-Versionen](/de/version-info/airpods) · [AirPods-Max-Versionen](/de/version-info/airpods-max) · [Allgemeine Versionsinformationen](/de/version-info/general) · [Nützliche Apps (FlyCC und StarFun)](/de/useful-apps) · [ZentBuy-Agent-Leitfaden](/de/ordering/zentbuy)
+[AirReps Studio](https://studio.airpodsreplicas.com) · [AirPods-Pro-Versionen](/de/version-info/pro) · [AirPods-4- und -2-Versionen](/de/version-info/airpods) · [AirPods-Max-Versionen](/de/version-info/airpods-max) · [Allgemeine Versionsinformationen](/de/version-info/general) · [Nützliche Apps (AirReps Studio, FlyCC und StarFun)](/de/useful-apps) · [ZentBuy-Agent-Leitfaden](/de/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

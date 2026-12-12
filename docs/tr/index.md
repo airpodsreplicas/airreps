@@ -24,6 +24,11 @@ hero:
       text: Topluluğa sor
       link: 'https://airreps.link/dghome'
 features:
+  - icon: "🎛️"
+    title: AirReps Studio
+    details: 'TigerBuilder, Huilian ve HR kulaklıkları doğrudan Chrome veya Edge''de yapılandırın: Ultra yazılımı, 10 bant EQ, Sound Check Lab, ANC ve hareketler — kurulumsuz.'
+    link: https://studio.airpodsreplicas.com
+    linkText: AirReps Studio'yu Aç
   - icon: "🤝"
     title: Yardım ekibi
     details: 'Aklınıza gelebilecek hemen her soruyu yanıtlamaya hazır, özverili yardımcılar.'
@@ -42,6 +47,10 @@ features:
 ---
 <Contributor></Contributor>
 
+::: tip Yeni: AirReps Studio (Web Uygulaması)
+**TigerBuilder**, **Huilian** ve **HR** replikalarını masaüstünde doğrudan Chrome veya Edge üzerinden yapılandırın — **uygulama yüklemeden**. Özel yazılım (AirPods Pro sesleri ve açılır pencere düzeltmesi içeren **Ultra** dahil) yükleyin, 10 bantlı parametrik EQ ve Sound Check Lab ile sesi ayarlayın, ANC/hareketler/işitme desteğini yönetin ve Huilian deneysel OTA yüklemesini deneyin: **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
+:::
+
 ## Güncel en iyi seçenekler
 
 Üç güvenilir satıcıda (Earhive, HiCity, Jenny) topluluk tarafından doğrulanmış öneriler. Her nesli [Genel sürüm bilgileri](/tr/version-info/general) bölümünde karşılaştırın veya sizin için seçimi [Teste](/tr/quiz) bırakın.
@@ -59,6 +68,6 @@ features:
 
 ## Rehberi keşfedin
 
-[AirPods Pro sürümleri](/tr/version-info/pro) · [AirPods 4 ve 2 sürümleri](/tr/version-info/airpods) · [AirPods Max sürümleri](/tr/version-info/airpods-max) · [Genel sürüm bilgileri](/tr/version-info/general) · [Yararlı uygulamalar (FlyCC ve StarFun)](/tr/useful-apps) · [ZentBuy aracı rehberi](/tr/ordering/zentbuy)
+[AirReps Studio](https://studio.airpodsreplicas.com) · [AirPods Pro sürümleri](/tr/version-info/pro) · [AirPods 4 ve 2 sürümleri](/tr/version-info/airpods) · [AirPods Max sürümleri](/tr/version-info/airpods-max) · [Genel sürüm bilgileri](/tr/version-info/general) · [Yararlı uygulamalar (AirReps Studio, FlyCC ve StarFun)](/tr/useful-apps) · [ZentBuy aracı rehberi](/tr/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

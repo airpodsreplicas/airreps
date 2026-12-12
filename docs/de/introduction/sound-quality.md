@@ -19,7 +19,7 @@ Da sich die AirPods Pro mit Silikonaufsätzen im Ohr abdichten, bieten sie meist
 Die Klangqualität kann je nach [Version und Chip](/de/version-info/general) und Charge variieren. Viele Modelle betonen den Bass, ohne überwältigend zu sein. Die Mitten sind ausgeprägt, aber die Höhen könnten verbessert werden. Beachte, dass der EQ je nach Verkäufer variieren kann, und du ihn über die Einstellungen deines Musikplayers oder Hersteller-Apps anpassen kannst — siehe [nützliche Apps](/de/useful-apps) für Download-Links.
 
 ::: tip EQ anpassen
-Der EQ kann je nach Verkäufer variieren. Verwende **FlyCC**, **BullSuper** oder **StarFun**, um ihn für **TigerBuilder**-, **HR**- und **Huilian**-Geräte jeweils anzupassen.
+Der EQ kann je nach Verkäufer variieren. Am Desktop kannst du ohne Installation **[AirReps Studio](https://studio.airpodsreplicas.com)** in Chrome oder Edge nutzen (parametrischer 10-Band-EQ & Sound Check Lab für **TigerBuilder**, **Huilian** und **HR**). Mobil verwende **FlyCC**, **BullSuper** oder **StarFun** für **TigerBuilder**-, **HR**- bzw. **Huilian**-Geräte.
 :::
 
 ## Eigene EQ-Einstellungen

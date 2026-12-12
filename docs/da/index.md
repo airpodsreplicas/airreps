@@ -24,6 +24,11 @@ hero:
       text: Spørg fællesskabet
       link: 'https://airreps.link/dghome'
 features:
+  - icon: "🎛️"
+    title: AirReps Studio
+    details: 'Konfigurer TigerBuilder, Huilian og HR direkte i Chrome eller Edge — tilpasset Ultra-firmware, 10-bånds EQ, Sound Check Lab, ANC og bevægelser uden installation.'
+    link: https://studio.airpodsreplicas.com
+    linkText: Åbn AirReps Studio
   - icon: "🤝"
     title: Hjælperteam
     details: 'Engagerede hjælpere, der er klar til at besvare næsten alle spørgsmål, du måtte have.'
@@ -42,6 +47,10 @@ features:
 ---
 <Contributor></Contributor>
 
+::: tip Nyt: AirReps Studio (web-app)
+Konfigurer **TigerBuilder**-, **Huilian**- og **HR**-kopier direkte i Chrome eller Edge på computeren — **helt uden at installere apps**. Flash tilpasset firmware (inkl. **Ultra** med AirPods Pro-lyde og pop op-rettelse), juster 10-bånds parametrisk EQ og Sound Check Lab, tilpas ANC/bevægelser/hørehjælp, og prøv eksperimentel OTA-flashing til Huilian: **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 ## Aktuelle topvalg
 
 Anbefalinger verificeret af fællesskabet blandt de tre betroede sælgere (Earhive, HiCity, Jenny). Sammenlign alle generationer i [Generel versionsinfo](/da/version-info/general), eller lad [Quizzen](/da/quiz) vælge for dig.
@@ -59,6 +68,6 @@ Anbefalinger verificeret af fællesskabet blandt de tre betroede sælgere (Earhi
 
 ## Gå på opdagelse i guiden
 
-[AirPods Pro-versioner](/da/version-info/pro) · [AirPods 4- og 2-versioner](/da/version-info/airpods) · [AirPods Max-versioner](/da/version-info/airpods-max) · [Generel versionsinfo](/da/version-info/general) · [Nyttige apps (FlyCC og StarFun)](/da/useful-apps) · [ZentBuy-agentguide](/da/ordering/zentbuy)
+[AirReps Studio](https://studio.airpodsreplicas.com) · [AirPods Pro-versioner](/da/version-info/pro) · [AirPods 4- og 2-versioner](/da/version-info/airpods) · [AirPods Max-versioner](/da/version-info/airpods-max) · [Generel versionsinfo](/da/version-info/general) · [Nyttige apps (AirReps Studio, FlyCC og StarFun)](/da/useful-apps) · [ZentBuy-agentguide](/da/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

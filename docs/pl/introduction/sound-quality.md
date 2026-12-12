@@ -19,7 +19,7 @@ Ponieważ AirPods Pro szczelnie przylegają do ucha dzięki silikonowym końców
 Jakość dźwięku może się różnić w zależności od [wersji i układu](/pl/version-info/general) oraz partii. Wiele modeli podkreśla bas, nie czyniąc go przy tym przytłaczającym. Tony średnie są wyraźne, ale wysokie mogłyby być lepsze. Pamiętaj, że korektor może się różnić w zależności od sprzedawcy. Możesz go dostosować w ustawieniach odtwarzacza muzyki lub w aplikacjach producenta — linki do pobrania znajdziesz w sekcji [przydatne aplikacje](/pl/useful-apps).
 
 ::: tip Dostosowywanie korektora
-Korektor może się różnić w zależności od sprzedawcy. Użyj aplikacji **FlyCC**, **BullSuper** lub **StarFun**, aby dostosować korektor odpowiednio dla urządzeń **TigerBuilder**, **HR** i **Huilian**.
+Korektor może się różnić w zależności od sprzedawcy. Na komputerze, bez instalowania aplikacji, użyj **[AirReps Studio](https://studio.airpodsreplicas.com)** w Chrome lub Edge (10-pasmowy korektor parametryczny i Sound Check Lab dla **TigerBuilder**, **Huilian** i **HR**). Na telefonie użyj aplikacji **FlyCC**, **BullSuper** lub **StarFun** odpowiednio dla urządzeń **TigerBuilder**, **HR** i **Huilian**.
 :::
 
 ## Własne ustawienia korektora

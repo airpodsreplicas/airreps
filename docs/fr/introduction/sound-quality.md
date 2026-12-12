@@ -19,7 +19,7 @@ Comme les AirPods Pro s’insèrent dans l’oreille grâce à leurs embouts en 
 La qualité sonore peut varier selon la [version, la puce](/fr/version-info/general) et le lot. De nombreux modèles mettent l’accent sur les basses sans qu’elles soient trop présentes. Les médiums sont prononcés, mais les aigus pourraient être améliorés. Notez que l’égaliseur peut varier selon le vendeur et que vous pouvez le régler dans les paramètres de votre lecteur de musique ou à l’aide des applications du fabricant — consultez les [applications utiles](/fr/useful-apps) pour obtenir des liens de téléchargement.
 
 ::: tip Réglage de l’égaliseur
-L’égaliseur peut varier selon le vendeur. Utilisez **FlyCC**, **BullSuper** ou **StarFun** pour le régler sur les appareils **TigerBuilder**, **HR** et **Huilian** respectivement.
+L’égaliseur peut varier selon le vendeur. Sur ordinateur, sans rien installer, utilisez **[AirReps Studio](https://studio.airpodsreplicas.com)** dans Chrome ou Edge (égaliseur paramétrique 10 bandes et Sound Check Lab pour **TigerBuilder**, **Huilian** et **HR**). Sur mobile, utilisez **FlyCC**, **BullSuper** ou **StarFun** pour les appareils **TigerBuilder**, **HR** et **Huilian** respectivement.
 :::
 
 ## Réglages d’égaliseur personnalisés

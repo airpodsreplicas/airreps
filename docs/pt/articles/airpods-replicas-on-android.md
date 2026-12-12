@@ -6,6 +6,10 @@ order: 4
 ---
 # Os clones de AirPods funcionam com Android?
 
+::: tip Opção no navegador do computador: AirReps Studio
+No computador, você nem precisa de um APK de Android — o **[AirReps Studio](https://studio.airpodsreplicas.com)** funciona diretamente no Chrome ou Edge para **TigerBuilder**, **Huilian** e **HR** com firmware personalizado (incluindo **Ultra** com sons dos AirPods Pro e correção do pop-up), equalizador paramétrico de 10 bandas, Sound Check Lab, ANC/gestos/assistência auditiva e atualização OTA experimental para Huilian. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 Sim. Os clones de AirPods emparelham com Android como qualquer fone Bluetooth — conectam, reproduzem música, fazem chamadas e permitem ajustar o volume. Os recursos da experiência exclusivos do iOS são aqueles vinculados ao software da Apple, e alguns deles têm soluções alternativas. O Android também é compatível com todos os APKs complementares da comunidade — do FlyCC e StarFun a ferramentas antigas como CloudCC e BullSuper. Veja o panorama completo.
 
 > **Resposta rápida:** Sim, os clones de AirPods funcionam perfeitamente no Android como fones Bluetooth padrão. Reprodução, chamadas telefônicas, detecção no ouvido e Cancelamento Ativo de Ruído (ANC) funcionam nativamente. O Android também é compatível com todos os APKs complementares da comunidade para chipsets (incluindo FlyCC para TigerBuilder/Airoha, StarFun para Huilian e ferramentas antigas como CloudCC e BullSuper), que permitem ajustar o EQ e atualizar o firmware via OTA.

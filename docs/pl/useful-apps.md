@@ -4,7 +4,22 @@ description: 'Pobierz FlyCC, CloudCC, StarFun, BullSuper, HBluetooth i KKX do po
 ---
 # Przydatne aplikacje
 
-Aktualizacja oprogramowania sprzętowego replik może często dodać nowe funkcje, takie jak dźwięk przestrzenny, lub poprawić ich stabilność. Możesz w tym celu skorzystać z różnych aplikacji dostępnych do pobrania. Pamiętaj jednak, że **większość z tych aplikacji jest dostępna tylko na urządzenia z Androidem**. Aby sprawdzić, jakiego chipsetu używają Twoje repliki, zobacz [tabele porównujące wersje](/pl/version-info/general).
+## **AirReps Studio** (Web — Polecane)
+
+**[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
+
+Konfiguruj i wgrywaj oprogramowanie do swoich replik AirPods bezpośrednio w **Chrome lub Edge na komputerze** — **bez instalowania aplikacji**. **[AirReps Studio](https://studio.airpodsreplicas.com)** obsługuje **TigerBuilder**, **Huilian** i **HR** w jednym miejscu:
+
+- **Niestandardowe oprogramowanie układowe** — w tym **Ultra** z dźwiękami AirPods Pro i poprawką okna pop-up na iOS
+- **10-pasmowy korektor parametryczny** i **Sound Check Lab** do precyzyjnego strojenia dźwięku
+- **Sterowanie ANC, gestami i wspomaganiem słuchu**
+- **Eksperymentalne wgrywanie OTA dla Huilian** prosto z przeglądarki
+
+<p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Otwórz AirReps Studio</a></p>
+
+---
+
+Wolisz aplikację na telefon? Aktualizacja oprogramowania sprzętowego replik może często dodać nowe funkcje, takie jak dźwięk przestrzenny, lub poprawić ich stabilność. Możesz w tym celu skorzystać z różnych aplikacji dostępnych do pobrania. Pamiętaj jednak, że **większość z tych aplikacji jest dostępna tylko na urządzenia z Androidem**. Aby sprawdzić, jakiego chipsetu używają Twoje repliki, zobacz [tabele porównujące wersje](/pl/version-info/general).
 
 Poniżej znajdziesz aplikacje, które można pobrać, oraz informacje o obsługiwanych wersjach i chipsetach replik. Jeśli masz problemy z instalacją aplikacji spoza Sklepu Play, włącz w ustawieniach opcję „Instaluj z nieznanych źródeł” (w sekcji Bezpieczeństwo lub Ułatwienia dostępu). Te aplikacje mogą również pomóc w dostosowaniu [jakości dźwięku](/pl/introduction/sound-quality) za pomocą ustawień korektora. Więcej informacji o korzystaniu z tych aplikacji i unikaniu problemów znajdziesz na naszym [Discordzie](https://airreps.link/discord).
 

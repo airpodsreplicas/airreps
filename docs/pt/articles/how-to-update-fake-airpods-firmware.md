@@ -6,6 +6,10 @@ order: 16
 ---
 # Como atualizar o firmware de AirPods falsificados: guia passo a passo
 
+::: tip Atualize direto pelo Chrome ou Edge com o AirReps Studio
+O **[AirReps Studio](https://studio.airpodsreplicas.com)** roda direto no Chrome ou Edge no computador **sem instalar aplicativos** — instale firmware personalizado em **TigerBuilder** (incluindo **Ultra** com sons dos AirPods Pro e correção do pop-up), teste a **atualização OTA experimental para Huilian** e ajuste o equalizador paramétrico de 10 bandas, Sound Check Lab, ANC, gestos e assistência auditiva em TigerBuilder, Huilian e HR. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 Ao contrário dos AirPods genuínos da Apple, que são atualizados silenciosamente em segundo plano pelo iOS, as réplicas de AirPods são atualizadas por meio de aplicativos complementares da comunidade. Tanto o **FlyCC** quanto o **StarFun** estão disponíveis para Android e na App Store do iOS, embora os APKs para Android continuem sendo a opção mais confiável para realizar a gravação OTA completa em todos os chipsets. Atualizar o firmware pode resolver problemas de comunicação com o iOS, melhorar a estabilidade do cancelamento ativo de ruído (ANC) ou corrigir falhas de conexão.
 
 No entanto, a gravação do firmware grava dados diretamente no armazenamento flash interno dos fones. Uma atualização interrompida pode inutilizar permanentemente um controlador. Este guia apresenta os procedimentos de gravação seguros e testados pela comunidade para os principais chipsets de réplicas.

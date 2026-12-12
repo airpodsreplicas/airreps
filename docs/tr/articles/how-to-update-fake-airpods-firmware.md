@@ -6,6 +6,10 @@ order: 16
 ---
 # Sahte AirPods Ürün Yazılımı Nasıl Güncellenir: Adım Adım Kılavuz
 
+::: tip AirReps Studio ile Doğrudan Chrome veya Edge'den Yükleyin
+**[AirReps Studio](https://studio.airpodsreplicas.com)** masaüstünde doğrudan Chrome veya Edge içinde **uygulama yüklemeden** çalışır — **TigerBuilder** için özel yazılım yükleyin (AirPods Pro sesleri ve açılır pencere düzeltmesi içeren **Ultra** dahil), **Huilian deneysel OTA yüklemesini** deneyin ve TigerBuilder, Huilian ve HR için 10 bantlı parametrik EQ, Sound Check Lab, ANC, hareketler ve işitme desteğini ayarlayın. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
+:::
+
 Arka planda iOS üzerinden sessizce güncellenen orijinal Apple AirPods'ların aksine, AirPods kopyaları topluluk tarafından geliştirilen yardımcı uygulamalarla güncellenir. Hem **FlyCC** hem de **StarFun**, Android'de ve iOS App Store'da kullanılabilir; ancak tüm yonga setlerinde tam OTA yüklemesi için Android APK'ları en güvenilir seçenek olmaya devam ediyor. Ürün yazılımını güncellemek, iOS el sıkışma hatalarını giderebilir, Aktif Gürültü Engelleme (ANC) kararlılığını artırabilir veya bağlantı kopmalarını düzeltebilir.
 
 Ancak ürün yazılımı yüklemek, doğrudan kulaklığın dahili flash belleğine yazma işlemi yapar. Yarım kalan bir güncelleme, denetleyiciyi kalıcı olarak kullanılamaz hâle getirebilir. Bu kılavuzda, tüm büyük kopya yonga setleri için güvenli ve topluluk tarafından test edilmiş yükleme adımları anlatılıyor.

@@ -4,7 +4,22 @@ description: 'Baixe FlyCC, CloudCC, StarFun, BullSuper, HBluetooth e KKX para r�
 ---
 # Aplicativos úteis
 
-Atualizar o firmware dos seus reps pode adicionar novos recursos, como áudio espacial, ou melhorar a estabilidade. Para fazer isso, você pode usar vários aplicativos disponíveis para download. No entanto, observe que **a maioria desses aplicativos está disponível apenas para dispositivos Android**. Para identificar o chipset usado pelas suas réplicas, consulte as [tabelas de comparação de versões](/pt/version-info/general).
+## **AirReps Studio** (Web — Recomendado)
+
+**[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+
+Configure e atualize suas réplicas de AirPods diretamente no **Chrome ou Edge no computador** — **sem instalar aplicativos**. O **[AirReps Studio](https://studio.airpodsreplicas.com)** oferece suporte a **TigerBuilder**, **Huilian** e **HR** em um só lugar:
+
+- **Firmware personalizado** — incluindo **Ultra** com os sons dos AirPods Pro e correção do pop-up do iOS
+- **Equalizador paramétrico de 10 bandas** e **Sound Check Lab** para ajuste fino do áudio
+- **Controles de ANC, gestos e assistência auditiva**
+- **Atualização OTA experimental para Huilian** direto no navegador
+
+<p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Abrir AirReps Studio</a></p>
+
+---
+
+Prefere um aplicativo para celular? Atualizar o firmware dos seus reps pode adicionar novos recursos, como áudio espacial, ou melhorar a estabilidade. Para fazer isso, você pode usar vários aplicativos disponíveis para download. No entanto, observe que **a maioria desses aplicativos está disponível apenas para dispositivos Android**. Para identificar o chipset usado pelas suas réplicas, consulte as [tabelas de comparação de versões](/pt/version-info/general).
 
 Abaixo estão os aplicativos que você pode baixar para ajudar, além das versões e dos chipsets de reps compatíveis com eles. Se tiver problemas para instalar aplicativos que não são da Play Store, ative a opção “Instalar de fontes desconhecidas” nas configurações (na seção Segurança ou Acessibilidade). Esses aplicativos também podem ajudar a ajustar a [qualidade do som](/pt/introduction/sound-quality) por meio das configurações de EQ. Para saber mais sobre como usar esses aplicativos e evitar problemas, visite nosso [Discord](https://airreps.link/discord).
 

@@ -6,6 +6,10 @@ order: 4
 ---
 # ¿Funcionan las réplicas de AirPods con Android?
 
+::: tip Opción web en ordenador: AirReps Studio
+En un ordenador ni siquiera necesitas un APK de Android: **[AirReps Studio](https://studio.airpodsreplicas.com)** funciona directamente en Chrome o Edge para **TigerBuilder**, **Huilian** y **HR** con firmware personalizado (incluido **Ultra** con sonidos de AirPods Pro y corrección de ventana emergente), ecualizador paramétrico de 10 bandas, Sound Check Lab, ANC/gestos/asistencia auditiva y flasheo OTA experimental para Huilian. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 Sí. Las réplicas de AirPods se conectan a Android como cualquier otro auricular Bluetooth: puedes conectar, reproducir música, recibir llamadas y ajustar el volumen. Las funciones exclusivas de iOS son las vinculadas al software de Apple, y algunas tienen soluciones alternativas. Android también es compatible con todos los APK complementarios de la comunidad, desde FlyCC y StarFun hasta herramientas antiguas como CloudCC y BullSuper. Aquí tienes toda la información.
 
 > **Respuesta rápida:** Sí, las réplicas de AirPods funcionan perfectamente en Android como auriculares Bluetooth estándar. La reproducción, las llamadas telefónicas, la detección en el oído y la cancelación activa de ruido (ANC) funcionan de forma nativa. Android también es compatible con todos los APK complementarios de la comunidad para chipsets (incluidos FlyCC para TigerBuilder/Airoha, StarFun para Huilian y herramientas antiguas como CloudCC y BullSuper), que sirven para ajustar el ecualizador y actualizar el firmware por OTA.

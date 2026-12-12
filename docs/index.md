@@ -28,6 +28,11 @@ hero:
       link: https://airreps.link/dghome
 
 features:
+  - icon: 🎛️
+    title: AirReps Studio
+    details: Configure TigerBuilder, Huilian & HR right in Chrome or Edge — custom Ultra firmware, 10-band EQ, Sound Check Lab, ANC & gestures, zero installs.
+    link: https://studio.airpodsreplicas.com
+    linkText: Open AirReps Studio
   - icon: 🤝
     title: Team of helpers
     details: Dedicated helpers ready to answer almost any question you might have.
@@ -47,6 +52,10 @@ features:
 
 <Contributor></Contributor>
 
+::: tip New: AirReps Studio (Web Companion App)
+Configure **TigerBuilder**, **Huilian**, and **HR** replicas straight in Chrome or Edge on desktop — **zero app installs**. Flash custom firmware (including **Ultra** with AirPods Pro chimes & popup fix), tune a 10-band parametric EQ & Sound Check Lab, adjust ANC/gestures/hearing assistance, and try Huilian experimental OTA flashing: **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 ## Current top picks
 
 Community-verified recommendations across the three trusted sellers (Earhive, HiCity, Jenny). Compare every generation in [General Version Info](/version-info/general) or let the [Quiz](/quiz) pick for you.
@@ -64,6 +73,6 @@ Community-verified recommendations across the three trusted sellers (Earhive, Hi
 
 ## Explore the guide
 
-[AirPods Pro Versions](/version-info/pro) · [AirPods 4 &amp; 2 Versions](/version-info/airpods) · [AirPods Max Versions](/version-info/airpods-max) · [General Version Info](/version-info/general) · [Useful Apps (FlyCC &amp; StarFun)](/useful-apps) · [ZentBuy Agent Guide](/ordering/zentbuy)
+[AirReps Studio](https://studio.airpodsreplicas.com) · [AirPods Pro Versions](/version-info/pro) · [AirPods 4 &amp; 2 Versions](/version-info/airpods) · [AirPods Max Versions](/version-info/airpods-max) · [General Version Info](/version-info/general) · [Useful Apps (AirReps Studio, FlyCC &amp; StarFun)](/useful-apps) · [ZentBuy Agent Guide](/ordering/zentbuy)
 
 <Articles variant="home" :limit="6" />

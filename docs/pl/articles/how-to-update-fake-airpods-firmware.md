@@ -6,6 +6,10 @@ order: 16
 ---
 # Jak zaktualizować oprogramowanie układowe podróbek AirPods: przewodnik krok po kroku
 
+::: tip Wgrywaj prosto z Chrome lub Edge przez AirReps Studio
+**[AirReps Studio](https://studio.airpodsreplicas.com)** działa bezpośrednio w Chrome lub Edge na komputerze **bez instalowania aplikacji** — wgrywaj niestandardowe oprogramowanie na **TigerBuilder** (w tym **Ultra** z dźwiękami AirPods Pro i poprawką pop-up), wypróbuj **eksperymentalne wgrywanie OTA dla Huilian** oraz dostrajaj 10-pasmowy korektor parametryczny, Sound Check Lab, ANC, gesty i wspomaganie słuchu dla TigerBuilder, Huilian i HR. **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
+:::
+
 W przeciwieństwie do oryginalnych słuchawek Apple AirPods, które aktualizują się po cichu w tle za pośrednictwem iOS, repliki AirPods aktualizuje się za pomocą społecznościowych aplikacji towarzyszących. Zarówno **FlyCC**, jak i **StarFun** są dostępne na Androidzie i w App Store na iOS, choć pliki APK na Androida nadal są najpewniejszą metodą pełnego wgrywania aktualizacji OTA na każdym chipsecie. Aktualizacja oprogramowania układowego może rozwiązać problemy z komunikacją z iOS, poprawić stabilność aktywnej redukcji szumów (ANC) lub naprawić zrywanie połączenia.
 
 Wgrywanie oprogramowania układowego zapisuje jednak dane bezpośrednio w pamięci flash słuchawki. Przerwana aktualizacja może trwale uszkodzić kontroler. W tym przewodniku opisujemy bezpieczne, sprawdzone przez społeczność procedury wgrywania oprogramowania dla wszystkich głównych chipsetów stosowanych w replikach.

@@ -4,7 +4,22 @@ description: 'Téléchargez FlyCC, CloudCC, StarFun, BullSuper, HBluetooth et KK
 ---
 # Applications utiles
 
-La mise à jour du micrologiciel de vos répliques peut souvent ajouter de nouvelles fonctionnalités, comme l’audio spatial, ou améliorer leur stabilité. Pour ce faire, vous pouvez utiliser diverses applications disponibles en téléchargement. Veuillez toutefois noter que **la plupart de ces applications sont uniquement disponibles sur les appareils Android**. Pour identifier le chipset utilisé par vos répliques, consultez les [tableaux comparatifs des versions](/fr/version-info/general).
+## **AirReps Studio** (Web — Recommandé)
+
+**[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+
+Configurez et flashez vos répliques d’AirPods directement dans **Chrome ou Edge sur ordinateur** — **sans aucune installation**. **[AirReps Studio](https://studio.airpodsreplicas.com)** prend en charge **TigerBuilder**, **Huilian** et **HR** au même endroit :
+
+- **Micrologiciel personnalisé** — dont **Ultra** avec les sons des AirPods Pro et le correctif de la fenêtre pop-up iOS
+- **Égaliseur paramétrique 10 bandes** et **Sound Check Lab** pour affiner le rendu audio
+- **Commandes ANC, gestes et assistance auditive**
+- **Flashage OTA expérimental pour Huilian** directement depuis votre navigateur
+
+<p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Ouvrir AirReps Studio</a></p>
+
+---
+
+Vous préférez une application mobile ? La mise à jour du micrologiciel de vos répliques peut souvent ajouter de nouvelles fonctionnalités, comme l’audio spatial, ou améliorer leur stabilité. Pour ce faire, vous pouvez utiliser diverses applications disponibles en téléchargement. Veuillez toutefois noter que **la plupart de ces applications sont uniquement disponibles sur les appareils Android**. Pour identifier le chipset utilisé par vos répliques, consultez les [tableaux comparatifs des versions](/fr/version-info/general).
 
 Vous trouverez ci-dessous des applications que vous pouvez télécharger, ainsi que les versions et les chipsets de répliques qu’elles prennent en charge. Si vous rencontrez des problèmes lors de l’installation d’applications qui ne proviennent pas du Play Store, veillez à activer l’option « Installer des applications de sources inconnues » dans vos paramètres (dans la section Sécurité ou Accessibilité). Ces applications peuvent également vous aider à régler la [qualité sonore](/fr/introduction/sound-quality) à l’aide des paramètres d’égalisation. Pour en savoir plus sur leur utilisation et éviter les problèmes, rendez-vous sur notre [Discord](https://airreps.link/discord).
 
