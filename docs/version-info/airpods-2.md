@@ -9,7 +9,7 @@ description: "Compare AirPods 2 replica versions by chip, features, and missing 
 This product line is no longer being actively updated by manufacturers, as development has shifted to newer models. AirPods 2 replicas are still excellent products and remain popular choices. If you're looking for the latest features and improvements, consider checking out [AirPods 3](/version-info/airpods-3) or [AirPods 4](/version-info/airpods-4).
 :::
 
-**Quick verdict:** the **V3E (Airoha 1562E)** is the only remaining actively produced AirPods Gen 2 replica — offering dual-device connectivity, [FlyCC](/useful-apps#tigerbuilder) app EQ customization, reliable 5–6 hour battery life, and solid iOS 27 support at an unbeatable budget price. See the [AirPods 2 purchase links](/links/airpods-2).
+**Quick verdict:** the **V3E (Airoha 1562E)** is the only remaining actively produced AirPods Gen 2 replica — offering dual-device connectivity, [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder) EQ customization, reliable 5–6 hour battery life, and solid iOS 27 support at an unbeatable budget price. See the [AirPods 2 purchase links](/links/airpods-2).
 
 <span class="pick-buy">Buy the V3E at [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -31,7 +31,7 @@ Price from the sellers on 26 November 2026; see the [purchase links](/links/airp
 | **Sound** | Tuned & balanced | Balanced | Standard | Basic |
 | **Wireless charging** | ✅ | ✅ | Basic | ❌ Wired only |
 | **Build & hinge** | Electroplated metal | Metal hinge | Metal hinge | Basic / plastic |
-| **App for EQ & settings** | FlyCC / CloudCC | FlyCC | — | — |
+| **App for EQ & settings** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — | — |
 | **iOS support** | iOS 27 | iOS 27 | iOS 27 | Basic |
 
 </div>

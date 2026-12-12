@@ -7,7 +7,7 @@ order: 13
 # Guide de l’APK FlyCC : configurer et régler les répliques d’AirPods Airoha
 
 ::: tip Essayez AirReps Studio — sans installation dans votre navigateur
-Pas besoin de sideloader un APK sur ordinateur : **[AirReps Studio](https://studio.airpodsreplicas.com)** fonctionne directement dans **Chrome ou Edge** pour **TigerBuilder**, **Huilian** et **HR** — micrologiciel personnalisé (dont **Ultra** avec les sons AirPods Pro et le correctif pop-up), égaliseur paramétrique 10 bandes, Sound Check Lab et réglages ANC, gestes et assistance auditive. **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+Pas besoin de sideloader un APK sur ordinateur : **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) fonctionne directement dans **Chrome ou Edge** avec la parité complète FlyCC, StarFun et BullSuper — FOTA double écouteur à validation automatique et firmware **`V310.1.865.10.ULTRA`** (traduction en direct, sons AirPods Pro 48 kHz et restauration en un clic du pop-up/numéro de série), égaliseur paramétrique 10 bandes en direct (4 emplacements flash), scènes ANC FlyCC (`Trafic / Intérieur / Méditation`), curseurs de sensibilité intra-auriculaire G/D, commandes AirPods Max, Sound Check Lab et NVKEY Lab. **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 FlyCC est l’application compagnon indispensable pour les répliques d’AirPods équipées de **puces Airoha** (notamment les Airoha 1562AE, 1562E, 1562F et 1571AM). Comme les réglages natifs d’iOS d’Apple n’exposent que des commandes basiques, FlyCC permet d’accéder aux fonctions avancées de la puce : réglage personnalisé de l’égaliseur paramétrique, étalonnage des capteurs tactiles, équilibrage de la réduction active du bruit (ANC) et installation du micrologiciel par OTA.
@@ -71,7 +71,7 @@ FlyCC peut installer des fichiers de micrologiciel mis à jour pour corriger les
 5. Une fois l’opération terminée, laissez les écouteurs dans le boîtier fermé pendant 60 secondes avant de les jumeler de nouveau.
 
 ::: warning Remarque concernant les Pro 3 V7 TB
-Sur les **AirPods Pro 3 V7 TB**, après une mise à jour du micrologiciel dans FlyCC, la fenêtre contextuelle iOS et le numéro de série disparaissent et doivent être réajoutés dans l’application FlyCC. Les V7 Huilian (StarFun) ne sont pas concernés.
+Sur les **AirPods Pro 3 V7 TB**, après une mise à jour officielle du micrologiciel dans FlyCC, la fenêtre contextuelle iOS et le numéro de série disparaissent et doivent être réajoutés. Restaurez les deux en un clic directement dans Chrome/Edge avec **[AirReps Studio](https://studio.airpodsreplicas.com)** (qui inclut également le firmware communautaire `V310.1.865.10.ULTRA` avec traduction en direct, pop-up restauré et sons AirPods Pro 48 kHz), ou utilisez FlyCC sur Android / l’outil CLI gratuit pour Mac/Windows — consultez [Activer ou désactiver la fenêtre pop-up iOS](/fr/articles/airpods-popup-toggle). Les V7 Huilian (StarFun) ne sont pas concernés.
 :::
 
 Pour un guide détaillé sur la mise à jour sécurisée des micrologiciels de toutes les puces de répliques, consultez [Comment mettre à jour le micrologiciel de faux AirPods](/fr/articles/how-to-update-fake-airpods-firmware).

@@ -8,7 +8,7 @@ description: 'Comparez les versions répliques des AirPods 2 selon leur puce, le
 Cette gamme de produits n’est plus activement mise à jour par les fabricants, car le développement s’est tourné vers des modèles plus récents. Les répliques d’AirPods 2 restent d’excellents produits et demeurent populaires. Si vous recherchez les dernières fonctionnalités et améliorations, pensez à consulter les [AirPods 3](/fr/version-info/airpods-3) ou les [AirPods 4](/fr/version-info/airpods-4).
 :::
 
-**En bref :** le **V3E (Airoha 1562E)** est la seule réplique d’AirPods Gen 2 encore fabriquée activement — avec la connexion à deux appareils, la personnalisation de l’égaliseur via l’application FlyCC, une autonomie fiable de 5 à 6 heures et une bonne compatibilité avec iOS 27, à un prix imbattable. Consultez les [liens d’achat des AirPods 2](/fr/links/airpods-2).
+**En bref :** le **V3E (Airoha 1562E)** est la seule réplique d’AirPods Gen 2 encore fabriquée activement — avec la connexion à deux appareils, la personnalisation de l’égaliseur via [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/fr/useful-apps#tigerbuilder), une autonomie fiable de 5 à 6 heures et une bonne compatibilité avec iOS 27, à un prix imbattable. Consultez les [liens d’achat des AirPods 2](/fr/links/airpods-2).
 
 <span class="pick-buy">Achetez le V3E chez [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -30,7 +30,7 @@ Prix pratiqués par les vendeurs le 26 novembre 2026 ; consultez les [liens d’
 | **Son** | Équilibré et ajusté | Équilibré | Standard | Basique |
 | **Recharge sans fil** | ✅ | ✅ | Basique | ❌ Recharge filaire uniquement |
 | **Fabrication et charnière** | Métal électroplaqué | Charnière en métal | Charnière en métal | Basique / plastique |
-| **Application pour l’égaliseur et les réglages** | FlyCC / CloudCC | FlyCC | — | — |
+| **Application pour l’égaliseur et les réglages** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/fr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — | — |
 | **Compatibilité iOS** | iOS 27 | iOS 27 | iOS 27 | Basique |
 
 </div>

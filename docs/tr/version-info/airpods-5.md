@@ -25,6 +25,7 @@ Aşağıdaki özellikler, satıcıların bu sürüme ait teknik özellikler list
 | **Suya dayanıklılık** | IP57 (kulaklıklar ve kutu) |
 | **Kablosuz şarj** | ✅ |
 | **Pil** | 5 saat, kutu 3 kez yeniden şarj eder |
+| **EQ ve ayarlar için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/tr/useful-apps#huilian) |
 
 </div>
 

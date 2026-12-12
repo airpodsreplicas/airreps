@@ -25,7 +25,7 @@ Klicke auf einen Versionsnamen, um Community-Bewertungen zu lesen.
 | **Gerätewechsel** | 2 Geräte | 2 Geräte | 1 Gerät | 1 Gerät |
 | **Akku** | ~7–8 Std. | ~7–8 Std. | ~7–8 Std. | ~8–9 Std. |
 | **Kabelloses Laden** | ✅ MagSafe | ✅ MagSafe | ✅ MagSafe | Einfaches Qi |
-| **App für EQ und Einstellungen** | FlyCC / CloudCC | — | StarFun | — |
+| **App für EQ und Einstellungen** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/de/useful-apps#tigerbuilder) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | — |
 | **Scharnier** | Metall | 1:1 mattiert | Metall | Kunststoff |
 
 </div>

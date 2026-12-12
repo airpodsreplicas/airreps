@@ -25,6 +25,7 @@ Funktionerne nedenfor stammer fra sælgernes specifikationsark for denne version
 | **Vandafvisning** | IP57 (øretelefoner og etui) |
 | **Trådløs opladning** | ✅ |
 | **Batteri** | 5 t, etuiet genoplader 3 gange |
+| **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/da/useful-apps#huilian) |
 
 </div>
 

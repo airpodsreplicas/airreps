@@ -12,12 +12,12 @@ Alle aktuellen Modelle von AirPods-Klonen unterstützen das Ändern des Namens, 
 
 Neuere Modelle bieten zusätzliche Funktionen:
 - **USB-C-Laden** (AirPods Pro 2 V5.2+, AirPods Pro 3, AirPods 4, AirPods Max V3)
-- **iCloud-Verbindung** (AirPods Pro 2 V5.3 Huilian & V5.4, AirPods Pro 3 V6 Huilian, Pro 3 V7, AirPods 4 V2 Huilian)
+- **iCloud-Verbindung** (AirPods Pro 2 V5.3 Huilian & V5.4 Huilian, AirPods Pro 3 V6 Huilian & V7 Huilian, AirPods 4 V2 Huilian)
 - **Adaptives Audio** (AirPods Pro 2 V5.2+, AirPods 4 V2 Huilian & V3 TB)
-- **Konversationserkennung** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 & V6 Huilian, AirPods 4 V2 Huilian & V3 TB)
-- **Live-Übersetzung** (AirPods Pro 3 V7, V6 Huilian, Pro 3 SE)
-- **Herzfrequenzmessung** (AirPods Pro 3 V7, Pro 3 SE)
-- **Steuerung durch Kopfgesten** (AirPods Pro 2 V5.4, AirPods Pro 3 V7)
+- **Konversationserkennung** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 Huilian, V7 TB & V6 Huilian, AirPods 4 V2 Huilian & V3 TB)
+- **Live-Übersetzung** (AirPods Pro 3 V7 Huilian, V7 TB mit `865.10` / `ULTRA`-Firmware, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
+- **Herzfrequenzmessung** (AirPods Pro 3 V7 Huilian & V7 TB, Pro 3 SE)
+- **Steuerung durch Kopfgesten** (AirPods Pro 2 V5.4 Huilian, AirPods Pro 3 V7 Huilian & V7 TB)
 
 ::: details Können die Einstellungen mit einem Android-Gerät geändert werden?
 Wenn du Android verwendest, kannst du alle Änderungen an deinen Tipp-Einstellungen auf einem iPhone unter [https://airreps.info/iossettings](https://airreps.info/iossettings) vornehmen. Diese Änderungen sollten auf dein Android-Gerät übernommen werden, obwohl das manchmal nicht funktioniert. Einige Hersteller bieten auch [eigene Android-Apps](/de/useful-apps) an, mit denen sich diese Einstellungen und weitere Optionen auf Android-Geräten ändern lassen. Einen vollständigen Überblick über Android – einschließlich Kopplung, Apps und Besonderheiten – findest du in unserem Artikel über [AirPods-Klone unter Android](/de/articles/airpods-replicas-on-android).

@@ -19,11 +19,11 @@ Todas as gerações de réplicas dos AirPods Pro em uma só página: AirPods Pro
 ## Perguntas frequentes
 
 ::: details Qual réplica dos AirPods Pro é a melhor no momento?
-Nossa principal recomendação versátil é o **AirPods Pro 3 V7 Huilian** (US$ 67–68), com conexão ao iCloud, Tradução ao Vivo, monitoramento da frequência cardíaca, gestos com a cabeça e o app StarFun. Escolha o **Pro 3 V7 TB** (US$ 67–68) para ter o **melhor ANC** no geral, além de multiponto para 3 dispositivos e FlyCC; o **Pro 3 SE** exclusivo da Jenny (US$ 48) como a melhor opção abaixo de US$ 50; ou o **AirPods Pro 2 V5.3 TB** (US$ 55–57) se quiser o Pro 2 mais consolidado.
+Nossa principal recomendação versátil é o **AirPods Pro 3 V7 Huilian** (US$ 67–68), com conexão ao iCloud, compatibilidade fluida com macOS, Tradução ao Vivo, monitoramento da frequência cardíaca, gestos com a cabeça e [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun. Escolha o **Pro 3 V7 TB** (US$ 67–68) para ter o **melhor ANC** no geral, além de Tradução ao Vivo (firmware `865.10` / `ULTRA`), multiponto para 3 dispositivos e [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder); o **Pro 3 SE** exclusivo da Jenny (US$ 48) como a melhor opção abaixo de US$ 50; ou o **AirPods Pro 2 V5.3 TB** (US$ 55–57) se quiser o Pro 2 mais consolidado.
 :::
 
 ::: details Devo comprar o AirPods Pro 3 V7 Huilian ou o V7 TB?
-Ambos custam US$ 67–68 e oferecem monitoramento da frequência cardíaca, gestos com a cabeça e percepção de conversas. Escolha o **V7 Huilian** se usa um Mac ou iPad (conexão ao iCloud), quer a Tradução ao Vivo ou prefere evitar a ressalva do pop-up do FlyCC. Escolha o **V7 TB** se quiser o **melhor ANC**, multiponto para 3 dispositivos (incluindo dispositivos que não são da Apple) e FlyCC. Veja [V7 Huilian vs V7 TB](/pt/articles/airpods-pro-3-v7-huilian-vs-v7-tb).
+Ambos custam US$ 67–68 e oferecem monitoramento da frequência cardíaca, gestos com a cabeça, percepção de conversas e Tradução ao Vivo (no firmware `865.10` / `ULTRA` no V7 TB). Escolha o **V7 Huilian** se usa um Mac ou iPad (conexão ao iCloud e integração fluida com o macOS) ou prefere evitar a [ressalva do pop-up do FlyCC](/pt/articles/airpods-popup-toggle). Escolha o **V7 TB** se quiser o **melhor ANC**, multiponto para 3 dispositivos (incluindo dispositivos que não são da Apple) e [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC (com restauração do pop-up e número de série em um clique e firmware `V310.1.865.10.ULTRA`). Veja [V7 Huilian vs V7 TB](/pt/articles/airpods-pro-3-v7-huilian-vs-v7-tb).
 :::
 
 ::: details Qual réplica dos AirPods Pro tem o melhor cancelamento de ruído?

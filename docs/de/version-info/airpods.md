@@ -29,5 +29,5 @@ Keiner unserer vertrauenswürdigen Verkäufer führt derzeit AirPods-3-Nachbildu
 :::
 
 ::: details Welche günstige Nachbildung der Standard-AirPods ist empfehlenswert?
-Die **AirPods 2 V3E** (26 $, Airoha 1562E) sind die günstigste von der Community empfohlene Nachbildung. Sie bieten den Wechsel zwischen zwei Geräten, kabelloses Laden und Unterstützung der FlyCC-App.
+Die **AirPods 2 V3E** (26 $, Airoha 1562E) sind die günstigste von der Community empfohlene Nachbildung. Sie bieten den Wechsel zwischen zwei Geräten, kabelloses Laden und Unterstützung für [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/de/useful-apps#tigerbuilder).
 :::

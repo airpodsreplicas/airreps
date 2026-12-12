@@ -26,7 +26,7 @@ Clique no nome de uma versão para ler avaliações da comunidade. O V4.9 foi la
 | **Modo Transparência** | Natural | Aprimorado | Básico | Básico |
 | **Áudio espacial com rastreamento da cabeça** | ✅ | ❌ | ✅ | ❌ |
 | **Alternância entre dispositivos** | 2 dispositivos | 1 dispositivo | 1 dispositivo | 1 dispositivo |
-| **App para equalização e atualizações** | FlyCC / CloudCC | — | Depende do chip | — |
+| **App para equalização e atualizações** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder) / BullSuper | — | [AirReps Studio](https://studio.airpodsreplicas.com) / depende do chip | — |
 | **Suporte ao iOS** | iOS 27 | iOS 27 | Básico | Básico |
 
 </div>

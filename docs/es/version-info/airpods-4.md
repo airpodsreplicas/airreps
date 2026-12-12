@@ -27,7 +27,7 @@ Estos son los precios que cobraban los vendedores el 26 de noviembre de 2026; co
 | **Cambio entre dispositivos** | 3 dispositivos | iCloud Connect | 2 dispositivos | 1 dispositivo |
 | **Altavoz del estuche** | ✅ | ✅ | ✅ | Básico |
 | **Controles en el tallo** | Force Touch | Force Touch | Force Touch | Táctiles |
-| **App para ecualización y ajustes** | FlyCC | StarFun | FlyCC / CloudCC | — |
+| **App para ecualización y ajustes** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/es/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/es/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
 </div>
 
@@ -57,7 +57,7 @@ Todos los modelos de AirPods 4 cuentan con diseño abierto (no intraaural), estu
 
 ## Resumen de V3 {#v3-overview}
 
-La V3 TigerBuilder (TB) se basa en el chipset de alto rendimiento **Airoha 1571AM** y es la réplica de formato abierto más destacada disponible. Cuenta con dos giroscopios ST de huella vocal ósea que proporcionan un seguimiento preciso de la cabeza en tiempo real para el audio espacial, Detección de conversaciones con IA, que baja automáticamente el volumen cuando hablas, y efectos de sonido del altavoz del estuche que responden al tacto. También permite cambiar sin interrupciones entre hasta 3 dispositivos emparejados y utiliza la app FlyCC (Android e iOS) para la ecualización y las actualizaciones.
+La V3 TigerBuilder (TB) se basa en el chipset de alto rendimiento **Airoha 1571AM** y es la réplica de formato abierto más destacada disponible. Cuenta con dos giroscopios ST de huella vocal ósea que proporcionan un seguimiento preciso de la cabeza en tiempo real para el audio espacial, Detección de conversaciones con IA, que baja automáticamente el volumen cuando hablas, y efectos de sonido del altavoz del estuche que responden al tacto. También permite cambiar sin interrupciones entre hasta 3 dispositivos emparejados y utiliza [AirReps Studio](https://studio.airpodsreplicas.com) (escritorio) y la app FlyCC (Android e iOS) para la ecualización y las actualizaciones.
 
 ## Resumen de V2 {#v2-overview}
 

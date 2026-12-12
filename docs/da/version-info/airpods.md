@@ -29,5 +29,5 @@ Ingen af vores betroede sælgere har AirPods 3-kopier på lager i øjeblikket. V
 :::
 
 ::: details Hvilken standardkopi af AirPods er billigst og værd at købe?
-**AirPods 2 V3E** ($26, Airoha 1562E) er den billigste kopi, som anbefales af fællesskabet. Den har skift mellem to enheder, trådløs opladning og understøttelse af FlyCC-appen.
+**AirPods 2 V3E** ($26, Airoha 1562E) er den billigste kopi, som anbefales af fællesskabet. Den har skift mellem to enheder, trådløs opladning og understøttelse af [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder).
 :::

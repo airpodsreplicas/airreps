@@ -8,7 +8,7 @@ description: 'Sammenlign kopiversioner af AirPods 2 efter chip, funktioner og ma
 Producenterne opdaterer ikke længere aktivt denne produktserie, da udviklingen er flyttet videre til nyere modeller. AirPods 2-kopier er stadig fremragende produkter og fortsat populære valg. Hvis du leder efter de nyeste funktioner og forbedringer, kan du overveje at se nærmere på [AirPods 3](/da/version-info/airpods-3) eller [AirPods 4](/da/version-info/airpods-4).
 :::
 
-**Kort dom:** **V3E (Airoha 1562E)** er den eneste AirPods Gen 2-kopi, der stadig produceres aktivt — med tilslutning til to enheder, tilpasning af EQ i FlyCC-appen, pålidelig batteritid på 5–6 timer og solid understøttelse af iOS 27 til en uovertruffen budgetpris. Se [købslinks til AirPods 2](/da/links/airpods-2).
+**Kort dom:** **V3E (Airoha 1562E)** er den eneste AirPods Gen 2-kopi, der stadig produceres aktivt — med tilslutning til to enheder, tilpasning af EQ i [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder), pålidelig batteritid på 5–6 timer og solid understøttelse af iOS 27 til en uovertruffen budgetpris. Se [købslinks til AirPods 2](/da/links/airpods-2).
 
 <span class="pick-buy">Køb V3E hos [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -30,7 +30,7 @@ Priser fra sælgerne den 26. november 2026; se [købslinksene](/da/links/airpods
 | **Lyd** | Afstemt og balanceret | Balanceret | Standard | Grundlæggende |
 | **Trådløs opladning** | ✅ | ✅ | Grundlæggende | ❌ Kun med kabel |
 | **Konstruktion og hængsel** | Galvaniseret metal | Metalhængsel | Metalhængsel | Grundlæggende / plastik |
-| **App til EQ og indstillinger** | FlyCC / CloudCC | FlyCC | — | — |
+| **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — | — |
 | **iOS-understøttelse** | iOS 27 | iOS 27 | iOS 27 | Grundlæggende |
 
 </div>

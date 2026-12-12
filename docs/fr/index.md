@@ -26,7 +26,7 @@ hero:
 features:
   - icon: "🎛️"
     title: AirReps Studio
-    details: 'Configurez TigerBuilder, Huilian et HR directement dans Chrome ou Edge : firmware Ultra, égaliseur 10 bandes, Sound Check Lab, ANC et gestes sans installation.'
+    details: 'Parité complète FlyCC, StarFun et BullSuper dans Chrome ou Edge : firmware Ultra, égaliseur 10 bandes et sauvegarde flash SLEQ, Sound Check Lab, scènes ANC et gestes sans installation.'
     link: https://studio.airpodsreplicas.com
     linkText: Ouvrir AirReps Studio
   - icon: "🤝"
@@ -47,8 +47,8 @@ features:
 ---
 <Contributor></Contributor>
 
-::: tip Nouveauté : AirReps Studio (application web)
-Configurez vos répliques **TigerBuilder**, **Huilian** et **HR** directement dans Chrome ou Edge sur ordinateur — **sans aucune installation**. Flashez un micrologiciel personnalisé (dont **Ultra** avec les sons AirPods Pro et le correctif pop-up), réglez l’égaliseur paramétrique 10 bandes et Sound Check Lab, ajustez l’ANC, les gestes et l’assistance auditive, et testez le flashage OTA expérimental pour Huilian : **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+::: tip Nouveauté : AirReps Studio v1.1.0 (application web)
+Configurez vos répliques **TigerBuilder (FlyCC)**, **Huilian (StarFun)** et **HR (BullSuper)** avec une parité complète sur ordinateur directement dans Chrome ou Edge — **sans aucune installation**. Flashez en FOTA double écouteur à validation automatique et micrologiciel **Ultra** (traduction en direct, sons AirPods Pro 48 kHz et restauration en un clic du pop-up/numéro de série iOS), réglez l’égaliseur 10 bandes (avec 4 emplacements TB et sauvegarde flash SLEQ v2 pour Huilian), Sound Check Lab, scènes ANC, assistance auditive 3×3, remappage des tiges, commandes AirPods Max et flashage OTA expérimental pour Huilian : **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 ## Meilleurs choix du moment
@@ -58,7 +58,7 @@ Recommandations vérifiées par la communauté auprès des trois vendeurs de con
 <div class="pick-cards">
 
 - <span class="pick-label">Meilleur choix global</span> **AirPods Pro 3 V7 Huilian** · $67–68<br>Connexion iCloud, traduction en direct, capteur de fréquence cardiaque, gestes de la tête et StarFun — compatibilité fluide avec Mac. [Comparer les versions Pro](/fr/version-info/pro#airpods-pro-3)<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-- <span class="pick-label">Meilleure réduction de bruit et multipoint 3 appareils</span> **AirPods Pro 3 V7 TB** · $67–68<br>Meilleure réduction de bruit parmi les répliques, multipoint 3 appareils, suivi de la fréquence cardiaque, gestes de la tête et FlyCC. [Présentation du V7](/fr/version-info/pro#v7-tb)<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+- <span class="pick-label">Meilleure réduction de bruit et multipoint 3 appareils</span> **AirPods Pro 3 V7 TB** · $67–68<br>Meilleure réduction de bruit parmi les répliques, traduction en direct (`865.10` / `ULTRA`), multipoint 3 appareils, suivi de la fréquence cardiaque, gestes de la tête et [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/fr/useful-apps#tigerbuilder). [Présentation du V7](/fr/version-info/pro#v7-tb)<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 - <span class="pick-label">Meilleur rapport qualité-prix à moins de $50</span> **AirPods Pro 3 SE** · $48 · Jenny uniquement<br>Une réduction de bruit performante pour le prix, suivi de la tête fonctionnel et traduction en direct à moins de $50. [Présentation du SE](/fr/version-info/pro#se-overview)<span class="pick-buy">Acheter chez [Jenny](https://airreps.link/jpro3se)</span>
 - <span class="pick-label">Meilleurs Pro 2</span> **AirPods Pro 2 V5.3 TB** · $55–57<br>Les Pro 2 les plus aboutis, la meilleure réduction de bruit parmi les Pro 2 (34,5 dB en moyenne / 41 dB au pic) et multipoint 3 appareils. [Comparer les Pro 2](/fr/version-info/pro#airpods-pro-2)<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-label">Meilleurs écouteurs ouverts (sans embouts)</span> **AirPods 4 V3 TB** · $52–53<br>Réduction de bruit hybride à double microphone, audio spatial avec suivi de la tête et multipoint 3 appareils. [Comparer les AirPods 4](/fr/version-info/airpods#airpods-4)<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>

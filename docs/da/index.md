@@ -26,7 +26,7 @@ hero:
 features:
   - icon: "🎛️"
     title: AirReps Studio
-    details: 'Konfigurer TigerBuilder, Huilian og HR direkte i Chrome eller Edge — tilpasset Ultra-firmware, 10-bånds EQ, Sound Check Lab, ANC og bevægelser uden installation.'
+    details: 'Fuld FlyCC-, StarFun- og BullSuper-paritet direkte i Chrome eller Edge — Ultra-firmware, 10-bånds EQ og SLEQ-flashlagring, Sound Check Lab, ANC-scener og bevægelser uden installation.'
     link: https://studio.airpodsreplicas.com
     linkText: Åbn AirReps Studio
   - icon: "🤝"
@@ -47,8 +47,8 @@ features:
 ---
 <Contributor></Contributor>
 
-::: tip Nyt: AirReps Studio (web-app)
-Konfigurer **TigerBuilder**-, **Huilian**- og **HR**-kopier direkte i Chrome eller Edge på computeren — **helt uden at installere apps**. Flash tilpasset firmware (inkl. **Ultra** med AirPods Pro-lyde og pop op-rettelse), juster 10-bånds parametrisk EQ og Sound Check Lab, tilpas ANC/bevægelser/hørehjælp, og prøv eksperimentel OTA-flashing til Huilian: **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
+::: tip Nyt: AirReps Studio v1.1.0 (web-app)
+Konfigurer **TigerBuilder (FlyCC)**-, **Huilian (StarFun)**- og **HR (BullSuper)**-kopier med fuld desktop-paritet direkte i Chrome eller Edge — **helt uden at installere apps**. Flash auto-commit dual-bud FOTA og **Ultra**-firmware (Live Translation, 48 kHz AirPods Pro-lyde og ét-kliks gendannelse af iOS-pop op og serienummer), juster 10-bånds EQ (med 4 TB-slots og Huilian SLEQ v2-flashlagring), Sound Check Lab, ANC-scener, 3×3 hørehjælp, stang-remappere, AirPods Max-kontroller og eksperimentel OTA-flashing til Huilian: **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 ## Aktuelle topvalg
@@ -58,7 +58,7 @@ Anbefalinger verificeret af fællesskabet blandt de tre betroede sælgere (Earhi
 <div class="pick-cards">
 
 - <span class="pick-label">Bedst samlet</span> **AirPods Pro 3 V7 Huilian** · $67–68<br>iCloud Connect, Live Translation, pulssensor, hovedbevægelser og StarFun — problemfri understøttelse af Mac. [Sammenlign Pro-versioner](/da/version-info/pro#airpods-pro-3)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-- <span class="pick-label">Bedst til ANC og 3 enheder</span> **AirPods Pro 3 V7 TB** · $67–68<br>Den bedste støjreduktion blandt alle kopier, multipoint til 3 enheder, pulsmåling, hovedbevægelser og FlyCC. [Oversigt over V7](/da/version-info/pro#v7-tb)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+- <span class="pick-label">Bedst til ANC og 3 enheder</span> **AirPods Pro 3 V7 TB** · $67–68<br>Den bedste støjreduktion blandt alle kopier, Live Translation (`865.10` / `ULTRA`), multipoint til 3 enheder, pulsmåling, hovedbevægelser og [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder). [Oversigt over V7](/da/version-info/pro#v7-tb)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 - <span class="pick-label">Bedste værdi under $50</span> **AirPods Pro 3 SE** · $48 · kun hos Jenny<br>Effektiv støjreduktion til prisen, fungerende hovedsporing og Live Translation til under $50. [Oversigt over SE](/da/version-info/pro#se-overview)<span class="pick-buy">Køb hos [Jenny](https://airreps.link/jpro3se)</span>
 - <span class="pick-label">Bedste Pro 2</span> **AirPods Pro 2 V5.3 TB** · $55–57<br>Den mest gennemprøvede Pro 2, den bedste ANC blandt Pro 2 (34,5 dB i gennemsnit / 41 dB i spidsbelastning) og multipoint til 3 enheder. [Sammenlign Pro 2](/da/version-info/pro#airpods-pro-2)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-label">Bedste open-ear (uden ørepropper)</span> **AirPods 4 V3 TB** · $52–53<br>Hybrid ANC med to mikrofoner og open-ear-design, rumlig lyd med hovedsporing og multipoint til 3 enheder. [Sammenlign AirPods 4](/da/version-info/airpods#airpods-4)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>

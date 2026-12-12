@@ -29,5 +29,5 @@ Nenhum dos nossos vendedores de confiança tem réplicas dos AirPods 3 em estoqu
 :::
 
 ::: details Qual é a réplica dos AirPods padrão mais barata que vale a pena comprar?
-Os **AirPods 2 V3E** (US$ 26, Airoha 1562E) são a réplica mais barata recomendada pela comunidade, com alternância entre dois dispositivos, carregamento sem fio e suporte ao app FlyCC.
+Os **AirPods 2 V3E** (US$ 26, Airoha 1562E) são a réplica mais barata recomendada pela comunidade, com alternância entre dois dispositivos, carregamento sem fio e suporte ao [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder).
 :::

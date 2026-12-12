@@ -26,7 +26,7 @@ Klicke auf einen Versionsnamen, um Community-Bewertungen zu lesen. Die V4.9 gab 
 | **Transparenzmodus** | Natürlich | Verbessert | Einfach | Einfach |
 | **Räumliches Audio mit Kopftracking** | ✅ | ❌ | ✅ | ❌ |
 | **Zwischen Geräten wechseln** | 2 Geräte | 1 Gerät | 1 Gerät | 1 Gerät |
-| **App für EQ und Updates** | FlyCC / CloudCC | — | Chipabhängig | — |
+| **App für EQ und Updates** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/de/useful-apps#tigerbuilder) / BullSuper | — | [AirReps Studio](https://studio.airpodsreplicas.com) / chipabhängig | — |
 | **iOS-Unterstützung** | iOS 27 | iOS 27 | Grundlegend | Grundlegend |
 
 </div>

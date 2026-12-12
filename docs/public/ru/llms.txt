@@ -6,7 +6,7 @@ AirReps помогает принимать обоснованные решен�
 
 Полный справочник на английском для LLM: https://airpodsreplicas.com/llms-full.txt
 
-Last updated: 2026-11-26
+Last updated: 2026-12-12
 
 Сайт: https://airpodsreplicas.com/ru/
 Discord: https://airreps.link/discord
@@ -16,7 +16,7 @@ Reddit: https://airreps.link/reddit (r/AirReps)
 
 - [Обзор Полного Руководства](https://airpodsreplicas.com/ru/introduction/overview): Начните отсюда. Здесь объясняется, что такое реплики AirPods, зачем их покупают и чего от них ожидать.
 - [Функции](https://airpodsreplicas.com/ru/introduction/features): ANC, Spatial Audio, обнаружение в ухе, сенсорное управление, iCloud Connect и качество микрофона.
-- [Качество Звука](https://airpodsreplicas.com/ru/introduction/sound-quality): Как реплики звучат по сравнению с оригиналами.
+- [Качество Звука](https://airpodsreplicas.com/ru/introduction/sound-quality): Как реплики звучат по сравнению с оригиналами и как настраивать EQ в AirReps Studio, FlyCC, StarFun и BullSuper.
 - [Качество Сборки](https://airpodsreplicas.com/ru/introduction/build-quality): Материалы, вес, качество шарнира и совместимость кейса.
 - [Время Работы Батареи](https://airpodsreplicas.com/ru/introduction/battery-life): Ожидаемое время работы у разных моделей.
 - [Подключение](https://airpodsreplicas.com/ru/introduction/connectivity): iOS-попап, проблемы macOS, дальность, задержка и поддержка нескольких устройств.
@@ -28,7 +28,7 @@ Reddit: https://airreps.link/reddit (r/AirReps)
 ## Сравнения Версий
 
 - [Общая Информация о Версиях](https://airpodsreplicas.com/ru/version-info/general): Обзор всех версий и чипсетов, а также как определить, какая у вас.
-- [AirPods Pro 3](https://airpodsreplicas.com/ru/version-info/pro#airpods-pro-3): V7 Huilian (основной выбор, iCloud Connect, Live Translation, пульсометр, жесты), V7 TB (Airoha 1571AM, лучшее ANC, 3 устройства, FlyCC), SE (лучшее соотношение цены и качества до $50, сильное ANC ~$48), V6 и V5.5.
+- [AirPods Pro 3](https://airpodsreplicas.com/ru/version-info/pro#airpods-pro-3): V7 Huilian (основной выбор, iCloud Connect, стабильная работа с Mac, Live Translation, пульсометр, жесты), V7 TB (Airoha 1571AM, лучшее ANC, Live Translation на прошивке `865.10` / `ULTRA`, 3 устройства, AirReps Studio / FlyCC), SE (лучшее соотношение цены и качества до $50, сильное ANC ~$48), V6 и V5.5.
 - [AirPods Pro 2](https://airpodsreplicas.com/ru/version-info/pro#airpods-pro-2): Сравнение версий и чипсетов. Чтобы получить рекомендацию, пройдите [тест](https://airpodsreplicas.com/ru/quiz).
 - [AirPods Pro](https://airpodsreplicas.com/ru/version-info/pro#airpods-pro): Реплики Pro первого поколения.
 - [AirPods 4](https://airpodsreplicas.com/ru/version-info/airpods#airpods-4): Открытая (open-ear) конструкция с ANC.
@@ -44,6 +44,9 @@ Reddit: https://airreps.link/reddit (r/AirReps)
 - [Контроль Качества и Проверка Подлинности](https://airpodsreplicas.com/ru/ordering/qc-lc): Как проверить товар после покупки.
 
 ## Статьи
+
+- [AirReps Studio: Бесплатное браузерное приложение для реплик AirPods](https://airpodsreplicas.com/ru/articles/airreps-studio): Бесплатное веб-приложение с открытым исходным кодом в Chrome или Edge на ПК (`https://studio.airpodsreplicas.com`) с полным паритетом `v1.1.0` для FlyCC (TigerBuilder/Airoha), StarFun (Huilian) и BullSuper (HR) — FOTA на оба наушника с автоподтверждением и прошивка `V310.1.865.10.ULTRA` (Live Translation, звуки AirPods Pro 48 кГц и восстановление всплывающего окна iOS / серийного номера в один клик), 10-полосный живой PEQ (4 слота TB) и сохранение/чтение SLEQ v2 на Huilian, Acoustic Sound Check Lab, сцены ANC FlyCC и настройки AirPods Max, помощь слуху 3×3 и переназначение жестов ножки на Huilian, ползунки силы ANC/прозрачности и жесты головы на HR, живые кольца заряда, NVKEY Lab и экспериментальная OTA-прошивка `.up` для Huilian.
+- [Как включить или отключить всплывающее окно AirPods в iOS (AirReps Studio, FlyCC и CLI-утилита)](https://airpodsreplicas.com/ru/articles/airpods-popup-toggle): Восстановите или переключите всплывающее окно подключения на iPhone и серийный номер Pro 3 V7 TB в один клик через AirReps Studio (или прошейте `V310.1.865.10.ULTRA` с Live Translation, восстановленным всплывающим окном и звуками 48 кГц) либо используйте FlyCC на Android / бесплатную CLI-утилиту для Mac и Windows.
 
 - [Как отличить поддельные AirPods: 10 проверок, которые действительно работают](https://airpodsreplicas.com/ru/articles/how-to-spot-fake-airpods): Как понять, поддельные ли AirPods: серийные номера, прошивка, упаковка и проверки, которые действительно выявляют копии.
 - [Лучшие реплики AirPods дешевле $50 (2026)](https://airpodsreplicas.com/ru/articles/best-airpods-replicas-under-50): Лучшие реплики AirPods дешевле $50: бюджетные AirPods 2 и 4, варианты Pro 3 SE и V5.5, компромиссы и копии, которых стоит избегать.
@@ -62,7 +65,7 @@ Reddit: https://airreps.link/reddit (r/AirReps)
 - [AirPods Max V3 vs V3P: стоит ли металлический корпус на 30 долларов дороже?](https://airpodsreplicas.com/ru/articles/airpods-max-v3-vs-v3p): Сравнение реплик AirPods Max V3 и V3P — алюминиевые чашки, изготовленные на станке с ЧПУ, или пластиковый корпус, эффективность гибридного ANC, время работы от аккумулятора и стоит ли переплачивать за обновление.
 - [Как обновить прошивку поддельных AirPods: пошаговое руководство](https://airpodsreplicas.com/ru/articles/how-to-update-fake-airpods-firmware): Как безопасно обновить прошивку на копиях AirPods с помощью FlyCC, CloudCC и Starfun — правила безопасной зарядки, как избежать выхода из строя и когда лучше не трогать прошивку.
 - [Работают ли поддельные AirPods с Mac? Настройка, ползунок громкости и решения](https://airpodsreplicas.com/ru/articles/fake-airpods-on-mac): Как подключить реплики AirPods к macOS — исправление ошибки двухпозиционного ползунка громкости, особенности переключения iCloud и выбор чипсета, который лучше всего работает на MacBooks.
-- [AirPods Pro 3 V7 Huilian против V7 TB: какую реплику V7 купить?](https://airpodsreplicas.com/ru/articles/airpods-pro-3-v7-huilian-vs-v7-tb): AirPods Pro 3 V7 Huilian против V7 TigerBuilder (TB): одинаковая цена, шумоподавление и датчики, но на одной модели есть подключение к iCloud, перевод в реальном времени и StarFun, а на другой — подключение к 3 устройствам и FlyCC.
+- [AirPods Pro 3 V7 Huilian против V7 TB: какую реплику V7 купить?](https://airpodsreplicas.com/ru/articles/airpods-pro-3-v7-huilian-vs-v7-tb): Одинаковая цена ($67–68), датчики и Live Translation на обеих версиях (прошивка `865.10` / `ULTRA` на V7 TB), против iCloud Connect и стабильной работы с Mac на Huilian и лучшего ANC, подключения к 3 устройствам и AirReps Studio / FlyCC (восстановление всплывающего окна и серийного номера в один клик + прошивка `ULTRA`) на TB.
 - [Работают ли поддельные AirPods с приложением «Локатор»?](https://airpodsreplicas.com/ru/articles/do-fake-airpods-work-with-find-my): Ни одна реплика AirPods не работает с сетью Apple «Локатор» — независимо от цены или версии, и обновление прошивки этого не изменит. Что реплики делают вместо этого, как «Локатор» помогает выявить подделку и что думать о заявлениях продавцов.
 - [Руководство по StarFun APK: эквалайзер и прошивка для реплик Huilian AirPods](https://airpodsreplicas.com/ru/articles/starfun-app-guide): Где скачать StarFun для Android и iOS, какие реплики Huilian AirPods с ним работают, как настроить эквалайзер и безопасно обновить прошивку, а также что проверить, если приложение не находит наушники.
 - [Best AirPods Replicas (2026) (EN)](https://airpodsreplicas.com/articles/best-airpods-replicas): All-model 2026 buying guide (Pro 3 V7 Huilian, V7 TB, SE, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB).
@@ -76,7 +79,8 @@ Reddit: https://airreps.link/reddit (r/AirReps)
 
 ## Инструменты и Сообщество
 
-- [Полезные Приложения](https://airpodsreplicas.com/ru/useful-apps): Скачать FlyCC (Android и iOS, TigerBuilder/Airoha), StarFun (Android и iOS, Huilian), CloudCC, BullSuper, G&Link, HBluetooth и KKX.
+- [AirReps Studio](https://studio.airpodsreplicas.com): Бесплатное веб-приложение с открытым исходным кодом для Chrome/Edge на ПК с полным паритетом `v1.1.0` для TigerBuilder (FlyCC), Huilian (StarFun) и HR (BullSuper) — FOTA на оба наушника с автоподтверждением и прошивка `ULTRA`, восстановление всплывающего окна iOS и серийного номера в один клик, 10-полосный живой EQ и сохранение SLEQ v2 на Huilian, Sound Check Lab, сцены ANC и ползунки силы, помощь слуху 3×3, настройки AirPods Max, переназначение жестов ножки, живые кольца заряда, NVKEY Lab и экспериментальная OTA-прошивка для Huilian без установки.
+- [Полезные Приложения](https://airpodsreplicas.com/ru/useful-apps): Запустите AirReps Studio или скачайте FlyCC (Android и iOS, TigerBuilder/Airoha), StarFun (Android и iOS, Huilian), CloudCC (устаревший обходной вариант), BullSuper и G&Link (HR), HBluetooth (BES) и KKX.
 - [Тест](https://airpodsreplicas.com/ru/quiz): Интерактивный тест, который поможет подобрать реплику под ваши задачи и бюджет.
 - [Сообщество](https://airpodsreplicas.com/ru/community): Для чего нужны Discord (73k+ участников) и r/AirReps (73k+ участников), основные каналы, ИИ-ассистент и правила безопасности.
 - [Discord](https://airreps.link/discord): Присоединяйтесь к сообществу, чтобы получить помощь в режиме реального времени.

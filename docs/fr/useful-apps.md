@@ -8,12 +8,12 @@ description: 'Téléchargez FlyCC, CloudCC, StarFun, BullSuper, HBluetooth et KK
 
 **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 
-Configurez et flashez vos répliques d’AirPods directement dans **Chrome ou Edge sur ordinateur** — **sans aucune installation**. **[AirReps Studio](https://studio.airpodsreplicas.com)** prend en charge **TigerBuilder**, **Huilian** et **HR** au même endroit :
+Configurez et flashez vos répliques d’AirPods directement dans **Chrome ou Edge sur ordinateur** — **sans aucune installation**. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) offre une parité complète sur ordinateur pour **TigerBuilder (FlyCC)**, **Huilian (StarFun)** et **HR (BullSuper)** au même endroit :
 
-- **Micrologiciel personnalisé** — dont **Ultra** avec les sons des AirPods Pro et le correctif de la fenêtre pop-up iOS
-- **Égaliseur paramétrique 10 bandes** et **Sound Check Lab** pour affiner le rendu audio
-- **Commandes ANC, gestes et assistance auditive**
-- **Flashage OTA expérimental pour Huilian** directement depuis votre navigateur
+- **FOTA double écouteur à validation automatique et firmware `ULTRA`** — dont `V310.1.865.10.ULTRA` (traduction en direct, sons AirPods Pro 48 kHz et restauration en un clic du pop-up/numéro de série iOS) ainsi que le flashage OTA expérimental `.up` pour Huilian *(À utiliser avec prudence)*
+- **Égaliseur 10 bandes en direct et Sound Check Lab** — 4 emplacements flash matériels sur TigerBuilder, sauvegarde/lecture persistante **SLEQ v2 en flash** sur Huilian et préréglages d’égaliseur intégrés sur HR
+- **Parité complète ANC, audio et gestes** — scènes ANC FlyCC (`Trafic / Intérieur / Méditation`), curseurs de sensibilité intra-auriculaire G/D, commandes AirPods Max et Localiser mes écouteurs (TB) ; assistance auditive 3×3 + curseurs G/D séparés, volume personnalisé et réduction des sons forts (Huilian) ; curseurs d’intensité ANC/Transparence, masque de cycle ANC à 4 modes, mode jeu, réveil vocal, gestes de la tête et écriture de numéro de série Boîtier/G/D (HR)
+- **Anneaux de charge en direct, remappage des tiges et NVKEY Lab** — lisez le [guide complet AirReps Studio](/fr/articles/airreps-studio)
 
 <p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Ouvrir AirReps Studio</a></p>
 
@@ -30,6 +30,10 @@ Vous trouverez ci-dessous des applications que vous pouvez télécharger, ainsi 
 |[![FlyCC (Android)](/app_icon/flycc.png)](https://airreps.link/flycc) FlyCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/flycc" aria-label="Télécharger l’APK de FlyCC (Android)" target="_blank" rel="noreferrer">Télécharger l’APK</a></span>| [![FlyCC (iOS)](/app_icon/flycc.png)](https://airreps.link/iflycc) FlyCC (iOS)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/iflycc" aria-label="Télécharger FlyCC (iOS) sur l’App Store" target="_blank" rel="noreferrer">App Store</a></span> |
 |---|---|
 | [![CloudCC (Android)](/app_icon/cloudcc.png)](https://airreps.link/cloudcc) CloudCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/cloudcc" aria-label="Télécharger l’APK de CloudCC (Android)" target="_blank" rel="noreferrer">Télécharger l’APK</a></span> | ![Airoha156x (Android)](/app_icon/airoha156x.png) Airoha156x (Android) — Téléchargement indisponible |
+
+::: tip La fenêtre pop-up iOS manque sur un Pro 3 V7 TB ?
+Après une mise à jour officielle du firmware dans FlyCC, ou sur certaines paires dès la sortie de la boîte, la fenêtre pop-up iOS et le numéro de série peuvent disparaître. Restaurez les deux en un clic directement dans Chrome/Edge avec **[AirReps Studio](https://studio.airpodsreplicas.com)** (qui inclut également le firmware communautaire `V310.1.865.10.ULTRA` avec la traduction en direct, le pop-up restauré et les sons AirPods Pro 48 kHz), ou réactivez le pop-up avec FlyCC sur Android / l’outil CLI gratuit pour Mac/Windows : [Activer ou désactiver la fenêtre pop-up iOS](/fr/articles/airpods-popup-toggle).
+:::
 
 ::: warning CloudCC est obsolète
 **CloudCC** est obsolète depuis que TigerBuilder a intégré la fonctionnalité OTA à FlyCC. Elle ne doit être utilisée comme solution de contournement que si vous rencontrez un problème d’autorisation de stockage.
@@ -58,3 +62,25 @@ Airoha156x ne doit être utilisé que pour modifier les paramètres de l’égal
 
 | [![KKX (Android)](/app_icon/kkx.png)](https://airreps.link/kkx) KKX (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/kkx" aria-label="Télécharger l’APK de KKX (Android)" target="_blank" rel="noreferrer">Télécharger l’APK</a></span> |
 |---|
+
+::: tip L’application ne se connecte pas ou vous souhaitez monter en gamme ?
+Si aucune de ces applications ne détecte vos écouteurs, vous avez probablement un clone Jieli d’entrée de gamme (ou de vrais AirPods Apple). Vous souhaitez passer à un modèle Airoha ou Huilian vérifié ? Consultez nos [liens vendeurs AirPods Pro](/fr/links/pro) ou répondez au [quiz d’une minute](/fr/quiz) pour trouver le bon choix.
+:::
+
+## Foire aux questions
+
+::: details Quelle application utiliser pour mes répliques d’AirPods ?
+Commencez avec **[AirReps Studio](https://studio.airpodsreplicas.com)** dans Chrome ou Edge sur ordinateur — il offre la parité complète **v1.1.0** pour **TigerBuilder (FlyCC)**, **Huilian (StarFun)** et **HR (BullSuper)** sans aucune installation (FOTA double écouteur à validation automatique et firmware `ULTRA`, restauration en un clic du pop-up et du numéro de série, égaliseur 10 bandes en direct avec emplacements flash TB et sauvegarde flash SLEQ v2 Huilian, Sound Check Lab, scènes ANC et curseurs d’intensité, assistance auditive 3×3, remappage des tiges, commandes AirPods Max et flashage OTA expérimental Huilian). Sur mobile, choisissez l’application adaptée à votre chipset : **FlyCC** pour les modèles TigerBuilder / Airoha (Pro 3 V7 TB, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB), **StarFun** pour les modèles Huilian (Pro 3 V7/V6 Huilian, Pro 2 V5.4/V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian) et **BullSuper / G&Link** pour les modèles HR. Si vous ne connaissez pas votre puce, testez AirReps Studio, FlyCC et StarFun l’un après l’autre.
+:::
+
+::: details FlyCC et StarFun sont-elles disponibles sur iPhone (iOS) ?
+Oui. **FlyCC** et **StarFun** sont toutes les deux disponibles sur l’App Store iOS (liens ci-dessus), ainsi qu’en APK Android. Les réglages tels que l’égaliseur personnalisé sont enregistrés dans les écouteurs et conservés d’un appareil à l’autre.
+:::
+
+::: details Pourquoi aucune application ne détecte-t-elle mes répliques d’AirPods ?
+Vérifiez d’abord que les écouteurs sont déjà jumelés dans les réglages Bluetooth de votre téléphone et que l’autorisation Android « Appareils à proximité » est activée. Si aucune application ne se connecte, votre paire utilise soit un chipset Jieli d’entrée de gamme (non pris en charge par les applications de la communauté), soit il s’agit de véritables AirPods Apple.
+:::
+
+::: details Dois-je mettre à jour le firmware de mes répliques d’AirPods ?
+Uniquement si quelque chose ne fonctionne plus — par exemple si une mise à jour majeure d’iOS provoque des problèmes de compatibilité (ou si vous souhaitez installer `V310.1.865.10.ULTRA` sur un Pro 3 V7 TB pour bénéficier de la traduction en direct, des sons AirPods Pro 48 kHz et du pop-up iOS restauré). Si vos écouteurs se connectent proprement et fonctionnent bien, ne touchez pas au firmware afin d’éviter tout risque inutile de blocage. Notez que sur le Pro 3 V7 TB, une mise à jour officielle dans FlyCC efface la fenêtre pop-up iOS et le numéro de série jusqu’à ce que vous les réajoutiez — restaurez les deux en un clic avec **[AirReps Studio](https://studio.airpodsreplicas.com)** (ou flashez `V310.1.865.10.ULTRA` directement dedans), ou utilisez FlyCC sur Android / l’outil CLI (voir [Activer ou désactiver la fenêtre pop-up iOS](/fr/articles/airpods-popup-toggle)).
+:::

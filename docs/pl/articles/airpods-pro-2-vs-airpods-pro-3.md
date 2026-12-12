@@ -12,8 +12,8 @@ Obie serie to dobry wybór. Linia Pro 2 ma za sobą lata poprawek kolejnych part
 
 > **Krótka odpowiedź:** Jeśli w 2026 roku wybierasz między podróbką AirPods Pro 2 a Pro 3, naszą główną rekomendacją do różnych zastosowań są **AirPods Pro 3 V7 Huilian** (67–68 USD): konstrukcja Pro 3, AI Hybrid ANC (~38–42 dB), iCloud Connect, optyczny czujnik tętna, gesty głową, tłumaczenie na żywo i obsługa aplikacji StarFun. Wybierz **Pro 3 V7 TB** (67–68 USD), jeśli zależy Ci na **najlepszym ANC** i obsłudze wielu urządzeń (do 3) oraz FlyCC; dostępne wyłącznie u Jenny **Pro 3 SE** (48 USD), jeśli szukasz najlepszego stosunku jakości do ceny poniżej 50 USD i mocnego ANC w tej cenie; albo **AirPods Pro 2 V5.3 TB** (55–57 USD), jeśli chcesz najbardziej dopracowanej repliki AirPods Pro 2 z prawdziwym ANC (średnio 34,5 dB / maks. 41 dB; wybierz V5.4 Huilian za 58 USD, jeśli zależy Ci na iCloud Connect). Rozwiąż [jednominutowy quiz](/pl/quiz), aby dobrać model do telefonu lub Maca, i skorzystaj ze zweryfikowanego [katalogu linków do zakupu](/pl/links/info), by uniknąć domen sprzedawców podszywających się pod innych.
 
-::: tip Dopóki sprawdzone kontra najnowsze
-Ekosystem replik AirPods Pro 2 jest obecnie najbardziej dopracowany. Rodzina AirPods Pro 3, której przewodzi flagowy model V7 (w wersjach Huilian i TigerBuilder), oferuje najnowsze rozwiązania sprzętowe: pomiar tętna, gesty głową i tłumaczenie na żywo w modelach Huilian i SE. Poniższe porównanie pomoże Ci wybrać odpowiedni model.
+::: tip Sprawdzone kontra najnowsze
+Ekosystem replik AirPods Pro 2 jest obecnie najbardziej dopracowany. Rodzina AirPods Pro 3, której przewodzi flagowy model V7 (w wersjach Huilian i TigerBuilder), oferuje najnowsze rozwiązania sprzętowe: pomiar tętna, gesty głową i tłumaczenie na żywo (w V7 Huilian, V7 TB na oprogramowaniu `865.10` / `ULTRA`, V6 Huilian i SE). Poniższe porównanie pomoże Ci wybrać odpowiedni model.
 :::
 
 ## Najważniejsze dane techniczne w skrócie
@@ -24,7 +24,7 @@ Ekosystem replik AirPods Pro 2 jest obecnie najbardziej dopracowany. Rodzina Air
 | **Główny układ** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Aktywna redukcja szumów** | Średnio 34,5 dB, maks. 41 dB (V5.3 TB); ~35–38 dB (V5.4) | Najlepsze ANC (V7 TB); bardzo mocne, ~38–42 dB (V7 HL i SE) |
 | **Przełączanie między urządzeniami** | 3 urządzenia (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL); 3 urządzenia (V7 TB); 1 urządzenie (SE) |
-| **Dodatkowe funkcje sprzętowe** | Sterowanie naciskiem i przesuwaniem głośności; gesty głową (V5.4) | Czujnik tętna (V7 i SE), gesty głową (V7), tłumaczenie na żywo (V7 HL, V6 HL, SE) |
+| **Dodatkowe funkcje sprzętowe** | Sterowanie naciskiem i przesuwaniem głośności; gesty głową (V5.4) | Czujnik tętna (V7 i SE), gesty głową (V7), tłumaczenie na żywo (V7 HL, V7 TB na `865.10`/`ULTRA`, V6 HL, SE) |
 | **Czas pracy słuchawek** | 6–8 godzin (V5.3 TB) / 4,5–6 godzin (V5.4) | Deklarowane ~7 godzin (V7) |
 | **Port etui ładującego** | USB-C | USB-C |
 
@@ -41,7 +41,7 @@ Repliki Pro 3 wprowadzają kilka nowych możliwości sprzętowych:
 
 - **Czujnik tętna**: Dostępny w modelach V7 i SE. W SE czujnik jest niedokładny (odczyty różnią się o 15–20 uderzeń na minutę) i należy traktować go raczej jako ciekawostkę. W V7 optyczny czujnik reaguje szybciej, ale nadal ustępuje dedykowanym monitorom aktywności.
 - **Sterowanie gestami głową**: V7 pozwala skinąć głową, by odebrać połączenie, lub potrząsnąć nią, by je odrzucić. W praktyce działa to zaskakująco dobrze.
-- **Tłumaczenie na żywo**: Dostępne w **Pro 3 V7 Huilian, V6 Huilian i SE** (nie w V7 TB). Wywołują one wyskakujące monity o tłumaczenie w iOS lub przekazują dźwięk przez aplikację towarzyszącą, zapewniając szybki dostęp do tłumaczenia rozmów.
+- **Tłumaczenie na żywo**: Dostępne w **Pro 3 V7 Huilian, V7 TB (na oprogramowaniu `865.10` / `ULTRA` z iPhonem zgodnym z Apple Intelligence), V6 Huilian i SE**. Aktualizacja V7 TB do `V310.1.865.10.ULTRA` w [AirReps Studio](https://studio.airpodsreplicas.com) daje tłumaczenie na żywo wraz z przywróconym wyskakującym okienkiem iOS i dźwiękami AirPods Pro 48 kHz.
 
 ## 3. Ekosystem Apple i iCloud Connect
 

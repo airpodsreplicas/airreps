@@ -8,28 +8,44 @@ description: 'Скачайте FlyCC, CloudCC, StarFun, BullSuper, HBluetooth и
 
 **[Открыть AirReps Studio →](https://studio.airpodsreplicas.com)**
 
-Настраивайте и прошивайте реплики AirPods прямо в **Chrome или Edge на компьютере** — **без установки приложений**. **[AirReps Studio](https://studio.airpodsreplicas.com)** поддерживает **TigerBuilder**, **Huilian** и **HR** в одном месте:
+Настраивайте и прошивайте реплики AirPods прямо в **Chrome или Edge на компьютере** — **без установки приложений**. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) обеспечивает полную десктопную функциональность для **TigerBuilder (FlyCC)**, **Huilian (StarFun)** и **HR (BullSuper)** в одном месте:
 
-- **Кастомная прошивка** — включая **Ultra** со звуками AirPods Pro и исправлением всплывающего окна iOS
-- **10-полосный параметрический эквалайзер** и **Sound Check Lab** для точной настройки звука
-- **Настройки ANC, жестов и помощи слуху**
-- **Экспериментальная OTA-прошивка для Huilian** прямо из браузера
+- **FOTA на оба наушника с автоподтверждением и прошивка `ULTRA`** — включая `V310.1.865.10.ULTRA` (Live Translation, звуки AirPods Pro 48 кГц и восстановление всплывающего окна iOS / серийного номера в один клик), а также экспериментальную OTA-прошивку `.up` для Huilian *(на ваше усмотрение)*
+- **10-полосный живой EQ и Sound Check Lab** — 4 аппаратных флеш-слота на TigerBuilder, постоянное сохранение/чтение **SLEQ v2 во флеш-памяти** на Huilian и встроенные пресеты EQ на HR
+- **Полный паритет ANC, звука и жестов** — сцены ANC из FlyCC (`Traffic / Indoor / Meditation`), ползунки чувствительности датчика в ухе Л/П, управление AirPods Max и Find My Buds (TB); помощь слуху 3×3 + раздельные ползунки Л/П, персонализированная громкость и снижение громких звуков (Huilian); ползунки силы ANC/прозрачности, 4-режимная маска переключения ANC, игровой режим, голосовая активация, жесты головы и запись серийных номеров кейса/Л/П (HR)
+- **Живые кольца заряда, переназначение жестов ножки и NVKEY Lab** — читайте полное [руководство по AirReps Studio](/ru/articles/airreps-studio)
 
 <p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Открыть AirReps Studio</a></p>
 
 ---
 
-Предпочитаете мобильное приложение? Обновление прошивки ваших реплик часто может добавить новые функции, например пространственное аудио, или повысить их стабильность. Для этого можно использовать различные приложения, доступные для скачивания. Обратите внимание, что **большинство этих приложений доступны только для устройств Android**. Чтобы узнать, какой чипсет используется в ваших репликах, см. [таблицы сравнения версий](/ru/version-info/general).
+Предпочитаете мобильное приложение? Обновление прошивки или настройка эквалайзера на репликах AirPods помогает повысить стабильность, настроить звук или исправить совместимость после крупных обновлений iOS. Два основных мобильных приложения-компаньона — **FlyCC** (TigerBuilder / Airoha) и **StarFun** (Huilian) — доступны **как на Android, так и в iOS App Store**, тогда как более старые или вспомогательные утилиты (CloudCC, BullSuper, KKX) работают только на Android.
 
-Ниже перечислены приложения, которые можно скачать, а также поддерживаемые ими версии и чипсеты реплик. Если у вас возникли проблемы с установкой приложений, которых нет в Play Store, включите в настройках параметр «Установка из неизвестных источников» (в разделе «Безопасность» или «Специальные возможности»). Эти приложения также могут помочь настроить [качество звука](/ru/introduction/sound-quality) с помощью параметров эквалайзера. Дополнительную информацию об использовании этих приложений и предотвращении проблем можно найти на нашем [Discord](https://airreps.link/discord).
+Подберите приложение под ваш чипсет по таблице ниже. На Android для установки APK не из Play Store нужно включить параметр «Установка из неизвестных источников» (в разделе «Безопасность» или «Специальные возможности»). Эти приложения также позволяют настраивать [качество звука](/ru/introduction/sound-quality) с помощью пользовательских пресетов EQ — см. наше [руководство по FlyCC](/ru/articles/flycc-app-guide), [руководство по StarFun](/ru/articles/starfun-app-guide), [руководство по обновлению прошивки](/ru/articles/how-to-update-fake-airpods-firmware) или спросите в [Discord](https://airreps.link/discord).
 
 <CommunityCta variant="apps" />
+
+## Какое приложение подходит для моего чипсета?
+
+| Чипсет / производитель | Модели | Приложение для Android | Приложение для iOS | Статус |
+| :--- | :--- | :--- | :--- | :--- |
+| **TigerBuilder, Huilian и HR** (веб на ПК) | Все основные реплики TB, Huilian и HR | [AirReps Studio (Chrome/Edge)](https://studio.airpodsreplicas.com) | [AirReps Studio (веб на ПК)](https://studio.airpodsreplicas.com) | **Рекомендуется (без установки)** |
+| **TigerBuilder / Airoha** (1562AE, 1562E, 1563E, 1571AM) | Pro 3 V7 TB, V6 TB, Pro 2 V5.3 TB, V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods 2 V3E, Max V3 TB / V3P | [FlyCC APK](https://airreps.link/flycc) | [FlyCC (App Store)](https://airreps.link/iflycc) | Активно (основное) |
+| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Активно (основное) |
+| **HR** (сборки HR на Airoha 1562AE/E) | Более старые Pro 2 V5.3 HR / V5.2 HR | [BullSuper APK](https://airreps.link/bullsuperhr) | [G&Link (App Store)](https://airreps.link/gnlink) | Активно (устаревшие модели) |
+| **TigerBuilder (обходной путь)** | Старые модели TB с ошибкой разрешения хранилища в FlyCC | [CloudCC APK](https://airreps.link/cloudcc) | — | Устарело (только как обходной путь) |
+| **BES** | Снятые с производства модели BES (например, V4.8 / V1.3 / Max V2 BES) | — | [HBluetooth (App Store)](https://airreps.link/hbluetooth) | Устаревшее |
+| **V2.5 / KKX** (Realtek 8763ESE) | AirPods Max V2.5 | [KKX APK](https://airreps.link/kkx) | — | Активно (только Max V2.5) |
 
 ## **TigerBuilder**
 
 |[![FlyCC (Android)](/app_icon/flycc.png)](https://airreps.link/flycc) FlyCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/flycc" aria-label="Download APK for FlyCC (Android)" target="_blank" rel="noreferrer">Скачать APK</a></span>| [![FlyCC (iOS)](/app_icon/flycc.png)](https://airreps.link/iflycc) FlyCC (iOS)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/iflycc" aria-label="Download FlyCC (iOS) on the App Store" target="_blank" rel="noreferrer">App Store</a></span> |
 |---|---|
 | [![CloudCC (Android)](/app_icon/cloudcc.png)](https://airreps.link/cloudcc) CloudCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/cloudcc" aria-label="Download APK for CloudCC (Android)" target="_blank" rel="noreferrer">Скачать APK</a></span> | ![Airoha156x (Android)](/app_icon/airoha156x.png) Airoha156x (Android) — скачивание недоступно |
+
+::: tip Пропало всплывающее окно iOS на Pro 3 V7 TB?
+После стандартного обновления прошивки в FlyCC — а иногда и сразу из коробки — всплывающее окно iOS и серийный номер могут отсутствовать. Восстановите оба параметра в один клик прямо в Chrome/Edge с помощью **[AirReps Studio](https://studio.airpodsreplicas.com)** (куда также входит прошивка сообщества `V310.1.865.10.ULTRA` с Live Translation, восстановленным всплывающим окном и звуками AirPods Pro 48 кГц) или включите всплывающее окно обратно через FlyCC на Android / бесплатную CLI-утилиту для Mac и Windows: [Как включить или отключить всплывающее окно iOS](/ru/articles/airpods-popup-toggle).
+:::
 
 ::: warning CloudCC устарело
 **CloudCC** не поддерживается с тех пор, как TigerBuilder добавила функцию OTA в FlyCC. Используйте его только в качестве обходного решения, если столкнётесь с проблемой разрешения на доступ к хранилищу.
@@ -58,3 +74,25 @@ description: 'Скачайте FlyCC, CloudCC, StarFun, BullSuper, HBluetooth и
 
 | [![KKX (Android)](/app_icon/kkx.png)](https://airreps.link/kkx) KKX (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/kkx" aria-label="Download APK for KKX (Android)" target="_blank" rel="noreferrer">Скачать APK</a></span> |
 |---|
+
+::: tip Приложение не подключается или хотите обновиться?
+Если ни одно из этих приложений не определяет ваши наушники, скорее всего, у вас бюджетный клон на чипе Jieli (или оригинальные Apple AirPods). Хотите перейти на проверенную модель на Airoha или Huilian? Посмотрите наши [ссылки на продавцов AirPods Pro](/ru/links/pro) или пройдите [опрос за 1 минуту](/ru/quiz), чтобы подобрать подходящий вариант.
+:::
+
+## Часто задаваемые вопросы
+
+::: details Какое приложение выбрать для моих реплик AirPods?
+Начните с **[AirReps Studio](https://studio.airpodsreplicas.com)** в Chrome или Edge на компьютере — оно обеспечивает полную функциональность **v1.1.0** для **TigerBuilder (FlyCC)**, **Huilian (StarFun)** и **HR (BullSuper)** без установки приложений (FOTA на оба наушника с автоподтверждением и прошивка `ULTRA`, восстановление всплывающего окна и серийного номера в один клик, 10-полосный живой EQ со слотами флеш-памяти TB и сохранением SLEQ v2 на Huilian, Sound Check Lab, сцены ANC и ползунки силы, помощь слуху 3×3, переназначение жестов ножки, управление AirPods Max и экспериментальная OTA-прошивка для Huilian). На телефоне подбирайте приложение под чипсет: **FlyCC** для моделей TigerBuilder / Airoha (Pro 3 V7 TB, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB), **StarFun** для моделей Huilian (Pro 3 V7/V6 Huilian, Pro 2 V5.4/V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian) и **BullSuper / G&Link** для моделей HR. Если вы не уверены, какой у вас чип, проверьте AirReps Studio, FlyCC и StarFun по очереди.
+:::
+
+::: details Доступны ли FlyCC и StarFun на iPhone (iOS)?
+Да. И **FlyCC**, и **StarFun** доступны в iOS App Store (ссылки выше), а также в виде APK для Android. Настройки, такие как пользовательский EQ, сохраняются в самих наушниках и переносятся между устройствами.
+:::
+
+::: details Почему ни одно приложение не обнаруживает мои реплики AirPods?
+Сначала убедитесь, что наушники уже сопряжены в настройках Bluetooth телефона и на Android выдано разрешение «Устройства поблизости». Если ни одно приложение всё равно не подключается, ваша пара либо работает на бюджетном чипе Jieli (который не поддерживается ни одним приложением сообщества), либо это оригинальные наушники Apple.
+:::
+
+::: details Стоит ли обновлять прошивку реплик AirPods?
+Только если что-то перестало работать — например, после крупного обновления iOS возникли проблемы совместимости (или если вы хотите установить `V310.1.865.10.ULTRA` на Pro 3 V7 TB ради Live Translation, звуков AirPods Pro 48 кГц и восстановленного всплывающего окна iOS). Если наушники уже стабильно подключаются и хорошо работают, оставьте прошивку как есть, чтобы избежать лишнего риска вывода устройства из строя. Обратите внимание: на Pro 3 V7 TB стандартное обновление прошивки в FlyCC сбрасывает всплывающее окно iOS и серийный номер — восстановите оба параметра в один клик в **[AirReps Studio](https://studio.airpodsreplicas.com)** (или прошейте там `V310.1.865.10.ULTRA`), либо используйте FlyCC на Android / CLI-утилиту (см. [Как включить или отключить всплывающее окно iOS](/ru/articles/airpods-popup-toggle)).
+:::

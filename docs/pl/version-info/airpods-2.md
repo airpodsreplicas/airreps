@@ -8,7 +8,7 @@ description: 'Porównaj wersje replik AirPods 2 pod względem układu, funkcji i
 Producenci nie rozwijają już aktywnie tej linii produktów, ponieważ skupili się na nowszych modelach. Repliki AirPods 2 nadal są świetnymi produktami i cieszą się popularnością. Jeśli szukasz najnowszych funkcji i ulepszeń, sprawdź [AirPods 3](/pl/version-info/airpods-3) lub [AirPods 4](/pl/version-info/airpods-4).
 :::
 
-**Szybki werdykt:** **V3E (Airoha 1562E)** to jedyna nadal produkowana replika AirPods Gen 2 — oferuje łączność z dwoma urządzeniami, możliwość dostosowania korektora w aplikacji FlyCC, niezawodny czas pracy na baterii wynoszący 5–6 godzin i solidną obsługę iOS 27 w bezkonkurencyjnej cenie. Zobacz [linki do zakupu AirPods 2](/pl/links/airpods-2).
+**Szybki werdykt:** **V3E (Airoha 1562E)** to jedyna nadal produkowana replika AirPods Gen 2 — oferuje łączność z dwoma urządzeniami, dostosowanie korektora w [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pl/useful-apps#tigerbuilder), niezawodny czas pracy na baterii wynoszący 5–6 godzin i solidną obsługę iOS 27 w bezkonkurencyjnej cenie. Zobacz [linki do zakupu AirPods 2](/pl/links/airpods-2).
 
 <span class="pick-buy">Kup V3E w [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -30,7 +30,7 @@ Ceny u sprzedawców z 26 listopada 2026 r.; aktualne ceny znajdziesz na [stronie
 | **Dźwięk** | Dopracowany i zrównoważony | Zrównoważony | Standardowy | Podstawowy |
 | **Ładowanie bezprzewodowe** | ✅ | ✅ | Podstawowe | ❌ Tylko przewodowe |
 | **Wykonanie i zawias** | Metal z powłoką galwaniczną | Metalowy zawias | Metalowy zawias | Podstawowe / plastikowe |
-| **Aplikacja do korektora i ustawień** | FlyCC / CloudCC | FlyCC | — | — |
+| **Aplikacja do korektora i ustawień** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pl/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — | — |
 | **Obsługa iOS** | iOS 27 | iOS 27 | iOS 27 | Podstawowa |
 
 </div>

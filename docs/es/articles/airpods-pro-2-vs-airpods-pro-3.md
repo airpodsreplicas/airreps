@@ -13,7 +13,7 @@ Ambas familias son buenas compras. La línea Pro 2 lleva años recibiendo revisi
 > **Respuesta rápida:** Si estás eligiendo entre unos AirPods Pro 2 y Pro 3 falsos en 2026, nuestra principal recomendación todoterreno es la **AirPods Pro 3 V7 Huilian** ($67–68): diseño Pro 3, ANC híbrida con IA (~38–42 dB), iCloud Connect, sensor óptico de frecuencia cardíaca, gestos con la cabeza, traducción en tiempo real y compatibilidad con la app StarFun. Elige los **Pro 3 V7 TB** ($67–68) por la **mejor ANC** en general, además de multipunto para 3 dispositivos y FlyCC; los **Pro 3 SE** exclusivos de Jenny ($48) como la mejor opción por menos de $50, con una ANC potente para su precio; o los **AirPods Pro 2 V5.3 TB** ($55–57) como el clon de AirPods Pro 2 más consolidado y con ANC real (34.5 dB de media / 41 dB de pico; elige V5.4 Huilian por $58 si quieres iCloud Connect). Responde el [cuestionario de 1 minuto](/es/quiz) para encontrar la opción adecuada para tu teléfono o Mac y usa el [directorio de enlaces de compra](/es/links/info) verificados para evitar dominios de vendedores imitadores.
 
 ::: tip Consolidado frente a más reciente
-El ecosistema de réplicas de AirPods Pro 2 está en su punto de mayor madurez. La familia AirPods Pro 3, encabezada por el V7 insignia (versiones Huilian y TigerBuilder), incorpora el hardware más reciente: sensor de frecuencia cardíaca, gestos con la cabeza y traducción en tiempo real en Huilian y SE. A continuación te mostramos cuál se adapta mejor a ti.
+El ecosistema de réplicas de AirPods Pro 2 está en su punto de mayor madurez. La familia AirPods Pro 3, encabezada por el V7 insignia (versiones Huilian y TigerBuilder), incorpora el hardware más reciente: sensor de frecuencia cardíaca, gestos con la cabeza y traducción en tiempo real (en V7 Huilian, V7 TB con firmware `865.10` / `ULTRA`, V6 Huilian y SE). A continuación te mostramos cuál se adapta mejor a ti.
 :::
 
 ## Especificaciones principales de un vistazo
@@ -24,7 +24,7 @@ El ecosistema de réplicas de AirPods Pro 2 está en su punto de mayor madurez. 
 | **Chipset principal** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Cancelación activa de ruido** | 34.5 dB de media, 41 dB de pico (V5.3 TB); ~35–38 dB (V5.4) | Mejor ANC en general (V7 TB); muy potente, ~38–42 dB (V7 HL y SE) |
 | **Cambio entre varios dispositivos** | 3 dispositivos (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL); 3 dispositivos (V7 TB); 1 dispositivo (SE) |
-| **Funciones de hardware especiales** | Controles táctiles de presión y volumen por deslizamiento; gestos con la cabeza (V5.4) | Sensor de frecuencia cardíaca (V7 y SE), gestos con la cabeza (V7), traducción en tiempo real (V7 HL, V6 HL, SE) |
+| **Funciones de hardware especiales** | Controles táctiles de presión y volumen por deslizamiento; gestos con la cabeza (V5.4) | Sensor de frecuencia cardíaca (V7 y SE), gestos con la cabeza (V7), traducción en tiempo real (V7 HL, V7 TB con `865.10`/`ULTRA`, V6 HL, SE) |
 | **Autonomía de los auriculares** | 6–8 horas (V5.3 TB) / 4.5–6 horas (V5.4) | ~7 horas según las especificaciones (V7) |
 | **Puerto del estuche de carga** | USB-C | USB-C |
 
@@ -41,7 +41,7 @@ Los clones Pro 3 incorporan varias capacidades nuevas de hardware:
 
 - **Sensor de frecuencia cardíaca**: Presente en los V7 y SE. En los SE, el sensor no es preciso (registra valores con una diferencia de 15–20 bpm) y debe considerarse una mera curiosidad para un uso casual. En los V7, las lecturas responden mejor gracias al sensor óptico, pero siguen siendo menos rápidas que las de los monitores de actividad físicos específicos.
 - **Controles con gestos de la cabeza**: Los V7 te permiten asentir para aceptar llamadas entrantes o sacudir la cabeza para rechazarlas. En la práctica, funciona sorprendentemente bien.
-- **Traducción en tiempo real**: Disponible en los **Pro 3 V7 Huilian, V6 Huilian y SE** (no en los V7 TB). Activa ventanas emergentes de traducción de iOS o el paso de audio mediante una app complementaria, lo que permite acceder rápidamente a la traducción de audio de conversaciones.
+- **Traducción en tiempo real**: Disponible en los **Pro 3 V7 Huilian, V7 TB (con firmware `865.10` / `ULTRA` en un iPhone compatible con Apple Intelligence), V6 Huilian y SE**. Actualizar un V7 TB a `V310.1.865.10.ULTRA` en [AirReps Studio](https://studio.airpodsreplicas.com) te ofrece traducción en tiempo real junto con la ventana emergente de iOS restaurada y sonidos de AirPods Pro de 48 kHz.
 
 ## 3. Ecosistema Apple e iCloud Connect
 

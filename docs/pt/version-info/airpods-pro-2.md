@@ -30,7 +30,7 @@ Os preços são os cobrados pelos vendedores em 26 de novembro de 2026; consulte
 | **Detecção de conversa** | ✅ | ✅ | ✅ | ✅ | Versão Huilian² |
 | **Gestos com a cabeça (acenar / balançar)** | ✅ | ❌ | Informado¹ | ❌ | ❌ |
 | **Alternância entre dispositivos** | iCloud Connect | 3 dispositivos | iCloud Connect | 1 dispositivo | 1 dispositivo |
-| **App para equalização e ajustes** | StarFun | FlyCC / CloudCC | StarFun | FlyCC / CloudCC | Depende do chip |
+| **App para equalização e ajustes** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/pt/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / depende do chip |
 
 </div>
 

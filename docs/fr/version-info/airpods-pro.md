@@ -26,7 +26,7 @@ Cliquez sur le nom d’une version pour lire les avis de la communauté. Le V4.9
 | **Mode Transparence** | Naturel | Amélioré | Basique | Basique |
 | **Audio spatial avec suivi des mouvements de la tête** | ✅ | ❌ | ✅ | ❌ |
 | **Connexion entre appareils** | 2 appareils | 1 appareil | 1 appareil | 1 appareil |
-| **Application pour l’égaliseur et les mises à jour** | FlyCC / CloudCC | — | Selon la puce | — |
+| **Application pour l’égaliseur et les mises à jour** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/fr/useful-apps#tigerbuilder) / BullSuper | — | [AirReps Studio](https://studio.airpodsreplicas.com) / selon la puce | — |
 | **Prise en charge d’iOS** | iOS 27 | iOS 27 | Basique | Basique |
 
 </div>

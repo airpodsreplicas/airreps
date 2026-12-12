@@ -30,7 +30,7 @@ hero:
 features:
   - icon: 🎛️
     title: AirReps Studio
-    details: Configure TigerBuilder, Huilian & HR right in Chrome or Edge — custom Ultra firmware, 10-band EQ, Sound Check Lab, ANC & gestures, zero installs.
+    details: Full FlyCC, StarFun & BullSuper parity right in Chrome or Edge — Ultra firmware, 10-band EQ & SLEQ flash save, Sound Check Lab, ANC scenes & gestures, zero installs.
     link: https://studio.airpodsreplicas.com
     linkText: Open AirReps Studio
   - icon: 🤝
@@ -52,8 +52,8 @@ features:
 
 <Contributor></Contributor>
 
-::: tip New: AirReps Studio (Web Companion App)
-Configure **TigerBuilder**, **Huilian**, and **HR** replicas straight in Chrome or Edge on desktop — **zero app installs**. Flash custom firmware (including **Ultra** with AirPods Pro chimes & popup fix), tune a 10-band parametric EQ & Sound Check Lab, adjust ANC/gestures/hearing assistance, and try Huilian experimental OTA flashing: **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
+::: tip New: AirReps Studio v1.1.0 (Web Companion App)
+Configure **TigerBuilder (FlyCC)**, **Huilian (StarFun)**, and **HR (BullSuper)** replicas with full desktop parity straight in Chrome or Edge — **zero app installs**. Flash auto-commit dual-bud FOTA & **Ultra** firmware (Live Translation, 48 kHz AirPods Pro chimes & one-click iOS popup/serial restore), tune 10-band EQ (with 4 TB slots & Huilian SLEQ v2 flash save), Sound Check Lab, ANC scenes, 3×3 hearing assistance, stem remappers, AirPods Max controls, and Huilian experimental OTA flashing: **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 ## Current top picks
@@ -63,7 +63,7 @@ Community-verified recommendations across the three trusted sellers (Earhive, Hi
 <div class="pick-cards">
 
 - <span class="pick-label">Best overall</span> **AirPods Pro 3 V7 Huilian** · $67–68<br>iCloud Connect, Live Translation, heart rate sensor, head gestures and StarFun — smooth Mac support. [Compare Pro versions](/version-info/pro#airpods-pro-3)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-- <span class="pick-label">Best ANC &amp; 3-device</span> **AirPods Pro 3 V7 TB** · $67–68<br>Best noise cancelling on any replica, 3-device multipoint, heart rate, head gestures and [FlyCC](/useful-apps#tigerbuilder). [V7 overview](/version-info/pro#v7-tb)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+- <span class="pick-label">Best ANC &amp; 3-device</span> **AirPods Pro 3 V7 TB** · $67–68<br>Best noise cancelling on any replica, Live Translation (`865.10` / `ULTRA`), 3-device multipoint, heart rate, head gestures and [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder). [V7 overview](/version-info/pro#v7-tb)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 - <span class="pick-label">Best value under $50</span> **AirPods Pro 3 SE** · $48 · Jenny only<br>Strong noise cancelling for the price, working head tracking and Live Translation under $50. [SE overview](/version-info/pro#se-overview)<span class="pick-buy">Buy at [Jenny](https://airreps.link/jpro3se)</span>
 - <span class="pick-label">Best Pro 2</span> **AirPods Pro 2 V5.3 TB** · $55–57<br>Most mature Pro 2, strongest Pro 2 ANC (34.5 dB avg / 41 dB peak) and 3-device multipoint. [Compare Pro 2](/version-info/pro#airpods-pro-2)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-label">Best open-ear (no tips)</span> **AirPods 4 V3 TB** · $52–53<br>Dual-mic hybrid open-ear ANC, head-tracking spatial audio and 3-device multipoint. [Compare AirPods 4](/version-info/airpods#airpods-4)<span class="pick-buy">Buy at [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>

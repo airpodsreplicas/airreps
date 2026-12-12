@@ -7,7 +7,7 @@ order: 13
 # FlyCC-APK-Anleitung: Airoha-AirPods-Repliken konfigurieren und optimieren
 
 ::: tip Probiere AirReps Studio — direkt im Browser ohne Installation
-Kein APK-Sideloading am PC nötig: **[AirReps Studio](https://studio.airpodsreplicas.com)** läuft direkt in **Chrome oder Edge** für **TigerBuilder**, **Huilian** und **HR** — mit benutzerdefinierter Firmware (inkl. **Ultra** mit AirPods Pro-Tönen & Pop-up-Fix), parametrischem 10-Band-EQ, Sound Check Lab sowie ANC-, Gesten- und Hörhilfe-Einstellungen. **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
+Kein APK-Sideloading am PC nötig: **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) läuft direkt in **Chrome oder Edge** mit voller FlyCC-, StarFun- & BullSuper-Parität — Auto-Commit Dual-Bud-FOTA & **`V310.1.865.10.ULTRA`**-Firmware (Live Translation, 48 kHz AirPods Pro-Töne & Ein-Klick-Wiederherstellung von Pop-up/Seriennummer), 10-Band-Live-PEQ (4 Flash-Slots), FlyCC ANC-Szenen (`Traffic / Indoor / Meditation`), L/R-Regler für In-Ear-Empfindlichkeit, AirPods Max-Steuerung, Sound Check Lab & NVKEY Lab. **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
 :::
 
 FlyCC ist die unverzichtbare Begleit-App für AirPods-Repliken mit **Airoha-Chipsätzen** (darunter Airoha 1562AE, 1562E, 1562F und 1571AM). Da Apples native iOS-Einstellungen nur grundlegende Optionen bieten, ermöglicht FlyCC den direkten Zugriff auf den Chip: individuelle parametrische EQ-Einstellungen, Kalibrierung der Berührungssensoren, Anpassung der aktiven Geräuschunterdrückung (ANC) und das Flashen von OTA-Firmware.
@@ -71,7 +71,7 @@ Mit FlyCC kannst du aktualisierte Firmware-Dateien installieren, um iOS-Verbindu
 5. Lass die Ohrhörer nach Abschluss 60 Sekunden im geschlossenen Case, bevor du sie erneut koppelst.
 
 ::: warning Hinweis zu Pro 3 V7 TB
-Bei den **AirPods Pro 3 V7 TB** verschwinden nach einem Firmware-Update in FlyCC das iOS-Popup und die Seriennummer und müssen in der FlyCC-App erneut hinzugefügt werden. Die V7-Version von Huilian (StarFun) ist davon nicht betroffen.
+Bei den **AirPods Pro 3 V7 TB** verschwinden nach einem regulären Firmware-Update in FlyCC das iOS-Popup und die Seriennummer und müssen erneut hinzugefügt werden. Stelle beides mit einem Klick direkt in Chrome oder Edge über **[AirReps Studio](https://studio.airpodsreplicas.com)** wieder her (inkl. der Community-Firmware `V310.1.865.10.ULTRA` mit Live Translation, wiederhergestelltem Pop-up & 48 kHz AirPods Pro-Tönen), oder nutze FlyCC unter Android / das kostenlose Mac/Windows-CLI-Tool — siehe [iOS-Pop-up ein- oder ausschalten](/de/articles/airpods-popup-toggle). Die V7-Version von Huilian (StarFun) ist davon nicht betroffen.
 :::
 
 Eine ausführliche Anleitung zum sicheren Flashen aller Replik-Chipsätze findest du unter [So aktualisierst du die Firmware gefälschter AirPods](/de/articles/how-to-update-fake-airpods-firmware).

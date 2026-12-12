@@ -30,7 +30,7 @@ Priserne er dem, sælgerne opkrævede den 26. november 2026; se [købslinksene](
 | **Samtaleopmærksomhed** | ✅ | ✅ | ✅ | ✅ | Huilian-version² |
 | **Hovedbevægelser (nik / ryst)** | ✅ | ❌ | Angivet¹ | ❌ | ❌ |
 | **Skift mellem enheder** | iCloud Connect | 3 enheder | iCloud Connect | 1 enhed | 1 enhed |
-| **App til EQ og indstillinger** | StarFun | FlyCC / CloudCC | StarFun | FlyCC / CloudCC | Afhænger af chippen |
+| **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/da/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / afhænger af chippen |
 
 </div>
 

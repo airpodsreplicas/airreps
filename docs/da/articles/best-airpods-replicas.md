@@ -14,8 +14,8 @@ Uanset om du søger efter **AirPods-kopier**, **falske AirPods**, **AirPods-klon
 
 | Kategori | Bedste valg | Chipset | Typisk pris | Bedst til |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bedst samlet (allround)** | [AirPods Pro 3 V7 Huilian](/da/version-info/pro#v7-huilian) | Huilian 377H3 | $67–68 | Brugere af iPhone + Mac/iPad (iCloud Connect, Live Translation, StarFun) |
-| **Bedste ANC og til 3 enheder** | [AirPods Pro 3 V7 TB](/da/version-info/pro#v7-tb) | Airoha 1571AM | $67–68 | Den bedste ANC blandt kopier, multipunktforbindelse til 3 enheder (Windows/Android/iOS) og FlyCC-justering |
+| **Bedst samlet (allround)** | [AirPods Pro 3 V7 Huilian](/da/version-info/pro#v7-huilian) | Huilian 377H3 | $67–68 | Brugere af iPhone + Mac/iPad (iCloud Connect, problemfri macOS, Live Translation, AirReps Studio / StarFun) |
+| **Bedste ANC og til 3 enheder** | [AirPods Pro 3 V7 TB](/da/version-info/pro#v7-tb) | Airoha 1571AM | $67–68 | Den bedste ANC blandt kopier, Live Translation (`865.10` / `ULTRA`), multipunktforbindelse til 3 enheder og [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) |
 | **Bedste værdi under $50** | [AirPods Pro 3 SE](/da/version-info/pro#se-overview) | XiaoBai | $48 (Jenny) | Stærk ANC til prisen og hovedsporing under $50 |
 | **Bedste AirPods Pro 2** | [AirPods Pro 2 V5.3 TB](/da/version-info/pro#airpods-pro-2) | Airoha 1571AM | $55–57 | Den mest gennemprøvede Pro 2, ANC på 34,5 dB i gennemsnit / 41 dB på sit højeste, multipunktforbindelse til 3 enheder |
 | **Bedste Pro 2 til Mac** | [AirPods Pro 2 V5.4 Huilian](/da/version-info/pro#airpods-pro-2) | Huilian 377 | $58 | Gennemprøvet Pro 2-design med iCloud Connect og adaptiv lyd |
@@ -35,7 +35,7 @@ Priserne afspejler annoncer hos betroede sælgere pr. november 2026. Se [katalog
 
 ### 2. Bedste ANC og multipunktforbindelse til 3 enheder: AirPods Pro 3 V7 TB ($67–68)
 
-**V7 TigerBuilder (TB)** bruger Airoha 1571AM-chipsættet og er nu det bedste valg til **ANC** i hele kopiserien. Den har desuden pulsmåling, hovedbevægelser, samtalebevidsthed og samme pris på $67–68 som V7 Huilian. Vælg den frem for V7 Huilian, hvis støjreduktion er din højeste prioritet, eller hvis du skifter mellem op til **3 enheder** (herunder Windows eller Android) og foretrækker **FlyCC** til justering af 10-bånds-EQ. Der er to kompromiser: Ingen Live Translation eller iCloud Connect, og efter en firmwareopdatering i FlyCC forsvinder dens iOS-popup og serienummer og skal tilføjes igen i appen. Se vores komplette [sammenligning af V7 Huilian og V7 TB](/da/articles/airpods-pro-3-v7-huilian-vs-v7-tb).
+**V7 TigerBuilder (TB)** bruger Airoha 1571AM-chipsættet og er nu det bedste valg til **ANC** i hele kopiserien. Den har desuden pulsmåling, hovedbevægelser, samtalebevidsthed, **Live Translation** (på `865.10` / `ULTRA`-firmware med en Apple Intelligence-kompatibel iPhone) og samme pris på $67–68 som V7 Huilian. Vælg den frem for V7 Huilian, hvis støjreduktion er din højeste prioritet, eller hvis du skifter mellem op til **3 enheder** (herunder Windows eller Android) og ønsker **[AirReps Studio](https://studio.airpodsreplicas.com)** / **[FlyCC](/da/useful-apps#tigerbuilder)** til justering af 10-bånds-EQ. Der er to kompromiser: ingen iCloud Connect (og mindre gnidningsfri macOS-integration), og efter en standard firmwareopdatering i FlyCC forsvinder dens iOS-popup og serienummer — men **[AirReps Studio](https://studio.airpodsreplicas.com)** gendanner begge med ét klik direkte i Chrome/Edge og inkluderer fællesskabets `V310.1.865.10.ULTRA`-firmware med Live Translation, gendannet pop op og 48 kHz AirPods Pro-lyde (FlyCC på Android eller [CLI-værktøjet](/da/articles/airpods-popup-toggle) virker også). Se vores komplette [sammenligning af V7 Huilian og V7 TB](/da/articles/airpods-pro-3-v7-huilian-vs-v7-tb).
 
 <span class="pick-buy">Køb V7 TB hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 
@@ -67,8 +67,8 @@ Kan du ikke lide silikonepropper i øret? **AirPods 4 V3 TB** (Airoha 1571AM) er
 
 Versionsnumre som `V7` og `V5.3` er standarder i fællesskabet, mens suffikset angiver producenten og chipsettet indeni:
 
-- **Huilian (377H3, 377, 277, 247):** Det eneste chipset med **iCloud Connect** (findes kun i 5 modeller: Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 Huilian, Pro 2 V5.3 Huilian og AirPods 4 V2 Huilian). Bedst til Mac-brugere; bruger **StarFun** (Android og iOS).
-- **TigerBuilder / TB (Airoha 1571AM, 1562AE, 1563E):** Kendt for stærk ANC, robuste svedafvisende etuier og Bluetooth-multipunktforbindelse til 2 eller 3 enheder. Bruger **FlyCC** (Android og iOS).
+- **Huilian (377H3, 377, 277, 247):** Det eneste chipset med **iCloud Connect** (findes kun i 5 modeller: Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 Huilian, Pro 2 V5.3 Huilian og AirPods 4 V2 Huilian, plus AirPods 5.1 Huilian). Bedst til Mac-brugere; fungerer med **[AirReps Studio](https://studio.airpodsreplicas.com)** (desktop) og **StarFun** (Android og iOS).
+- **TigerBuilder / TB (Airoha 1571AM, 1562AE, 1563E):** Kendt for stærk ANC, robuste svedafvisende etuier og Bluetooth-multipunktforbindelse til 2 eller 3 enheder. Fungerer med **[AirReps Studio](https://studio.airpodsreplicas.com)** (desktop) og **FlyCC** (Android og iOS).
 - **XiaoBai:** Driver den Jenny-eksklusive Pro 3 SE, som giver stærk ANC til prisen i budgetklassen under $50.
 - **Bluetrum (8922):** Driver budgetmodeller som Pro 3 V5.5 med grundlæggende ANC.
 - **Jieli (JL):** Ekstremt billige kloner, der findes på tilfældige markedspladser — ingen understøttelse af apps i fællesskabet, dårlig ANC, bør undgås.

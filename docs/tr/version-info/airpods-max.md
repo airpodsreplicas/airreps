@@ -27,7 +27,7 @@ Fiyatlar, satıcıların 26 Kasım 2026 tarihinde belirlediği fiyatlardır; gü
 | **Kafa takibi özellikli uzamsal ses** | ✅ | ❌ | ✅² | ❌ |
 | **Pil** | 20 sa.¹ | 20 sa.¹ | Doğrulanmadı | Doğrulanmadı |
 | **Cihazlar arasında geçiş** | 2 cihaz | 1 cihaz | 2 cihaz² | 1 cihaz |
-| **EQ ve güncellemeler için uygulama** | FlyCC | FlyCC | Yonga setine bağlı | FlyCC |
+| **EQ ve güncellemeler için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | Yonga setine bağlı | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 | **Şarj bağlantı noktası** | USB-C | USB-C | USB-C veya Lightning | Lightning veya USB-C |
 
 </div>
@@ -80,7 +80,7 @@ Satıcılar V3 Metal'i **Max V3 TB** olarak listeler. Amiral gemisi AirPods Max 
 - **Kafa takibi özellikli uzamsal ses:** evet
 - **Şeffaflık modu:** doğal
 - **Geçiş:** 2 cihaz arasında
-- **EQ ve güncellemeler için uygulama:** FlyCC (Android ve iOS); [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın
+- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (masaüstü; Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrolleri dahil) ve FlyCC (Android ve iOS); [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın
 - **Pil:** satıcı listesine göre 20 saat
 
 <span class="pick-buy">Max V3 TB'yi [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb) üzerinden satın alın</span>
@@ -95,7 +95,7 @@ V3P, daha düşük fiyatlı sürümdür ve Earhive ile Jenny tarafından satıl�
 - **Kafa takibi özellikli uzamsal ses:** hayır
 - **Şeffaflık modu:** iyi
 - **Geçiş:** 1 cihaz
-- **EQ ve güncellemeler için uygulama:** FlyCC (Android ve iOS)
+- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (masaüstü) ve FlyCC (Android ve iOS)
 - **Pil:** satıcı listesine göre 20 saat
 
 <span class="pick-buy">V3P'yi [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p) üzerinden satın alın</span>
@@ -123,5 +123,5 @@ Hayır. Max V3 TB, Apple iCloud Connect'i değil, 2 cihaz arasında standart Blu
 :::
 
 ::: details AirPods Max V3 TB ile hangi uygulama çalışır?
-EQ ve güncellemeler için **FlyCC**'yi kullanın (Android ve iOS App Store'da mevcuttur); [Kullanışlı uygulamalar](/tr/useful-apps) ve [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın.
+Masaüstünde Chrome veya Edge'de **[AirReps Studio](https://studio.airpodsreplicas.com)** (Digital Crown, ANC düğme döngüsü, Kulaklık Stili, 10 bant EQ ve aygıt yazılımı araçları dahil) ya da Android ve iOS App Store'da **FlyCC** kullanın; [Kullanışlı uygulamalar](/tr/useful-apps) ve [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın.
 :::

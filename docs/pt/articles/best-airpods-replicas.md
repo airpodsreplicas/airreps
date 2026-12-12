@@ -14,8 +14,8 @@ Seja qual for o termo que você usa — **réplicas de AirPods**, **AirPods fals
 
 | Categoria | Principal escolha | Chipset | Preço típico | Ideal para |
 | :--- | :--- | :--- | :--- | :--- |
-| **Melhor no geral (versátil)** | [AirPods Pro 3 V7 Huilian](/pt/version-info/pro#v7-huilian) | Huilian 377H3 | $67–68 | Usuários de iPhone + Mac/iPad (iCloud Connect, Tradução ao Vivo, StarFun) |
-| **Melhor ANC e conexão com 3 dispositivos** | [AirPods Pro 3 V7 TB](/pt/version-info/pro#v7-tb) | Airoha 1571AM | $67–68 | Melhor ANC entre as réplicas, multiponto para 3 dispositivos (Windows/Android/iOS) e ajustes pelo FlyCC |
+| **Melhor no geral (versátil)** | [AirPods Pro 3 V7 Huilian](/pt/version-info/pro#v7-huilian) | Huilian 377H3 | $67–68 | Usuários de iPhone + Mac/iPad (iCloud Connect, macOS fluido, Tradução ao Vivo, AirReps Studio / StarFun) |
+| **Melhor ANC e conexão com 3 dispositivos** | [AirPods Pro 3 V7 TB](/pt/version-info/pro#v7-tb) | Airoha 1571AM | $67–68 | Melhor ANC entre as réplicas, Tradução ao Vivo (`865.10` / `ULTRA`), multiponto para 3 dispositivos e [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder) |
 | **Melhor custo-benefício por menos de $50** | [AirPods Pro 3 SE](/pt/version-info/pro#se-overview) | XiaoBai | $48 (Jenny) | ANC potente para o preço e rastreamento da cabeça por menos de $50 |
 | **Melhores AirPods Pro 2** | [AirPods Pro 2 V5.3 TB](/pt/version-info/pro#airpods-pro-2) | Airoha 1571AM | $55–57 | Pro 2 mais refinados, ANC com média de 34.5 dB / pico de 41 dB, multiponto para 3 dispositivos |
 | **Melhores Pro 2 para Mac** | [AirPods Pro 2 V5.4 Huilian](/pt/version-info/pro#airpods-pro-2) | Huilian 377 | $58 | Design comprovado dos Pro 2 com iCloud Connect e áudio adaptativo |
@@ -35,7 +35,7 @@ Os **V7 Huilian** (chipset Huilian 377H3) são a principal recomendação versá
 
 ### 2. Melhor ANC e multiponto para 3 dispositivos: AirPods Pro 3 V7 TB ($67–68)
 
-Os **V7 TigerBuilder (TB)** usam o chipset Airoha 1571AM e agora oferecem o **melhor ANC** entre as réplicas, além de monitoramento da frequência cardíaca, gestos com a cabeça, percepção de conversas e o mesmo preço de $67–68 dos V7 Huilian. Escolha-os em vez dos V7 Huilian se o cancelamento de ruído for sua prioridade ou se você alternar entre até **3 dispositivos** (incluindo Windows ou Android) e preferir o **FlyCC** para ajustar a equalização de 10 bandas. Há duas desvantagens: não oferecem Tradução ao Vivo nem iCloud Connect e, após uma atualização de firmware no FlyCC, a janela pop-up do iOS e o número de série desaparecem e precisam ser adicionados novamente no aplicativo. Veja nossa [comparação completa entre V7 Huilian e V7 TB](/pt/articles/airpods-pro-3-v7-huilian-vs-v7-tb).
+Os **V7 TigerBuilder (TB)** usam o chipset Airoha 1571AM e agora oferecem o **melhor ANC** entre as réplicas, além de monitoramento da frequência cardíaca, gestos com a cabeça, percepção de conversas, **Tradução ao Vivo** (no firmware `865.10` / `ULTRA` com um iPhone compatível com Apple Intelligence) e o mesmo preço de $67–68 dos V7 Huilian. Escolha-os em vez dos V7 Huilian se o cancelamento de ruído for sua prioridade ou se você alternar entre até **3 dispositivos** (incluindo Windows ou Android) e quiser o **[AirReps Studio](https://studio.airpodsreplicas.com)** / **[FlyCC](/pt/useful-apps#tigerbuilder)** para ajustar a equalização de 10 bandas. Há duas desvantagens: não oferecem iCloud Connect (e a integração com o macOS é menos fluida) e, após uma atualização oficial de firmware no FlyCC, a janela pop-up do iOS e o número de série desaparecem — embora o **[AirReps Studio](https://studio.airpodsreplicas.com)** restaure ambos em um clique direto no Chrome/Edge e inclua o firmware comunitário `V310.1.865.10.ULTRA` com Tradução ao Vivo, pop-up restaurado e sons dos AirPods Pro de 48 kHz (o FlyCC no Android ou a [ferramenta CLI](/pt/articles/airpods-popup-toggle) também funcionam). Veja nossa [comparação completa entre V7 Huilian e V7 TB](/pt/articles/airpods-pro-3-v7-huilian-vs-v7-tb).
 
 <span class="pick-buy">Compre os V7 TB na [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 
@@ -67,8 +67,8 @@ Os **AirPods Max V3 Metal** (vendidos como **Max V3 TB**, Airoha 1562AE) combina
 
 Números de versão como `V7` e `V5.3` são padrões da comunidade, enquanto o sufixo indica o fabricante e o chipset interno:
 
-- **Huilian (377H3, 377, 277, 247):** Único fabricante de chips com **iCloud Connect** (exclusivo de 5 modelos: Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 Huilian, Pro 2 V5.3 Huilian e AirPods 4 V2 Huilian). Ideal para usuários de Mac; usa o **StarFun** (Android e iOS).
-- **TigerBuilder / TB (Airoha 1571AM, 1562AE, 1563E):** Conhecido pelo ANC potente, pelos estojos resistentes ao suor e pelo multiponto Bluetooth para 2 ou 3 dispositivos. Usa o **FlyCC** (Android e iOS).
+- **Huilian (377H3, 377, 277, 247):** Único fabricante de chips com **iCloud Connect** (exclusivo de 5 modelos: Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 Huilian, Pro 2 V5.3 Huilian e AirPods 4 V2 Huilian, além dos AirPods 5.1 Huilian). Ideal para usuários de Mac; funciona com o **[AirReps Studio](https://studio.airpodsreplicas.com)** (desktop) e o **StarFun** (Android e iOS).
+- **TigerBuilder / TB (Airoha 1571AM, 1562AE, 1563E):** Conhecido pelo ANC potente, pelos estojos resistentes ao suor e pelo multiponto Bluetooth para 2 ou 3 dispositivos. Funciona com o **[AirReps Studio](https://studio.airpodsreplicas.com)** (desktop) e o **FlyCC** (Android e iOS).
 - **XiaoBai:** Equipam os Pro 3 SE exclusivos da Jenny, com ANC de ótimo custo-benefício por menos de $50.
 - **Bluetrum (8922):** Equipam modelos básicos econômicos, como os Pro 3 V5.5, com ANC básico.
 - **Jieli (JL):** Clones ultrabaratos encontrados em lojas aleatórias — sem suporte a aplicativos da comunidade, ANC fraco; evite.

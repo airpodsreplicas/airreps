@@ -26,7 +26,7 @@ hero:
 features:
   - icon: "🎛️"
     title: AirReps Studio
-    details: 'Konfiguriere TigerBuilder, Huilian & HR direkt in Chrome oder Edge — Ultra-Firmware, 10-Band-EQ, Sound Check Lab, ANC & Gesten ganz ohne Installation.'
+    details: 'Volle FlyCC-, StarFun- & BullSuper-Parität direkt in Chrome oder Edge — Ultra-Firmware, 10-Band-EQ & SLEQ-Flash-Speicher, Sound Check Lab, ANC-Szenen & Gesten ganz ohne Installation.'
     link: https://studio.airpodsreplicas.com
     linkText: AirReps Studio öffnen
   - icon: "🤝"
@@ -47,8 +47,8 @@ features:
 ---
 <Contributor></Contributor>
 
-::: tip Neu: AirReps Studio (Web-Begleit-App)
-Konfiguriere **TigerBuilder**-, **Huilian**- und **HR**-Klone direkt in Chrome oder Edge am Desktop — **ganz ohne App-Installation**. Flashe benutzerdefinierte Firmware (inkl. **Ultra** mit AirPods Pro-Tönen & Pop-up-Fix), nutze den parametrischen 10-Band-EQ & Sound Check Lab, passe ANC, Gesten und Hörhilfe an und teste experimentelles OTA-Flashen für Huilian: **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
+::: tip Neu: AirReps Studio v1.1.0 (Web-Begleit-App)
+Konfiguriere **TigerBuilder (FlyCC)**-, **Huilian (StarFun)**- und **HR (BullSuper)**-Klone mit voller Desktop-Parität direkt in Chrome oder Edge — **ganz ohne App-Installation**. Flashe Auto-Commit Dual-Bud-FOTA & **Ultra**-Firmware (Live Translation, 48 kHz AirPods Pro-Töne & Ein-Klick-Wiederherstellung von iOS-Pop-up und Seriennummer), nutze 10-Band-EQ (mit 4 TB-Slots & Huilian SLEQ v2 Flash-Speicher), Sound Check Lab, ANC-Szenen, 3×3-Hörhilfe, Stiel-Remapper, AirPods Max-Steuerung und experimentelles OTA-Flashen für Huilian: **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
 :::
 
 ## Aktuelle Top-Empfehlungen
@@ -58,7 +58,7 @@ Von der Community geprüfte Empfehlungen von den drei vertrauenswürdigen Verkä
 <div class="pick-cards">
 
 - <span class="pick-label">Bester Allrounder</span> **AirPods Pro 3 V7 Huilian** · $67–68<br>iCloud Connect, Live Translation, Herzfrequenzsensor, Kopfgesten und StarFun — reibungslose Mac-Unterstützung. [Pro-Versionen vergleichen](/de/version-info/pro#airpods-pro-3)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-- <span class="pick-label">Beste ANC und Verbindung mit 3 Geräten</span> **AirPods Pro 3 V7 TB** · $67–68<br>Die beste Geräuschunterdrückung aller Replica-Modelle, Multipoint-Verbindung mit 3 Geräten, Herzfrequenz, Kopfgesten und FlyCC. [V7-Übersicht](/de/version-info/pro#v7-tb)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+- <span class="pick-label">Beste ANC und Verbindung mit 3 Geräten</span> **AirPods Pro 3 V7 TB** · $67–68<br>Die beste Geräuschunterdrückung aller Replica-Modelle, Live Translation (`865.10` / `ULTRA`), Multipoint-Verbindung mit 3 Geräten, Herzfrequenz, Kopfgesten und [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/de/useful-apps#tigerbuilder). [V7-Übersicht](/de/version-info/pro#v7-tb)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 - <span class="pick-label">Bestes Preis-Leistungs-Verhältnis unter $50</span> **AirPods Pro 3 SE** · $48 · nur bei Jenny<br>Starke Geräuschunterdrückung für den Preis, funktionierendes Head-Tracking und Live Translation für unter $50. [SE-Übersicht](/de/version-info/pro#se-overview)<span class="pick-buy">Kaufen bei [Jenny](https://airreps.link/jpro3se)</span>
 - <span class="pick-label">Beste Pro 2</span> **AirPods Pro 2 V5.3 TB** · $55–57<br>Die ausgereiftesten Pro 2, die stärkste ANC der Pro 2 (34.5 dB im Durchschnitt / 41 dB Spitzenwert) und Multipoint-Verbindung mit 3 Geräten. [Pro 2 vergleichen](/de/version-info/pro#airpods-pro-2)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-label">Beste Open-Ear-Kopfhörer (ohne Ohrstöpsel)</span> **AirPods 4 V3 TB** · $52–53<br>Hybrid-ANC mit zwei Mikrofonen, räumliches Audio mit Head-Tracking und Multipoint-Verbindung mit 3 Geräten. [AirPods 4 vergleichen](/de/version-info/airpods#airpods-4)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>

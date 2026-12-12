@@ -27,7 +27,7 @@ Die Preise entsprechen den Angaben der Verkäufer vom 26. November 2026; aktuell
 | **Wechsel zwischen Geräten** | 3 Geräte | iCloud Connect | 2 Geräte | 1 Gerät |
 | **Lautsprecher im Case** | ✅ | ✅ | ✅ | Grundlegend |
 | **Bedienelemente am Stiel** | Force Touch | Force Touch | Force Touch | Touch |
-| **App für EQ und Einstellungen** | FlyCC | StarFun | FlyCC / CloudCC | — |
+| **App für EQ und Einstellungen** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/de/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/de/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
 </div>
 
@@ -57,7 +57,7 @@ Alle AirPods-4-Modelle verfügen über ein offenes Design (ohne In-Ear-Passform)
 
 ## V3-Übersicht {#v3-overview}
 
-Der V3 TigerBuilder (TB) basiert auf dem leistungsstarken **Airoha 1571AM**-Chipsatz und ist die Spitzenversion unter den erhältlichen Nachbildungen mit offenem Design. Zwei ST-Knochenstimmabdruck-Gyroskope sorgen für präzises Head-Tracking in Echtzeit beim räumlichen Audio. Die KI-Konversationserkennung senkt die Lautstärke automatisch, wenn du sprichst, und der Lautsprecher im Case gibt reaktionsschnelle Soundeffekte wieder. Außerdem unterstützt das Modell den nahtlosen Wechsel zwischen bis zu 3 gekoppelten Geräten und nutzt die FlyCC-App (Android und iOS) für EQ und Updates.
+Der V3 TigerBuilder (TB) basiert auf dem leistungsstarken **Airoha 1571AM**-Chipsatz und ist die Spitzenversion unter den erhältlichen Nachbildungen mit offenem Design. Zwei ST-Knochenstimmabdruck-Gyroskope sorgen für präzises Head-Tracking in Echtzeit beim räumlichen Audio. Die KI-Konversationserkennung senkt die Lautstärke automatisch, wenn du sprichst, und der Lautsprecher im Case gibt reaktionsschnelle Soundeffekte wieder. Außerdem unterstützt das Modell den nahtlosen Wechsel zwischen bis zu 3 gekoppelten Geräten und nutzt [AirReps Studio](https://studio.airpodsreplicas.com) (Desktop) sowie die FlyCC-App (Android und iOS) für EQ und Updates.
 
 ## V2-Übersicht {#v2-overview}
 

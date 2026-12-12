@@ -13,7 +13,7 @@ Les deux familles sont de très bons choix. La gamme Pro 2 a bénéficié de plu
 > **Réponse rapide :** Si vous hésitez entre de faux AirPods Pro 2 et Pro 3 en 2026, notre principale recommandation polyvalente est l’**AirPods Pro 3 V7 Huilian** (67–68 $) : le format des Pro 3, une réduction de bruit hybride avec IA (~38–42 dB), iCloud Connect, un capteur optique de fréquence cardiaque, les gestes de la tête, la traduction en direct et la compatibilité avec l’application StarFun. Choisissez les **Pro 3 V7 TB** (67–68 $) pour la **meilleure réduction de bruit** toutes catégories confondues, ainsi que le multipoint à 3 appareils et FlyCC ; les **Pro 3 SE**, exclusifs à Jenny (48 $), comme meilleur rapport qualité-prix sous les 50 $ avec une réduction de bruit efficace pour leur prix ; ou les **AirPods Pro 2 V5.3 TB** (55–57 $) comme copie des AirPods Pro 2 la plus aboutie, avec une véritable réduction de bruit (34,5 dB en moyenne / 41 dB au maximum ; choisissez les V5.4 Huilian à 58 $ pour iCloud Connect). Faites le [quiz d’une minute](/fr/quiz) pour trouver le modèle qui vous convient selon votre téléphone ou votre Mac, et consultez l’[annuaire des liens d’achat vérifiés](/fr/links/info) pour éviter les domaines de vendeurs imitateurs.
 
 ::: tip Modèle abouti ou tout dernier modèle
-L’écosystème des répliques des AirPods Pro 2 est arrivé à maturité. La famille des AirPods Pro 3, menée par le modèle phare V7 (versions Huilian et TigerBuilder), apporte les dernières nouveautés matérielles : détection de la fréquence cardiaque, gestes de la tête et traduction en direct sur les modèles Huilian et SE. La comparaison ci-dessous vous aidera à choisir celui qui vous convient.
+L’écosystème des répliques des AirPods Pro 2 est arrivé à maturité. La famille des AirPods Pro 3, menée par le modèle phare V7 (versions Huilian et TigerBuilder), apporte les dernières nouveautés matérielles : détection de la fréquence cardiaque, gestes de la tête et traduction en direct (sur V7 Huilian, V7 TB sous firmware `865.10` / `ULTRA`, V6 Huilian et SE). La comparaison ci-dessous vous aidera à choisir celui qui vous convient.
 :::
 
 ## Caractéristiques principales en un coup d’œil
@@ -24,7 +24,7 @@ L’écosystème des répliques des AirPods Pro 2 est arrivé à maturité. La f
 | **Puce principale** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Réduction active du bruit** | 34,5 dB en moyenne, 41 dB au maximum (V5.3 TB) ; ~35–38 dB (V5.4) | Meilleure réduction de bruit toutes catégories confondues (V7 TB) ; très efficace, ~38–42 dB (V7 HL et SE) |
 | **Basculement entre plusieurs appareils** | 3 appareils (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL) ; 3 appareils (V7 TB) ; 1 appareil (SE) |
-| **Fonctionnalités matérielles spéciales** | Commandes tactiles par pression et balayage du volume ; gestes de la tête (V5.4) | Capteur de fréquence cardiaque (V7 et SE), gestes de la tête (V7), traduction en direct (V7 HL, V6 HL, SE) |
+| **Fonctionnalités matérielles spéciales** | Commandes tactiles par pression et balayage du volume ; gestes de la tête (V5.4) | Capteur de fréquence cardiaque (V7 et SE), gestes de la tête (V7), traduction en direct (V7 HL, V7 TB sous `865.10`/`ULTRA`, V6 HL, SE) |
 | **Autonomie des écouteurs** | 6–8 heures (V5.3 TB) / 4,5–6 heures (V5.4) | ~7 heures annoncées (V7) |
 | **Port du boîtier de charge** | USB-C | USB-C |
 
@@ -41,7 +41,7 @@ Les copies des Pro 3 proposent plusieurs nouvelles fonctionnalités matérielles
 
 - **Capteur de fréquence cardiaque** : présent sur les modèles V7 et SE. Sur le SE, le capteur manque de précision (écart de 15 à 20 bpm) et doit être considéré comme une simple curiosité. Sur le V7, les mesures du capteur optique réagissent plus rapidement, mais restent moins performantes que celles des trackers d’activité dédiés.
 - **Commandes par gestes de la tête** : le V7 vous permet de hocher la tête pour accepter les appels entrants ou de la secouer pour les refuser. En pratique, cette fonction marche étonnamment bien.
-- **Traduction en direct** : présente sur les **Pro 3 V7 Huilian, V6 Huilian et SE** (mais pas sur les V7 TB). Ces modèles déclenchent des fenêtres contextuelles de traduction sous iOS ou transmettent l’audio par l’application compagnon, permettant d’accéder rapidement à la traduction audio des conversations.
+- **Traduction en direct** : présente sur les **Pro 3 V7 Huilian, V7 TB (sous firmware `865.10` / `ULTRA` avec un iPhone compatible Apple Intelligence), V6 Huilian et SE**. Mettre à jour un V7 TB vers `V310.1.865.10.ULTRA` dans [AirReps Studio](https://studio.airpodsreplicas.com) vous apporte la traduction en direct avec la fenêtre pop-up iOS restaurée et les sons AirPods Pro 48 kHz.
 
 ## 3. Écosystème Apple et iCloud Connect
 

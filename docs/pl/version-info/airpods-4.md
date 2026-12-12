@@ -27,7 +27,7 @@ Ceny podane przez sprzedawców 26 listopada 2026 r.; aktualne ceny znajdziesz w 
 | **Przełączanie między urządzeniami** | 3 urządzenia | iCloud Connect | 2 urządzenia | 1 urządzenie |
 | **Głośnik etui** | ✅ | ✅ | ✅ | Podstawowy |
 | **Sterowanie na pałąku** | Force Touch | Force Touch | Force Touch | Dotykowe |
-| **Aplikacja do korektora i ustawień** | FlyCC | StarFun | FlyCC / CloudCC | — |
+| **Aplikacja do korektora i ustawień** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pl/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/pl/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
 </div>
 
@@ -57,7 +57,7 @@ Wszystkie modele AirPods 4 mają konstrukcję otwartą (nie douszną), etui ład
 
 ## Przegląd V3 {#v3-overview}
 
-V3 TigerBuilder (TB) opiera się na wydajnym chipsecie **Airoha 1571AM** i jest najlepszą dostępną repliką w konstrukcji otwartej. Ma dwa żyroskopy ST do rozpoznawania głosu i zapewnia precyzyjne śledzenie ruchów głowy w czasie rzeczywistym na potrzeby dźwięku przestrzennego, funkcję AI Conversation Awareness, która automatycznie ścisza dźwięk, gdy mówisz, oraz responsywne efekty dźwiękowe głośnika etui. Obsługuje też płynne przełączanie między maksymalnie 3 sparowanymi urządzeniami i korzysta z aplikacji FlyCC (Android i iOS) do korektora i aktualizacji.
+V3 TigerBuilder (TB) opiera się na wydajnym chipsecie **Airoha 1571AM** i jest najlepszą dostępną repliką w konstrukcji otwartej. Ma dwa żyroskopy ST do rozpoznawania głosu i zapewnia precyzyjne śledzenie ruchów głowy w czasie rzeczywistym na potrzeby dźwięku przestrzennego, funkcję AI Conversation Awareness, która automatycznie ścisza dźwięk, gdy mówisz, oraz responsywne efekty dźwiękowe głośnika etui. Obsługuje też płynne przełączanie między maksymalnie 3 sparowanymi urządzeniami i korzysta z [AirReps Studio](https://studio.airpodsreplicas.com) (komputer) oraz aplikacji FlyCC (Android i iOS) do korektora i aktualizacji.
 
 ## Przegląd V2 {#v2-overview}
 

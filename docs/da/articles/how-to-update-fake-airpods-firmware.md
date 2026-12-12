@@ -7,7 +7,7 @@ order: 16
 # Sådan opdaterer du firmwaren på falske AirPods: trinvis vejledning
 
 ::: tip Flash direkte i Chrome eller Edge med AirReps Studio
-**[AirReps Studio](https://studio.airpodsreplicas.com)** kører direkte i Chrome eller Edge på computeren **uden app-installation** — flash tilpasset firmware på **TigerBuilder** (inkl. **Ultra** med AirPods Pro-lyde og pop op-rettelse), prøv **eksperimentel OTA-flashing til Huilian**, og finjuster 10-bånds parametrisk EQ, Sound Check Lab, ANC, bevægelser og hørehjælp til TigerBuilder, Huilian og HR. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
+**[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) kører direkte i Chrome eller Edge på computeren **uden app-installation** — flash auto-commit dual-bud FOTA og **`V310.1.865.10.ULTRA`**-firmware på **TigerBuilder** (Live Translation, 48 kHz AirPods Pro-lyde og ét-kliks gendannelse af iOS-pop op/serienummer), prøv **eksperimentel `.up` OTA-flashing til Huilian**, og få fuld FlyCC-, StarFun- og BullSuper-paritet (10-bånds EQ + Huilian SLEQ v2-flashlagring, Sound Check Lab, ANC-scener og styrkeskydere, 3×3 hørehjælp, stang-remappere og AirPods Max-kontroller). **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 I modsætning til ægte Apple AirPods, der opdateres lydløst i baggrunden via iOS, opdateres AirPods-kopier via ledsagerapps fra fællesskabet. Både **FlyCC** og **StarFun** findes til Android og i iOS App Store, selvom Android-APK'er stadig er den mest pålidelige løsning til fuld OTA-flashing på tværs af alle chipsets. Firmwareopdateringer kan løse iOS-forbindelsesproblemer, forbedre stabiliteten af aktiv støjreduktion (ANC) eller afhjælpe forbindelsesafbrydelser.
@@ -53,7 +53,7 @@ Hvis du flasher en firmwarefil, der er beregnet til en Airoha-chip, på et Huili
 7. Luk opladningsetuiets låg, og lad etuiet stå urørt i 60 sekunder, så mikrokontrollerne kan genstarte.
 
 ::: warning Bemærkning om Pro 3 V7 TB-firmware
-Efter en firmwareopdatering i FlyCC på **AirPods Pro 3 V7 TB** forsvinder iOS-pop op-vinduet og serienummeret, og de skal tilføjes igen i FlyCC-appen. V7 Huilian (StarFun) er ikke berørt.
+Efter en standard firmwareopdatering i FlyCC på **AirPods Pro 3 V7 TB** forsvinder iOS-pop op-vinduet og serienummeret, og de skal tilføjes igen. Gendan begge med ét klik direkte i Chrome eller Edge med **[AirReps Studio](https://studio.airpodsreplicas.com)** — som også inkluderer fællesskabets **`V310.1.865.10.ULTRA`**-firmware med Live Translation, gendannet pop op og 48 kHz AirPods Pro-lyde — eller brug [FlyCC](/da/useful-apps#tigerbuilder) på Android / det gratis Mac/Windows CLI-værktøj: [Slå iOS-pop op-vinduet til eller fra](/da/articles/airpods-popup-toggle). V7 Huilian (StarFun) er ikke berørt.
 :::
 
 ### Metode B: CloudCC-løsning (TigerBuilder)

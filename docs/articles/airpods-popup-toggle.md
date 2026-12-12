@@ -1,6 +1,6 @@
 ---
 title: "Turn the iOS AirPods Popup On or Off, or Change the Serial"
-description: "The iOS pairing popup is a firmware flag, not an app feature. Here's how to remove it or get it back — with FlyCC, or with a free Mac/Windows tool if you don't have Android."
+description: "The iOS pairing popup is a firmware flag on Pro 3 V7 TB. Restore both popup and serial in one click with AirReps Studio (or flash ULTRA firmware), or use FlyCC / CLI tool."
 category: "Using your reps"
 order: 18
 ---
@@ -8,7 +8,7 @@ order: 18
 # Turn the iOS AirPods Popup On or Off (or Change the Serial)
 
 ::: tip Easiest Option: Use AirReps Studio in Chrome or Edge
-No Android phone or terminal commands needed: **[AirReps Studio](https://studio.airpodsreplicas.com)** lets you manage the iOS popup and flash **Ultra** custom firmware (with AirPods Pro chimes & popup fix) straight in Chrome or Edge on desktop — plus 10-band parametric EQ, Sound Check Lab, and ANC/gestures/hearing assistance for TigerBuilder, Huilian & HR. **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
+No Android phone or terminal commands needed: **[AirReps Studio](https://studio.airpodsreplicas.com)** restores both the iOS popup and serial number in one click straight in Chrome or Edge on desktop — and includes the community **`V310.1.865.10.ULTRA`** firmware (Live Translation, 48 kHz AirPods Pro chimes & restored popup) plus full `v1.1.0` FlyCC, StarFun & BullSuper parity. **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 The animated "AirPods connected" popup on iPhone is real on most replicas — but it's not to everyone's taste. Some people want it gone (it draws attention, or it keeps firing on a device they don't want it on). Others lost it after a FlyCC firmware update, got a pair without it, or are stuck because a previous owner turned it off and they can't get it back. Good news: **it's just a firmware setting you can flip**, and it works in both directions.
@@ -17,12 +17,12 @@ The animated "AirPods connected" popup on iPhone is real on most replicas — bu
 This page is about the **AirPods Pro 3 V7 TB** (TigerBuilder / YFY firmware). The popup toggle there is a firmware flag. Other replica models expose it differently or not at all — don't assume the same switch or tool works on them.
 :::
 
-> **Quick Answer:** The popup is a flag stored in the earbuds' firmware (setting `id 3`), not a phone or app setting. Turn it **off** with the **"Popup Off"** switch in [FlyCC](/useful-apps#tigerbuilder) on Android, or with the free [airreps-popup](#no-android-a-free-mac-or-pc-tool) tool on a Mac or Windows PC. Turn it back **on** the same way. The change is saved on the buds and follows them to every phone, including iPhone.
+> **Quick Answer:** The popup is a flag stored in the earbuds' firmware (setting `id 3`), not a phone or app setting. The fastest way to restore or toggle it — and restore your serial number — is in one click inside **[AirReps Studio](https://studio.airpodsreplicas.com)** in Chrome or Edge (which also bundles the `V310.1.865.10.ULTRA` firmware with Live Translation, restored popup & 48 kHz AirPods Pro chimes). As alternatives, use the **"Popup Off"** switch in [FlyCC](/useful-apps#tigerbuilder) on Android, or the free [airreps-popup](#no-android-a-free-mac-or-pc-tool) CLI tool on Mac or Windows. The change is saved on the buds and follows them to every phone, including iPhone.
 
 Because the flag lives on the earbuds, you only change it once, on any device, then use the buds on iOS as normal. You don't need to toggle it per phone.
 
 ::: warning This is not permanent
-A firmware update can reset the popup setting (and the serial), so a pair you set up won't stay that way forever — you'll need to re-apply it after any update. Apply it again the same way you first did: the **"Popup Off"** switch in the [FlyCC app](/useful-apps#tigerbuilder), or with the free [Mac/Windows tool](#no-android-a-free-mac-or-pc-tool) below.
+A stock FlyCC firmware update can reset the popup setting (and the serial), so you'll need to re-apply it after updating. Restore both in one click in **[AirReps Studio](https://studio.airpodsreplicas.com)** (or flash `V310.1.865.10.ULTRA` there so the popup is restored out of the box), or re-apply with the **"Popup Off"** switch in [FlyCC](/useful-apps#tigerbuilder) on Android / the free [Mac/Windows CLI tool](#no-android-a-free-mac-or-pc-tool) below.
 :::
 
 ## Turn it off or on in FlyCC

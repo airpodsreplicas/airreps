@@ -12,12 +12,12 @@ Alle nuværende modeller af AirPods-kopier understøtter ændring af navn, GPS o
 
 Nyere modeller har yderligere funktioner:
 - **USB-C-opladning** (AirPods Pro 2 V5.2+, AirPods Pro 3, AirPods 4, AirPods Max V3)
-- **iCloud Connect** (AirPods Pro 2 V5.3 Huilian & V5.4, AirPods Pro 3 V6 Huilian, Pro 3 V7, AirPods 4 V2 Huilian)
+- **iCloud Connect** (AirPods Pro 2 V5.3 Huilian & V5.4 Huilian, AirPods Pro 3 V6 Huilian & V7 Huilian, AirPods 4 V2 Huilian)
 - **Tilpasset lyd** (AirPods Pro 2 V5.2+, AirPods 4 V2 Huilian & V3 TB)
-- **Samtaleopmærksomhed** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 & V6 Huilian, AirPods 4 V2 Huilian & V3 TB)
-- **Direkte oversættelse** (AirPods Pro 3 V7, V6 Huilian, Pro 3 SE)
-- **Pulsmåling** (AirPods Pro 3 V7, Pro 3 SE)
-- **Hovedbevægelser** (AirPods Pro 2 V5.4, AirPods Pro 3 V7)
+- **Samtaleopmærksomhed** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 Huilian, V7 TB & V6 Huilian, AirPods 4 V2 Huilian & V3 TB)
+- **Direkte oversættelse** (AirPods Pro 3 V7 Huilian, V7 TB på `865.10` / `ULTRA`-firmware, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
+- **Pulsmåling** (AirPods Pro 3 V7 Huilian & V7 TB, Pro 3 SE)
+- **Hovedbevægelser** (AirPods Pro 2 V5.4 Huilian, AirPods Pro 3 V7 Huilian & V7 TB)
 
 ::: details Kan indstillingerne ændres med en Android-enhed?
 Hvis du bruger Android, kan du ændre alle dine indstillinger for trykstyring på en iPhone på [https://airreps.info/iossettings](https://airreps.info/iossettings). Disse ændringer burde blive overført til din Android-enhed, selvom det nogle gange ikke fungerer. Nogle producenter har også [deres egne Android-apps](/da/useful-apps), som gør det muligt at ændre disse indstillinger og mere på Android-enheder. Se vores artikel om [AirPods-kopier på Android](/da/articles/airpods-replicas-on-android) for at få det fulde overblik over Android – parring, apps og særlige forhold.

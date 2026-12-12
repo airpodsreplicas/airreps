@@ -28,7 +28,7 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 | **Switch between devices** | 3 devices | iCloud Connect | 2 devices | 1 device |
 | **Case speaker** | ✅ | ✅ | ✅ | Basic |
 | **Stem controls** | Force Touch | Force Touch | Force Touch | Touch |
-| **App for EQ & settings** | [FlyCC](/useful-apps#tigerbuilder) | StarFun | FlyCC / CloudCC | — |
+| **App for EQ & settings** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
 </div>
 
@@ -58,7 +58,7 @@ All AirPods 4 models feature: open-fit (non-in-ear) design, USB-C charging case 
 
 ## V3 Overview {#v3-overview}
 
-The V3 TigerBuilder (TB) is built on the high-performance **Airoha 1571AM** chipset and represents the premier open-ear replica available. It features dual ST bone-voiceprint gyroscopes that deliver accurate real-time head tracking for spatial audio, AI Conversation Awareness that automatically lowers audio when you speak, and responsive case speaker sound effects. It also supports seamless switching across up to 3 paired devices and uses the FlyCC app (Android & iOS) for EQ and updates.
+The V3 TigerBuilder (TB) is built on the high-performance **Airoha 1571AM** chipset and represents the premier open-ear replica available. It features dual ST bone-voiceprint gyroscopes that deliver accurate real-time head tracking for spatial audio, AI Conversation Awareness that automatically lowers audio when you speak, and responsive case speaker sound effects. It also supports seamless switching across up to 3 paired devices and uses [AirReps Studio](https://studio.airpodsreplicas.com) (desktop) and the FlyCC app (Android & iOS) for EQ and updates.
 
 ## V2 Overview {#v2-overview}
 

@@ -8,7 +8,7 @@ description: 'Vergleiche AirPods 2 Replica-Versionen nach Chip, Funktionen und f
 Diese Produktlinie wird von den Herstellern nicht mehr aktiv weiterentwickelt, da sich die Entwicklung auf neuere Modelle verlagert hat. AirPods-2-Repliken sind nach wie vor ausgezeichnete Produkte und weiterhin beliebt. Wenn du nach den neuesten Funktionen und Verbesserungen suchst, schau dir [AirPods 3](/de/version-info/airpods-3) oder [AirPods 4](/de/version-info/airpods-4) an.
 :::
 
-**Kurzurteil:** Die **V3E (Airoha 1562E)** ist die einzige noch aktiv produzierte AirPods-Gen-2-Replik – mit Verbindung zu zwei Geräten, EQ-Anpassung über die FlyCC-App, zuverlässiger Akkulaufzeit von 5–6 Stunden und solider iOS-27-Unterstützung zu einem unschlagbaren Budgetpreis. Hier findest du die [Kauf-Links für AirPods 2](/de/links/airpods-2).
+**Kurzurteil:** Die **V3E (Airoha 1562E)** ist die einzige noch aktiv produzierte AirPods-Gen-2-Replik – mit Verbindung zu zwei Geräten, EQ-Anpassung über [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/de/useful-apps#tigerbuilder), zuverlässiger Akkulaufzeit von 5–6 Stunden und solider iOS-27-Unterstützung zu einem unschlagbaren Budgetpreis. Hier findest du die [Kauf-Links für AirPods 2](/de/links/airpods-2).
 
 <span class="pick-buy">Kaufe die V3E bei [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -30,7 +30,7 @@ Preise der Händler vom 26. November 2026; aktuelle Preise findest du unter den 
 | **Klang** | Abgestimmt und ausgewogen | Ausgewogen | Standard | Einfach |
 | **Kabelloses Laden** | ✅ | ✅ | Einfach | ❌ Nur kabelgebunden |
 | **Gehäuse und Scharnier** | Galvanisiertes Metall | Metallscharnier | Metallscharnier | Einfach / Kunststoff |
-| **App für EQ und Einstellungen** | FlyCC / CloudCC | FlyCC | — | — |
+| **App für EQ und Einstellungen** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/de/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — | — |
 | **iOS-Unterstützung** | iOS 27 | iOS 27 | iOS 27 | Einfach |
 
 </div>

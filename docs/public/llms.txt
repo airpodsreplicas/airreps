@@ -6,13 +6,13 @@ AirReps helps people make informed purchasing decisions about AirPods replicas. 
 
 Full single-file reference for LLMs: https://airpodsreplicas.com/llms-full.txt
 
-Last updated: 2026-11-26
+Last updated: 2026-12-12
 
 ## Guide
 
 - [Ultimate Guide Overview](https://airpodsreplicas.com/introduction/overview): Start here. Covers what replica AirPods are, why people buy them, current top picks, and what to expect.
 - [Features](https://airpodsreplicas.com/introduction/features): ANC, Spatial Audio, in-ear detection, tap controls, iCloud Connect (5 Huilian models), Live Translation, and microphone quality.
-- [Sound Quality](https://airpodsreplicas.com/introduction/sound-quality): How replica AirPods sound compared to originals and how to tune EQ in FlyCC, StarFun, and BullSuper.
+- [Sound Quality](https://airpodsreplicas.com/introduction/sound-quality): How replica AirPods sound compared to originals and how to tune EQ in AirReps Studio, FlyCC, StarFun, and BullSuper.
 - [Build Quality](https://airpodsreplicas.com/introduction/build-quality): Materials, weight, hinge quality, laser engraving, and case compatibility.
 - [Battery Life](https://airpodsreplicas.com/introduction/battery-life): Expected battery life (5–8 hours per charge on current models) and charging safety.
 - [Connectivity](https://airpodsreplicas.com/introduction/connectivity): iOS popup, macOS compatibility (Huilian recommended), range, latency, multipoint, and iCloud Connect.
@@ -24,7 +24,7 @@ Last updated: 2026-11-26
 ## Version Comparisons
 
 - [General Version Info](https://airpodsreplicas.com/version-info/general): Overview of all versions, chipsets, missing features, and how to identify what you have.
-- [AirPods Pro 3](https://airpodsreplicas.com/version-info/pro#airpods-pro-3): V7 Huilian (main all-round pick, iCloud Connect, Live Translation, heart rate, head gestures), V7 TB (Airoha 1571AM, best ANC, 3-device multipoint, FlyCC), SE ($48 Jenny-exclusive, best value under $50 with strong ANC for the price), V6, and V5.5.
+- [AirPods Pro 3](https://airpodsreplicas.com/version-info/pro#airpods-pro-3): V7 Huilian (main all-round pick, iCloud Connect, smooth Mac support, Live Translation, heart rate, head gestures), V7 TB (Airoha 1571AM, best ANC, Live Translation on `865.10` / `ULTRA` firmware, 3-device multipoint, AirReps Studio / FlyCC), SE ($48 Jenny-exclusive, best value under $50 with strong ANC for the price), V6, and V5.5.
 - [AirPods Pro 2](https://airpodsreplicas.com/version-info/pro#airpods-pro-2): V5.3 TB (best Pro 2, 34.5 dB avg / 41 dB peak ANC), V5.4 Huilian (iCloud Connect), V5.3 Huilian, V5.3 Lite, and V5.2 TB. For a tailored pick, take the [quiz](https://airpodsreplicas.com/quiz) or read [AirPods Pro 2 vs AirPods Pro 3](https://airpodsreplicas.com/articles/airpods-pro-2-vs-airpods-pro-3).
 - [AirPods Pro](https://airpodsreplicas.com/version-info/pro#airpods-pro): First-gen Pro replicas (discontinued by trusted sellers).
 - [AirPods 4](https://airpodsreplicas.com/version-info/airpods#airpods-4): Open-ear design with ANC — V3 TB ($52–53, Airoha 1571AM), V2 Huilian ($39–42, iCloud Connect), and V2 TB ($29–30).
@@ -48,10 +48,10 @@ Last updated: 2026-11-26
 
 ## Articles
 
-- [AirReps Studio: Free Browser App for AirPods Replicas](https://airpodsreplicas.com/articles/airreps-studio): Free, open-source browser app in desktop Chrome or Edge (`https://studio.airpodsreplicas.com`) replacing FlyCC, StarFun, and BullSuper — custom Ultra firmware (`V310.1.865.10.ULTRA` with 48 kHz AirPods Pro chimes & iOS popup restore), 10-band live parametric EQ, Acoustic Sound Check Lab, ANC/gestures/hearing assistance, and experimental Huilian `.up` OTA flashing.
+- [AirReps Studio: Free Browser App for AirPods Replicas](https://airpodsreplicas.com/articles/airreps-studio): Free, open-source browser app in desktop Chrome or Edge (`https://studio.airpodsreplicas.com`) with `v1.1.0` full parity for FlyCC (TigerBuilder/Airoha), StarFun (Huilian), and BullSuper (HR) — auto-commit dual-bud FOTA & `V310.1.865.10.ULTRA` firmware (Live Translation, 48 kHz AirPods Pro chimes & one-click iOS popup/serial restore), 10-band live PEQ (4 TB slots) & Huilian SLEQ v2 flash save/read, Acoustic Sound Check Lab, FlyCC ANC scenes & AirPods Max controls, Huilian 3×3 Hearing Assistance & stem remapper, HR ANC/Transparency strength sliders & head gestures, live charging rings, NVKEY Lab, and experimental Huilian `.up` OTA flashing.
 - [Best AirPods Replicas (2026)](https://airpodsreplicas.com/articles/best-airpods-replicas): Top community-verified picks across every model and budget — Pro 3 V7 Huilian, V7 TB, SE, Pro 2 V5.3 TB, AirPods 4 V3 TB, and Max V3 TB.
 - [AirPods 4 Replicas: V3 TB vs V2 Huilian vs V2 TB](https://airpodsreplicas.com/articles/airpods-4-v3-vs-v2): Side-by-side comparison of every stocked AirPods 4 replica by open-ear ANC, iCloud Connect, spatial audio, and price.
-- [AirPods Pro 3 V7 Huilian vs V7 TB](https://airpodsreplicas.com/articles/airpods-pro-3-v7-huilian-vs-v7-tb): Same price ($67–68), ANC and sensors, but iCloud Connect, Live Translation and StarFun on Huilian vs 3-device multipoint and FlyCC (with firmware popup caveat, fixable with FlyCC on Android or a free Mac/Windows tool) on TB.
+- [AirPods Pro 3 V7 Huilian vs V7 TB](https://airpodsreplicas.com/articles/airpods-pro-3-v7-huilian-vs-v7-tb): Same price ($67–68), sensors, and Live Translation on both (`865.10` / `ULTRA` firmware on V7 TB), vs iCloud Connect & smooth Mac support on Huilian and Best ANC, 3-device multipoint & AirReps Studio / FlyCC (one-click popup & serial restore + `ULTRA` firmware) on TB.
 - [Do Fake AirPods Work With Find My?](https://airpodsreplicas.com/articles/do-fake-airpods-work-with-find-my): No replica at any price works with Apple's encrypted Find My network, and firmware updates can't add it — what works instead and how Find My spots fakes.
 - [StarFun APK Guide](https://airpodsreplicas.com/articles/starfun-app-guide): Android APK and iOS App Store companion app for Huilian replicas (Pro 3 V7/V6 Huilian, Pro 2 V5.4/V5.3 Huilian, AirPods 4 V2 Huilian) — EQ tuning and safe firmware updates.
 - [How to Tell if AirPods Are Fake](https://airpodsreplicas.com/articles/how-to-spot-fake-airpods): 10 checks that catch fake AirPods — Find My, serial numbers, firmware, packaging, chip-detection apps, and price sanity.
@@ -67,7 +67,7 @@ Last updated: 2026-11-26
 - [Do Fake AirPods Work With New iPhones?](https://airpodsreplicas.com/articles/do-fake-airpods-work-with-new-iphone): The popup still works across iOS 27; what varies is the version you buy, not the phone.
 - [AirPods Max Dupe](https://airpodsreplicas.com/articles/airpods-max-dupe): What the over-ear replica copies, what it gives up against retail, and whether it's worth it over in-ear replicas.
 - [FlyCC APK Guide](https://airpodsreplicas.com/articles/flycc-app-guide): How to configure and tune Airoha/TigerBuilder AirPods replicas with FlyCC (Android & iOS) — custom 10-band EQ, force sensor sensitivity, and OTA updates.
-- [Turn the iOS AirPods Popup On or Off (FlyCC & Mac/PC Tool)](https://airpodsreplicas.com/articles/airpods-popup-toggle): Remove or restore the iPhone pairing popup and change the serial number on the Pro 3 V7 TB — the FlyCC "Popup Off" switch, or a free Mac/Windows tool if you don't have Android; both are firmware values you re-apply after updates.
+- [Turn the iOS AirPods Popup On or Off (AirReps Studio, FlyCC & CLI Tool)](https://airpodsreplicas.com/articles/airpods-popup-toggle): Restore or toggle the iPhone pairing popup and serial number on the Pro 3 V7 TB in one click with AirReps Studio (or flash `V310.1.865.10.ULTRA` firmware with Live Translation, restored popup & 48 kHz chimes), or use FlyCC on Android / the free Mac/Windows CLI tool.
 - [AirPods Pro 2 vs AirPods Pro 3 Replicas](https://airpodsreplicas.com/articles/airpods-pro-2-vs-airpods-pro-3): Mature Pro 2 V5.3 TB & V5.4 Huilian vs Pro 3 V7 Huilian, V7 TB & SE — noise cancelling, heart rate sensors, iCloud Connect, and purchasing verdict.
 - [AirPods Max V3 vs V3P](https://airpodsreplicas.com/articles/airpods-max-v3-vs-v3p): Genuine CNC aluminum ear cups (Airoha 1562AE) vs plastic-steel build (Airoha 1561M) — is the upgrade justified.
 - [How to Update Fake AirPods Firmware](https://airpodsreplicas.com/articles/how-to-update-fake-airpods-firmware): Safe flashing walkthrough for FlyCC (Airoha/TB) and StarFun (Huilian), with CloudCC as deprecated workaround — pre-update safety checklist and brick prevention.
@@ -81,7 +81,7 @@ Last updated: 2026-11-26
 
 ## Tools
 
-- [AirReps Studio](https://studio.airpodsreplicas.com): Free, open-source desktop browser companion app (Chrome/Edge) for TigerBuilder (Airoha), Huilian, and HR replicas — custom firmware, iOS popup restore, 10-band parametric EQ, Sound Check Lab, ANC, gestures, and hearing assistance with zero installs.
+- [AirReps Studio](https://studio.airpodsreplicas.com): Free, open-source desktop browser companion app (Chrome/Edge) with `v1.1.0` full parity for TigerBuilder (FlyCC), Huilian (StarFun), and HR (BullSuper) — auto-commit dual-bud FOTA & `ULTRA` firmware, one-click iOS popup & serial restore, 10-band live EQ & Huilian SLEQ v2 flash save, Sound Check Lab, ANC scenes & strength sliders, 3×3 Hearing Assistance, AirPods Max controls, stem remappers, live charging rings, NVKEY Lab, and experimental Huilian OTA with zero installs.
 - [Useful Apps](https://airpodsreplicas.com/useful-apps): Launch AirReps Studio or download FlyCC (Android & iOS, TigerBuilder/Airoha), StarFun (Android & iOS, Huilian), CloudCC (deprecated workaround), BullSuper & G&Link (HR), HBluetooth (BES), and KKX.
 - [Quiz](https://airpodsreplicas.com/quiz): Interactive quiz to find the best replica for your needs, devices, and budget.
 

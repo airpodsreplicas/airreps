@@ -27,7 +27,7 @@ Os preços são os cobrados pelos vendedores em 26 de novembro de 2026; veja os 
 | **Áudio espacial com rastreamento da cabeça** | ✅ | ❌ | ✅² | ❌ |
 | **Bateria** | 20 h¹ | 20 h¹ | Não verificado | Não verificado |
 | **Alternância entre dispositivos** | 2 dispositivos | 1 dispositivo | 2 dispositivos² | 1 dispositivo |
-| **App para equalização e atualizações** | FlyCC | FlyCC | Depende do chip | FlyCC |
+| **App para equalização e atualizações** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | Depende do chip | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 | **Porta de carregamento** | USB-C | USB-C | USB-C ou Lightning | Lightning ou USB-C |
 
 </div>
@@ -80,7 +80,7 @@ Os vendedores anunciam a V3 Metal como **Max V3 TB**. É a réplica topo de linh
 - **Áudio espacial com rastreamento da cabeça:** sim
 - **Modo de transparência:** natural
 - **Alternância:** entre 2 dispositivos
-- **App para equalização e atualizações:** FlyCC (Android e iOS); consulte o [guia do FlyCC](/pt/articles/flycc-app-guide)
+- **App para equalização e atualizações:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop, incluindo controles da Coroa Digital, ciclo do botão ANC e Headset Style) e FlyCC (Android e iOS); consulte o [guia do FlyCC](/pt/articles/flycc-app-guide)
 - **Bateria:** 20 horas, conforme anunciado pelo vendedor
 
 <span class="pick-buy">Compre a Max V3 TB na [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
@@ -95,7 +95,7 @@ A V3P é a versão mais barata, vendida pela Earhive e pela Jenny. Ela tem uma c
 - **Áudio espacial com rastreamento da cabeça:** não
 - **Modo de transparência:** decente
 - **Alternância:** 1 dispositivo
-- **App para equalização e atualizações:** FlyCC (Android e iOS)
+- **App para equalização e atualizações:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop) e FlyCC (Android e iOS)
 - **Bateria:** 20 horas, conforme anunciado pelo vendedor
 
 <span class="pick-buy">Compre a V3P na [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
@@ -123,5 +123,5 @@ Não. A Max V3 TB é compatível com multiponto Bluetooth padrão entre 2 dispos
 :::
 
 ::: details Qual app funciona com os AirPods Max V3 TB?
-Use o **FlyCC** (disponível para Android e na App Store do iOS) para equalização e atualizações; consulte [Apps úteis](/pt/useful-apps) e o [guia do FlyCC](/pt/articles/flycc-app-guide).
+Use o **[AirReps Studio](https://studio.airpodsreplicas.com)** no Chrome ou Edge para desktop (incluindo Coroa Digital, ciclo do botão ANC, Headset Style, EQ de 10 bandas e ferramentas de firmware) ou o **FlyCC** no Android e na App Store do iOS; consulte [Apps úteis](/pt/useful-apps) e o [guia do FlyCC](/pt/articles/flycc-app-guide).
 :::

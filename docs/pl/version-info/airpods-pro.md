@@ -26,7 +26,7 @@ Kliknij nazwę wersji, aby przeczytać opinie społeczności. V4.9 występowała
 | **Tryb kontaktu** | Naturalny | Ulepszony | Podstawowy | Podstawowy |
 | **Dźwięk przestrzenny ze śledzeniem ruchów głowy** | ✅ | ❌ | ✅ | ❌ |
 | **Przełączanie między urządzeniami** | 2 urządzenia | 1 urządzenie | 1 urządzenie | 1 urządzenie |
-| **Aplikacja do korektora i aktualizacji** | FlyCC / CloudCC | — | Zależnie od układu | — |
+| **Aplikacja do korektora i aktualizacji** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pl/useful-apps#tigerbuilder) / BullSuper | — | [AirReps Studio](https://studio.airpodsreplicas.com) / zależnie od układu | — |
 | **Obsługa iOS** | iOS 27 | iOS 27 | Podstawowa | Podstawowa |
 
 </div>

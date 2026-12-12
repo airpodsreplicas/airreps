@@ -13,7 +13,7 @@ Begge familier er gode køb. Pro 2-serien har gennemgået batchrevisioner i åre
 > **Kort svar:** Hvis du i 2026 skal vælge mellem falske AirPods Pro 2 og Pro 3, er vores primære anbefaling til de fleste **AirPods Pro 3 V7 Huilian** ($67–68): Pro 3-formfaktoren, AI Hybrid ANC (~38–42 dB), iCloud Connect, en optisk pulssensor, hovedbevægelser, Live Translation og understøttelse af StarFun-appen. Vælg **Pro 3 V7 TB** ($67–68) for den **bedste ANC** samlet set samt multipoint til 3 enheder og FlyCC, den Jenny-eksklusive **Pro 3 SE** ($48) som det bedste køb under $50 med stærk ANC til prisen, eller **AirPods Pro 2 V5.3 TB** ($55–57) som den mest gennemmodne AirPods Pro 2-kopi med ægte ANC (34.5 dB i gennemsnit / 41 dB i spidsbelastning; vælg V5.4 Huilian til $58 for iCloud Connect). Tag [quizzen på 1 minut](/da/quiz) for at finde det bedste match til din telefon eller Mac, og brug den verificerede [oversigt over købsmuligheder](/da/links/info) for at undgå kopier af sælgeres domæner.
 
 ::: tip Gennemmoden kontra nyeste
-AirPods Pro 2-kopiøkosystemet er på sit højeste modenhedsniveau. AirPods Pro 3-familien, anført af flagskibet V7 (bygget af Huilian og TigerBuilder), byder på den nyeste hardware: pulsmåling, hovedbevægelser og Live Translation på Huilian og SE. Gennemgangen nedenfor viser, hvilken der passer til dig.
+AirPods Pro 2-kopiøkosystemet er på sit højeste modenhedsniveau. AirPods Pro 3-familien, anført af flagskibet V7 (bygget af Huilian og TigerBuilder), byder på den nyeste hardware: pulsmåling, hovedbevægelser og Live Translation (på tværs af V7 Huilian, V7 TB på `865.10` / `ULTRA`-firmware, V6 Huilian og SE). Gennemgangen nedenfor viser, hvilken der passer til dig.
 :::
 
 ## Vigtige specifikationer på et øjeblik
@@ -24,7 +24,7 @@ AirPods Pro 2-kopiøkosystemet er på sit højeste modenhedsniveau. AirPods Pro 
 | **Primært chipsæt** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Aktiv støjreduktion** | 34.5 dB i gennemsnit, 41 dB i spidsbelastning (V5.3 TB); ~35–38 dB (V5.4) | Bedste ANC samlet set (V7 TB); meget stærk ~38–42 dB (V7 HL & SE) |
 | **Skift mellem flere enheder** | 3 enheder (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL); 3 enheder (V7 TB); 1 enhed (SE) |
-| **Særlig hardware** | Force touch og lydstyrkeregulering med swipe; hovedbevægelser (V5.4) | Pulssensor (V7 & SE), hovedbevægelser (V7), Live Translation (V7 HL, V6 HL, SE) |
+| **Særlig hardware** | Force touch og lydstyrkeregulering med swipe; hovedbevægelser (V5.4) | Pulssensor (V7 & SE), hovedbevægelser (V7), Live Translation (V7 HL, V7 TB på `865.10`/`ULTRA`, V6 HL, SE) |
 | **Batteritid for øretelefonerne** | 6–8 timer (V5.3 TB) / 4.5–6 timer (V5.4) | ~7 timer oplyst (V7) |
 | **Port på opladningsetuiet** | USB-C | USB-C |
 
@@ -41,7 +41,7 @@ Pro 3-kopierne introducerer flere nye hardwarefunktioner:
 
 - **Pulssensor**: Findes på V7 og SE. På SE er sensoren upræcis (måler 15–20 slag i minuttet forkert) og bør betragtes som ren nysgerrighed. På V7 reagerer målingerne hurtigere via den optiske sensor, men er stadig langsommere end dedikerede fitnesstrackere.
 - **Styring med hovedbevægelser**: V7 lader dig nikke med hovedet for at besvare indgående opkald eller ryste på hovedet for at afvise dem. Det fungerer overraskende godt i praksis.
-- **Live Translation**: Findes på **Pro 3 V7 Huilian, V6 Huilian og SE** (ikke V7 TB). De udløser iOS-pop op-vinduer med oversættelsesforslag eller sender lyd videre via en ledsagerapp, så du hurtigt får adgang til oversættelse af samtalelyd.
+- **Live Translation**: Findes på **Pro 3 V7 Huilian, V7 TB (på `865.10` / `ULTRA`-firmware med en Apple Intelligence-kompatibel iPhone), V6 Huilian og SE**. Opdatering af en V7 TB til `V310.1.865.10.ULTRA` i [AirReps Studio](https://studio.airpodsreplicas.com) giver dig Live Translation sammen med det gendannede iOS-pop op-vindue og 48 kHz AirPods Pro-lyde.
 
 ## 3. Apples økosystem og iCloud Connect
 

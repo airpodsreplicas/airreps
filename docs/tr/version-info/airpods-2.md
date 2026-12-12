@@ -8,7 +8,7 @@ description: 'AirPods 2 replika sürümlerini çip, özellikler ve eksik özelli
 Geliştirme daha yeni modellere kaydığı için üreticiler bu ürün serisini artık etkin olarak güncellemiyor. AirPods 2 replikaları hâlâ mükemmel ürünler ve popüler seçenekler olmaya devam ediyor. En yeni özellikleri ve iyileştirmeleri arıyorsanız [AirPods 3](/tr/version-info/airpods-3) veya [AirPods 4](/tr/version-info/airpods-4) modellerine göz atabilirsiniz.
 :::
 
-**Kısa değerlendirme:** **V3E (Airoha 1562E)**, aktif olarak üretilmeye devam eden tek AirPods Gen 2 replikasıdır; rakipsiz bütçe dostu fiyatıyla çift cihaz bağlantısı, FlyCC uygulamasında EQ özelleştirmesi, güvenilir 5–6 saat pil ömrü ve iOS 27 desteği sunar. [AirPods 2 satın alma bağlantılarına](/tr/links/airpods-2) göz atın.
+**Kısa değerlendirme:** **V3E (Airoha 1562E)**, aktif olarak üretilmeye devam eden tek AirPods Gen 2 replikasıdır; rakipsiz bütçe dostu fiyatıyla çift cihaz bağlantısı, [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) EQ özelleştirmesi, güvenilir 5–6 saat pil ömrü ve iOS 27 desteği sunar. [AirPods 2 satın alma bağlantılarına](/tr/links/airpods-2) göz atın.
 
 <span class="pick-buy">V3E'yi [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e) üzerinden satın alın</span>
 
@@ -30,7 +30,7 @@ Satıcıların 26 Kasım 2026 tarihindeki fiyatları; güncel fiyatlar için [sa
 | **Ses** | Ayarlı ve dengeli | Dengeli | Standart | Temel |
 | **Kablosuz şarj** | ✅ | ✅ | Temel | ❌ Yalnızca kablolu |
 | **Yapı ve menteşe** | Elektrokaplama metal | Metal menteşe | Metal menteşe | Temel / plastik |
-| **EQ ve ayarlar için uygulama** | FlyCC / CloudCC | FlyCC | — | — |
+| **EQ ve ayarlar için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — | — |
 | **iOS desteği** | iOS 27 | iOS 27 | iOS 27 | Temel |
 
 </div>

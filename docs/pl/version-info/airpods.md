@@ -29,5 +29,5 @@ Wszystkie generacje standardowych replik AirPods na jednej stronie: AirPods 5, A
 :::
 
 ::: details Którą najtańszą replikę standardowych AirPods warto kupić?
-**AirPods 2 V3E** (26 $, Airoha 1562E) to najtańsza replika polecana przez społeczność. Obsługuje przełączanie między dwoma urządzeniami, ładowanie bezprzewodowe i aplikację FlyCC.
+**AirPods 2 V3E** (26 $, Airoha 1562E) to najtańsza replika polecana przez społeczność. Obsługuje przełączanie między dwoma urządzeniami, ładowanie bezprzewodowe oraz [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pl/useful-apps#tigerbuilder).
 :::

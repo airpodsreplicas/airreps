@@ -25,7 +25,7 @@ Cliquez sur le nom d’une version pour consulter les avis de la communauté.
 | **Basculement entre appareils** | 2 appareils | 2 appareils | 1 appareil | 1 appareil |
 | **Autonomie** | ~7–8 h | ~7–8 h | ~7–8 h | ~8–9 h |
 | **Recharge sans fil** | ✅ MagSafe | ✅ MagSafe | ✅ MagSafe | Qi standard |
-| **Application pour l’égaliseur et les réglages** | FlyCC / CloudCC | — | StarFun | — |
+| **Application pour l’égaliseur et les réglages** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/fr/useful-apps#tigerbuilder) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | — |
 | **Charnière** | Métal | Dépoli 1:1 | Métal | Plastique |
 
 </div>

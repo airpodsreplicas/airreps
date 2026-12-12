@@ -26,7 +26,7 @@ Topluluk yorumlarını okumak için bir sürüm adına tıklayın. V4.9, TB ve H
 | **Şeffaf mod** | Doğal | Geliştirilmiş | Temel | Temel |
 | **Kafa takibi destekli uzamsal ses** | ✅ | ❌ | ✅ | ❌ |
 | **Cihazlar arasında geçiş** | 2 cihaz | 1 cihaz | 1 cihaz | 1 cihaz |
-| **EQ ve güncellemeler için uygulama** | FlyCC / CloudCC | — | Çipe bağlı | — |
+| **EQ ve güncellemeler için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) / BullSuper | — | [AirReps Studio](https://studio.airpodsreplicas.com) / çipe bağlı | — |
 | **iOS desteği** | iOS 27 | iOS 27 | Temel | Temel |
 
 </div>
