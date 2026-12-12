@@ -33,6 +33,7 @@ export const RELATED_GUIDES: Record<string, string[]> = {
     ],
     'introduction/sellers': ['are-airpods-replicas-safe', 'airpods-replica-customs-and-vat'],
     'introduction/sound-quality': [
+        'airreps-studio',
         'flycc-app-guide',
         'starfun-app-guide',
         'airpods-replicas-vs-real',
@@ -77,6 +78,7 @@ export const RELATED_GUIDES: Record<string, string[]> = {
         'how-to-update-fake-airpods-firmware',
     ],
     'useful-apps': [
+        'airreps-studio',
         'flycc-app-guide',
         'starfun-app-guide',
         'how-to-update-fake-airpods-firmware',

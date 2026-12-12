@@ -1481,6 +1481,7 @@ function updatePageMetadata(pageData: PageData): void {
                 basePath.includes('reset') ||
                 basePath.includes('how-to-spot') ||
                 basePath.includes('how-to-update-fake-airpods-firmware') ||
+                basePath.includes('airreps-studio') ||
                 basePath.includes('flycc-app-guide') ||
                 basePath.includes('starfun-app-guide')));
     const isLinksPage = sectionSlug === 'links';
