@@ -23,7 +23,7 @@ V7 er den nyeste AirPods Pro 3-kopi, og den fås i to versioner fra to producent
 | **Pulsmåling** | ✅ | ✅ |
 | **Hovedbevægelser (nik / ryst på hovedet)** | ✅ | ✅ |
 | **Samtalebevidsthed** | ✅ | ✅ |
-| **Liveoversættelse** | ✅ | ✅ (`865.10` / `ULTRA`-firmware) |
+| **Liveoversættelse** | ✅ | ✅ <InfoTip text="Kræver opdatering til 865.10 / ULTRA-firmware via AirReps Studio (samt en iPhone med Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> (`865.10` / `ULTRA`-firmware) |
 | **Skift mellem enheder** | iCloud Connect | 3 enheder (multipoint) |
 | **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 

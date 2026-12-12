@@ -22,13 +22,13 @@ description: 'Сравните версии реплик AirPods Pro 3 (V7, SE, 
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
 | **Цена** | $67–68 | $67–68 | $48 | $43–45 | $37–38 | $27–28 |
 | **Продавцы** | Все 3 | Все 3 | Jenny | Все 3 | Все 3 | Все 3 |
-| **Всплывающее окно iOS** | ✅¹ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Всплывающее окно iOS** | ✅¹ <InfoTip text="Есть iOS-попап. Если обновление через FlyCC сбросит его, восстановите в один клик (или прошейте ULTRA) в AirReps Studio." href="https://studio.airpodsreplicas.com" linkLabel="Открыть AirReps Studio" /> | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Шумоподавление** | Лучшее ANC | Очень сильное | Очень сильное | Хорошее | Хорошее | Неплохое |
 | **Пространственное аудио с отслеживанием движений головы** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Отслеживание пульса** | ✅ | ✅ | ✅ Для любопытства² | ❌ | ❌ | ❌ |
 | **Жесты головой (кивок / покачивание)** | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | **Распознавание разговоров** | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| **Перевод в реальном времени** | ✅³ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| **Перевод в реальном времени** | ✅³ <InfoTip text="Требуется прошивка 865.10 / ULTRA через AirReps Studio (и iPhone с поддержкой Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Открыть AirReps Studio" /> | ✅ | ✅ | ✅ | ❌ | ❌ |
 | **Переключение между устройствами** | 3 устройства | iCloud Connect | 1 устройство | iCloud Connect | 2 устройства | 1 устройство |
 | **Приложение для эквалайзера и настроек** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/ru/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/ru/useful-apps#huilian) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 

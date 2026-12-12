@@ -24,7 +24,7 @@ The V7 is the newest AirPods Pro 3 replica, and it comes in two builds from two 
 | **Heart rate** | ✅ | ✅ |
 | **Head gestures (nod / shake)** | ✅ | ✅ |
 | **Conversation awareness** | ✅ | ✅ |
-| **Live translation** | ✅ | ✅ (`865.10` / `ULTRA` firmware) |
+| **Live translation** | ✅ | ✅ <InfoTip text="Needs flashing 865.10 / ULTRA firmware with AirReps Studio (plus an iPhone with Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Open AirReps Studio" /> (`865.10` / `ULTRA` firmware) |
 | **Switch between devices** | iCloud Connect | 3 devices (multipoint) |
 | **App for EQ & settings** | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 

@@ -22,13 +22,13 @@ Fiyatlar, satıcıların 26 Kasım 2026 tarihinde belirlediği fiyatlardır; gü
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
 | **Fiyat** | $67–68 | $67–68 | $48 | $43–45 | $37–38 | $27–28 |
 | **Satıcı** | 3’ü de | 3’ü de | Jenny | 3’ü de | 3’ü de | 3’ü de |
-| **iOS açılır penceresi** | ✅¹ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **iOS açılır penceresi** | ✅¹ <InfoTip text="iOS açılır penceresiyle gelir. FlyCC güncellemesi silerse AirReps Studio ile tek tıkla geri getirin (veya ULTRA yazılımını yükleyin)." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Gürültü engelleme** | En iyi ANC | Çok güçlü | Çok güçlü | İyi | İyi | İyi sayılır |
 | **Kafa takibiyle uzamsal ses** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Kalp atış hızı** | ✅ | ✅ | ✅ Gündelik kullanım² | ❌ | ❌ | ❌ |
 | **Kafa hareketleri (baş sallama / sağa sola çevirme)** | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | **Konuşma farkındalığı** | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| **Canlı çeviri** | ✅³ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| **Canlı çeviri** | ✅³ <InfoTip text="AirReps Studio ile 865.10 / ULTRA yazılımını yüklemenizi gerektirir (ayrıca Apple Intelligence destekli iPhone gerekir)." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ✅ | ✅ | ✅ | ❌ | ❌ |
 | **Cihazlar arasında geçiş** | 3 cihaz | iCloud Connect | 1 cihaz | iCloud Connect | 2 cihaz | 1 cihaz |
 | **EQ ve ayarlar uygulaması** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/tr/useful-apps#huilian) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 

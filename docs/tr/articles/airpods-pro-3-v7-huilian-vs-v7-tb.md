@@ -23,7 +23,7 @@ V7, en yeni AirPods Pro 3 replikasıdır ve iki üreticinin iki farklı modeli b
 | **Nabız ölçümü** | ✅ | ✅ |
 | **Kafa hareketleri (baş sallama / sağa sola sallama)** | ✅ | ✅ |
 | **Konuşma farkındalığı** | ✅ | ✅ |
-| **Canlı çeviri** | ✅ | ✅ (`865.10` / `ULTRA` yazılımı) |
+| **Canlı çeviri** | ✅ | ✅ <InfoTip text="AirReps Studio ile 865.10 / ULTRA yazılımını yüklemenizi gerektirir (ayrıca Apple Intelligence destekli iPhone gerekir)." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> (`865.10` / `ULTRA` yazılımı) |
 | **Cihazlar arasında geçiş** | iCloud Connect | 3 cihaz (çoklu bağlantı) |
 | **EQ ve ayarlar uygulaması** | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 

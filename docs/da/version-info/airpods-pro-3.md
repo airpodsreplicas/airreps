@@ -22,13 +22,13 @@ Priserne er dem, sælgerne tog den 26. november 2026; se [købslinks](/da/links/
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
 | **Pris** | $67–68 | $67–68 | $48 | $43–45 | $37–38 | $27–28 |
 | **Sælges af** | Alle 3 | Alle 3 | Jenny | Alle 3 | Alle 3 | Alle 3 |
-| **iOS-pop op-vindue** | ✅¹ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **iOS-pop op-vindue** | ✅¹ <InfoTip text="Leveres med iOS-popup. Hvis en FlyCC-opdatering fjerner den, kan du gendanne den med ét klik (eller flashe ULTRA-firmware) i AirReps Studio." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Støjreduktion** | Bedste ANC | Meget kraftig | Meget kraftig | God | God | Anstændig |
 | **Rumlig lyd med hovedsporing** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Pulsmåling** | ✅ | ✅ | ✅ Til lejlighedsvis brug² | ❌ | ❌ | ❌ |
 | **Hovedbevægelser (nik / ryst)** | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | **Samtaleopmærksomhed** | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| **Liveoversættelse** | ✅³ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| **Liveoversættelse** | ✅³ <InfoTip text="Kræver opdatering til 865.10 / ULTRA-firmware via AirReps Studio (samt en iPhone med Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> | ✅ | ✅ | ✅ | ❌ | ❌ |
 | **Skift mellem enheder** | 3 enheder | iCloud Connect | 1 enhed | iCloud Connect | 2 enheder | 1 enhed |
 | **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/da/useful-apps#huilian) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
