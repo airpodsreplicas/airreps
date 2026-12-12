@@ -12,12 +12,12 @@ Mevcut tüm AirPods replikası modelleri ad değiştirmeyi, GPS'i ve dokunma kon
 
 Daha yeni modeller ek özelliklere sahiptir:
 - **USB-C ile şarj** (AirPods Pro 2 V5.2+, AirPods Pro 3, AirPods 4, AirPods Max V3)
-- **iCloud Connect** (AirPods Pro 2 V5.3 Huilian ve V5.4, AirPods Pro 3 V6 Huilian, Pro 3 V7, AirPods 4 V2 Huilian)
+- **iCloud Connect** (AirPods Pro 2 V5.3 Huilian ve V5.4 Huilian, AirPods Pro 3 V6 Huilian ve V7 Huilian, AirPods 4 V2 Huilian)
 - **Uyarlanabilir Ses** (AirPods Pro 2 V5.2+, AirPods 4 V2 Huilian ve V3 TB)
-- **Konuşma Farkındalığı** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 ve V6 Huilian, AirPods 4 V2 Huilian ve V3 TB)
-- **Canlı Çeviri** (AirPods Pro 3 V7, V6 Huilian, Pro 3 SE)
-- **Kalp Atış Hızı Takibi** (AirPods Pro 3 V7, Pro 3 SE)
-- **Baş Hareketi Kontrolleri** (AirPods Pro 2 V5.4, AirPods Pro 3 V7)
+- **Konuşma Farkındalığı** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 Huilian, V7 TB ve V6 Huilian, AirPods 4 V2 Huilian ve V3 TB)
+- **Canlı Çeviri** (AirPods Pro 3 V7 Huilian, `865.10` / `ULTRA` yazılımlı V7 TB, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
+- **Kalp Atış Hızı Takibi** (AirPods Pro 3 V7 Huilian ve V7 TB, Pro 3 SE)
+- **Baş Hareketi Kontrolleri** (AirPods Pro 2 V5.4 Huilian, AirPods Pro 3 V7 Huilian ve V7 TB)
 
 ::: details Ayarlar bir Android cihaz kullanılarak değiştirilebilir mi?
 Android kullanıyorsanız, tüm dokunma ayarı değişikliklerinizi [https://airreps.info/iossettings](https://airreps.info/iossettings) adresinde bir iPhone üzerinden yapabilirsiniz. Bu değişiklikler Android cihazınıza aktarılmalıdır, ancak bazen bu gerçekleşmez. Bazı üreticilerin, bu ayarları ve daha fazlasını Android cihazlarda değiştirmenizi sağlayan [kendi Android uygulamaları](/tr/useful-apps) da vardır. Eşleştirme, uygulamalar ve farklılıklar hakkında Android'e dair tüm ayrıntılar için [Android'de AirPods replikaları](/tr/articles/airpods-replicas-on-android) makalemize bakın.

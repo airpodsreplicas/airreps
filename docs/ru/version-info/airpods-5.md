@@ -25,6 +25,7 @@ description: 'Версии реплик AirPods 5: первая — 5.1 Huilian 
 | **Защита от воды** | IP57 (наушники и кейс) |
 | **Беспроводная зарядка** | ✅ |
 | **Аккумулятор** | 5 ч, кейс заряжает наушники 3 раза |
+| **Приложение для эквалайзера и настроек** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/ru/useful-apps#huilian) |
 
 </div>
 

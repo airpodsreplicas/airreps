@@ -30,7 +30,7 @@ description: 'Сравните версии реплик AirPods Pro 2 по чи
 | **Распознавание разговора** | ✅ | ✅ | ✅ | ✅ | Версия Huilian² |
 | **Жесты головой (кивок / поворот)** | ✅ | ❌ | Заявлены¹ | ❌ | ❌ |
 | **Переключение между устройствами** | Подключение iCloud | 3 устройства | Подключение iCloud | 1 устройство | 1 устройство |
-| **Приложение для эквалайзера и настроек** | StarFun | FlyCC / CloudCC | StarFun | FlyCC / CloudCC | Зависит от чипа |
+| **Приложение для эквалайзера и настроек** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/ru/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/ru/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / зависит от чипа |
 
 </div>
 

@@ -14,8 +14,8 @@ order: 21
 
 | Kategori | En İyi Seçim | Yonga Seti | Tipik Fiyat | En Uygun Olduğu Kullanım |
 | :--- | :--- | :--- | :--- | :--- |
-| **Genel olarak en iyi (çok yönlü)** | [AirPods Pro 3 V7 Huilian](/tr/version-info/pro#v7-huilian) | Huilian 377H3 | 67–68 $ | iPhone + Mac/iPad kullanıcıları (iCloud Connect, Live Translation, StarFun) |
-| **En iyi ANC ve 3 cihazlı bağlantı** | [AirPods Pro 3 V7 TB](/tr/version-info/pro#v7-tb) | Airoha 1571AM | 67–68 $ | Taklitler arasında en iyi ANC, 3 cihazlı çoklu bağlantı (Windows/Android/iOS) ve FlyCC ayarı |
+| **Genel olarak en iyi (çok yönlü)** | [AirPods Pro 3 V7 Huilian](/tr/version-info/pro#v7-huilian) | Huilian 377H3 | 67–68 $ | iPhone + Mac/iPad kullanıcıları (iCloud Connect, sorunsuz macOS, Live Translation, AirReps Studio / StarFun) |
+| **En iyi ANC ve 3 cihazlı bağlantı** | [AirPods Pro 3 V7 TB](/tr/version-info/pro#v7-tb) | Airoha 1571AM | 67–68 $ | Taklitler arasında en iyi ANC, Live Translation (`865.10` / `ULTRA`), 3 cihazlı çoklu bağlantı ve [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) |
 | **50 $ altındaki en iyi fiyat-performans** | [AirPods Pro 3 SE](/tr/version-info/pro#se-overview) | XiaoBai | 48 $ (Jenny) | Fiyatına göre güçlü ANC ve 50 $ altında kafa takibi |
 | **En iyi AirPods Pro 2** | [AirPods Pro 2 V5.3 TB](/tr/version-info/pro#airpods-pro-2) | Airoha 1571AM | 55–57 $ | En oturmuş Pro 2, ortalama 34,5 dB / tepe 41 dB ANC, 3 cihazlı çoklu bağlantı |
 | **Mac için en iyi Pro 2** | [AirPods Pro 2 V5.4 Huilian](/tr/version-info/pro#airpods-pro-2) | Huilian 377 | 58 $ | iCloud Connect ve uyarlanabilir ses özelliklerine sahip, kendini kanıtlamış Pro 2 tasarımı |
@@ -35,7 +35,7 @@ Fiyatlar, Kasım 2026 itibarıyla güvenilir satıcıların listelemelerini yans
 
 ### 2. En iyi ANC ve 3 cihazlı çoklu bağlantı: AirPods Pro 3 V7 TB (67–68 $)
 
-**V7 TigerBuilder (TB)**, Airoha 1571AM yonga setini kullanır ve kalp atış hızı takibi, kafa hareketleri ve konuşma farkındalığının yanı sıra V7 Huilian ile aynı 67–68 $ fiyatıyla, taklit modeller arasında artık **en iyi ANC** seçeneğidir. Gürültü engelleme en önemli önceliğinizse veya **3 cihaza kadar** (Windows ya da Android dâhil) geçiş yapıyor ve 10 bantlı EQ ayarı için **FlyCC**'yi tercih ediyorsanız V7 Huilian yerine bunu seçin. İki dezavantajı var: Live Translation ve iCloud Connect desteği bulunmuyor; ayrıca FlyCC üzerinden yapılan ürün yazılımı güncellemesinden sonra iOS açılır penceresi ve seri numarası kayboluyor ve bunların uygulamaya yeniden eklenmesi gerekiyor. [V7 Huilian ve V7 TB karşılaştırmamızın tamamına](/tr/articles/airpods-pro-3-v7-huilian-vs-v7-tb) bakın.
+**V7 TigerBuilder (TB)**, Airoha 1571AM yonga setini kullanır ve kalp atış hızı takibi, kafa hareketleri, konuşma farkındalığı, **Live Translation** (Apple Intelligence uyumlu iPhone ile `865.10` / `ULTRA` yazılımında) ve V7 Huilian ile aynı 67–68 $ fiyatıyla, taklit modeller arasında artık **en iyi ANC** seçeneğidir. Gürültü engelleme en önemli önceliğinizse veya **3 cihaza kadar** (Windows ya da Android dâhil) geçiş yapıyor ve 10 bantlı EQ ayarı için **[AirReps Studio](https://studio.airpodsreplicas.com)** / **[FlyCC](/tr/useful-apps#tigerbuilder)** istiyorsanız V7 Huilian yerine bunu seçin. İki dezavantajı var: iCloud Connect yok (ve macOS entegrasyonu daha az pürüzsüz), ayrıca FlyCC üzerinden yapılan standart bir ürün yazılımı güncellemesinden sonra iOS açılır penceresi ve seri numarası kayboluyor — ancak **[AirReps Studio](https://studio.airpodsreplicas.com)** her ikisini de doğrudan Chrome/Edge'de tek tıkla geri yükler ve Live Translation, geri yüklenmiş açılır pencere ile 48 kHz AirPods Pro seslerini içeren topluluk yapımı `V310.1.865.10.ULTRA` yazılımını sunar (Android'de FlyCC veya [CLI aracı](/tr/articles/airpods-popup-toggle) da çalışır). [V7 Huilian ve V7 TB karşılaştırmamızın tamamına](/tr/articles/airpods-pro-3-v7-huilian-vs-v7-tb) bakın.
 
 <span class="pick-buy">V7 TB'yi [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb) üzerinden satın alın</span>
 
@@ -67,8 +67,8 @@ Kulak içi silikon uçları sevmiyor musunuz? **AirPods 4 V3 TB** (Airoha 1571AM
 
 `V7` ve `V5.3` gibi sürüm numaraları topluluk standartlarıdır; son ek ise içindeki üretici ve yonga setini belirtir:
 
-- **Huilian (377H3, 377, 277, 247):** **iCloud Connect** desteği sunan tek yonga ailesidir (yalnızca 5 modelde bulunur: Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 Huilian, Pro 2 V5.3 Huilian ve AirPods 4 V2 Huilian). Mac kullanıcıları için en iyisidir; **StarFun** kullanır (Android ve iOS).
-- **TigerBuilder / TB (Airoha 1571AM, 1562AE, 1563E):** Güçlü ANC'si, dayanıklı ve tere dirençli kutuları ve 2 veya 3 cihazlı Bluetooth çoklu bağlantısıyla bilinir. **FlyCC** kullanır (Android ve iOS).
+- **Huilian (377H3, 377, 277, 247):** **iCloud Connect** desteği sunan tek yonga ailesidir (yalnızca 5 modelde bulunur: Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 Huilian, Pro 2 V5.3 Huilian ve AirPods 4 V2 Huilian; artı AirPods 5.1 Huilian). Mac kullanıcıları için en iyisidir; **[AirReps Studio](https://studio.airpodsreplicas.com)** (masaüstü) ve **StarFun** (Android ve iOS) ile çalışır.
+- **TigerBuilder / TB (Airoha 1571AM, 1562AE, 1563E):** Güçlü ANC'si, dayanıklı ve tere dirençli kutuları ve 2 veya 3 cihazlı Bluetooth çoklu bağlantısıyla bilinir. **[AirReps Studio](https://studio.airpodsreplicas.com)** (masaüstü) ve **FlyCC** (Android ve iOS) ile çalışır.
 - **XiaoBai:** Jenny'ye özel Pro 3 SE modelinde kullanılır; 50 $ altında güçlü, uygun fiyatlı ANC sunar.
 - **Bluetrum (8922):** Temel ANC'ye sahip Pro 3 V5.5 gibi bütçe modellerinde kullanılır.
 - **Jieli (JL):** Rastgele pazaryerlerinde bulunan aşırı ucuz klonlardır; topluluk uygulamaları için destek sunmazlar, ANC'leri zayıftır ve bunlardan kaçınılmalıdır.

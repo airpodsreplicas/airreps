@@ -27,7 +27,7 @@ Os preços são os cobrados pelos vendedores em 26 de novembro de 2026; consulte
 | **Alternância entre dispositivos** | 3 dispositivos | Conexão via iCloud | 2 dispositivos | 1 dispositivo |
 | **Alto-falante no estojo** | ✅ | ✅ | ✅ | Básico |
 | **Controles na haste** | Force Touch | Force Touch | Force Touch | Toque |
-| **App para equalização e ajustes** | FlyCC | StarFun | FlyCC / CloudCC | — |
+| **App para equalização e ajustes** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/pt/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
 </div>
 
@@ -57,7 +57,7 @@ Todos os modelos AirPods 4 têm: design aberto (sem inserção no ouvido), estoj
 
 ## Visão geral do V3 {#v3-overview}
 
-O V3 TigerBuilder (TB) é equipado com o chipset de alto desempenho **Airoha 1571AM** e é a réplica de fones abertos mais avançada disponível. Ele conta com giroscópios duplos ST com reconhecimento de voz óssea, que proporcionam rastreamento preciso da cabeça em tempo real para áudio espacial, reconhecimento de conversas por IA, que reduz automaticamente o volume quando você fala, e efeitos sonoros responsivos no alto-falante do estojo. Também permite alternar sem interrupções entre até 3 dispositivos emparelhados e usa o app FlyCC (Android e iOS) para equalização e atualizações.
+O V3 TigerBuilder (TB) é equipado com o chipset de alto desempenho **Airoha 1571AM** e é a réplica de fones abertos mais avançada disponível. Ele conta com giroscópios duplos ST com reconhecimento de voz óssea, que proporcionam rastreamento preciso da cabeça em tempo real para áudio espacial, reconhecimento de conversas por IA, que reduz automaticamente o volume quando você fala, e efeitos sonoros responsivos no alto-falante do estojo. Também permite alternar sem interrupções entre até 3 dispositivos emparelhados e usa o [AirReps Studio](https://studio.airpodsreplicas.com) (desktop) e o app FlyCC (Android e iOS) para equalização e atualizações.
 
 ## Visão geral do V2 {#v2-overview}
 

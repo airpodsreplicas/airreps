@@ -25,6 +25,7 @@ Poniższe funkcje pochodzą z karty produktu sprzedawców dla tej wersji. Zaktua
 | **Odporność na wodę** | IP57 (słuchawki i etui) |
 | **Ładowanie bezprzewodowe** | ✅ |
 | **Bateria** | 5 godz., etui ładuje 3 razy |
+| **Aplikacja do korektora i ustawień** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/pl/useful-apps#huilian) |
 
 </div>
 

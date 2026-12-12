@@ -25,6 +25,7 @@ Os recursos abaixo foram retirados da ficha técnica dos vendedores para esta ve
 | **Resistência à água** | IP57 (fones e estojo) |
 | **Carregamento sem fio** | ✅ |
 | **Bateria** | 5 h; o estojo recarrega os fones 3 vezes |
+| **App para equalização e ajustes** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/pt/useful-apps#huilian) |
 
 </div>
 

@@ -7,7 +7,7 @@ order: 4
 # Virker AirPods-kopier med Android?
 
 ::: tip Browser-løsning til computeren: AirReps Studio
-På computeren behøver du ikke engang en Android-APK — **[AirReps Studio](https://studio.airpodsreplicas.com)** virker direkte i Chrome eller Edge til **TigerBuilder**, **Huilian** og **HR** med tilpasset firmware (inkl. **Ultra** med AirPods Pro-lyde og pop op-rettelse), 10-bånds parametrisk EQ, Sound Check Lab, ANC/bevægelser/hørehjælp og eksperimentel OTA-flashing til Huilian. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
+På computeren behøver du ikke engang en Android-APK — **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) virker direkte i Chrome eller Edge med fuld paritet for **TigerBuilder (FlyCC)**, **Huilian (StarFun)** og **HR (BullSuper)**: `V310.1.865.10.ULTRA`-firmware (Live Translation, 48 kHz AirPods Pro-lyde og ét-kliks gendannelse af pop op/serienummer), 10-bånds EQ + Huilian SLEQ v2-flashlagring, Sound Check Lab, ANC-scener og styrkeskydere, 3×3 hørehjælp, stang-remappere, AirPods Max-kontroller og eksperimentel OTA-flashing til Huilian. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 Ja. AirPods-kopier parres med Android som alle andre Bluetooth-øretelefoner — tilslut, afspil musik, besvar opkald, og juster lydstyrken. De dele af oplevelsen, der kun findes på iOS, er knyttet til Apples software, og nogle af dem kan omgås. Android understøtter også alle community-apps til ledsagende APK'er — fra FlyCC og StarFun til ældre værktøjer som CloudCC og BullSuper. Her får du det fulde overblik.

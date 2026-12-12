@@ -8,28 +8,44 @@ description: 'AirPods taklitleri için FlyCC, CloudCC, StarFun, BullSuper, HBlue
 
 **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
 
-AirPods replikalarınızı **masaüstünde doğrudan Chrome veya Edge'de** yapılandırın ve güncelleyin — **uygulama yüklemeden**. **[AirReps Studio](https://studio.airpodsreplicas.com)**, **TigerBuilder**, **Huilian** ve **HR** yonga setlerini tek bir yerde destekler:
+AirPods replikalarınızı **masaüstünde doğrudan Chrome veya Edge'de** yapılandırın ve güncelleyin — **uygulama yüklemeden**. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`), **TigerBuilder (FlyCC)**, **Huilian (StarFun)** ve **HR (BullSuper)** için masaüstünde tam özellik denkliğini tek yerde sunar:
 
-- **Özel yazılım (Custom Firmware)** — AirPods Pro sesleri ve iOS açılır pencere düzeltmesi içeren **Ultra** dahil
-- **10 bantlı parametrik EQ** ve hassas ses ayarı için **Sound Check Lab**
-- **ANC, hareketler ve işitme desteği** kontrolleri
-- Doğrudan tarayıcı üzerinden **Huilian deneysel OTA yüklemesi**
+- **Otomatik onaylı çift kulaklık FOTA ve `ULTRA` yazılımı** — `V310.1.865.10.ULTRA` (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve tek tıkla iOS açılır pencere / seri numarası kurtarma) ve deneysel Huilian `.up` OTA yüklemesi *(Kendi sorumluluğunuzda)*
+- **10 bant canlı EQ ve Sound Check Lab** — TigerBuilder'da 4 donanım flash yuvası, Huilian'da kalıcı **SLEQ v2 flash kayıt/okuma** ve HR'de dahili EQ ön ayarları
+- **Tam ANC, ses ve hareket denkliği** — FlyCC ANC sahneleri (`Traffic / Indoor / Meditation`), Kulak İçi Hassasiyet Sol/Sağ kaydırıcıları, AirPods Max kontrolleri ve Find My Buds (TB); 3×3 İşitme Desteği + Ayrı Sol/Sağ kaydırıcılar, Kişiselleştirilmiş Ses Yüksekliği ve Yüksek Sesleri Azaltma (Huilian); ANC/Şeffaflık şiddet kaydırıcıları, 4 modlu ANC döngü maskesi, Oyun Modu, Sesli Uyandırma, Baş Hareketleri ve Kutu/Sol/Sağ seri numarası yazma (HR)
+- **Canlı şarj halkaları, sap hareketi atayıcıları ve NVKEY Lab** — ayrıntılı [AirReps Studio rehberini](/tr/articles/airreps-studio) okuyun
 
 <p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">AirReps Studio'yu Aç</a></p>
 
 ---
 
-Mobil uygulama mı tercih ediyorsunuz? Replikalarınızın aygıt yazılımını güncellemek, uzamsal ses gibi yeni özellikler ekleyebilir veya kararlılıklarını artırabilir. Bunun için indirilebilen çeşitli uygulamaları kullanabilirsiniz. Ancak **bu uygulamaların çoğunun yalnızca Android cihazlarda kullanılabildiğini** unutmayın. Replikalarınızın hangi yonga setini kullandığını öğrenmek için [sürüm karşılaştırma tablolarına](/tr/version-info/general) bakın.
+Mobil uygulama mı tercih ediyorsunuz? AirPods replikalarınızın aygıt yazılımını güncellemek veya EQ ayarlamak kararlılığı artırabilir, sesi iyileştirebilir ya da büyük iOS güncellemelerinden sonra uyumluluğu düzeltebilir. İki ana mobil yardımcı uygulama — **FlyCC** (TigerBuilder / Airoha) ve **StarFun** (Huilian) — **hem Android'de hem de iOS App Store'da** mevcuttur; eski veya ikincil araçlar (CloudCC, BullSuper, KKX) ise yalnızca Android içindir.
 
-Aşağıda, indirebileceğiniz uygulamalar ve destekledikleri replika sürümleri ile yonga setleri listelenmiştir. Play Store dışındaki uygulamaları yüklemekte sorun yaşıyorsanız, ayarlarınızın Güvenlik veya Erişilebilirlik bölümünden “Bilinmeyen kaynaklardan yükle” seçeneğini etkinleştirdiğinizden emin olun. Bu uygulamalar, EQ ayarları aracılığıyla [ses kalitesini](/tr/introduction/sound-quality) ayarlamanıza da yardımcı olabilir. Bu uygulamaların nasıl kullanılacağı ve sorunlardan nasıl kaçınılacağı hakkında daha fazla bilgi için [Discord](https://airreps.link/discord) sunucumuzu ziyaret edin.
+Aşağıdaki tabloyu kullanarak yonga setinize uygun uygulamayı eşleştirin. Android'de Play Store dışındaki APK'ları yüklemek için ayarlarınızın Güvenlik veya Erişilebilirlik bölümünden **“Bilinmeyen kaynaklardan yükle”** seçeneğini etkinleştirmeniz gerekir. Bu uygulamalar ayrıca özel EQ ön ayarlarıyla [ses kalitesini](/tr/introduction/sound-quality) ayarlamanızı sağlar — [FlyCC rehberimize](/tr/articles/flycc-app-guide), [StarFun rehberimize](/tr/articles/starfun-app-guide) veya [aygıt yazılımı güncelleme rehberimize](/tr/articles/how-to-update-fake-airpods-firmware) göz atın ya da [Discord](https://airreps.link/discord) üzerinden yardım isteyin.
 
 <CommunityCta variant="apps" />
+
+## Hangi Uygulama Yonga Setime Uygun?
+
+| Yonga Seti / Üretici | Modeller | Android Uygulaması | iOS Uygulaması | Durum |
+| :--- | :--- | :--- | :--- | :--- |
+| **TigerBuilder, Huilian ve HR** (Masaüstü Web) | Tüm başlıca TB, Huilian ve HR replikaları | [AirReps Studio (Chrome/Edge)](https://studio.airpodsreplicas.com) | [AirReps Studio (Masaüstü Web)](https://studio.airpodsreplicas.com) | **Önerilen (kurulumsuz)** |
+| **TigerBuilder / Airoha** (1562AE, 1562E, 1563E, 1571AM) | Pro 3 V7 TB, V6 TB, Pro 2 V5.3 TB, V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods 2 V3E, Max V3 TB / V3P | [FlyCC APK](https://airreps.link/flycc) | [FlyCC (App Store)](https://airreps.link/iflycc) | Aktif (birincil) |
+| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Aktif (birincil) |
+| **HR** (Airoha 1562AE/E HR sürümleri) | Eski Pro 2 V5.3 HR / V5.2 HR | [BullSuper APK](https://airreps.link/bullsuperhr) | [G&Link (App Store)](https://airreps.link/gnlink) | Aktif (eski modeller) |
+| **TigerBuilder (geçici çözüm)** | FlyCC depolama izni hatası yaşayan eski TB modelleri | [CloudCC APK](https://airreps.link/cloudcc) | — | Kullanımdan kaldırıldı (yalnızca geçici çözüm) |
+| **BES** | Üretimi durmuş BES modelleri (örn. V4.8 / V1.3 / Max V2 BES) | — | [HBluetooth (App Store)](https://airreps.link/hbluetooth) | Eski |
+| **V2.5 / KKX** (Realtek 8763ESE) | AirPods Max V2.5 | [KKX APK](https://airreps.link/kkx) | — | Aktif (yalnızca Max V2.5) |
 
 ## **TigerBuilder**
 
 |[![FlyCC (Android)](/app_icon/flycc.png)](https://airreps.link/flycc) FlyCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/flycc" aria-label="FlyCC (Android) APK dosyasını indir" target="_blank" rel="noreferrer">APK dosyasını indir</a></span>| [![FlyCC (iOS)](/app_icon/flycc.png)](https://airreps.link/iflycc) FlyCC (iOS)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/iflycc" aria-label="FlyCC (iOS) uygulamasını App Store'dan indir" target="_blank" rel="noreferrer">App Store</a></span> |
 |---|---|
 | [![CloudCC (Android)](/app_icon/cloudcc.png)](https://airreps.link/cloudcc) CloudCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/cloudcc" aria-label="CloudCC (Android) APK dosyasını indir" target="_blank" rel="noreferrer">APK dosyasını indir</a></span> | ![Airoha156x (Android)](/app_icon/airoha156x.png) Airoha156x (Android) — İndirme kullanılamıyor |
+
+::: tip Pro 3 V7 TB'de iOS açılır penceresi eksik mi?
+Standart bir FlyCC yazılım güncellemesinden sonra veya bazı kutudan yeni çıkan çiftlerde iOS açılır penceresi ve seri numarası kaybolabilir. Her ikisini de doğrudan Chrome/Edge'de **[AirReps Studio](https://studio.airpodsreplicas.com)** ile tek tıkla geri getirin (Canlı Çeviri, geri yüklenmiş açılır pencere ve 48 kHz AirPods Pro seslerini içeren topluluk yapımı `V310.1.865.10.ULTRA` yazılımı da dahildir) ya da Android'de FlyCC / ücretsiz Mac ve Windows CLI aracı ile açılır pencereyi tekrar açın: [iOS açılır penceresini açma veya kapatma](/tr/articles/airpods-popup-toggle).
+:::
 
 ::: warning CloudCC kullanımdan kaldırıldı
 TigerBuilder, OTA işlevini FlyCC'ye entegre ettiğinden **CloudCC** kullanımdan kaldırılmıştır. Yalnızca depolama izni sorunuyla karşılaşırsanız geçici bir çözüm olarak kullanılmalıdır.
@@ -58,3 +74,25 @@ Airoha156x yalnızca AirPods Max V2 (Airoha 1561M) ve V3 (Airoha 1562AE) üzerin
 
 | [![KKX (Android)](/app_icon/kkx.png)](https://airreps.link/kkx) KKX (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/kkx" aria-label="KKX (Android) APK dosyasını indir" target="_blank" rel="noreferrer">APK dosyasını indir</a></span> |
 |---|
+
+::: tip Uygulama bağlanmıyor mu veya üst modele geçmek mi istiyorsunuz?
+Bu uygulamalardan hiçbiri kulaklığınızı algılamıyorsa, büyük olasılıkla düşük seviye bir Jieli klonunuz (veya orijinal Apple AirPods'unuz) vardır. Doğrulanmış bir Airoha veya Huilian modele geçmek mi istiyorsunuz? [AirPods Pro satıcı bağlantılarımıza](/tr/links/pro) göz atın veya doğru seçimi bulmak için [1 dakikalık testi](/tr/quiz) çözün.
+:::
+
+## Sıkça Sorulan Sorular
+
+::: details AirPods replikalarım için hangi uygulamayı kullanmalıyım?
+Masaüstünde Chrome veya Edge üzerinden **[AirReps Studio](https://studio.airpodsreplicas.com)** ile başlayın — uygulama kurulumu olmadan **TigerBuilder (FlyCC)**, **Huilian (StarFun)** ve **HR (BullSuper)** için tam **v1.1.0** denkliği sunar (otomatik onaylı çift kulaklık FOTA ve `ULTRA` yazılımı, tek tıkla açılır pencere ve seri numarası kurtarma, TB flash yuvaları ve Huilian SLEQ v2 flash kayıtlı 10 bant canlı EQ, Sound Check Lab, ANC sahneleri ve şiddet kaydırıcıları, 3×3 işitme desteği, sap hareketi atayıcıları, AirPods Max kontrolleri ve Huilian deneysel OTA yüklemesi). Mobilde uygulamayı yonga setinize göre seçin: TigerBuilder / Airoha modelleri için **FlyCC** (Pro 3 V7 TB, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB), Huilian modelleri için **StarFun** (Pro 3 V7/V6 Huilian, Pro 2 V5.4/V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian) ve HR modelleri için **BullSuper / G&Link**. Hangi çipe sahip olduğunuzdan emin değilseniz AirReps Studio, FlyCC ve StarFun'ı sırayla deneyin.
+:::
+
+::: details FlyCC ve StarFun iPhone'da (iOS) mevcut mu?
+Evet. Hem **FlyCC** hem de **StarFun**, Android APK'larının yanı sıra iOS App Store'da da (yukarıda bağlantıları verilmiştir) mevcuttur. Özel EQ gibi ayarlar kulaklıklara kaydedilir ve cihazlar arasında taşınır.
+:::
+
+::: details Neden hiçbir uygulama AirPods replikalarımı algılamıyor?
+Önce kulaklıkların telefonunuzun Bluetooth ayarlarında zaten eşleştirilmiş olduğundan ve Android'de “Yakındaki Cihazlar” izninin etkin olduğundan emin olun. Yine de hiçbir uygulama bağlanmıyorsa kulaklığınız ya düşük seviye bir Jieli yonga seti kullanıyordur (hiçbir topluluk uygulaması desteklemez) ya da orijinal bir Apple ürünüdür.
+:::
+
+::: details Replika AirPods aygıt yazılımımı güncellemeli miyim?
+Yalnızca bir sorun varsa — örneğin büyük bir iOS güncellemesi uyumluluk sorunlarına yol açtıysa (veya Pro 3 V7 TB'de Canlı Çeviri, 48 kHz AirPods Pro sesleri ve geri yüklenmiş iOS açılır penceresi için `V310.1.865.10.ULTRA` yüklemek istiyorsanız). Kulaklıklarınız zaten sorunsuz bağlanıyor ve iyi çalışıyorsa gereksiz bozulma (brick) riskinden kaçınmak için yazılımına dokunmayın. Pro 3 V7 TB'de standart bir FlyCC yazılım güncellemesinin iOS açılır penceresini ve seri numarasını sildiğini unutmayın — her ikisini de **[AirReps Studio](https://studio.airpodsreplicas.com)** ile tek tıkla geri yükleyin (veya orada `V310.1.865.10.ULTRA` yükleyin) ya da Android'de FlyCC / CLI aracını kullanın (bkz. [iOS açılır penceresini açma veya kapatma](/tr/articles/airpods-popup-toggle)).
+:::

@@ -29,5 +29,5 @@ Aucun de nos vendeurs de confiance ne propose actuellement de répliques des Air
 :::
 
 ::: details Quelle est la réplique des AirPods classiques la moins chère qui vaille la peine d’être achetée ?
-Les **AirPods 2 V3E** (26 $, Airoha 1562E) sont la réplique la moins chère recommandée par la communauté, avec la connexion à deux appareils, la recharge sans fil et la compatibilité avec l’application FlyCC.
+Les **AirPods 2 V3E** (26 $, Airoha 1562E) sont la réplique la moins chère recommandée par la communauté, avec la connexion à deux appareils, la recharge sans fil et la compatibilité avec [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/fr/useful-apps#tigerbuilder).
 :::

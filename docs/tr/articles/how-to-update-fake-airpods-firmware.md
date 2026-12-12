@@ -7,7 +7,7 @@ order: 16
 # Sahte AirPods Ürün Yazılımı Nasıl Güncellenir: Adım Adım Kılavuz
 
 ::: tip AirReps Studio ile Doğrudan Chrome veya Edge'den Yükleyin
-**[AirReps Studio](https://studio.airpodsreplicas.com)** masaüstünde doğrudan Chrome veya Edge içinde **uygulama yüklemeden** çalışır — **TigerBuilder** için özel yazılım yükleyin (AirPods Pro sesleri ve açılır pencere düzeltmesi içeren **Ultra** dahil), **Huilian deneysel OTA yüklemesini** deneyin ve TigerBuilder, Huilian ve HR için 10 bantlı parametrik EQ, Sound Check Lab, ANC, hareketler ve işitme desteğini ayarlayın. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
+**[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) masaüstünde doğrudan Chrome veya Edge içinde **uygulama yüklemeden** çalışır — **TigerBuilder** üzerinde otomatik onaylı çift kulaklık FOTA ve **`V310.1.865.10.ULTRA`** yazılımı yükleyin (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve tek tıkla iOS açılır pencere / seri numarası kurtarma), **Huilian deneysel `.up` OTA yüklemesini** deneyin ve tam FlyCC, StarFun ve BullSuper denkliğinden yararlanın (10 bant EQ + Huilian SLEQ v2 flash kayıt, Sound Check Lab, ANC sahneleri ve şiddet kaydırıcıları, 3×3 işitme desteği, sap hareketi atayıcıları ve AirPods Max kontrolleri). **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
 :::
 
 Arka planda iOS üzerinden sessizce güncellenen orijinal Apple AirPods'ların aksine, AirPods kopyaları topluluk tarafından geliştirilen yardımcı uygulamalarla güncellenir. Hem **FlyCC** hem de **StarFun**, Android'de ve iOS App Store'da kullanılabilir; ancak tüm yonga setlerinde tam OTA yüklemesi için Android APK'ları en güvenilir seçenek olmaya devam ediyor. Ürün yazılımını güncellemek, iOS el sıkışma hatalarını giderebilir, Aktif Gürültü Engelleme (ANC) kararlılığını artırabilir veya bağlantı kopmalarını düzeltebilir.
@@ -53,7 +53,7 @@ Airoha yongası için hazırlanmış bir ürün yazılımı dosyasını Huilian 
 7. Şarj kutusunun kapağını kapatın ve mikrodenetleyicilerin yeniden başlaması için kutuyu 60 saniye boyunca ellemeyin.
 
 ::: warning Pro 3 V7 TB ürün yazılımı notu
-**AirPods Pro 3 V7 TB** üzerinde FlyCC ile ürün yazılımı güncelledikten sonra iOS açılır penceresi ve seri numarası kaybolur; bunları FlyCC uygulamasında yeniden eklemeniz gerekir. V7 Huilian (StarFun) bu durumdan etkilenmez.
+**AirPods Pro 3 V7 TB** üzerinde FlyCC ile standart bir ürün yazılımı güncelledikten sonra iOS açılır penceresi ve seri numarası kaybolur ve yeniden eklenmeleri gerekir. Her ikisini de doğrudan Chrome/Edge'de **[AirReps Studio](https://studio.airpodsreplicas.com)** ile tek tıkla geri yükleyin — Canlı Çeviri, geri yüklenmiş açılır pencere ve 48 kHz AirPods Pro seslerini içeren topluluk yapımı **`V310.1.865.10.ULTRA`** yazılımı da dahildir — ya da Android'de [FlyCC](/tr/useful-apps#tigerbuilder) / ücretsiz Mac ve Windows CLI aracını kullanın: [iOS açılır penceresini açma veya kapatma](/tr/articles/airpods-popup-toggle). V7 Huilian (StarFun) bu durumdan etkilenmez.
 :::
 
 ### Yöntem B: CloudCC geçici çözümü (TigerBuilder)

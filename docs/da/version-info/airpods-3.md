@@ -25,7 +25,7 @@ Klik på et versionsnavn for at læse fællesskabets anmeldelser.
 | **Skift mellem enheder** | 2 enheder | 2 enheder | 1 enhed | 1 enhed |
 | **Batteri** | ~7–8 h | ~7–8 h | ~7–8 h | ~8–9 h |
 | **Trådløs opladning** | ✅ MagSafe | ✅ MagSafe | ✅ MagSafe | Grundlæggende Qi |
-| **App til EQ og indstillinger** | FlyCC / CloudCC | — | StarFun | — |
+| **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | — |
 | **Hængsel** | Metal | 1:1 frosted | Metal | Plastik |
 
 </div>

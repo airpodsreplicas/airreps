@@ -13,7 +13,7 @@ Her iki seri de iyi birer tercih. Pro 2 serisi yıllar içinde pek çok parti re
 > **Kısa yanıt:** 2026'da sahte AirPods Pro 2 ile Pro 3 arasında seçim yapıyorsanız, genel olarak ilk önerimiz **AirPods Pro 3 V7 Huilian** ($67–68): Pro 3 tasarımı, AI Hybrid ANC (~38–42 dB), iCloud Connect, optik kalp atış hızı sensörü, kafa hareketleri, Canlı Çeviri ve StarFun uygulama desteği sunuyor. Genel olarak **en iyi ANC**, 3 cihazlı çoklu bağlantı ve FlyCC için **Pro 3 V7 TB**'yi ($67–68); $50 altındaki en iyi seçenek ve fiyatına göre güçlü ANC sunan Jenny'ye özel **Pro 3 SE**'yi ($48) veya gerçek ANC'ye sahip, olgunlaşmış en iyi AirPods Pro 2 klonu olan **AirPods Pro 2 V5.3 TB**'yi ($55–57) tercih edin (iCloud Connect için $58'lık V5.4 Huilian'ı seçin). Telefonunuza veya Mac'inize uygun olanı bulmak için [1 dakikalık testi](/tr/quiz) yapın ve taklitçi satıcı alan adlarından kaçınmak için doğrulanmış [Satın Alma Bağlantıları dizinini](/tr/links/info) kullanın.
 
 ::: tip Olgunlaşmış seri mi, en yeni seri mi?
-AirPods Pro 2 replikaları ekosistemi olgunluğunun zirvesinde. Amiral gemisi V7'nin (Huilian ve TigerBuilder modelleri) öncülük ettiği AirPods Pro 3 ailesi en yeni donanımı sunuyor: Huilian ve SE modellerinde kalp atış hızı ölçümü, kafa hareketleri ve Canlı Çeviri. Aşağıdaki karşılaştırma sizin için hangisinin uygun olduğunu gösteriyor.
+AirPods Pro 2 replikaları ekosistemi olgunluğunun zirvesinde. Amiral gemisi V7'nin (Huilian ve TigerBuilder modelleri) öncülük ettiği AirPods Pro 3 ailesi en yeni donanımı sunuyor: kalp atış hızı ölçümü, kafa hareketleri ve Canlı Çeviri (V7 Huilian, `865.10` / `ULTRA` yazılımlı V7 TB, V6 Huilian ve SE modellerinde). Aşağıdaki karşılaştırma sizin için hangisinin uygun olduğunu gösteriyor.
 :::
 
 ## Temel özelliklere hızlı bakış
@@ -24,7 +24,7 @@ AirPods Pro 2 replikaları ekosistemi olgunluğunun zirvesinde. Amiral gemisi V7
 | **Ana yonga seti** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Aktif Gürültü Engelleme** | Ortalama 34.5 dB, en yüksek 41 dB (V5.3 TB); ~35–38 dB (V5.4) | Genel olarak en iyi ANC (V7 TB); çok güçlü ~38–42 dB (V7 HL ve SE) |
 | **Cihazlar arası geçiş** | 3 cihaz (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL); 3 cihaz (V7 TB); 1 cihaz (SE) |
-| **Özel donanım** | Basınca duyarlı kontrol ve kaydırmalı ses düzeyi; kafa hareketleri (V5.4) | Kalp atış hızı sensörü (V7 ve SE), kafa hareketleri (V7), Canlı Çeviri (V7 HL, V6 HL, SE) |
+| **Özel donanım** | Basınca duyarlı kontrol ve kaydırmalı ses düzeyi; kafa hareketleri (V5.4) | Kalp atış hızı sensörü (V7 ve SE), kafa hareketleri (V7), Canlı Çeviri (V7 HL, `865.10`/`ULTRA` üzerinde V7 TB, V6 HL, SE) |
 | **Kulaklık pil ömrü** | 6–8 saat (V5.3 TB) / 4.5–6 saat (V5.4) | Yaklaşık 7 saat (V7 için belirtilen) |
 | **Şarj kutusu bağlantı noktası** | USB-C | USB-C |
 
@@ -41,7 +41,7 @@ Pro 3 klonları çeşitli yeni donanım özellikleri sunuyor:
 
 - **Kalp Atış Hızı Sensörü**: V7 ve SE modellerinde bulunuyor. SE'deki sensör hassas değil (ölçümlerde 15–20 bpm sapıyor) ve yalnızca merak gidermek için kullanılmalı. V7'de optik sensör sayesinde ölçümler daha hızlı tepki veriyor, ancak özel spor takip cihazlarından hâlâ daha yavaş.
 - **Kafa Hareketleriyle Kontrol**: V7, gelen telefon aramalarını başınızı sallayarak yanıtlamanıza veya başınızı iki yana sallayarak reddetmenize olanak tanıyor. Kullanımı beklenmedik ölçüde iyi.
-- **Canlı Çeviri**: **Pro 3 V7 Huilian, V6 Huilian ve SE** modellerinde bulunuyor (V7 TB'de yok). Bu özellik, iOS çeviri istemi pencerelerini veya yardımcı uygulama üzerinden ses aktarımını tetikleyerek konuşmaları hızlıca çevirmeyi sağlıyor.
+- **Canlı Çeviri**: **Pro 3 V7 Huilian, V7 TB (Apple Intelligence uyumlu iPhone ile `865.10` / `ULTRA` yazılımında), V6 Huilian ve SE** modellerinde bulunuyor. Bir V7 TB'yi [AirReps Studio](https://studio.airpodsreplicas.com) üzerinden `V310.1.865.10.ULTRA` sürümüne güncellemek size Canlı Çeviri ile birlikte geri yüklenmiş iOS açılır penceresi ve 48 kHz AirPods Pro seslerini kazandırır.
 
 ## 3. Apple ekosistemi ve iCloud Connect
 

@@ -25,7 +25,7 @@ Clique no nome de uma versão para ler as avaliações da comunidade.
 | **Alternância entre dispositivos** | 2 dispositivos | 2 dispositivos | 1 dispositivo | 1 dispositivo |
 | **Bateria** | ~7–8 h | ~7–8 h | ~7–8 h | ~8–9 h |
 | **Carregamento sem fio** | ✅ MagSafe | ✅ MagSafe | ✅ MagSafe | Qi básico |
-| **App para equalização e configurações** | FlyCC / CloudCC | — | StarFun | — |
+| **App para equalização e configurações** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | — |
 | **Dobradiça** | Metal | Fosca 1:1 | Metal | Plástico |
 
 </div>

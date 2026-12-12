@@ -10,13 +10,13 @@ Reddit: https://airreps.link/reddit (r/AirReps)
 
 LLM'ler için tam İngilizce kaynak: https://airpodsreplicas.com/llms-full.txt
 
-Last updated: 2026-11-26
+Last updated: 2026-12-12
 
 ## Rehber
 
 - [Kapsamlı Rehbere Genel Bakış](https://airpodsreplicas.com/tr/introduction/overview): Buradan başlayın. AirPods replikalarının ne olduğunu, neden alındığını ve neler beklenebileceğini öğrenin.
 - [Özellikler](https://airpodsreplicas.com/tr/introduction/features): ANC, Spatial Audio, kulakta algılama, dokunmatik kontroller, iCloud Connect ve mikrofon kalitesi.
-- [Ses Kalitesi](https://airpodsreplicas.com/tr/introduction/sound-quality): Replikalar orijinallere kıyasla nasıl ses verir.
+- [Ses Kalitesi](https://airpodsreplicas.com/tr/introduction/sound-quality): Replikalar orijinallere kıyasla nasıl ses verir ve AirReps Studio, FlyCC, StarFun ile BullSuper'da EQ nasıl ayarlanır.
 - [Yapı Kalitesi](https://airpodsreplicas.com/tr/introduction/build-quality): Malzemeler, ağırlık, menteşe kalitesi ve kutu uyumluluğu.
 - [Pil Ömrü](https://airpodsreplicas.com/tr/introduction/battery-life): Modellere göre beklenen pil ömrü.
 - [Bağlantı](https://airpodsreplicas.com/tr/introduction/connectivity): iOS popup, macOS sorunları, menzil, gecikme ve çoklu cihaz desteği.
@@ -28,7 +28,7 @@ Last updated: 2026-11-26
 ## Sürüm Karşılaştırmaları
 
 - [Genel Sürüm Bilgisi](https://airpodsreplicas.com/tr/version-info/general): Tüm sürüm ve chipset'lere genel bakış ile sahip olduğunuzu nasıl tanımlayacağınız.
-- [AirPods Pro 3](https://airpodsreplicas.com/tr/version-info/pro#airpods-pro-3): V7 Huilian (ana öneri, iCloud Connect, Live Translation, nabız, baş hareketleri), V7 TB (Airoha 1571AM, en iyi ANC, 3 cihaz, FlyCC), SE (50 $ altı en iyi fiyat/performans, fiyatına göre güçlü ANC ~$48), V6 ve V5.5.
+- [AirPods Pro 3](https://airpodsreplicas.com/tr/version-info/pro#airpods-pro-3): V7 Huilian (ana öneri, iCloud Connect, sorunsuz Mac desteği, Live Translation, nabız, baş hareketleri), V7 TB (Airoha 1571AM, en iyi ANC, `865.10` / `ULTRA` yazılımında Live Translation, 3 cihaz, AirReps Studio / FlyCC), SE (50 $ altı en iyi fiyat/performans, fiyatına göre güçlü ANC ~$48), V6 ve V5.5.
 - [AirPods Pro 2](https://airpodsreplicas.com/tr/version-info/pro#airpods-pro-2): Sürümlerin ve yonga setlerinin karşılaştırması. Öneri için [testi](https://airpodsreplicas.com/tr/quiz) çözün.
 - [AirPods Pro](https://airpodsreplicas.com/tr/version-info/pro#airpods-pro): Birinci nesil Pro replikalar.
 - [AirPods 4](https://airpodsreplicas.com/tr/version-info/airpods#airpods-4): ANC'li open-ear tasarım.
@@ -44,6 +44,9 @@ Last updated: 2026-11-26
 - [Kalite Kontrol ve Doğrulama](https://airpodsreplicas.com/tr/ordering/qc-lc): Ürününüzü satın aldıktan sonra nasıl doğrulayacağınız.
 
 ## Makaleler
+
+- [AirReps Studio: AirPods Kopyaları İçin Ücretsiz Tarayıcı Uygulaması](https://airpodsreplicas.com/tr/articles/airreps-studio): Masaüstü Chrome veya Edge'de (`https://studio.airpodsreplicas.com`) FlyCC (TigerBuilder/Airoha), StarFun (Huilian) ve BullSuper (HR) için `v1.1.0` tam özellik denkliği sunan ücretsiz, açık kaynaklı tarayıcı uygulaması — otomatik onaylı çift kulaklık FOTA ve `V310.1.865.10.ULTRA` yazılımı (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve tek tıkla iOS açılır pencere/seri numarası kurtarma), 10 bantlı canlı PEQ (4 TB yuvası) ve Huilian SLEQ v2 flash kayıt/okuma, Acoustic Sound Check Lab, FlyCC ANC sahneleri ve AirPods Max kontrolleri, Huilian 3×3 İşitme Desteği ve sap hareketi atayıcısı, HR ANC/Şeffaflık şiddet kaydırıcıları ve baş hareketleri, canlı şarj halkaları, NVKEY Lab ve deneysel Huilian `.up` OTA yüklemesi.
+- [iOS AirPods Açılır Penceresini Açma veya Kapatma (AirReps Studio, FlyCC ve CLI Aracı)](https://airpodsreplicas.com/tr/articles/airpods-popup-toggle): Pro 3 V7 TB'de iPhone eşleştirme açılır penceresini ve seri numarasını AirReps Studio ile tek tıkla geri yükleyin veya açıp kapatın (ya da Canlı Çeviri, geri yüklenmiş açılır pencere ve 48 kHz sesler içeren `V310.1.865.10.ULTRA` yazılımını yükleyin) ya da Android'de FlyCC / ücretsiz Mac ve Windows CLI aracını kullanın.
 
 - [AirPods''un Sahte Olup Olmadığını Anlama: Gerçekten İşe Yarayan 10 Kontrol](https://airpodsreplicas.com/tr/articles/how-to-spot-fake-airpods): AirPods''un sahte olup olmadığını nasıl anlarsınız: Seri numaraları, aygıt yazılımı, ambalaj ve klonları gerçekten ortaya çıkaran kontroller.
 - [50 Doların Altındaki En İyi AirPods Kopyaları (2026)](https://airpodsreplicas.com/tr/articles/best-airpods-replicas-under-50): 50 doların altındaki en iyi AirPods kopyaları: bütçe dostu AirPods 2 ve 4, Pro 3 SE ve V5.5 seçenekleri, ödünleşimler ve uzak durulması gereken klonlar.
@@ -62,7 +65,7 @@ Last updated: 2026-11-26
 - [AirPods Max V3 ve V3P: Metal yapı için 30 dolar daha fazla ödemeye değer mi?](https://airpodsreplicas.com/tr/articles/airpods-max-v3-vs-v3p): AirPods Max V3 ve V3P replika karşılaştırması — CNC alüminyum kulaklık kapaklarına karşı plastik yapı, hibrit ANC performansı, pil ömrü ve yükseltmenin buna değip değmediği.
 - [Sahte AirPods ürünlerinin firmware’i nasıl güncellenir: Adım adım kılavuz](https://airpodsreplicas.com/tr/articles/how-to-update-fake-airpods-firmware): FlyCC, CloudCC ve Starfun kullanarak AirPods replikalarının firmware’ini güvenli bir şekilde nasıl güncellersiniz — güvenli şarj kuralları, cihazın kullanılmaz hâle gelmesini önleme ve firmware’e ne zaman dokunmamak gerektiği.
 - [Sahte AirPods Mac ile Çalışır mı? Kurulum, Ses Düzeyi Kaydırıcısı ve Çözümler](https://airpodsreplicas.com/tr/articles/fake-airpods-on-mac): AirPods replikalarını macOS''a nasıl bağlayacağınızı öğrenin — ikili ses düzeyi kaydırıcısı hatasını, iCloud geçiş davranışını ve MacBook''larda hangi yonga setinin en iyi çalıştığını düzeltin.
-- [AirPods Pro 3 V7 Huilian vs V7 TB: Hangi V7 Replikası Alınmalı?](https://airpodsreplicas.com/tr/articles/airpods-pro-3-v7-huilian-vs-v7-tb): AirPods Pro 3 V7 Huilian vs V7 TigerBuilder (TB): aynı fiyat, gürültü engelleme ve sensörler; ancak birinde iCloud Connect, canlı çeviri ve StarFun, diğerinde 3 cihazlı çoklu bağlantı ve FlyCC var.
+- [AirPods Pro 3 V7 Huilian vs V7 TB: Hangi V7 Replikası Alınmalı?](https://airpodsreplicas.com/tr/articles/airpods-pro-3-v7-huilian-vs-v7-tb): Aynı fiyat ($67–68), sensörler ve her ikisinde de Canlı Çeviri (V7 TB'de `865.10` / `ULTRA` yazılımı); Huilian'da iCloud Connect ve sorunsuz Mac desteği, TB'de ise En iyi ANC, 3 cihazlı çoklu bağlantı ve AirReps Studio / FlyCC (tek tıkla açılır pencere ve seri numarası kurtarma + `ULTRA` yazılımı).
 - [Sahte AirPods'lar Bul ile Çalışır mı?](https://airpodsreplicas.com/tr/articles/do-fake-airpods-work-with-find-my): Hiçbir AirPods replikası, fiyatı veya sürümü ne olursa olsun Apple''ın Bul ağıyla çalışmaz ve bir aygıt yazılımı güncellemesi bu özelliği ekleyemez. Replikaların bunun yerine ne yaptığı, Bul''un sahte bir ürünü nasıl ortaya çıkardığı ve satıcıların iddialarına nasıl yaklaşmanız gerektiği.
 - [StarFun APK Rehberi: Huilian AirPods Taklitleri için EQ ve Firmware](https://airpodsreplicas.com/tr/articles/starfun-app-guide): StarFun''ı Android ve iOS için nereden edinebileceğinizi, hangi Huilian AirPods taklitlerinin bu uygulamayı kullandığını, EQ''yu nasıl ayarlayıp firmware''i güvenli bir şekilde güncelleyebileceğinizi ve uygulama kulaklıklarınızı bulamadığında nelere bakmanız gerektiğini öğrenin.
 - [Best AirPods Replicas (2026) (EN)](https://airpodsreplicas.com/articles/best-airpods-replicas): All-model 2026 buying guide (Pro 3 V7 Huilian, V7 TB, SE, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB).
@@ -76,7 +79,8 @@ Last updated: 2026-11-26
 
 ## Araçlar ve Topluluk
 
-- [Faydalı Uygulamalar](https://airpodsreplicas.com/tr/useful-apps): FlyCC (Android ve iOS, TigerBuilder/Airoha), StarFun (Android ve iOS, Huilian), CloudCC, BullSuper, G&Link, HBluetooth ve KKX indirin.
+- [AirReps Studio](https://studio.airpodsreplicas.com): TigerBuilder (FlyCC), Huilian (StarFun) ve HR (BullSuper) için `v1.1.0` tam özellik denkliği sunan ücretsiz, açık kaynaklı masaüstü tarayıcı uygulaması (Chrome/Edge) — otomatik onaylı çift kulaklık FOTA ve `ULTRA` yazılımı, tek tıkla iOS açılır pencere ve seri numarası kurtarma, 10 bantlı canlı EQ ve Huilian SLEQ v2 flash kayıt, Sound Check Lab, ANC sahneleri ve şiddet kaydırıcıları, 3×3 İşitme Desteği, AirPods Max kontrolleri, sap hareketi atayıcıları, canlı şarj halkaları, NVKEY Lab ve deneysel Huilian OTA, kurulumsuz.
+- [Faydalı Uygulamalar](https://airpodsreplicas.com/tr/useful-apps): AirReps Studio'yu başlatın veya FlyCC (Android ve iOS, TigerBuilder/Airoha), StarFun (Android ve iOS, Huilian), CloudCC (kullanımdan kaldırılmış geçici çözüm), BullSuper ve G&Link (HR), HBluetooth (BES) ile KKX indirin.
 - [Test](https://airpodsreplicas.com/tr/quiz): İhtiyaçlarınıza ve bütçenize uygun en iyi replikayı bulmanız için interaktif test.
 - [Topluluk](https://airpodsreplicas.com/tr/community): Discord (73k+ üye) ve r/AirReps (73k+ üye) ne içindir, ana kanallar, yapay zeka asistanı ve güvenlik kuralları.
 - [Discord](https://airreps.link/discord): Canlı yardım için topluluğa katılın.

@@ -25,6 +25,7 @@ Les fonctionnalités ci-dessous proviennent de la fiche technique des vendeurs p
 | **Résistance à l’eau** | IP57 (écouteurs et boîtier) |
 | **Recharge sans fil** | ✅ |
 | **Batterie** | 5 h, le boîtier permet 3 recharges |
+| **Application pour l’égaliseur et les réglages** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/fr/useful-apps#huilian) |
 
 </div>
 

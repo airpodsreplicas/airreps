@@ -13,7 +13,7 @@ As duas famílias são ótimas opções. A linha Pro 2 passou por anos de revis�
 > **Resposta rápida:** Se você está escolhendo entre uma réplica dos AirPods Pro 2 e dos Pro 3 em 2026, nossa principal recomendação geral é o **AirPods Pro 3 V7 Huilian** ($67–68): formato Pro 3, ANC híbrido com IA (~38–42 dB), iCloud Connect, sensor óptico de frequência cardíaca, gestos com a cabeça, Tradução ao Vivo e compatibilidade com o app StarFun. Escolha o **Pro 3 V7 TB** ($67–68) para ter o **melhor ANC** no geral, além de multiponto para 3 dispositivos e FlyCC; o **Pro 3 SE** exclusivo da Jenny ($48), como melhor opção abaixo de $50 com ANC potente pelo preço; ou o **AirPods Pro 2 V5.3 TB** ($55–57), como o clone dos AirPods Pro 2 mais maduro e com ANC real (média de 34,5 dB / pico de 41 dB; escolha o V5.4 Huilian por $58 para ter iCloud Connect). Faça o [questionário de 1 minuto](/pt/quiz) para encontrar a opção ideal para seu celular ou Mac e use o [diretório de links de compra](/pt/links/info) verificados para evitar domínios de vendedores imitadores.
 
 ::: tip Maduro vs. mais recente
-O ecossistema de réplicas dos AirPods Pro 2 está no auge da maturidade. A família AirPods Pro 3, liderada pelo carro-chefe V7 (versões Huilian e TigerBuilder), traz o hardware mais recente: monitoramento da frequência cardíaca, gestos com a cabeça e Tradução ao Vivo nos modelos Huilian e SE. A comparação abaixo mostra qual é a opção ideal para você.
+O ecossistema de réplicas dos AirPods Pro 2 está no auge da maturidade. A família AirPods Pro 3, liderada pelo carro-chefe V7 (versões Huilian e TigerBuilder), traz o hardware mais recente: monitoramento da frequência cardíaca, gestos com a cabeça e Tradução ao Vivo (no V7 Huilian, V7 TB no firmware `865.10` / `ULTRA`, V6 Huilian e SE). A comparação abaixo mostra qual é a opção ideal para você.
 :::
 
 ## Principais especificações em resumo
@@ -24,7 +24,7 @@ O ecossistema de réplicas dos AirPods Pro 2 está no auge da maturidade. A fam�
 | **Chipset principal** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Cancelamento ativo de ruído** | Média de 34,5 dB, pico de 41 dB (V5.3 TB); ~35–38 dB (V5.4) | Melhor ANC no geral (V7 TB); muito potente, ~38–42 dB (V7 HL e SE) |
 | **Alternância entre dispositivos** | 3 dispositivos (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL); 3 dispositivos (V7 TB); 1 dispositivo (SE) |
-| **Recursos especiais de hardware** | Toque de pressão e controle de volume por deslize; gestos com a cabeça (V5.4) | Sensor de frequência cardíaca (V7 e SE), gestos com a cabeça (V7), Tradução ao Vivo (V7 HL, V6 HL, SE) |
+| **Recursos especiais de hardware** | Toque de pressão e controle de volume por deslize; gestos com a cabeça (V5.4) | Sensor de frequência cardíaca (V7 e SE), gestos com a cabeça (V7), Tradução ao Vivo (V7 HL, V7 TB em `865.10`/`ULTRA`, V6 HL, SE) |
 | **Autonomia dos fones** | 6–8 horas (V5.3 TB) / 4,5–6 horas (V5.4) | ~7 horas, segundo a especificação (V7) |
 | **Conector do estojo de recarga** | USB-C | USB-C |
 
@@ -41,7 +41,7 @@ Os clones Pro 3 introduzem várias novas funções de hardware:
 
 - **Sensor de frequência cardíaca**: presente no V7 e no SE. No SE, o sensor é impreciso (indica valores com diferença de 15–20 bpm) e deve ser visto apenas como uma curiosidade casual. No V7, as leituras respondem melhor graças ao sensor óptico, mas ainda ficam atrás das de rastreadores de atividade dedicados.
 - **Controles por gestos com a cabeça**: o V7 permite aceitar chamadas recebidas com um aceno de cabeça ou recusá-las balançando a cabeça. Na prática, funciona surpreendentemente bem.
-- **Tradução ao Vivo**: presente no **Pro 3 V7 Huilian, V6 Huilian e SE** (não no V7 TB). Eles acionam pop-ups de tradução do iOS ou o repasse de áudio pelo app complementar, permitindo acessar rapidamente a tradução de conversas em áudio.
+- **Tradução ao Vivo**: presente nos **Pro 3 V7 Huilian, V7 TB (no firmware `865.10` / `ULTRA` com um iPhone compatível com Apple Intelligence), V6 Huilian e SE**. Atualizar o V7 TB para `V310.1.865.10.ULTRA` no [AirReps Studio](https://studio.airpodsreplicas.com) oferece Tradução ao Vivo junto com o pop-up do iOS restaurado e sons dos AirPods Pro de 48 kHz.
 
 ## 3. Ecossistema Apple e iCloud Connect
 

@@ -26,6 +26,7 @@ The features below come from the sellers' spec sheet for this version. We will u
 | **Water resistance** | IP57 (earbuds and case) |
 | **Wireless charging** | ✅ |
 | **Battery** | 5 h, case recharges 3 times |
+| **App for EQ & settings** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/useful-apps#huilian) |
 
 </div>
 

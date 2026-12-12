@@ -7,7 +7,7 @@ order: 13
 # Przewodnik po FlyCC APK: jak konfigurować i dostrajać repliki AirPods z układami Airoha
 
 ::: tip Wypróbuj AirReps Studio — bez instalacji w przeglądarce
-Na komputerze nie musisz instalować plików APK: **[AirReps Studio](https://studio.airpodsreplicas.com)** działa bezpośrednio w **Chrome lub Edge** dla **TigerBuilder**, **Huilian** i **HR** — niestandardowe oprogramowanie (w tym **Ultra** z dźwiękami AirPods Pro i poprawką pop-up), 10-pasmowy korektor parametryczny, Sound Check Lab oraz ustawienia ANC, gestów i wspomagania słuchu. **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
+Na komputerze nie musisz instalować plików APK: **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) działa bezpośrednio w **Chrome lub Edge** z pełną zgodnością z FlyCC, StarFun i BullSuper — dwusłuchawkowe FOTA z automatycznym zatwierdzaniem i firmware **`V310.1.865.10.ULTRA`** (tłumaczenie na żywo, dźwięki AirPods Pro 48 kHz i przywracanie okienka/numeru seryjnego jednym kliknięciem), 10-pasmowy live PEQ (4 sloty flash), sceny ANC z FlyCC (`Traffic / Indoor / Meditation`), suwaki czułości czujnika w uchu L/P, sterowanie AirPods Max, Sound Check Lab i NVKEY Lab. **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 FlyCC to niezbędna aplikacja towarzysząca do replik AirPods z **układami Airoha** (w tym Airoha 1562AE, 1562E, 1562F i 1571AM). Ponieważ natywne ustawienia iOS firmy Apple udostępniają tylko podstawowe opcje sterowania, FlyCC zapewnia dostęp do funkcji samego układu: niestandardowe strojenie parametrycznego korektora, kalibrację czujników dotykowych, regulację balansu aktywnej redukcji szumów (ANC) i wgrywanie oprogramowania sprzętowego OTA.
@@ -71,7 +71,7 @@ FlyCC może wgrywać zaktualizowane pliki oprogramowania sprzętowego, aby napra
 5. Po zakończeniu pozostaw słuchawki w zamkniętym etui na 60 sekund, zanim sparujesz je ponownie.
 
 ::: warning Uwaga dotycząca Pro 3 V7 TB
-W przypadku **AirPods Pro 3 V7 TB** po aktualizacji oprogramowania sprzętowego w FlyCC wyskakujące okienko iOS oraz numer seryjny znikają i trzeba je ponownie dodać w aplikacji FlyCC. Problem nie dotyczy wersji V7 Huilian (StarFun).
+W przypadku **AirPods Pro 3 V7 TB** po standardowej aktualizacji oprogramowania sprzętowego w FlyCC wyskakujące okienko iOS oraz numer seryjny znikają i trzeba je ponownie dodać. Przywróć oba jednym kliknięciem prosto w Chrome/Edge za pomocą **[AirReps Studio](https://studio.airpodsreplicas.com)** (które zawiera też społecznościowe oprogramowanie `V310.1.865.10.ULTRA` z tłumaczeniem na żywo, przywróconym okienkiem i dźwiękami AirPods Pro 48 kHz) lub użyj FlyCC na Androidzie / bezpłatnego narzędzia CLI dla Mac/Windows — zobacz [Włącz lub wyłącz wyskakujące okienko iOS](/pl/articles/airpods-popup-toggle). Problem nie dotyczy wersji V7 Huilian (StarFun).
 :::
 
 Aby poznać szczegółowy przewodnik po bezpiecznym wgrywaniu oprogramowania sprzętowego do replik z różnymi układami, przeczytaj artykuł [Jak zaktualizować oprogramowanie sprzętowe podrobionych AirPods](/pl/articles/how-to-update-fake-airpods-firmware).

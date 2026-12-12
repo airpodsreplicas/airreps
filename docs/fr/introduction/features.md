@@ -15,7 +15,7 @@ Les modèles plus récents proposent des fonctionnalités supplémentaires :
 - **Connexion iCloud** (AirPods Pro 2 V5.3 Huilian et V5.4, AirPods Pro 3 V6 Huilian, Pro 3 V7, AirPods 4 V2 Huilian)
 - **Audio adaptatif** (AirPods Pro 2 V5.2+, AirPods 4 V2 Huilian et V3 TB)
 - **Détection des conversations** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 et V6 Huilian, AirPods 4 V2 Huilian et V3 TB)
-- **Traduction en direct** (AirPods Pro 3 V7, V6 Huilian, Pro 3 SE)
+- **Traduction en direct** (AirPods Pro 3 V7 Huilian, V7 TB sous firmware `865.10` / `ULTRA`, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
 - **Suivi de la fréquence cardiaque** (AirPods Pro 3 V7, Pro 3 SE)
 - **Commandes par mouvements de tête** (AirPods Pro 2 V5.4, AirPods Pro 3 V7)
 

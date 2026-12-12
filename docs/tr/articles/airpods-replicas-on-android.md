@@ -7,7 +7,7 @@ order: 4
 # AirPods replikaları Android ile çalışır mı?
 
 ::: tip Masaüstü Tarayıcı Seçeneği: AirReps Studio
-Bilgisayarda bir Android APK'sına bile ihtiyacınız yok — **[AirReps Studio](https://studio.airpodsreplicas.com)**, **TigerBuilder**, **Huilian** ve **HR** için doğrudan Chrome veya Edge üzerinde çalışır; özel yazılım (AirPods Pro sesleri ve açılır pencere düzeltmesi içeren **Ultra** dahil), 10 bantlı parametrik EQ, Sound Check Lab, ANC/hareketler/işitme desteği ve Huilian deneysel OTA yüklemesi sunar. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
+Bilgisayarda bir Android APK'sına bile ihtiyacınız yok — **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`), tam **TigerBuilder (FlyCC)**, **Huilian (StarFun)** ve **HR (BullSuper)** denkliğiyle doğrudan Chrome veya Edge üzerinde çalışır: `V310.1.865.10.ULTRA` yazılımı (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve tek tıkla açılır pencere / seri numarası kurtarma), 10 bant EQ + Huilian SLEQ v2 flash kayıt, Sound Check Lab, ANC sahneleri ve şiddet kaydırıcıları, 3×3 işitme desteği, sap hareketi atayıcıları, AirPods Max kontrolleri ve Huilian deneysel OTA yüklemesi. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
 :::
 
 Evet. AirPods replikaları, tüm Bluetooth kulaklıklar gibi Android cihazlarla eşleşir — bağlanın, müzik çalın, arama yapın ve ses düzeyini ayarlayın. Deneyimin yalnızca iOS'a özgü kısımları Apple yazılımına bağlı olanlardır ve bunların birkaçı için geçici çözümler vardır. Android ayrıca FlyCC ve StarFun'dan CloudCC ve BullSuper gibi eski araçlara kadar tüm topluluk yardımcı APK'larını destekler. İşte tüm ayrıntılar.

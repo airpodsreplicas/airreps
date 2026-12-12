@@ -25,7 +25,7 @@ description: 'Сравните версии реплик AirPods 3 по чипу
 | **Переключение между устройствами** | 2 устройства | 2 устройства | 1 устройство | 1 устройство |
 | **Время работы от аккумулятора** | ~7–8 ч | ~7–8 ч | ~7–8 ч | ~8–9 ч |
 | **Беспроводная зарядка** | ✅ MagSafe | ✅ MagSafe | ✅ MagSafe | Обычная Qi |
-| **Приложение для эквалайзера и настроек** | FlyCC / CloudCC | — | StarFun | — |
+| **Приложение для эквалайзера и настроек** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/ru/useful-apps#tigerbuilder) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | — |
 | **Шарнир** | Металлический | Матовый, 1:1 | Металлический | Пластиковый |
 
 </div>

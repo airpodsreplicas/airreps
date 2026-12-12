@@ -1,15 +1,15 @@
 ---
 title: "AirPods Pro 3 V7 Huilian vs V7 TB: Which to Buy?"
-description: "Pro 3 V7 Huilian vs V7 TB ($67–68) compared: iCloud Connect, Live Translation & StarFun vs 3-device multipoint, FlyCC & firmware popup caveat."
+description: "Pro 3 V7 Huilian vs V7 TB ($67–68) compared: iCloud Connect & smooth Mac support vs Best ANC, 3-device multipoint, Live Translation on both, and AirReps Studio / FlyCC."
 category: "Comparison"
 order: 18
 ---
 
 # AirPods Pro 3 V7 Huilian vs V7 TB: Which V7 Replica to Buy?
 
-The V7 is the newest AirPods Pro 3 replica, and it comes in two builds from two manufacturers. The **V7 Huilian** (Huilian 377H3) is our main all-round recommendation. The **V7 TigerBuilder (TB)** (Airoha 1571AM) is the newest TigerBuilder build. Both cost $67–68, both are sold by Earhive, HiCity and Jenny, and most of the feature list is shared. They differ in how they switch between devices, live translation, the companion app, and what happens after a firmware update.
+The V7 is the newest AirPods Pro 3 replica, and it comes in two builds from two manufacturers. The **V7 Huilian** (Huilian 377H3) is our main all-round recommendation. The **V7 TigerBuilder (TB)** (Airoha 1571AM) is our **Best ANC** pick. Both cost $67–68, both are sold by Earhive, HiCity and Jenny, and most of the feature list is shared — including **Live Translation** (works out of the box on V7 Huilian, and on `865.10` / `ULTRA` firmware on V7 TB). They differ mainly in how they switch between devices, macOS integration, the mobile companion app, and what happens after a stock FlyCC firmware update.
 
-> **Quick Answer:** Both V7 builds cost $67–68 and share heart rate, head gestures, conversation awareness, and head-tracking spatial audio. The **V7 Huilian** is our main all-round / Apple-ecosystem pick — especially if you use an iPhone with a Mac or iPad, want live translation, or prefer StarFun without the FlyCC popup caveat. Pick the **V7 TB** if you want the **best ANC** overall, 3-device Bluetooth multipoint (including non-Apple devices), and [FlyCC](/useful-apps#tigerbuilder) (note: after a FlyCC firmware update its iOS popup and serial number disappear and have to be re-added; [get the popup back](/articles/airpods-popup-toggle) with FlyCC on Android or a free Mac/Windows tool).
+> **Quick Answer:** Both V7 builds cost $67–68 and share heart rate, head gestures, conversation awareness, head-tracking spatial audio, and **Live Translation** (on `865.10` / `ULTRA` firmware on V7 TB with an Apple Intelligence-compatible iPhone). The **V7 Huilian** is our main all-round / Apple-ecosystem pick — especially if you use an iPhone with a Mac or iPad (**iCloud Connect** and smooth macOS integration) or want to avoid the FlyCC popup caveat. Pick the **V7 TB** if you want the **best ANC** overall, 3-device Bluetooth multipoint (including non-Apple devices), and **[AirReps Studio](https://studio.airpodsreplicas.com)** / [FlyCC](/useful-apps#tigerbuilder) (note: a stock FlyCC firmware update wipes its iOS popup and serial number, but **[AirReps Studio](https://studio.airpodsreplicas.com)** restores both in one click straight in Chrome/Edge and bundles the `V310.1.865.10.ULTRA` firmware with Live Translation, restored popup & 48 kHz AirPods Pro chimes).
 
 ## V7 Huilian vs V7 TB at a glance
 
@@ -18,15 +18,15 @@ The V7 is the newest AirPods Pro 3 replica, and it comes in two builds from two 
 | **Chipset** | Huilian 377H3 | Airoha 1571AM |
 | **Price (26 Nov 2026)** | $67–68 | $67–68 |
 | **Sold by** | Earhive, HiCity, Jenny | Earhive, HiCity, Jenny |
-| **iOS popup** | ✅ | ✅ ([re-add](/articles/airpods-popup-toggle) after a FlyCC firmware update) |
+| **iOS popup** | ✅ | ✅ ([one-click restore](/articles/airpods-popup-toggle) in AirReps Studio after a stock FlyCC update) |
 | **Noise cancelling** | Very strong (~38–42 dB) | **Best ANC** (adaptive) |
 | **Head-tracking spatial audio** | ✅ | ✅ |
 | **Heart rate** | ✅ | ✅ |
 | **Head gestures (nod / shake)** | ✅ | ✅ |
 | **Conversation awareness** | ✅ | ✅ |
-| **Live translation** | ✅ | ❌ |
+| **Live translation** | ✅ | ✅ (`865.10` / `ULTRA` firmware) |
 | **Switch between devices** | iCloud Connect | 3 devices (multipoint) |
-| **App for EQ & settings** | StarFun | FlyCC |
+| **App for EQ & settings** | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 
 Prices are what the sellers charged on 26 November 2026. See the [AirPods Pro 3 purchase links](/links/pro#airpods-pro-3) for current prices, and the [AirPods Pro 3 version info](/version-info/pro#v7-overview) for the full Pro 3 lineup.
 
@@ -36,7 +36,7 @@ You get the same core Pro 3 hardware with either build:
 
 - **Heart rate sensor.** Both V7 builds have one. The V7's optical sensor tracks much closer than the SE's, but readings still lag behind dedicated fitness trackers.
 - **Head gestures.** Nod to accept an incoming call, shake your head to decline.
-- **Conversation awareness and head-tracking spatial audio** on both.
+- **Conversation awareness, Live Translation, and head-tracking spatial audio** on both (V7 TB uses `865.10` / `ULTRA` firmware for Live Translation on an Apple Intelligence-compatible iPhone).
 - **Strong noise cancelling** on both builds (~38–42 dB), with the **V7 TB** as our Best ANC pick overall.
 - **The Pro 3 basics** every version has: USB-C charging, stem slide volume control, Active Noise Cancelling, Transparency Mode, in-ear detection, the Pro 3 iOS popup and iOS 27 support.
 
@@ -59,14 +59,21 @@ If a Mac is part of your daily setup, the V7 Huilian is the simpler choice.
 
 ## Difference 3: live translation
 
-The V7 Huilian supports live translation. The V7 TB doesn't. If real-time translation is on your list, that decides it.
+**Both V7 builds now support Live Translation** (requires an Apple Intelligence-compatible iPhone):
+
+- **V7 Huilian:** works out of the box.
+- **V7 TB:** works on **`865.10` / `ULTRA` firmware**. Updating to the bundled **`V310.1.865.10.ULTRA`** build in **[AirReps Studio](https://studio.airpodsreplicas.com)** gives you Live Translation, the restored iOS popup, and 48 kHz AirPods Pro chimes in one flash.
+
+Because both V7 builds now handle Live Translation, the real decision between them comes down to **iCloud Connect & smooth macOS integration (V7 Huilian)** vs **Best ANC & 3-device multipoint (V7 TB)**.
 
 ## Difference 4: the app and firmware updates
 
-- **V7 Huilian → StarFun.** Huilian chipsets, including the 377H3, use StarFun for EQ and firmware updates. It's on Android and the iOS App Store. See the [StarFun guide](/articles/starfun-app-guide).
-- **V7 TB → FlyCC.** TigerBuilder models use [FlyCC](/useful-apps#tigerbuilder), which is also on Android and the iOS App Store. See the [FlyCC guide](/articles/flycc-app-guide).
+Both builds work in **[AirReps Studio](https://studio.airpodsreplicas.com)** straight from Chrome or Edge on desktop (Mac, Windows, or Linux) with zero app installs. On mobile:
 
-The TB comes with the iOS popup and a serial number. After a firmware update in the FlyCC app, both disappear and need to be re-added. The popup comes back with FlyCC on Android, or with a free Mac/Windows tool if you don't have Android: see [Turn the iOS popup on or off](/articles/airpods-popup-toggle). The serial number is re-added in FlyCC. The V7 Huilian isn't affected.
+- **V7 Huilian → StarFun.** Huilian chipsets, including the 377H3, use StarFun for EQ and firmware updates on Android and the iOS App Store. See the [StarFun guide](/articles/starfun-app-guide).
+- **V7 TB → FlyCC.** TigerBuilder models use [FlyCC](/useful-apps#tigerbuilder) on Android and the iOS App Store. See the [FlyCC guide](/articles/flycc-app-guide).
+
+The TB comes with the iOS popup and a serial number. After a stock firmware update in the FlyCC app, both disappear and need to be re-added. The fastest fix is **[AirReps Studio](https://studio.airpodsreplicas.com)** in Chrome or Edge — it restores both the iOS popup and serial number in one click, and bundles the community **`V310.1.865.10.ULTRA`** firmware with Live Translation, the popup restored, and 48 kHz AirPods Pro chimes. FlyCC on Android or the free Mac/Windows CLI tool also work as alternatives: see [Turn the iOS popup on or off](/articles/airpods-popup-toggle). The V7 Huilian isn't affected.
 
 Either way, the community's firmware rule applies: if your earbuds work well, don't update. Updates are released mainly to fix breakage from major iOS updates or serious hardware bugs. The [firmware update guide](/articles/how-to-update-fake-airpods-firmware) covers the safe procedure for both apps.
 
@@ -83,10 +90,9 @@ The TB figures come from the sellers and the Huilian's runtime is a rating, so d
 
 ### Choose the V7 Huilian if:
 
-- You use an iPhone with a Mac or iPad and want iCloud Connect.
-- A Mac is your main computer.
-- You want live translation.
-- You'd rather not re-add the popup and serial number after a firmware update.
+- You use an iPhone with a Mac or iPad and want **iCloud Connect**.
+- A Mac is your main computer (smooth macOS integration without volume-slider quirks).
+- You want Live Translation out of the box without flashing firmware, and you'd rather avoid the stock FlyCC popup caveat.
 
 <span class="pick-buy">Buy the V7 Huilian at [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
 
@@ -94,7 +100,7 @@ The TB figures come from the sellers and the Huilian's runtime is a rating, so d
 
 - You want the **best ANC** overall on any AirPods replica right now.
 - You switch between up to 3 devices, including ones that aren't Apple.
-- You're comfortable using [FlyCC](/useful-apps#tigerbuilder), including re-adding the popup ([FlyCC on Android or a free Mac/Windows tool](/articles/airpods-popup-toggle)) and serial number after a firmware update.
+- You want **[AirReps Studio](https://studio.airpodsreplicas.com)** (one-click popup & serial restore, bundled `V310.1.865.10.ULTRA` firmware with Live Translation & 48 kHz AirPods Pro chimes) and [FlyCC](/useful-apps#tigerbuilder) on mobile.
 
 <span class="pick-buy">Buy the V7 TB at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 
@@ -113,16 +119,16 @@ If staying under $50 matters most, look at the Jenny-only **Pro 3 SE** ($48). It
 
 ## Ask the community
 
-Still torn? Post your setup in **#replica-discussion** on the [AirReps Discord](https://airreps.link/dghelp). Say which phone and computer you use and whether you need live translation or 3-device switching, and ask V7 owners how their build handles that setup.
+Still torn? Post your setup in **#replica-discussion** on the [AirReps Discord](https://airreps.link/dghelp). Say which phone and computer you use and whether you prioritize iCloud Connect / Mac integration or best ANC and 3-device switching, and ask V7 owners how their build handles that setup.
 
 ## FAQ
 
 ::: details Is the V7 Huilian or the V7 TB better?
-Both cost $67–68 and share the heart rate sensor, head gestures, and conversation awareness. Our main all-round recommendation is the **V7 Huilian** for iCloud Connect, live translation, StarFun, and smooth Mac support without the FlyCC popup caveat. Pick the **V7 TB** if you want the **best ANC** overall and 3-device multipoint across mixed ecosystems.
+Both cost $67–68 and share the heart rate sensor, head gestures, conversation awareness, and Live Translation (`865.10` / `ULTRA` firmware on V7 TB). Our main all-round recommendation is the **V7 Huilian** for **iCloud Connect**, smooth macOS support, and avoiding the stock FlyCC popup caveat. Pick the **V7 TB** if you want the **best ANC** overall, 3-device multipoint across mixed ecosystems, and `V310.1.865.10.ULTRA` firmware in AirReps Studio.
 :::
 
 ::: details Does the AirPods Pro 3 V7 TB have live translation?
-No. Live translation is on the V7 Huilian, not the V7 TB. The SE and the V6 Huilian also have it.
+Yes — Live Translation works on the V7 TB on **`865.10` / `ULTRA` firmware** with an Apple Intelligence-compatible iPhone. Updating to `V310.1.865.10.ULTRA` in **[AirReps Studio](https://studio.airpodsreplicas.com)** gives you Live Translation, the restored iOS popup, and 48 kHz AirPods Pro chimes. The V7 Huilian, V6 Huilian, and Pro 3 SE also support Live Translation.
 :::
 
 ::: details Which V7 build works best with a Mac?
@@ -130,9 +136,9 @@ The V7 Huilian. The guide recommends Huilian models for MacBooks and iMacs becau
 :::
 
 ::: details What happens to the V7 TB's iOS popup after a firmware update?
-After a firmware update in the FlyCC app, the V7 TB's iOS popup and serial number disappear. Turn the popup back on with [FlyCC](/useful-apps#tigerbuilder) on Android, or with a free Mac/Windows tool if you don't have Android: see [Turn the iOS popup on or off](/articles/airpods-popup-toggle). Re-add the serial number in FlyCC. The V7 Huilian isn't affected.
+After a stock firmware update in the FlyCC app, the V7 TB's iOS popup and serial number disappear. Restore both in one click straight in Chrome/Edge with **[AirReps Studio](https://studio.airpodsreplicas.com)** — or flash the bundled community `V310.1.865.10.ULTRA` firmware there (which includes Live Translation, the restored popup, and 48 kHz AirPods Pro chimes). FlyCC on Android and the free Mac/Windows CLI tool also work as alternatives: see [Turn the iOS popup on or off](/articles/airpods-popup-toggle). The V7 Huilian isn't affected.
 :::
 
 ::: details Which app does each V7 build use?
-The V7 Huilian uses StarFun and the V7 TB uses FlyCC. Both apps are on Android and the iOS App Store. Download links are on [Useful Apps](/useful-apps).
+On desktop (Mac, Windows, Linux), both builds work in **[AirReps Studio](https://studio.airpodsreplicas.com)** right in Chrome or Edge with zero installs. On mobile, the V7 Huilian uses StarFun and the V7 TB uses FlyCC — both are on Android and the iOS App Store. Download links are on [Useful Apps](/useful-apps).
 :::

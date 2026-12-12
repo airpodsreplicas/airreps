@@ -7,7 +7,7 @@ order: 4
 # Работают ли копии AirPods с Android?
 
 ::: tip Вариант в браузере на ПК: AirReps Studio
-На компьютере вам даже не нужен Android APK — **[AirReps Studio](https://studio.airpodsreplicas.com)** работает прямо в Chrome или Edge для **TigerBuilder**, **Huilian** и **HR** с кастомной прошивкой (включая **Ultra** со звуками AirPods Pro и исправлением всплывающего окна), 10-полосным параметрическим EQ, Sound Check Lab, настройками ANC/жестов/помощи слуху и экспериментальной OTA-прошивкой для Huilian. **[Открыть AirReps Studio →](https://studio.airpodsreplicas.com)**
+На компьютере вам даже не нужен Android APK — **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) работает прямо в Chrome или Edge с полной функциональностью **TigerBuilder (FlyCC)**, **Huilian (StarFun)** и **HR (BullSuper)**: прошивка `V310.1.865.10.ULTRA` (Live Translation, звуки AirPods Pro 48 кГц и восстановление всплывающего окна / серийного номера в один клик), 10-полосный EQ + сохранение SLEQ v2 во флеш-память на Huilian, Sound Check Lab, сцены ANC и ползунки силы, помощь слуху 3×3, переназначение жестов ножки, управление AirPods Max и экспериментальная OTA-прошивка для Huilian. **[Открыть AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 Да. Копии AirPods подключаются к Android так же, как любые Bluetooth-наушники: можно слушать музыку, звонить и регулировать громкость. Только функции, связанные с программным обеспечением Apple, доступны лишь на iOS, хотя для некоторых есть обходные решения. Android также поддерживает все сторонние APK-приложения-компаньоны — от FlyCC и StarFun до старых утилит вроде CloudCC и BullSuper. Вот подробности.

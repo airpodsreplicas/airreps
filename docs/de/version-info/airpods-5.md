@@ -25,6 +25,7 @@ Die unten aufgeführten Funktionen stammen aus dem Datenblatt der Verkäufer fü
 | **Wasserbeständigkeit** | IP57 (Ohrhörer und Case) |
 | **Kabelloses Laden** | ✅ |
 | **Akku** | 5 Std., Case lädt 3-mal auf |
+| **App für EQ und Einstellungen** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/de/useful-apps#huilian) |
 
 </div>
 

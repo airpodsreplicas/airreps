@@ -27,7 +27,7 @@ Priserne er de beløb, sælgerne tog den 26. november 2026; se [købslinkene](/d
 | **Rumlig lyd med hovedsporing** | ✅ | ❌ | ✅² | ❌ |
 | **Batteri** | 20 timer¹ | 20 timer¹ | Ikke verificeret | Ikke verificeret |
 | **Skift mellem enheder** | 2 enheder | 1 enhed | 2 enheder² | 1 enhed |
-| **App til EQ og opdateringer** | FlyCC | FlyCC | Afhænger af chipsættet | FlyCC |
+| **App til EQ og opdateringer** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | Afhænger af chipsættet | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 | **Opladningsport** | USB-C | USB-C | USB-C eller Lightning | Lightning eller USB-C |
 
 </div>
@@ -80,7 +80,7 @@ Sælgerne angiver V3 Metal som **Max V3 TB**. Det er den førende AirPods Max-re
 - **Rumlig lyd med hovedsporing:** ja
 - **Transparent tilstand:** naturlig
 - **Skift:** mellem 2 enheder
-- **App til EQ og opdateringer:** FlyCC (Android og iOS); se [FlyCC-vejledningen](/da/articles/flycc-app-guide)
+- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop, inkl. Digital Crown, ANC-knapcyklus og Headset Style-indstillinger) og FlyCC (Android og iOS); se [FlyCC-vejledningen](/da/articles/flycc-app-guide)
 - **Batteri:** 20 timer ifølge sælgeren
 
 <span class="pick-buy">Køb Max V3 TB hos [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
@@ -95,7 +95,7 @@ V3P er den billigere version og sælges af Earhive og Jenny. Den har en skal af 
 - **Rumlig lyd med hovedsporing:** nej
 - **Transparent tilstand:** god
 - **Skift:** 1 enhed
-- **App til EQ og opdateringer:** FlyCC (Android og iOS)
+- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop) og FlyCC (Android og iOS)
 - **Batteri:** 20 timer ifølge sælgeren
 
 <span class="pick-buy">Køb V3P hos [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
@@ -123,5 +123,5 @@ Nej. Max V3 TB understøtter almindelig Bluetooth-multipunktforbindelse på tvæ
 :::
 
 ::: details Hvilken app fungerer med AirPods Max V3 TB?
-Brug **FlyCC** (findes til Android og i iOS App Store) til EQ og opdateringer; se [Nyttige apps](/da/useful-apps) og [FlyCC-vejledningen](/da/articles/flycc-app-guide).
+Brug **[AirReps Studio](https://studio.airpodsreplicas.com)** i Chrome eller Edge på computeren (inkl. Digital Crown, ANC-knapcyklus, Headset Style, 10-bånds EQ og firmwareværktøjer) eller **FlyCC** på Android og i iOS App Store; se [Nyttige apps](/da/useful-apps) og [FlyCC-vejledningen](/da/articles/flycc-app-guide).
 :::

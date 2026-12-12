@@ -25,7 +25,7 @@ Haz clic en el nombre de una versión para leer las reseñas de la comunidad.
 | **Cambio entre dispositivos** | 2 dispositivos | 2 dispositivos | 1 dispositivo | 1 dispositivo |
 | **Autonomía** | ~7–8 h | ~7–8 h | ~7–8 h | ~8–9 h |
 | **Carga inalámbrica** | ✅ MagSafe | ✅ MagSafe | ✅ MagSafe | Qi básica |
-| **Aplicación para ecualización y ajustes** | FlyCC / CloudCC | — | StarFun | — |
+| **Aplicación para ecualización y ajustes** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/es/useful-apps#tigerbuilder) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | — |
 | **Bisagra** | Metal | Esmerilada 1:1 | Metal | Plástico |
 
 </div>

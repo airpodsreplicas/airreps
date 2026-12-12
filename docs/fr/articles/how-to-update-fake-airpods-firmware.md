@@ -7,7 +7,7 @@ order: 16
 # Comment mettre à jour le micrologiciel de faux AirPods : guide étape par étape
 
 ::: tip Flashez directement depuis Chrome ou Edge avec AirReps Studio
-**[AirReps Studio](https://studio.airpodsreplicas.com)** s’exécute directement dans Chrome ou Edge sur ordinateur **sans installer d’application** : flashez un micrologiciel personnalisé sur **TigerBuilder** (dont **Ultra** avec les sons AirPods Pro et le correctif pop-up), testez le **flashage OTA expérimental pour Huilian** et réglez l’égaliseur paramétrique 10 bandes, Sound Check Lab, ANC, gestes et assistance auditive sur TigerBuilder, Huilian et HR. **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+**[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) s’exécute directement dans Chrome ou Edge sur ordinateur **sans installer d’application** : flashez en FOTA double écouteur à validation automatique et firmware **`V310.1.865.10.ULTRA`** sur **TigerBuilder** (traduction en direct, sons AirPods Pro 48 kHz et restauration en un clic du pop-up/numéro de série iOS), testez le **flashage OTA `.up` expérimental pour Huilian** et profitez de la parité complète FlyCC, StarFun et BullSuper (égaliseur 10 bandes + sauvegarde flash SLEQ v2 Huilian, Sound Check Lab, scènes ANC et curseurs d’intensité, assistance auditive 3×3, remappage des tiges et commandes AirPods Max). **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 Contrairement aux vrais AirPods d’Apple, qui se mettent à jour silencieusement en arrière-plan via iOS, les répliques d’AirPods se mettent à jour à l’aide d’applications compagnons communautaires. **FlyCC** et **StarFun** sont toutes deux disponibles sur Android et dans l’App Store iOS, bien que les APK Android restent la solution la plus fiable pour effectuer un flash OTA complet sur tous les chipsets. Une mise à jour du micrologiciel peut corriger des problèmes de synchronisation avec iOS, améliorer la stabilité de la réduction active du bruit (ANC) ou résoudre les déconnexions.
@@ -53,7 +53,7 @@ Flasher un fichier de micrologiciel destiné à une puce Airoha sur une carte Hu
 7. Refermez le couvercle du boîtier de charge et laissez-le sans y toucher pendant 60 secondes pour permettre aux microcontrôleurs de redémarrer.
 
 ::: warning Remarque sur le micrologiciel Pro 3 V7 TB
-Après une mise à jour du micrologiciel avec FlyCC sur les **AirPods Pro 3 V7 TB**, la fenêtre contextuelle iOS et le numéro de série disparaissent et doivent être réajoutés dans l’application FlyCC. La version V7 Huilian (StarFun) n’est pas concernée.
+Après une mise à jour officielle du micrologiciel avec FlyCC sur les **AirPods Pro 3 V7 TB**, la fenêtre contextuelle iOS et le numéro de série disparaissent et doivent être réajoutés. Restaurez les deux en un clic directement dans Chrome/Edge avec **[AirReps Studio](https://studio.airpodsreplicas.com)** — qui inclut également le firmware communautaire **`V310.1.865.10.ULTRA`** avec traduction en direct, fenêtre contextuelle restaurée et sons AirPods Pro 48 kHz — ou utilisez [FlyCC](/fr/useful-apps#tigerbuilder) sur Android / l’outil CLI gratuit pour Mac/Windows : [Activer ou désactiver la fenêtre pop-up iOS](/fr/articles/airpods-popup-toggle). La version V7 Huilian (StarFun) n’est pas concernée.
 :::
 
 ### Méthode B : solution de contournement avec CloudCC (TigerBuilder)

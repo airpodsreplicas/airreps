@@ -30,7 +30,7 @@ Les prix correspondent à ceux pratiqués par les vendeurs le 26 novembre 2026 ;
 | **Détection des conversations** | ✅ | ✅ | ✅ | ✅ | Version Huilian² |
 | **Gestes de la tête (hochement / secouement)** | ✅ | ❌ | Indiqué¹ | ❌ | ❌ |
 | **Basculement entre appareils** | iCloud Connect | 3 appareils | iCloud Connect | 1 appareil | 1 appareil |
-| **Application pour l’égaliseur et les réglages** | StarFun | FlyCC / CloudCC | StarFun | FlyCC / CloudCC | Selon la puce |
+| **Application pour l’égaliseur et les réglages** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/fr/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/fr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / selon la puce |
 
 </div>
 

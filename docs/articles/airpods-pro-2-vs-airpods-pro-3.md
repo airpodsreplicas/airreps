@@ -14,7 +14,7 @@ Both families are strong buys. The Pro 2 line has had years of batch revisions, 
 > **Quick Answer:** If you're choosing between a fake AirPods Pro 2 and Pro 3 in 2026, our main all-round recommendation is the **AirPods Pro 3 V7 Huilian** ($67–68): the Pro 3 form factor, AI Hybrid ANC (~38–42 dB), iCloud Connect, an optical heart rate sensor, head gestures, Live Translation, and StarFun app support. Choose the **Pro 3 V7 TB** ($67–68) for the **best ANC** overall plus 3-device multipoint and [FlyCC](/useful-apps#tigerbuilder), the Jenny-exclusive **Pro 3 SE** ($48) as the best value under $50 with strong ANC for the price, or the **AirPods Pro 2 V5.3 TB** ($55–57) for the most mature AirPods Pro 2 clone with real ANC (34.5 dB avg / 41 dB peak; pick V5.4 Huilian at $58 for iCloud Connect). Take the [1-minute quiz](/quiz) to match your phone or Mac, and use the verified [Purchase Links directory](/links/info) to avoid copycat seller domains.
 
 ::: tip Mature vs Newest
-The AirPods Pro 2 replica ecosystem is at peak maturity. The AirPods Pro 3 family, led by the flagship V7 (Huilian and TigerBuilder builds), brings the newest hardware: heart rate sensing, head gestures, and Live Translation on Huilian and SE. The breakdown below shows which fits you.
+The AirPods Pro 2 replica ecosystem is at peak maturity. The AirPods Pro 3 family, led by the flagship V7 (Huilian and TigerBuilder builds), brings the newest hardware: heart rate sensing, head gestures, and Live Translation (across V7 Huilian, V7 TB on `865.10` / `ULTRA` firmware, V6 Huilian, and SE). The breakdown below shows which fits you.
 :::
 
 ## Key specs at a glance
@@ -25,7 +25,7 @@ The AirPods Pro 2 replica ecosystem is at peak maturity. The AirPods Pro 3 famil
 | **Primary Chipset** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Active Noise Cancelling** | 34.5 dB avg, 41 dB peak (V5.3 TB); ~35–38 dB (V5.4) | Best ANC overall (V7 TB); very strong ~38–42 dB (V7 HL & SE) |
 | **Multi-Device Switching** | 3 devices (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL); 3 devices (V7 TB); 1 device (SE) |
-| **Special Hardware** | Force touch & swipe volume; head gestures (V5.4) | Heart rate sensor (V7 & SE), head gestures (V7), Live Translation (V7 HL, V6 HL, SE) |
+| **Special Hardware** | Force touch & swipe volume; head gestures (V5.4) | Heart rate sensor (V7 & SE), head gestures (V7), Live Translation (V7 HL, V7 TB on `865.10`/`ULTRA`, V6 HL, SE) |
 | **Earbud Battery Life** | 6–8 hours (V5.3 TB) / 4.5–6 hours (V5.4) | ~7 hours rated (V7) |
 | **Charging Case Port** | USB-C | USB-C |
 
@@ -42,7 +42,7 @@ The Pro 3 clones introduce several new hardware capabilities:
 
 - **Heart Rate Sensor**: Present on the V7 and SE. On the SE, the sensor is inaccurate (tracks 15–20 bpm off) and should be treated as casual curiosity. On the V7, readings are more responsive via the optical sensor, but still lag behind dedicated fitness trackers.
 - **Head Gesture Controls**: The V7 allows you to nod your head to accept incoming phone calls or shake your head to decline. This functions surprisingly well in practice.
-- **Live Translation**: Present on the **Pro 3 V7 Huilian, V6 Huilian, and SE** (not the V7 TB). They trigger iOS translation prompt popups or companion app audio pass-through, giving quick access to conversational audio translation.
+- **Live Translation**: Present on the **Pro 3 V7 Huilian, V7 TB (on `865.10` / `ULTRA` firmware with an Apple Intelligence-compatible iPhone), V6 Huilian, and SE**. Updating a V7 TB to `V310.1.865.10.ULTRA` in [AirReps Studio](https://studio.airpodsreplicas.com) gives you Live Translation alongside the restored iOS popup and 48 kHz AirPods Pro chimes.
 
 ## 3. Apple Ecosystem & iCloud Connect
 

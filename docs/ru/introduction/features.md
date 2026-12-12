@@ -12,12 +12,12 @@ description: 'Обзор функций: ANC, пространственный �
 
 Более новые модели обладают дополнительными возможностями:
 - **Зарядка через USB-C** (AirPods Pro 2 V5.2+, AirPods Pro 3, AirPods 4, AirPods Max V3)
-- **iCloud Connect** (AirPods Pro 2 V5.3 Huilian и V5.4, AirPods Pro 3 V6 Huilian, Pro 3 V7, AirPods 4 V2 Huilian)
+- **iCloud Connect** (AirPods Pro 2 V5.3 Huilian и V5.4 Huilian, AirPods Pro 3 V6 Huilian и V7 Huilian, AirPods 4 V2 Huilian)
 - **Адаптивное аудио** (AirPods Pro 2 V5.2+, AirPods 4 V2 Huilian и V3 TB)
-- **Распознавание разговора** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 и V6 Huilian, AirPods 4 V2 Huilian и V3 TB)
-- **Перевод в реальном времени** (AirPods Pro 3 V7, V6 Huilian, Pro 3 SE)
-- **Мониторинг пульса** (AirPods Pro 3 V7, Pro 3 SE)
-- **Управление жестами головы** (AirPods Pro 2 V5.4, AirPods Pro 3 V7)
+- **Распознавание разговора** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 Huilian, V7 TB и V6 Huilian, AirPods 4 V2 Huilian и V3 TB)
+- **Перевод в реальном времени** (AirPods Pro 3 V7 Huilian, V7 TB на прошивке `865.10` / `ULTRA`, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
+- **Мониторинг пульса** (AirPods Pro 3 V7 Huilian и V7 TB, Pro 3 SE)
+- **Управление жестами головы** (AirPods Pro 2 V5.4 Huilian, AirPods Pro 3 V7 Huilian и V7 TB)
 
 ::: details Можно ли изменить настройки с помощью устройства Android?
 Если вы используете Android, изменить все настройки касаний можно на iPhone по адресу [https://airreps.info/iossettings](https://airreps.info/iossettings). Эти изменения должны сохраниться и на Android, хотя иногда это не срабатывает. У некоторых производителей также есть [собственные приложения для Android](/ru/useful-apps), позволяющие изменять эти и другие настройки на устройствах Android. Полный обзор использования реплик AirPods на Android — сопряжение, приложения и особенности — см. в нашей статье о [репликах AirPods на Android](/ru/articles/airpods-replicas-on-android).

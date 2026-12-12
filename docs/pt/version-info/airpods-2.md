@@ -8,7 +8,7 @@ description: 'Compare as versões das réplicas dos AirPods 2 por chip, recursos
 Esta linha de produtos já não é atualizada ativamente pelos fabricantes, pois o desenvolvimento se concentrou em modelos mais recentes. As réplicas dos AirPods 2 continuam sendo excelentes produtos e permanecem entre as opções mais populares. Se você procura os recursos e as melhorias mais recentes, confira os [AirPods 3](/pt/version-info/airpods-3) ou os [AirPods 4](/pt/version-info/airpods-4).
 :::
 
-**Veredito rápido:** o **V3E (Airoha 1562E)** é a única réplica dos AirPods Gen 2 ainda produzida ativamente — oferece conexão com dois dispositivos, personalização do equalizador pelo app FlyCC, bateria confiável com duração de 5–6 horas e suporte sólido ao iOS 27 por um preço imbatível. Veja os [links de compra dos AirPods 2](/pt/links/airpods-2).
+**Veredito rápido:** o **V3E (Airoha 1562E)** é a única réplica dos AirPods Gen 2 ainda produzida ativamente — oferece conexão com dois dispositivos, personalização do equalizador pelo [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder), bateria confiável com duração de 5–6 horas e suporte sólido ao iOS 27 por um preço imbatível. Veja os [links de compra dos AirPods 2](/pt/links/airpods-2).
 
 <span class="pick-buy">Compre o V3E na [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -30,7 +30,7 @@ Preços dos vendedores em 26 de novembro de 2026; consulte os [links de compra](
 | **Som** | Ajustado e equilibrado | Equilibrado | Padrão | Básico |
 | **Carregamento sem fio** | ✅ | ✅ | Básico | ❌ Apenas com fio |
 | **Construção e dobradiça** | Metal galvanizado | Dobradiça de metal | Dobradiça de metal | Básica / plástico |
-| **App para equalizador e configurações** | FlyCC / CloudCC | FlyCC | — | — |
+| **App para equalizador e configurações** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — | — |
 | **Suporte ao iOS** | iOS 27 | iOS 27 | iOS 27 | Básico |
 
 </div>

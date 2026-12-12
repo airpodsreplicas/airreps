@@ -27,7 +27,7 @@ Les prix sont ceux pratiqués par les vendeurs le 26 novembre 2026 ; consultez l
 | **Basculement entre appareils** | 3 appareils | iCloud Connect | 2 appareils | 1 appareil |
 | **Haut-parleur du boîtier** | ✅ | ✅ | ✅ | Basique |
 | **Commandes sur la tige** | Force Touch | Force Touch | Force Touch | Tactiles |
-| **App pour l’égaliseur et les réglages** | FlyCC | StarFun | FlyCC / CloudCC | — |
+| **App pour l’égaliseur et les réglages** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/fr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/fr/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
 </div>
 
@@ -57,7 +57,7 @@ Tous les modèles d’AirPods 4 sont dotés d’une conception ouverte (sans emb
 
 ## Présentation du V3 {#v3-overview}
 
-Le TigerBuilder (TB) V3 repose sur le chipset haute performance **Airoha 1571AM** et constitue la meilleure réplique ouverte disponible. Il est doté de deux gyroscopes ST à empreinte vocale osseuse, qui assurent un suivi de la tête précis en temps réel pour l’audio spatial, d’une détection des conversations par IA qui baisse automatiquement le volume lorsque vous parlez, ainsi que d’effets sonores réactifs émis par le haut-parleur du boîtier. Il prend également en charge le basculement fluide entre un maximum de 3 appareils jumelés et utilise l’app FlyCC (Android et iOS) pour l’égaliseur et les mises à jour.
+Le TigerBuilder (TB) V3 repose sur le chipset haute performance **Airoha 1571AM** et constitue la meilleure réplique ouverte disponible. Il est doté de deux gyroscopes ST à empreinte vocale osseuse, qui assurent un suivi de la tête précis en temps réel pour l’audio spatial, d’une détection des conversations par IA qui baisse automatiquement le volume lorsque vous parlez, ainsi que d’effets sonores réactifs émis par le haut-parleur du boîtier. Il prend également en charge le basculement fluide entre un maximum de 3 appareils jumelés et utilise [AirReps Studio](https://studio.airpodsreplicas.com) (ordinateur) et l’app FlyCC (Android et iOS) pour l’égaliseur et les mises à jour.
 
 ## Présentation du V2 {#v2-overview}
 

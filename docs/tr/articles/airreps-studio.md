@@ -15,7 +15,7 @@ APK yüklemekle veya farklı telefon uygulamaları arasında geçiş yapmakla u�
 
 <p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">AirReps Studio'yu Aç →</a></p>
 
-> **Kısa Yanıt:** **AirReps Studio** ([studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)), **Mac, Windows ve Linux** (Chrome veya Edge) için **FlyCC**, **StarFun** ve **BullSuper** uygulamalarının yerini kurulumsuz alan ücretsiz ve açık kaynaklı bir web uygulamasıdır. Tarayıcınızdan AirPods kopyası aygıt yazılımını güncelleyin (48 kHz AirPods Pro sesleri ve geri getirilen iOS açılır penceresiyle **`V310.1.865.10.ULTRA`** dâhil), **10 bantlı canlı parametrik EQ** ayarlayın, **Acoustic Sound Check Lab** ile sürücüleri test edin; ANC, uzamsal ses, işitme desteği, dokunma hareketleri ve seri numaralarını yönetin.
+> **Kısa Yanıt:** **AirReps Studio** ([studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)), **Mac, Windows ve Linux** (Chrome veya Edge) için **FlyCC** (TigerBuilder), **StarFun** (Huilian) ve **BullSuper** (HR) ile **v1.1.0 tam özellik denkliği** sunan ücretsiz, açık kaynaklı ve kurulumsuz bir web uygulamasıdır. Otomatik onaylı çift kulaklık TigerBuilder FOTA yazılımı yüklemek (**Canlı Çeviri**, 48 kHz AirPods Pro sesleri ve geri getirilen iOS açılır penceresiyle **`V310.1.865.10.ULTRA`** dâhil), kalıcı **10 bantlı canlı EQ** kaydetmek (TB'de 4 donanım yuvası; Huilian'da **SLEQ v2 flash kayıt/okuma**), **Acoustic Sound Check Lab** ile sürücüleri test etmek ve ANC sahneleri ile şiddet kaydırıcıları, 3×3 İşitme Desteği, AirPods Max kontrolleri, bağlam duyarlı sap hareketi atayıcıları, baş hareketleri, canlı şarj halkaları ve seri numaralarını yönetmek için kullanın.
 
 Yıllar boyunca AirPods kopyalarını ayarlamak için kapalı kaynaklı farklı mobil uygulamalar kullanmak gerekiyordu — TigerBuilder için FlyCC, Huilian için StarFun, HR için BullSuper — ve bazı aygıt yazılımı ya da iOS açılır pencere düzeltmeleri için Android telefon şarttı. **AirReps Studio**, üç yonga seti ailesini de Web Serial Bluetooth RFCOMM üzerinden doğrudan eşleştirilmiş kulaklıklarınızla konuşan tek bir hızlı masaüstü web stüdyosunda birleştirir. Hiçbir veri sunucuya yüklenmez; tüm protokol paketleri, SHA-256 doğrulamaları ve ses testleri yerel olarak tarayıcınızda çalışır.
 
@@ -25,11 +25,11 @@ Yıllar boyunca AirPods kopyalarını ayarlamak için kapalı kaynaklı farklı 
 
 AirReps Studio kulaklıklarınızın hangi protokolü kullandığını otomatik olarak algılar; PC ve Mac için gerçek bir **FlyCC alternatifi**, **StarFun web alternatifi** ve **HR BullSuper yerine geçen** tek araçtır:
 
-| Yonga Seti Ailesi | Yerini Aldığı Mobil Uygulama | Örnek Modeller | Protokol | AirReps Studio Temel Özellikleri |
+| Yonga Seti Ailesi | Yerini Aldığı Mobil Uygulama | Örnek Modeller | Protokol | AirReps Studio v1.1.0 Temel Özellikleri |
 | :--- | :--- | :--- | :--- | :--- |
-| **TigerBuilder / Airoha** (`AB157x`, `AB1562`) | [FlyCC](/tr/articles/flycc-app-guide) | Pro 3 V7 TB, Pro 3 V6 TB, Pro 2 V5.3 TB / V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods Max V3 TB | SPP üzerinden Airoha RACE + YFY | Çift kulaklık doğrulamalı FOTA yazma, **`ULTRA`** özel yazılım, iOS açılır pencere kurtarma, 10 bantlı canlı PEQ (4 DSP yuvası), ANC ve rüzgâr filtreleri, uzamsal jiroskop kalibrasyonu, hareketler, ad onarımı, NVKEY Advanced Lab |
-| **Huilian** (`377H3`, `247`, `277`) | [StarFun](/tr/articles/starfun-app-guide) | Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian | StarFun `0xC0` LFSR + `55 AA` OTA | ANC ve uzamsal ses, işitme desteği ve özel şeffaf mod, yerleşik ve özel 10 bantlı EQ, cihaz bilgisi, deneysel `.up` OTA yazma *(Sorumluluk kullanıcıya aittir)* |
-| **HR** (BullSuper Airoha sürümleri) | BullSuper / G&Link | Pro 2 V5.3 HR, Pro 2 V5.2 HR, eski HR modelleri | SPP `0x1101` üzerinden BullSuper AT | ANC modları, takma sensörleri, canlı pil takibi, Kutu / Sol / Sağ seri numarası yazma, doğrulanmış QC kartı |
+| **TigerBuilder / Airoha** (`AB157x`, `AB1562`) | [FlyCC](/tr/articles/flycc-app-guide) | Pro 3 V7 TB, Pro 3 V6 TB, Pro 2 V5.3 TB / V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods Max V3 TB | SPP üzerinden Airoha RACE + YFY | Otomatik onaylı çift kulaklık FOTA yazma, **`ULTRA`** özel yazılım (Canlı Çeviri + açılır pencere + 48 kHz sesler), tek tıkla iOS açılır pencere ve seri numarası kurtarma, 10 bantlı canlı PEQ (4 flash yuvası), ANC ve FlyCC ANC sahneleri (`Traffic / Indoor / Meditation`), rüzgâr hassasiyeti, uzamsal jiroskop kalibrasyonu/senkronizasyonu, Arama Kontrolü (Aramayı Bitir), Kulak İçi Hassasiyet Sol/Sağ kaydırıcıları (%40 sıfırlama ile), basma hassasiyeti ve zamanlaması, AirPods Max kontrolleri (Digital Crown, ANC düğme döngüsü, Kulaklık Stili), Find My Buds, NVKEY Lab |
+| **Huilian** (`377H3`, `247`, `277`) | [StarFun](/tr/articles/starfun-app-guide) | Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian | StarFun `0xC0` LFSR + `55 AA` OTA | LFSR el sıkışma, ANC / Uyarlanabilir / Rüzgâr, Konuşma Farkındalığı, Kişiselleştirilmiş Ses Yüksekliği, Yüksek Sesleri Azaltma, Uzamsal Ses, 3×3 İşitme Desteği + Ayrı Sol/Sağ kaydırıcılar, yerleşik ve 10 bantlı canlı EQ + **SLEQ v2 Flash Kayıt/Okuma** (yeniden başlatmalarda kalıcı), bağlam duyarlı sap hareketi atayıcı, canlı şarj halkaları ve durum bildirimleri, deneysel `.up` OTA yazma *(Sorumluluk kullanıcıya aittir)* |
+| **HR** (BullSuper Airoha sürümleri) | BullSuper / G&Link | Pro 2 V5.3 HR, Pro 2 V5.2 HR, eski HR modelleri | SPP `0x1101` üzerinden BullSuper AT | Tam AT-over-SPP denkliği: ANC / Kapalı / Şeffaflık / Uyarlanabilir, ANC ve Şeffaflık şiddet kaydırıcıları, yerleşik EQ ön ayarları, sap hareketi atayıcı + 4 modlu ANC döngü maskesi, kulaklık başına basma hassasiyeti, Oyun Modu, Sesli Uyandırma, iOS Açılır Pencere, Kulak İçi Algılama, Konuşma Farkındalığı, Baş Hareketleri (Baş sallama/çevirme ile yanıtla), Kutu / Sol / Sağ seri numarası yazma, canlı şarj halkaları, donanım/kutu üst verileri ve QC kartı dışa aktarma |
 
 Kulaklıklarınız TigerBuilder, Huilian veya HR protokollerinden hiçbirine yanıt vermiyorsa büyük olasılıkla yardımcı uygulama protokolü bulunmayan giriş seviyesi bir Jieli veya Bluetrum yongasına sahiptir.
 
@@ -41,9 +41,9 @@ Kulaklıklarınız TigerBuilder, Huilian veya HR protokollerinden hiçbirine yan
 
 AirReps Studio, bilinmeyen APK'lar yüklemeden veya terminal komutları çalıştırmadan **tarayıcınızda doğrudan AirPods kopyası aygıt yazılımı güncellemenizi** sağlar:
 
-- **Çift kulaklık doğrulamalı TigerBuilder / Airoha FOTA:** Dahili her resmi ve topluluk sürümü, herhangi bir bellek sektörü silinmeden önce yerel olarak **SHA-256 sağlama toplamı** ve hedef yonga kimliği ile doğrulanır; sol ve sağ kulaklık senkronize kalır.
-- **Dahili `V310.1.865.10.ULTRA` topluluk yazılımı:** **AirPods Pro 3 V7 TB** için AirReps Studio; net **48 kHz AirPods Pro sistem sesleri**, **boşta sıfır tıslama** ve **geri getirilen yerel iOS eşleştirme penceresi** sunan **Ultra** sürümünü içerir — standart FlyCC güncellemeleri sonrası yaşanan açılır pencere kaybını çözer.
-- **Tek tıkla iOS açılır pencere anahtarı ve seri numarası:** Android telefon olmadan Pro 3 V7 TB'de animasyonlu iOS kartını geri açmak veya kapatmak mı istiyorsunuz? Studio içinden açılır pencere ayarını değiştirip seri numaranızı yazın (ayrıca İngilizce [Turn the iOS AirPods Popup On or Off](/articles/airpods-popup-toggle) rehberine bakabilirsiniz).
+- **Otomatik onaylı, çift kulaklık doğrulamalı TigerBuilder / Airoha FOTA:** Dahili her resmi ve topluluk sürümü, herhangi bir bellek sektörü silinmeden önce yerel olarak **SHA-256 sağlama toplamı** ve hedef yonga kimliği ile doğrulanır; sol ve sağ kulaklık senkronize kalır ve yeniden başlatmada temizce otomatik onaylanır.
+- **Dahili `V310.1.865.10.ULTRA` topluluk yazılımı:** **AirPods Pro 3 V7 TB** için AirReps Studio; **Canlı Çeviri** (Apple Intelligence uyumlu iPhone ile), net **48 kHz AirPods Pro sistem sesleri**, **boşta sıfır tıslama** ve **geri getirilen yerel iOS eşleştirme penceresi** sunan **Ultra** sürümünü içerir — standart FlyCC güncellemeleri sonrası yaşanan açılır pencere kaybını çözer.
+- **Tek tıkla iOS açılır pencere anahtarı ve seri numarası:** Android telefon olmadan Pro 3 V7 TB'de animasyonlu iOS kartını geri açmak veya kapatmak mı istiyorsunuz? Studio içinden tek tıkla açılır pencere bayrağını değiştirip seri numaranızı geri yükleyin (ayrıca özel [iOS açılır pencere rehberimize](/tr/articles/airpods-popup-toggle) bakabilirsiniz).
 - **Deneysel Huilian `.up` OTA yükleme (Discretion Advised):** Huilian sahipleri bir StarFun `.up` dosyasını doğrudan Firmware sekmesine bırakabilir. AirReps Studio; `CONFIG` başlığını, `FIRM`/`OTAP` bölüm tablosunu, CRC-16/CCITT ve SHA-256 değerlerini yerel olarak doğrular, sıkı ön kontrolleri (iki kulaklık da kutu dışında ve bağlı, pil **≥ %40 ve şarjda değil**, `C013` OTA desteği onaylı) ve açık **Discretion Advised** onayını zorunlu kılar.
 
 ![Güvenlik ön kontrolleriyle AirReps Studio deneysel Huilian StarFun .up OTA yazılım yükleyicisi](/images/airreps-studio/huilian-ota.png)
@@ -57,7 +57,7 @@ TigerBuilder'ın çift kulaklık eşzamanlamasının aksine StarFun, Huilian kul
 Bazı replika partileri kutudan çıktığında aşırı baslı veya üst orta frekanslarda biraz keskin olabilir. AirReps Studio, ayarlarınızı doğrudan kulaklıkların donanım DSP belleğine yazan **gerçek zamanlı 10 bantlı parametrik EQ** sunar; böylece ses profiliniz iPhone, iPad, Android ve Mac'te sizinle kalır:
 
 - **Canlı eğri ve hazır profiller:** **Flat**, **Pro 3 Balanced**, **Deep Bass**, **Vocal Clarity**, **Energetic V** veya **Warm & Smooth** ile başlayın ve müzik çalarken 10 bandı canlı ayarlayın.
-- **4 donanım yuvası ve Huilian EQ desteği:** TigerBuilder kulaklıklarda birden fazla özel profili doğrudan cihaza kaydedin veya Huilian modellerde yerleşik ve özel 10 bantlı EQ eğrilerini yönetin.
+- **Her 3 yonga setinde kalıcı donanım EQ'su:** TigerBuilder kulaklıklarda **4 adede kadar özel PEQ flash yuvası** kaydedin, Huilian'da **SLEQ v2 Flash Kayıt/Okuma** (yeniden başlatmalarda kalıcı) özellikli yerleşik ve 10 bantlı canlı EQ kullanın veya HR'de yerleşik EQ ön ayarları arasında geçiş yapın.
 - **Tek satırlık Discord paylaşım kodları:** EQ eğrinizi AirReps Discord'unda paylaşmak için tek bir `AIRREPS-EQ1:...` kodu olarak dışa aktarın veya başkasının kodunu yapıştırarak aynı 10 bandı anında yükleyin.
 
 Ekolayzerin hemen altında, hem ses ayarı hem de donanım kalite kontrolü (QC) için bağımlılıksız **Acoustic Sound Check & Audition Lab** Web Audio stüdyosu yer alır:
@@ -69,22 +69,22 @@ Ekolayzerin hemen altında, hem ses ayarı hem de donanım kalite kontrolü (QC)
 
 ![AirReps Studio 10 bantlı parametrik EQ profilleri ve Acoustic Sound Check Audition Lab](/images/airreps-studio/sound-check-lab.png)
 
-### 3. ANC, uzamsal ses, işitme desteği ve sap hareketleri
+### 3. Tam ANC, ses, işitme desteği, hareketler ve AirPods Max denkliği
 
-AirReps Studio, iOS ayarlarının kopyalarda gizlediği veya kalıcı olarak eşitlemediği düşük seviyeli yonga kontrollerini açar:
+AirReps Studio `v1.1.0`, iOS'in gizlediği veya kopyalarda kalıcı olarak eşitlemediği ayarlar da dâhil olmak üzere üç yardımcı uygulama ekosistemindeki tüm düşük seviyeli kontrolleri sunar:
 
-- **Gürültü Kontrolü ve Rüzgâr Filtresi:** Aktif Gürültü Engelleme, Şeffaf Mod, Uyarlanabilir ve Kapalı arasında geçiş yapın; rüzgâr gürültüsü hassasiyetini ve ANC mikrofon filtrelerini ayarlayın.
-- **Huilian İşitme Desteği ve Özel Şeffaf Mod:** Desteklenen Huilian sürümlerinde konuşma odaklı şeffaflık güçlendirmesi ve özel işitme desteği ayarlarını açın.
-- **Kafa Takipli Uzamsal Ses ve Jiroskop Kalibrasyonu:** Uzamsal kafa takibini yönetin ve kayma olduğunda dahili jiroskopu yeniden kalibre edin.
-- **Sap Hareketleri ve Arama Kontrolleri:** Basma hızını, basılı tutma süresini, yanlışlıkla duraklatmayı önleyen takılıyken dokunma korumasını ve **baş sallayarak aramayı yanıtlama / reddetme** hareketlerini özelleştirin.
+- **Gürültü Kontrolü, Sahneler ve Şiddet Kaydırıcıları:** Her üç yonga setinde ANC, Şeffaflık, Uyarlanabilir ve Kapalı arasında geçiş yapın; TigerBuilder'da FlyCC **ANC sahnelerini (`Traffic / Indoor / Meditation`)** ve rüzgâr hassasiyetini seçin; Huilian'da **ANC / Uyarlanabilir / Rüzgâr** ayarlarını yapın; HR'de ise **ANC ve Şeffaflık şiddet kaydırıcıları** ile **4 modlu ANC döngü maskesini** ayarlayın.
+- **Huilian İşitme Desteği ve Akıllı Ses:** Yerel StarFun LFSR el sıkışması üzerinden **3×3 İşitme Desteği + Ayrı Sol/Sağ kaydırıcıları**, **Konuşma Farkındalığı**, **Kişiselleştirilmiş Ses Yüksekliği** ve **Yüksek Sesleri Azaltma** özelliklerini açın.
+- **Uzamsal Ses, Sensörler ve AirPods Max Kontrolleri:** TigerBuilder'da uzamsal ses jiroskopunu kalibre/senkronize edin, **Kulak İçi Hassasiyet Sol/Sağ kaydırıcılarını** (%40 sıfırlama ile) ayarlayın, **Find My Buds** özelliğini tetikleyin ve **AirPods Max kontrollerini** (Digital Crown yönü, ANC düğme döngüsü ve Kulaklık Stili) yapılandırın.
+- **Sap Hareketi Atayıcıları, Arama Kontrolleri ve HR Ekstraları:** TigerBuilder'da basma hassasiyeti ve zamanlamasıyla **Arama Kontrolü (Aramayı Bitir)** ayarını özelleştirin; Huilian'da **bağlam duyarlı sap hareketi atayıcısı** ile sap işlevlerini yeniden atayın; HR'de ise **kulaklık başına basma hassasiyeti**, **Oyun Modu**, **Sesli Uyandırma**, **iOS Açılır Pencere**, **Kulak İçi Algılama**, **Konuşma Farkındalığı** ve **Baş Hareketleri (Baş sallama/çevirme ile yanıtla)** ayarlarını yönetin.
 
-### 4. Kimlik onarımı, canlı pil, paylaşılabilir QC kartları ve Advanced Lab
+### 4. Kimlik onarımı, canlı şarj halkaları, paylaşılabilir QC kartları ve Advanced Lab
 
 Bağlanan her kulaklık seti eksiksiz donanım tanılama ve bakım araçlarına kavuşur:
 
-- **Yonga seti ve yazılım doğrulama:** Kulaklıklarınızın içindeki gerçek yongayı ve yazılım sürümünü anında doğrulayın — paket elinize ulaştığında kontrol için idealdir.
-- **Bluetooth adı onarımı ve seri numaraları:** Her iki kulaklıktaki tüm kayıtlarda uyuşmayan sol/sağ Bluetooth adlarını düzeltin; desteklenen modellerde Kutu, Sol ve Sağ seri numaralarını görüntüleyin veya güncelleyin.
-- **Pasif canlı pil takibi:** Sesi kesmeden sol kulaklık, sağ kulaklık ve kutunun anlık pil yüzdelerini izleyin.
+- **Yonga seti, yazılım ve kutu üst verisi doğrulama:** Kulaklıklarınızın içindeki gerçek yongayı, yazılım sürümünü ve HR donanım/kutu üst verilerini anında doğrulayın — paket elinize ulaştığında kontrol için idealdir.
+- **Bluetooth adı onarımı ve seri numaraları:** Her iki kulaklıktaki tüm kayıtlarda uyuşmayan sol/sağ Bluetooth adlarını düzeltin; TigerBuilder ve HR sürümlerinde Kutu, Sol ve Sağ seri numaralarını görüntüleyin veya yazın.
+- **Canlı şarj halkaları ve durum bildirimleri:** Sesi kesmeden sol kulaklık, sağ kulaklık ve kutunun canlı şarj halkalarını ve pasif durum bildirimlerini gerçek zamanlı izleyin.
 - **Paylaşılabilir QC Kartları:** Reddit veya Discord'da paylaşmak için yonga seti, yazılım ve durum özetli temiz bir doğrulama kartı dışa aktarın.
 - **Advanced Lab:** İleri düzey kullanıcılar ve geliştiriciler için **NVKEY inceleyici**, **yazılım döküm aracı** ve **canlı paket konsolu** bulunur.
 
@@ -108,7 +108,7 @@ AirReps Studio, macOS, Windows veya Linux üzerinde **sıfır kurulum** gerektir
 - Airoha modelleri için mobil uygulama mı arıyorsunuz? [FlyCC Uygulama Rehberi](/tr/articles/flycc-app-guide) yazımızı okuyun.
 - Android veya iPhone'da Huilian mı kullanıyorsunuz? [StarFun Uygulama Rehberi](/tr/articles/starfun-app-guide) sayfamıza bakın.
 - Cihazı kilitlemeden güncellemek için [Sahte AirPods Yazılımı Güvenle Nasıl Güncellenir](/tr/articles/how-to-update-fake-airpods-firmware) rehberini okuyun.
-- Yalnızca iOS açılır penceresini veya seri numarasını mı değiştirmek istiyorsunuz? [Turn the iOS AirPods Popup On or Off](/articles/airpods-popup-toggle) sayfasına bakın (İngilizce).
+- Yalnızca iOS açılır penceresini veya seri numarasını mı değiştirmek istiyorsunuz? [iOS AirPods Açılır Penceresini Açma veya Kapatma](/tr/articles/airpods-popup-toggle) sayfasına bakın.
 
 ## SSS
 
@@ -121,11 +121,11 @@ Evet. AirReps Studio, **macOS, Windows ve Linux** sistemlerinde masaüstü **Goo
 :::
 
 ::: details AirReps Studio, FlyCC, StarFun ve BullSuper uygulamalarının yerini alır mı?
-Masaüstünde evet — AirReps Studio; **FlyCC** (TigerBuilder / Airoha), **StarFun** (Huilian) ve **BullSuper** (HR) uygulamalarını APK yüklemeden tek arayüzde birleştirir. Kaydettiğiniz tüm ayarlar (EQ eğrileri, hareketler, ANC tercihleri, yazılım ve açılır pencere durumu) doğrudan kulaklıkların dahili belleğine yazılır ve iPhone, iPad, Android ile Mac'te korunur.
+Masaüstünde evet — AirReps Studio `v1.1.0`, **FlyCC** (TigerBuilder / Airoha), **StarFun** (Huilian) ve **BullSuper** (HR) ile tek bir tarayıcı arayüzünde APK yüklemeden tam özellik denkliği sunar. Kaydettiğiniz tüm ayarlar — EQ eğrileri (TB 4 flash yuvası ve Huilian SLEQ v2 flash kayıt), sap atamaları, ANC sahneleri/kaydırıcıları, yazılım ve açılır pencere durumu — doğrudan kulaklıkların dahili belleğine yazılır ve iPhone, iPad, Android ile Mac'te korunur.
 :::
 
 ::: details AirReps Studio, AirPods Pro 3 V7 TB'de iOS açılır penceresini geri getirebilir mi?
-Evet. **AirPods Pro 3 V7 TB** (TigerBuilder) üzerinde AirReps Studio ile iOS eşleştirme penceresini yeniden açabilir, seri numaranızı geri yazabilir ve 48 kHz AirPods Pro sesleri, boşta sıfır tıslama ve geri getirilen iOS açılır penceresiyle **`V310.1.865.10.ULTRA`** topluluk yazılımını Android telefona ihtiyaç duymadan doğrudan Chrome veya Edge üzerinden yükleyebilirsiniz.
+Evet. **AirPods Pro 3 V7 TB** (TigerBuilder) üzerinde AirReps Studio ile tek tıkla iOS eşleştirme penceresini yeniden açıp seri numaranızı geri yükleyebilir ve **Canlı Çeviri** (Apple Intelligence uyumlu iPhone'da), 48 kHz AirPods Pro sesleri, boşta sıfır tıslama ve geri getirilen iOS açılır penceresiyle **`V310.1.865.10.ULTRA`** topluluk yazılımını Android telefona ihtiyaç duymadan doğrudan Chrome veya Edge üzerinden yükleyebilirsiniz.
 :::
 
 ::: details AirReps Studio'da Huilian yazılımı yüklemek güvenli mi?

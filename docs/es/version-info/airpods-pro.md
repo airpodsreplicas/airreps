@@ -26,7 +26,7 @@ Haz clic en el nombre de una versión para leer las reseñas de la comunidad. La
 | **Modo de sonido ambiente** | Natural | Mejorado | Básico | Básico |
 | **Audio espacial con seguimiento de cabeza** | ✅ | ❌ | ✅ | ❌ |
 | **Cambio entre dispositivos** | 2 dispositivos | 1 dispositivo | 1 dispositivo | 1 dispositivo |
-| **Aplicación para ecualización y actualizaciones** | FlyCC / CloudCC | — | Depende del chip | — |
+| **Aplicación para ecualización y actualizaciones** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/es/useful-apps#tigerbuilder) / BullSuper | — | [AirReps Studio](https://studio.airpodsreplicas.com) / depende del chip | — |
 | **Compatibilidad con iOS** | iOS 27 | iOS 27 | Básica | Básica |
 
 </div>

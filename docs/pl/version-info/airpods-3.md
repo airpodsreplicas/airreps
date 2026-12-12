@@ -25,7 +25,7 @@ Kliknij nazwę wersji, aby przeczytać opinie społeczności.
 | **Przełączanie między urządzeniami** | 2 urządzenia | 2 urządzenia | 1 urządzenie | 1 urządzenie |
 | **Bateria** | ~7–8 h | ~7–8 h | ~7–8 h | ~8–9 h |
 | **Ładowanie bezprzewodowe** | ✅ MagSafe | ✅ MagSafe | ✅ MagSafe | Podstawowe Qi |
-| **Aplikacja do korektora i ustawień** | FlyCC / CloudCC | — | StarFun | — |
+| **Aplikacja do korektora i ustawień** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pl/useful-apps#tigerbuilder) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | — |
 | **Zawias** | Metalowy | Matowy, 1:1 | Metalowy | Plastikowy |
 
 </div>

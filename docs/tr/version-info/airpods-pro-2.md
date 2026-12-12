@@ -30,7 +30,7 @@ Fiyatlar, satıcıların 26 Kasım 2026 tarihinde sunduğu fiyatlardır; güncel
 | **Konuşma farkındalığı** | ✅ | ✅ | ✅ | ✅ | Huilian sürümü² |
 | **Kafa hareketleri (baş sallama / sağa sola sallama)** | ✅ | ❌ | Listelenmiş¹ | ❌ | ❌ |
 | **Cihazlar arasında geçiş** | iCloud Connect | 3 cihaz | iCloud Connect | 1 cihaz | 1 cihaz |
-| **EQ ve ayarlar için uygulama** | StarFun | FlyCC / CloudCC | StarFun | FlyCC / CloudCC | Çipe bağlı |
+| **EQ ve ayarlar için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/tr/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / çipe bağlı |
 
 </div>
 

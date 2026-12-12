@@ -7,7 +7,7 @@ order: 16
 # Como atualizar o firmware de AirPods falsificados: guia passo a passo
 
 ::: tip Atualize direto pelo Chrome ou Edge com o AirReps Studio
-O **[AirReps Studio](https://studio.airpodsreplicas.com)** roda direto no Chrome ou Edge no computador **sem instalar aplicativos** — instale firmware personalizado em **TigerBuilder** (incluindo **Ultra** com sons dos AirPods Pro e correção do pop-up), teste a **atualização OTA experimental para Huilian** e ajuste o equalizador paramétrico de 10 bandas, Sound Check Lab, ANC, gestos e assistência auditiva em TigerBuilder, Huilian e HR. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+O **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) roda direto no Chrome ou Edge no computador **sem instalar aplicativos** — faça flash de FOTA dual-bud com auto-commit e firmware **`V310.1.865.10.ULTRA`** em **TigerBuilder** (Tradução ao Vivo, sons dos AirPods Pro de 48 kHz e restauração do pop-up/número de série do iOS em um clique), teste a **atualização OTA `.up` experimental para Huilian** e tenha paridade completa com FlyCC, StarFun e BullSuper (EQ de 10 bandas + gravação SLEQ v2 na flash no Huilian, Sound Check Lab, cenas de ANC e controles de intensidade, assistência auditiva 3×3, remapeadores de haste e controles do AirPods Max). **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 Ao contrário dos AirPods genuínos da Apple, que são atualizados silenciosamente em segundo plano pelo iOS, as réplicas de AirPods são atualizadas por meio de aplicativos complementares da comunidade. Tanto o **FlyCC** quanto o **StarFun** estão disponíveis para Android e na App Store do iOS, embora os APKs para Android continuem sendo a opção mais confiável para realizar a gravação OTA completa em todos os chipsets. Atualizar o firmware pode resolver problemas de comunicação com o iOS, melhorar a estabilidade do cancelamento ativo de ruído (ANC) ou corrigir falhas de conexão.
@@ -53,7 +53,7 @@ Gravar um arquivo de firmware destinado a um chip Airoha em uma placa Huilian in
 7. Feche a tampa do estojo e deixe-o sem mexer por 60 segundos para permitir que os microcontroladores reiniciem.
 
 ::: warning Observação sobre o firmware Pro 3 V7 TB
-Após uma atualização de firmware no FlyCC para os **AirPods Pro 3 V7 TB**, o aviso pop-up do iOS e o número de série desaparecem e precisam ser adicionados novamente no aplicativo FlyCC. O V7 Huilian (StarFun) não é afetado.
+Após uma atualização oficial de firmware no FlyCC para os **AirPods Pro 3 V7 TB**, o aviso pop-up do iOS e o número de série desaparecem e precisam ser adicionados novamente. Restaure ambos em um clique direto no Chrome/Edge com o **[AirReps Studio](https://studio.airpodsreplicas.com)** — que também inclui o firmware comunitário **`V310.1.865.10.ULTRA`** com Tradução ao Vivo, o pop-up restaurado e sons dos AirPods Pro de 48 kHz — ou use o [FlyCC](/pt/useful-apps#tigerbuilder) no Android / a ferramenta CLI gratuita para Mac/Windows: [Ativar ou desativar o pop-up do iOS](/pt/articles/airpods-popup-toggle). O V7 Huilian (StarFun) não é afetado.
 :::
 
 ### Método B: alternativa com CloudCC (TigerBuilder)

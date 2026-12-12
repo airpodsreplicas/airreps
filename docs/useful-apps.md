@@ -9,12 +9,12 @@ description: "Download FlyCC, CloudCC, StarFun, BullSuper, HBluetooth and KKX fo
 
 **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
 
-Configure and flash your AirPods replicas straight in **Chrome or Edge on desktop** — **zero app installs**. **[AirReps Studio](https://studio.airpodsreplicas.com)** supports **TigerBuilder**, **Huilian**, and **HR** chipsets in one place:
+Configure and flash your AirPods replicas straight in **Chrome or Edge on desktop** — **zero app installs**. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) brings full desktop parity across **TigerBuilder (FlyCC)**, **Huilian (StarFun)**, and **HR (BullSuper)** in one place:
 
-- **Custom firmware** — including **Ultra** with AirPods Pro chimes and the iOS popup fix
-- **10-band parametric EQ** & **Sound Check Lab** for live audio tuning
-- **ANC, gestures, and hearing assistance** controls
-- **Huilian experimental OTA flashing** directly from your browser
+- **Auto-commit dual-bud FOTA & `ULTRA` firmware** — including `V310.1.865.10.ULTRA` (Live Translation, 48 kHz AirPods Pro chimes & one-click iOS popup/serial restore) plus experimental Huilian `.up` OTA flashing *(Discretion Advised)*
+- **10-band live EQ & Sound Check Lab** — 4 hardware flash slots on TigerBuilder, persistent **SLEQ v2 flash save/read** on Huilian, and built-in EQ presets on HR
+- **Full ANC, audio & gesture parity** — FlyCC ANC scenes (`Traffic / Indoor / Meditation`), In-Ear Sensitivity L/R sliders, AirPods Max controls & Find My Buds (TB); 3×3 Hearing Assistance + Split L/R sliders, Personalized Volume & Loud Sound Reduction (Huilian); ANC/Transparency strength sliders, 4-mode ANC cycle mask, Game Mode, Voice Wake, Head Gestures & Case/L/R serial writes (HR)
+- **Live charging rings, stem remappers & NVKEY Lab** — read the full [AirReps Studio guide](/articles/airreps-studio)
 
 <p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Open AirReps Studio</a></p>
 
@@ -45,7 +45,7 @@ Match your app to your chipset using the table below. On Android, non-Play Store
 | [![CloudCC (Android)](/app_icon/cloudcc.png)](https://airreps.link/cloudcc) CloudCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/cloudcc" aria-label="Download APK for CloudCC (Android)" target="_blank" rel="noreferrer">Download APK</a></span> | ![Airoha156x (Android)](/app_icon/airoha156x.png) Airoha156x (Android) — Download unavailable |
 
 ::: tip iOS popup missing on a Pro 3 V7 TB?
-After a FlyCC firmware update, or on some pairs out of the box, the iOS popup can be missing. Fix it straight in Chrome/Edge with **[AirReps Studio](https://studio.airpodsreplicas.com)** (including **Ultra** custom firmware with AirPods Pro chimes & popup fix), or turn it back on with FlyCC on Android / our free Mac/Windows tool: [Turn the iOS popup on or off](/articles/airpods-popup-toggle).
+After a stock FlyCC firmware update, or on some pairs out of the box, the iOS popup and serial number can be missing. Restore both in one click straight in Chrome/Edge with **[AirReps Studio](https://studio.airpodsreplicas.com)** (which also includes the community `V310.1.865.10.ULTRA` firmware with Live Translation, restored popup & 48 kHz AirPods Pro chimes), or turn the popup back on with FlyCC on Android / the free Mac/Windows CLI tool: [Turn the iOS popup on or off](/articles/airpods-popup-toggle).
 :::
 
 ::: warning CloudCC is deprecated
@@ -83,7 +83,7 @@ If none of these apps detect your earbuds, you likely have a low-tier Jieli clon
 ## FAQ
 
 ::: details Which app should I use for my AirPods replicas?
-Start with **[AirReps Studio](https://studio.airpodsreplicas.com)** in Chrome or Edge on desktop — it supports **TigerBuilder**, **Huilian**, and **HR** with zero app installs (custom firmware including Ultra, 10-band parametric EQ, Sound Check Lab, ANC/gestures/hearing assistance, and Huilian experimental OTA flashing). On mobile, match the app to your chipset: **FlyCC** for TigerBuilder / Airoha models (Pro 3 V7 TB, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB), **StarFun** for Huilian models (Pro 3 V7/V6 Huilian, Pro 2 V5.4/V5.3 Huilian, AirPods 4 V2 Huilian), and **BullSuper / G&Link** for HR models. If you aren't sure which chip you have, test AirReps Studio, FlyCC, and StarFun one at a time.
+Start with **[AirReps Studio](https://studio.airpodsreplicas.com)** in Chrome or Edge on desktop — it offers full **v1.1.0** parity for **TigerBuilder (FlyCC)**, **Huilian (StarFun)**, and **HR (BullSuper)** with zero app installs (auto-commit dual-bud FOTA & `ULTRA` firmware, one-click popup & serial restore, 10-band live EQ with TB flash slots & Huilian SLEQ v2 flash save, Sound Check Lab, ANC scenes & strength sliders, 3×3 hearing assistance, stem remappers, AirPods Max controls, and Huilian experimental OTA flashing). On mobile, match the app to your chipset: **FlyCC** for TigerBuilder / Airoha models (Pro 3 V7 TB, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB), **StarFun** for Huilian models (Pro 3 V7/V6 Huilian, Pro 2 V5.4/V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian), and **BullSuper / G&Link** for HR models. If you aren't sure which chip you have, test AirReps Studio, FlyCC, and StarFun one at a time.
 :::
 
 ::: details Are FlyCC and StarFun available on iPhone (iOS)?
@@ -95,5 +95,5 @@ First make sure the earbuds are already paired in your phone's Bluetooth setting
 :::
 
 ::: details Should I update my replica AirPods firmware?
-Only if something is broken — for example, after a major iOS update causes compatibility issues. If your earbuds already connect cleanly and work well, leave the firmware alone to avoid unnecessary bricking risk. Note that on the Pro 3 V7 TB, a FlyCC firmware update clears the iOS popup and serial number until you re-add them. The popup comes back with FlyCC on Android or a free Mac/Windows tool (see [Turn the iOS popup on or off](/articles/airpods-popup-toggle)); the serial number is re-added in FlyCC.
+Only if something is broken — for example, after a major iOS update causes compatibility issues (or if you want `V310.1.865.10.ULTRA` on a Pro 3 V7 TB for Live Translation, 48 kHz AirPods Pro chimes, and the restored iOS popup). If your earbuds already connect cleanly and work well, leave the firmware alone to avoid unnecessary bricking risk. Note that on the Pro 3 V7 TB, a stock FlyCC firmware update clears the iOS popup and serial number until you re-add them — restore both in one click with **[AirReps Studio](https://studio.airpodsreplicas.com)** (or flash `V310.1.865.10.ULTRA` there), or use FlyCC on Android / the CLI tool (see [Turn the iOS popup on or off](/articles/airpods-popup-toggle)).
 :::

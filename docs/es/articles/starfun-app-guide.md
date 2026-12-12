@@ -7,7 +7,7 @@ order: 20
 # Guía de StarFun APK: ecualización y firmware para réplicas Huilian de AirPods
 
 ::: tip Prueba AirReps Studio — sin instalaciones en tu navegador
-Configura tus réplicas **Huilian** directamente en **Chrome o Edge** desde tu ordenador con **[AirReps Studio](https://studio.airpodsreplicas.com)** — ecualizador paramétrico de 10 bandas, Sound Check Lab, ANC, gestos, asistencia auditiva y **flasheo OTA experimental para Huilian** (además de soporte para TigerBuilder y HR) sin instalar aplicaciones. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+Configura tus réplicas **Huilian** directamente en **Chrome o Edge** desde tu ordenador con **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) — paridad total con StarFun sobre handshake LFSR incluyendo ecualizador de 10 bandas en vivo + **guardado/lectura SLEQ v2 en flash** (persiste tras reinicios), asistencia auditiva 3×3 + deslizadores I/D independientes, volumen personalizado, reducción de sonidos fuertes, reasignación contextual de vástagos, anillos de carga en vivo, Sound Check Lab y **flasheo OTA `.up` experimental para Huilian** (además de paridad total con TigerBuilder y HR) sin instalar aplicaciones. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 StarFun es la aplicación complementaria para las réplicas de AirPods con chipsets **Huilian** (247, 277, 377 y 377H3). Hace para los modelos Huilian lo que [FlyCC](/es/articles/flycc-app-guide) hace para los modelos Airoha y TigerBuilder: se usa para ajustar la ecualización y actualizar el firmware. Si tienes una réplica Huilian, como los AirPods Pro 3 V7 Huilian o los Pro 2 V5.4, StarFun es la aplicación que debes instalar.

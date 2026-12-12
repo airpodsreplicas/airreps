@@ -27,7 +27,7 @@ Fiyatlar, satıcıların 26 Kasım 2026'da talep ettiği fiyatlardır; güncel f
 | **Aygıtlar arasında geçiş** | 3 aygıt | iCloud Connect | 2 aygıt | 1 aygıt |
 | **Kılıf hoparlörü** | ✅ | ✅ | ✅ | Temel |
 | **Sap kontrolleri** | Force Touch | Force Touch | Force Touch | Dokunmatik |
-| **EQ ve ayarlar için uygulama** | FlyCC | StarFun | FlyCC / CloudCC | — |
+| **EQ ve ayarlar için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/tr/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
 </div>
 
@@ -57,7 +57,7 @@ Tüm AirPods 4 modellerinde açık tasarım (kulak içi olmayan), hoparlörlü U
 
 ## V3 genel bakış {#v3-overview}
 
-V3 TigerBuilder (TB), yüksek performanslı **Airoha 1571AM** yonga setini temel alır ve piyasadaki en üst düzey açık tasarımlı replika modelidir. Uzamsal ses için doğru ve gerçek zamanlı kafa takibi sağlayan çift ST kemik iletimli ses izi jiroskopu, konuştuğunuzda ses seviyesini otomatik olarak düşüren yapay zekâ destekli Konuşma Farkındalığı ve hızlı tepki veren kılıf hoparlörü ses efektleri sunar. Ayrıca eşleştirilmiş en fazla 3 aygıt arasında sorunsuz geçişi destekler ve EQ ile güncellemeler için FlyCC uygulamasını (Android ve iOS) kullanır.
+V3 TigerBuilder (TB), yüksek performanslı **Airoha 1571AM** yonga setini temel alır ve piyasadaki en üst düzey açık tasarımlı replika modelidir. Uzamsal ses için doğru ve gerçek zamanlı kafa takibi sağlayan çift ST kemik iletimli ses izi jiroskopu, konuştuğunuzda ses seviyesini otomatik olarak düşüren yapay zekâ destekli Konuşma Farkındalığı ve hızlı tepki veren kılıf hoparlörü ses efektleri sunar. Ayrıca eşleştirilmiş en fazla 3 aygıt arasında sorunsuz geçişi destekler ve EQ ile güncellemeler için [AirReps Studio](https://studio.airpodsreplicas.com) (masaüstü) ile FlyCC uygulamasını (Android ve iOS) kullanır.
 
 ## V2 genel bakış {#v2-overview}
 

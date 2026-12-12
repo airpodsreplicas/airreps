@@ -7,7 +7,7 @@ order: 16
 # Jak zaktualizować oprogramowanie układowe podróbek AirPods: przewodnik krok po kroku
 
 ::: tip Wgrywaj prosto z Chrome lub Edge przez AirReps Studio
-**[AirReps Studio](https://studio.airpodsreplicas.com)** działa bezpośrednio w Chrome lub Edge na komputerze **bez instalowania aplikacji** — wgrywaj niestandardowe oprogramowanie na **TigerBuilder** (w tym **Ultra** z dźwiękami AirPods Pro i poprawką pop-up), wypróbuj **eksperymentalne wgrywanie OTA dla Huilian** oraz dostrajaj 10-pasmowy korektor parametryczny, Sound Check Lab, ANC, gesty i wspomaganie słuchu dla TigerBuilder, Huilian i HR. **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
+**[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) działa bezpośrednio w Chrome lub Edge na komputerze **bez instalowania aplikacji** — wgrywaj dwusłuchawkowe FOTA z automatycznym zatwierdzaniem i firmware **`V310.1.865.10.ULTRA`** na **TigerBuilder** (tłumaczenie na żywo, dźwięki AirPods Pro 48 kHz i przywracanie okienka/numeru seryjnego iOS jednym kliknięciem), wypróbuj **eksperymentalne wgrywanie OTA `.up` dla Huilian** oraz korzystaj z pełnej zgodności z FlyCC, StarFun i BullSuper (10-pasmowy EQ + zapis SLEQ v2 w pamięci flash na Huilian, Sound Check Lab, sceny ANC i suwaki siły, wspomaganie słuchu 3×3, mapowanie trzonków i sterowanie AirPods Max). **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 W przeciwieństwie do oryginalnych słuchawek Apple AirPods, które aktualizują się po cichu w tle za pośrednictwem iOS, repliki AirPods aktualizuje się za pomocą społecznościowych aplikacji towarzyszących. Zarówno **FlyCC**, jak i **StarFun** są dostępne na Androidzie i w App Store na iOS, choć pliki APK na Androida nadal są najpewniejszą metodą pełnego wgrywania aktualizacji OTA na każdym chipsecie. Aktualizacja oprogramowania układowego może rozwiązać problemy z komunikacją z iOS, poprawić stabilność aktywnej redukcji szumów (ANC) lub naprawić zrywanie połączenia.
@@ -53,7 +53,7 @@ Wgranie pliku oprogramowania układowego przeznaczonego dla układu Airoha na p�
 7. Zamknij wieczko etui ładującego i pozostaw je na 60 sekund bez ruszania, aby mikrokontrolery mogły się ponownie uruchomić.
 
 ::: warning Informacja o oprogramowaniu układowym Pro 3 V7 TB
-Po aktualizacji oprogramowania układowego w FlyCC na modelu **AirPods Pro 3 V7 TB** wyskakujące okno iOS oraz numer seryjny znikają i trzeba je dodać ponownie w aplikacji FlyCC. Problem nie dotyczy modelu V7 Huilian (StarFun).
+Po standardowej aktualizacji oprogramowania układowego w FlyCC na modelu **AirPods Pro 3 V7 TB** wyskakujące okno iOS oraz numer seryjny znikają i trzeba je dodać ponownie. Przywróć oba jednym kliknięciem prosto w Chrome/Edge za pomocą **[AirReps Studio](https://studio.airpodsreplicas.com)** — które zawiera też społecznościowe oprogramowanie **`V310.1.865.10.ULTRA`** z tłumaczeniem na żywo, przywróconym okienkiem i dźwiękami AirPods Pro 48 kHz — albo użyj [FlyCC](/pl/useful-apps#tigerbuilder) na Androidzie / bezpłatnego narzędzia CLI dla Mac/Windows: [Włącz lub wyłącz wyskakujące okienko iOS](/pl/articles/airpods-popup-toggle). Problem nie dotyczy modelu V7 Huilian (StarFun).
 :::
 
 ### Metoda B: Obejście z użyciem CloudCC (TigerBuilder)

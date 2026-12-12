@@ -14,8 +14,8 @@ Tanto si buscas **réplicas de AirPods**, **AirPods falsos**, **clones de AirPod
 
 | Categoría | Mejor opción | Chipset | Precio habitual | Ideales para |
 | :--- | :--- | :--- | :--- | :--- |
-| **Mejores en general (todoterreno)** | [AirPods Pro 3 V7 Huilian](/es/version-info/pro#v7-huilian) | Huilian 377H3 | $67–68 | Usuarios de iPhone y Mac/iPad (iCloud Connect, traducción en directo, StarFun) |
-| **Mejor ANC y 3 dispositivos** | [AirPods Pro 3 V7 TB](/es/version-info/pro#v7-tb) | Airoha 1571AM | $67–68 | La mejor ANC entre las réplicas, multipunto para 3 dispositivos (Windows/Android/iOS) y ajuste con FlyCC |
+| **Mejores en general (todoterreno)** | [AirPods Pro 3 V7 Huilian](/es/version-info/pro#v7-huilian) | Huilian 377H3 | $67–68 | Usuarios de iPhone y Mac/iPad (iCloud Connect, macOS fluido, traducción en directo, AirReps Studio / StarFun) |
+| **Mejor ANC y 3 dispositivos** | [AirPods Pro 3 V7 TB](/es/version-info/pro#v7-tb) | Airoha 1571AM | $67–68 | La mejor ANC entre las réplicas, traducción en directo (`865.10` / `ULTRA`), multipunto para 3 dispositivos y [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/es/useful-apps#tigerbuilder) |
 | **Mejor relación calidad-precio por menos de $50** | [AirPods Pro 3 SE](/es/version-info/pro#se-overview) | XiaoBai | $48 (Jenny) | ANC potente para su precio y seguimiento de la cabeza por menos de $50 |
 | **Mejores AirPods Pro 2** | [AirPods Pro 2 V5.3 TB](/es/version-info/pro#airpods-pro-2) | Airoha 1571AM | $55–57 | Los Pro 2 más consolidados, ANC de 34,5 dB de media / 41 dB de pico y multipunto para 3 dispositivos |
 | **Mejores Pro 2 para Mac** | [AirPods Pro 2 V5.4 Huilian](/es/version-info/pro#airpods-pro-2) | Huilian 377 | $58 | Diseño Pro 2 probado, con iCloud Connect y audio adaptativo |
@@ -35,7 +35,7 @@ Los **V7 Huilian** (con chipset Huilian 377H3) son la principal recomendación t
 
 ### 2. Mejor ANC y multipunto para 3 dispositivos: AirPods Pro 3 V7 TB ($67–68)
 
-Los **V7 TigerBuilder (TB)** llevan el chipset Airoha 1571AM y son ahora la opción con la **mejor ANC** de toda la línea de réplicas. También ofrecen seguimiento de la frecuencia cardíaca, gestos con la cabeza, detección de conversaciones y el mismo precio de $67–68 que los V7 Huilian. Elígelos en lugar de los V7 Huilian si tu prioridad es la cancelación de ruido o si alternas entre hasta **3 dispositivos** (incluidos Windows o Android) y prefieres usar **FlyCC** para ajustar el ecualizador de 10 bandas. Hay dos desventajas: no incluyen traducción en directo ni iCloud Connect y, después de actualizar el firmware con FlyCC, desaparecen la ventana emergente de iOS y el número de serie, que deben volver a añadirse en la aplicación. Consulta nuestra [comparativa completa entre V7 Huilian y V7 TB](/es/articles/airpods-pro-3-v7-huilian-vs-v7-tb).
+Los **V7 TigerBuilder (TB)** llevan el chipset Airoha 1571AM y son ahora la opción con la **mejor ANC** de toda la línea de réplicas. También ofrecen seguimiento de la frecuencia cardíaca, gestos con la cabeza, detección de conversaciones, **traducción en directo** (con firmware `865.10` / `ULTRA` en un iPhone compatible con Apple Intelligence) y el mismo precio de $67–68 que los V7 Huilian. Elígelos en lugar de los V7 Huilian si tu prioridad es la cancelación de ruido o si alternas entre hasta **3 dispositivos** (incluidos Windows o Android) y quieres **[AirReps Studio](https://studio.airpodsreplicas.com)** / **[FlyCC](/es/useful-apps#tigerbuilder)** para ajustar el ecualizador de 10 bandas. Hay dos desventajas: no incluyen iCloud Connect (y la integración con macOS es menos fluida) y, después de una actualización de firmware oficial con FlyCC, desaparecen la ventana emergente de iOS y el número de serie — aunque **[AirReps Studio](https://studio.airpodsreplicas.com)** restaura ambos en un clic directamente en Chrome/Edge e incluye el firmware comunitario `V310.1.865.10.ULTRA` con traducción en directo, ventana emergente restaurada y sonidos de AirPods Pro de 48 kHz (también funcionan FlyCC en Android o la [herramienta CLI](/es/articles/airpods-popup-toggle)). Consulta nuestra [comparativa completa entre V7 Huilian y V7 TB](/es/articles/airpods-pro-3-v7-huilian-vs-v7-tb).
 
 <span class="pick-buy">Compra los V7 TB en [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 
@@ -67,8 +67,8 @@ Los **AirPods Max V3 Metal** (vendidos como **Max V3 TB**, Airoha 1562AE) combin
 
 Los números de versión, como `V7` y `V5.3`, son estándares de la comunidad, mientras que el sufijo indica el fabricante y el chipset que llevan:
 
-- **Huilian (377H3, 377, 277, 247):** El único chip con **iCloud Connect** (exclusivo de 5 modelos: Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 Huilian, Pro 2 V5.3 Huilian y AirPods 4 V2 Huilian). Ideal para usuarios de Mac; utiliza **StarFun** (Android e iOS).
-- **TigerBuilder / TB (Airoha 1571AM, 1562AE, 1563E):** Conocidos por su potente ANC, sus estuches resistentes al sudor y el multipunto Bluetooth para 2 o 3 dispositivos. Utilizan **FlyCC** (Android e iOS).
+- **Huilian (377H3, 377, 277, 247):** El único chip con **iCloud Connect** (exclusivo de 5 modelos: Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 Huilian, Pro 2 V5.3 Huilian y AirPods 4 V2 Huilian, además de AirPods 5.1 Huilian). Ideal para usuarios de Mac; funciona con **[AirReps Studio](https://studio.airpodsreplicas.com)** (escritorio) y **StarFun** (Android e iOS).
+- **TigerBuilder / TB (Airoha 1571AM, 1562AE, 1563E):** Conocidos por su potente ANC, sus estuches resistentes al sudor y el multipunto Bluetooth para 2 o 3 dispositivos. Funcionan con **[AirReps Studio](https://studio.airpodsreplicas.com)** (escritorio) y **FlyCC** (Android e iOS).
 - **XiaoBai:** Incorpora el modelo Pro 3 SE, exclusivo de Jenny, con una ANC de gran valor por menos de $50.
 - **Bluetrum (8922):** Incorpora modelos básicos económicos, como los Pro 3 V5.5, con ANC básica.
 - **Jieli (JL):** Clones ultrabaratos que se encuentran en mercados aleatorios; no tienen compatibilidad con aplicaciones de la comunidad, su ANC es deficiente y conviene evitarlos.

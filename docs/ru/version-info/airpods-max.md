@@ -27,7 +27,7 @@ description: 'Сравнение реплик AirPods Max V3 TB (металл, $
 | **Пространственное аудио с отслеживанием движений головы** | ✅ | ❌ | ✅² | ❌ |
 | **Батарея** | 20 ч¹ | 20 ч¹ | Не проверено | Не проверено |
 | **Переключение между устройствами** | 2 устройства | 1 устройство | 2 устройства² | 1 устройство |
-| **Приложение для эквалайзера и обновлений** | FlyCC | FlyCC | Зависит от чипа | FlyCC |
+| **Приложение для эквалайзера и обновлений** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/ru/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | Зависит от чипа | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 | **Порт зарядки** | USB-C | USB-C | USB-C или Lightning | Lightning или USB-C |
 
 </div>
@@ -80,7 +80,7 @@ V3 — значительное обновление по сравнению с 
 - **Пространственное аудио с отслеживанием движений головы:** есть
 - **Режим прозрачности:** естественный
 - **Переключение:** между 2 устройствами
-- **Приложение для эквалайзера и обновлений:** FlyCC (Android и iOS); см. [руководство по FlyCC](/ru/articles/flycc-app-guide)
+- **Приложение для эквалайзера и обновлений:** [AirReps Studio](https://studio.airpodsreplicas.com) (ПК, включая настройки Digital Crown, цикла кнопки ANC и стиля гарнитуры) и FlyCC (Android и iOS); см. [руководство по FlyCC](/ru/articles/flycc-app-guide)
 - **Батарея:** 20 часов, по данным продавца
 
 <span class="pick-buy">Купить Max V3 TB у [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
@@ -95,7 +95,7 @@ V3P — более доступная версия, которую продаю�
 - **Пространственное аудио с отслеживанием движений головы:** нет
 - **Режим прозрачности:** неплохой
 - **Переключение:** 1 устройство
-- **Приложение для эквалайзера и обновлений:** FlyCC (Android и iOS)
+- **Приложение для эквалайзера и обновлений:** [AirReps Studio](https://studio.airpodsreplicas.com) (ПК) и FlyCC (Android и iOS)
 - **Батарея:** 20 часов, по данным продавца
 
 <span class="pick-buy">Купить V3P у [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
@@ -123,5 +123,5 @@ V3P — более доступная версия, которую продаю�
 :::
 
 ::: details Какое приложение подходит для AirPods Max V3 TB?
-Используйте **FlyCC** (доступно на Android и в App Store для iOS) для настройки эквалайзера и обновлений; см. [Полезные приложения](/ru/useful-apps) и [руководство по FlyCC](/ru/articles/flycc-app-guide).
+Используйте **[AirReps Studio](https://studio.airpodsreplicas.com)** в Chrome или Edge на компьютере (включая Digital Crown, цикл кнопки ANC, стиль гарнитуры, 10-полосный EQ и инструменты прошивки) или **FlyCC** на Android и в App Store для iOS; см. [Полезные приложения](/ru/useful-apps) и [руководство по FlyCC](/ru/articles/flycc-app-guide).
 :::

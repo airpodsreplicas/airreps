@@ -27,7 +27,7 @@ Priserne er dem, sælgerne tog den 26. november 2026; se [købslinksene](/da/lin
 | **Skift mellem enheder** | 3 enheder | iCloud Connect | 2 enheder | 1 enhed |
 | **Højttaler i etuiet** | ✅ | ✅ | ✅ | Grundlæggende |
 | **Betjening på stilken** | Force Touch | Force Touch | Force Touch | Berøring |
-| **App til EQ og indstillinger** | FlyCC | StarFun | FlyCC / CloudCC | — |
+| **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/da/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
 
 </div>
 
@@ -57,7 +57,7 @@ Alle AirPods 4-modeller har åbent design (sidder ikke inde i øret), opladnings
 
 ## V3-oversigt {#v3-overview}
 
-V3 TigerBuilder (TB) er bygget på det højtydende chipsæt **Airoha 1571AM** og er den bedste åbne kopi, der findes. Den har gyroskoper med dobbelt ST-knoglestemmeaftryk, som giver præcis hovedsporing i realtid til rumlig lyd, AI-samtalebevidsthed, der automatisk skruer ned for lyden, når du taler, samt responsive lydeffekter fra højttaleren i etuiet. Den understøtter også problemfrit skift mellem op til 3 parrede enheder og bruger appen FlyCC (Android og iOS) til EQ og opdateringer.
+V3 TigerBuilder (TB) er bygget på det højtydende chipsæt **Airoha 1571AM** og er den bedste åbne kopi, der findes. Den har gyroskoper med dobbelt ST-knoglestemmeaftryk, som giver præcis hovedsporing i realtid til rumlig lyd, AI-samtalebevidsthed, der automatisk skruer ned for lyden, når du taler, samt responsive lydeffekter fra højttaleren i etuiet. Den understøtter også problemfrit skift mellem op til 3 parrede enheder og bruger [AirReps Studio](https://studio.airpodsreplicas.com) (desktop) og appen FlyCC (Android og iOS) til EQ og opdateringer.
 
 ## V2-oversigt {#v2-overview}
 

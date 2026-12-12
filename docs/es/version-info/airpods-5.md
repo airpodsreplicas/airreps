@@ -25,6 +25,7 @@ Las funciones que aparecen a continuación provienen de la ficha técnica de los
 | **Resistencia al agua** | IP57 (auriculares y estuche) |
 | **Carga inalámbrica** | ✅ |
 | **Batería** | 5 h; el estuche recarga los auriculares 3 veces |
+| **App para ecualización y ajustes** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/es/useful-apps#huilian) |
 
 </div>
 

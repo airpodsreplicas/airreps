@@ -26,7 +26,7 @@ Klik på et versionsnavn for at læse anmeldelser fra fællesskabet. V4.9 fandte
 | **Transparency-tilstand** | Naturlig | Forbedret | Grundlæggende | Grundlæggende |
 | **Rumlig lyd med hovedsporing** | ✅ | ❌ | ✅ | ❌ |
 | **Skift mellem enheder** | 2 enheder | 1 enhed | 1 enhed | 1 enhed |
-| **App til EQ og opdateringer** | FlyCC / CloudCC | — | Afhænger af chippen | — |
+| **App til EQ og opdateringer** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) / BullSuper | — | [AirReps Studio](https://studio.airpodsreplicas.com) / afhænger af chippen | — |
 | **iOS-understøttelse** | iOS 27 | iOS 27 | Grundlæggende | Grundlæggende |
 
 </div>

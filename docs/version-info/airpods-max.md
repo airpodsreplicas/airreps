@@ -28,7 +28,7 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 | **Head-tracking spatial audio** | ✅ | ❌ | ✅² | ❌ |
 | **Battery** | 20 h¹ | 20 h¹ | Not verified | Not verified |
 | **Switch between devices** | 2 devices | 1 device | 2 devices² | 1 device |
-| **App for EQ & updates** | [FlyCC](/useful-apps#tigerbuilder) | FlyCC | Depends on chip | FlyCC |
+| **App for EQ & updates** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | Depends on chip | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 | **Charging port** | USB-C | USB-C | USB-C or Lightning | Lightning or USB-C |
 
 </div>
@@ -81,7 +81,7 @@ The sellers list the V3 Metal as **Max V3 TB**. It is the flagship AirPods Max r
 - **Head-tracking spatial audio:** yes
 - **Transparency mode:** natural
 - **Switching:** between 2 devices
-- **App for EQ and updates:** FlyCC (Android & iOS); see the [FlyCC guide](/articles/flycc-app-guide)
+- **App for EQ and updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop, including Digital Crown, ANC button cycle & Headset Style controls) and FlyCC (Android & iOS); see the [FlyCC guide](/articles/flycc-app-guide)
 - **Battery:** 20 hours, seller-listed
 
 <span class="pick-buy">Buy the Max V3 TB at [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
@@ -96,7 +96,7 @@ The V3P is the lower-priced version, sold by Earhive and Jenny. It has a plastic
 - **Head-tracking spatial audio:** no
 - **Transparency mode:** decent
 - **Switching:** 1 device
-- **App for EQ and updates:** FlyCC (Android & iOS)
+- **App for EQ and updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop) and FlyCC (Android & iOS)
 - **Battery:** 20 hours, seller-listed
 
 <span class="pick-buy">Buy the V3P at [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
@@ -124,5 +124,5 @@ No. Max V3 TB supports standard Bluetooth multipoint across 2 devices, not Apple
 :::
 
 ::: details Which app works with AirPods Max V3 TB?
-Use **FlyCC** (available on Android and the iOS App Store) for EQ and updates; see [Useful Apps](/useful-apps) and the [FlyCC guide](/articles/flycc-app-guide).
+Use **[AirReps Studio](https://studio.airpodsreplicas.com)** in desktop Chrome or Edge (including Digital Crown, ANC button cycle, Headset Style, 10-band EQ & firmware tools) or **FlyCC** on Android and the iOS App Store; see [Useful Apps](/useful-apps) and the [FlyCC guide](/articles/flycc-app-guide).
 :::

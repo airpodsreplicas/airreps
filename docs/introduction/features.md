@@ -16,7 +16,7 @@ Newer models feature additional capabilities:
 - **iCloud Connect** (AirPods Pro 2 V5.3 Huilian & V5.4 Huilian, AirPods Pro 3 V6 Huilian & V7 Huilian, AirPods 4 V2 Huilian)
 - **Adaptive Audio** (AirPods Pro 2 V5.2+, AirPods 4 V2 Huilian & V3 TB)
 - **Conversation Awareness** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 Huilian, V7 TB & V6 Huilian, AirPods 4 V2 Huilian & V3 TB)
-- **Live Translation** (AirPods Pro 3 V7 Huilian, V6 Huilian, Pro 3 SE)
+- **Live Translation** (AirPods Pro 3 V7 Huilian, V7 TB on `865.10` / `ULTRA` firmware, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
 - **Heart Rate Monitoring** (AirPods Pro 3 V7 Huilian & V7 TB, Pro 3 SE)
 - **Head Gesture Controls** (AirPods Pro 2 V5.4 Huilian, AirPods Pro 3 V7 Huilian & V7 TB)
 

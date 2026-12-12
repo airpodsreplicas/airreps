@@ -25,7 +25,7 @@ Topluluk incelemelerini okumak için bir sürüm adına tıklayın.
 | **Cihazlar arasında geçiş** | 2 cihaz | 2 cihaz | 1 cihaz | 1 cihaz |
 | **Pil** | ~7–8 saat | ~7–8 saat | ~7–8 saat | ~8–9 saat |
 | **Kablosuz şarj** | ✅ MagSafe | ✅ MagSafe | ✅ MagSafe | Temel Qi |
-| **EQ ve ayarlar için uygulama** | FlyCC / CloudCC | — | StarFun | — |
+| **EQ ve ayarlar için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) | — | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | — |
 | **Menteşe** | Metal | 1:1 buzlu | Metal | Plastik |
 
 </div>

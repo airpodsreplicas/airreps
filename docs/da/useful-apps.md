@@ -8,12 +8,12 @@ description: 'Download FlyCC, CloudCC, StarFun, BullSuper, HBluetooth og KKX til
 
 **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
 
-Konfigurer og flash dine AirPods-kopier direkte i **Chrome eller Edge på computeren** — **helt uden at installere apps**. **[AirReps Studio](https://studio.airpodsreplicas.com)** understøtter **TigerBuilder**, **Huilian** og **HR** ét sted:
+Konfigurer og flash dine AirPods-kopier direkte i **Chrome eller Edge på computeren** — **helt uden at installere apps**. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) samler fuld desktop-paritet for **TigerBuilder (FlyCC)**, **Huilian (StarFun)** og **HR (BullSuper)** ét sted:
 
-- **Tilpasset firmware** — inkl. **Ultra** med AirPods Pro-lyde og rettelse af iOS-pop op
-- **10-bånds parametrisk EQ** og **Sound Check Lab** til finjustering af lyden
-- **ANC, bevægelser og hørehjælp**
-- **Eksperimentel OTA-flashing til Huilian** direkte fra browseren
+- **Auto-commit dual-bud FOTA og `ULTRA`-firmware** — inkl. `V310.1.865.10.ULTRA` (Live Translation, 48 kHz AirPods Pro-lyde og ét-kliks gendannelse af iOS-pop op/serienummer) samt eksperimentel `.up` OTA-flashing til Huilian *(brug med omtanke)*
+- **10-bånds live-EQ og Sound Check Lab** — 4 hardware-flashslots på TigerBuilder, permanent **SLEQ v2-flashlagring/læsning** på Huilian og indbyggede EQ-forudindstillinger på HR
+- **Fuld ANC-, lyd- og bevægelsesparitet** — FlyCC ANC-scener (`Traffic / Indoor / Meditation`), L/R-skydere til in-ear-følsomhed, AirPods Max-kontroller og Find My Buds (TB); 3×3 hørehjælp + opdelte L/R-skydere, Tilpasset lydstyrke og Reduktion af høje lyde (Huilian); styrkeskydere til ANC/Transparens, 4-tilstands ANC-cyklusmaske, spiltilstand, stemmeaktivering, hovedbevægelser og skrivning af etui-/L-/R-serienumre (HR)
+- **Live opladningsringe, stang-remappere og NVKEY Lab** — læs den komplette [AirReps Studio-guide](/da/articles/airreps-studio)
 
 <p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Åbn AirReps Studio</a></p>
 
@@ -30,6 +30,10 @@ Nedenfor finder du apps, du kan downloade, samt oplysninger om, hvilke versioner
 |[![FlyCC (Android)](/app_icon/flycc.png)](https://airreps.link/flycc) FlyCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/flycc" aria-label="Download APK til FlyCC (Android)" target="_blank" rel="noreferrer">Download APK</a></span>| [![FlyCC (iOS)](/app_icon/flycc.png)](https://airreps.link/iflycc) FlyCC (iOS)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/iflycc" aria-label="Download FlyCC (iOS) i App Store" target="_blank" rel="noreferrer">App Store</a></span> |
 |---|---|
 | [![CloudCC (Android)](/app_icon/cloudcc.png)](https://airreps.link/cloudcc) CloudCC (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/cloudcc" aria-label="Download APK til CloudCC (Android)" target="_blank" rel="noreferrer">Download APK</a></span> | ![Airoha156x (Android)](/app_icon/airoha156x.png) Airoha156x (Android) — download ikke tilgængelig |
+
+::: tip Mangler iOS-pop op-vinduet på en Pro 3 V7 TB?
+Efter en standard FlyCC-firmwareopdatering — eller på enkelte par direkte fra fabrikken — kan iOS-pop op-vinduet og serienummeret mangle. Gendan begge med ét klik direkte i Chrome eller Edge med **[AirReps Studio](https://studio.airpodsreplicas.com)** (som også inkluderer fællesskabets `V310.1.865.10.ULTRA`-firmware med Live Translation, gendannet pop op og 48 kHz AirPods Pro-lyde), eller slå pop op til igen med FlyCC på Android / det gratis Mac/Windows CLI-værktøj: [Slå iOS-pop op-vinduet til eller fra](/da/articles/airpods-popup-toggle).
+:::
 
 ::: warning CloudCC er udfaset
 **CloudCC** er udfaset, da TigerBuilder har integreret OTA-funktionalitet i FlyCC. Den bør kun bruges som en midlertidig løsning, hvis du støder på problemet med lagringstilladelser.
@@ -58,3 +62,25 @@ Airoha156x bør kun bruges til at ændre equalizerindstillingerne på AirPods Ma
 
 | [![KKX (Android)](/app_icon/kkx.png)](https://airreps.link/kkx) KKX (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/kkx" aria-label="Download APK til KKX (Android)" target="_blank" rel="noreferrer">Download APK</a></span> |
 |---|
+
+::: tip Vil appen ikke forbinde, eller vil du opgradere?
+Hvis ingen af disse apps genkender dine øretelefoner, har du sandsynligvis en billig Jieli-klon (eller ægte Apple AirPods). Vil du opgradere til en verificeret Airoha- eller Huilian-model? Se vores [købslinks til AirPods Pro](/da/links/pro), eller tag [quizzen på 1 minut](/da/quiz) for at finde det rigtige valg.
+:::
+
+## Ofte stillede spørgsmål
+
+::: details Hvilken app skal jeg bruge til mine AirPods-kopier?
+Start med **[AirReps Studio](https://studio.airpodsreplicas.com)** i Chrome eller Edge på computeren — den giver fuld **v1.1.0**-paritet til **TigerBuilder (FlyCC)**, **Huilian (StarFun)** og **HR (BullSuper)** helt uden at installere apps (auto-commit dual-bud FOTA og `ULTRA`-firmware, ét-kliks gendannelse af pop op og serienummer, 10-bånds live-EQ med TB-flashslots og Huilian SLEQ v2-flashlagring, Sound Check Lab, ANC-scener og styrkeskydere, 3×3 hørehjælp, stang-remappere, AirPods Max-kontroller samt eksperimentel Huilian OTA-flashing). På mobilen vælger du app efter chipsæt: **FlyCC** til TigerBuilder-/Airoha-modeller (Pro 3 V7 TB, Pro 2 V5.3 TB, AirPods 4 V3 TB, Max V3 TB), **StarFun** til Huilian-modeller (Pro 3 V7/V6 Huilian, Pro 2 V5.4/V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian) og **BullSuper / G&Link** til HR-modeller. Hvis du er usikker på, hvilken chip du har, kan du prøve AirReps Studio, FlyCC og StarFun én ad gangen.
+:::
+
+::: details Findes FlyCC og StarFun til iPhone (iOS)?
+Ja. Både **FlyCC** og **StarFun** findes i iOS App Store (linket ovenfor) samt som Android-APK'er. Indstillinger som tilpasset EQ gemmes på øretelefonerne og følger med på tværs af enheder.
+:::
+
+::: details Hvorfor kan ingen app finde mine AirPods-kopier?
+Sørg først for, at øretelefonerne allerede er parret i telefonens Bluetooth-indstillinger, og at Android-tilladelsen »Enheder i nærheden« er slået til. Hvis ingen af appsene kan oprette forbindelse, bruger dit par enten en billig Jieli-chip (som ingen fællesskabsapp understøtter) eller er et par ægte Apple AirPods.
+:::
+
+::: details Bør jeg opdatere firmwaren på mine kopi-AirPods?
+Kun hvis noget ikke virker — f.eks. efter en større iOS-opdatering, der giver kompatibilitetsproblemer (eller hvis du ønsker `V310.1.865.10.ULTRA` på en Pro 3 V7 TB for at få Live Translation, 48 kHz AirPods Pro-lyde og det gendannede iOS-pop op-vindue). Hvis dine øretelefoner allerede forbinder stabilt og fungerer godt, bør du lade firmwaren være for at undgå unødig risiko for fejl. Bemærk, at en standard FlyCC-firmwareopdatering på Pro 3 V7 TB nulstiller iOS-pop op-vinduet og serienummeret, indtil du tilføjer dem igen — gendan begge med ét klik i **[AirReps Studio](https://studio.airpodsreplicas.com)** (eller flash `V310.1.865.10.ULTRA` der), eller brug FlyCC på Android / CLI-værktøjet (se [Slå iOS-pop op-vinduet til eller fra](/da/articles/airpods-popup-toggle)).
+:::
