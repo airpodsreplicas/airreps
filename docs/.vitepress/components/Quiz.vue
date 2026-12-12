@@ -1473,85 +1473,43 @@ const product = computed<ProductRec | null>(() => {
         ...(useCase === 'calls' ? ['Nod or shake your head to answer or decline calls'] : []),
     ];
 
-    // In-ear: latest -> Pro 3 V7 TigerBuilder (newest and best V7 build; Huilian V7 is the runner-up).
-    // Mac users get the Huilian V7 instead — the TigerBuilder has no iCloud Connect.
-    if (priority === 'latest') {
-        if (needsMac.value) {
-            return {
-                title: 'AirPods Pro 3 V7 Huilian',
-                linksPageKey: 'airpods-pro-3',
-                subtitle: 'Huilian 377H3 — Newest Pro 3 with iCloud Connect',
-                priceKey: 'pro3-v7-huilian',
-                reasons: [
-                    'Newest AirPods Pro 3 form factor with iCloud Connect for Mac/iPhone switching',
-                    'Heart rate sensor, head gestures, AI Hybrid ANC, Live Translation, Starfun app',
-                    'Pro 3 iOS popup, low-latency gaming mode and ~7h of playback',
-                    ...v7UseCaseReasons,
-                    `Also consider: V7 TigerBuilder ($${prices['pro3-v7-tb']}) — the newest and best V7 build, but no iCloud Connect`,
-                ],
-                links: [
-                    { text: 'AirPods Pro 3 Version Info', url: '/version-info/airpods-pro-3' },
-                    { text: 'Features Overview', url: '/introduction/features' },
-                    { text: 'Connectivity Details', url: '/introduction/connectivity' },
-                    { text: 'Battery Life', url: '/introduction/battery-life' },
-                ],
-            };
-        }
+    // In-ear: latest, features, or ANC (Mac OR non-Mac) -> Pro 3 V7 TigerBuilder is now #1 overall!
+    // Every other in-ear model only wins on budget (or V7 Huilian if refusing to flash).
+    if (priority === 'latest' || priority === 'features' || priority === 'anc') {
         return {
             title: 'AirPods Pro 3 V7 TigerBuilder',
             linksPageKey: 'airpods-pro-3',
-            subtitle: 'Airoha 1571AM — Newest Pro 3 with heart rate sensor & head gestures',
+            subtitle: 'Airoha 1571AM — #1 overall pick: Best ANC, iCloud Connect & Live Translation',
             priceKey: 'pro3-v7-tb',
             reasons: [
-                'Newest AirPods Pro 3 form factor with almost 1:1 hinge',
-                'Heart rate sensor, head gestures, conversation awareness, adaptive ANC, Live Translation (865.10 / ULTRA firmware), multipoint for 3 devices',
-                'iOS popup and serial number (a stock FlyCC firmware update clears them; restore both in one click with AirReps Studio — or flash V310.1.865.10.ULTRA there — or use FlyCC on Android / the CLI tool)',
+                'Our #1 overall recommendation: strongest ANC on any replica with adaptive noise cancelling and newest Pro 3 form factor',
+                'Real Apple iCloud Connect (MagicPairing) & Live Translation via AirReps Studio ULTRA v1.5.0 — plus 3-device multipoint across mixed ecosystems',
+                'Heart rate sensor, head gestures, conversation awareness, 10-band EQ & 15% gentler padded 48 kHz AirPods Pro chimes in AirReps Studio / FlyCC',
                 ...v7UseCaseReasons,
-                `Also consider: V7 Huilian ($${prices['pro3-v7-huilian']}) for iCloud Connect & smooth Mac integration, or Pro 3 SE ($${prices['pro3-se']}, Jenny-exclusive) — strong ANC and best value under $50`,
+                `Saving money? Pro 2 V5.3 TB ($${prices['pro2-v5.3-tb']}, also with iCloud Connect via ULTRA v1.5.0) or Pro 3 SE ($${prices['pro3-se']}, Jenny-exclusive) win on budget — or pick V7 Huilian ($${prices['pro3-v7-huilian']}) only if you don’t want to flash for iCloud Connect`,
             ],
             links: [
                 { text: 'AirPods Pro 3 Version Info', url: '/version-info/airpods-pro-3' },
-                { text: 'Features Overview', url: '/introduction/features' },
                 { text: 'ANC Explained', url: '/introduction/anc-explained' },
+                { text: 'Connectivity Details', url: '/introduction/connectivity' },
                 { text: 'Battery Life', url: '/introduction/battery-life' },
             ],
         };
     }
 
-    // In-ear: Mac users
+    // In-ear: Mac budget or stable
     if (needsMac.value) {
-        if (priority === 'features') {
-            return {
-                title: 'AirPods Pro 3 V7 Huilian',
-                linksPageKey: 'airpods-pro-3',
-                subtitle: 'Huilian 377H3 — Most feature-complete for Apple ecosystem',
-                priceKey: 'pro3-v7-huilian',
-                reasons: [
-                    'iCloud Connect for seamless Mac/iPhone switching',
-                    'Heart rate sensor, head gestures, conversation awareness, Live Translation',
-                    'AI Hybrid ANC, head-tracking spatial audio, low-latency gaming mode',
-                    ...v7UseCaseReasons,
-                    `Also consider: Pro 2 V5.4 Huilian ($${prices['pro2-v5.4-huilian']}) — adds adaptive audio for less`,
-                ],
-                links: [
-                    { text: 'AirPods Pro 3 Version Info', url: '/version-info/airpods-pro-3' },
-                    { text: 'Connectivity Details', url: '/introduction/connectivity' },
-                    { text: 'Features Overview', url: '/introduction/features' },
-                    { text: 'Battery Life', url: '/introduction/battery-life' },
-                ],
-            };
-        }
         if (priority === 'budget') {
             return {
                 title: 'AirPods Pro 3 V6 Huilian',
                 linksPageKey: 'airpods-pro-3',
-                subtitle: 'Best value in-ear for Mac users with iCloud Connect',
+                subtitle: 'Best budget in-ear for Mac users with out-of-the-box iCloud Connect',
                 priceKey: 'pro3-v6-huilian',
                 reasons: [
-                    'Newest Pro form factor with Huilian chip for Mac compatibility',
+                    'Newest Pro form factor with Huilian chip for out-of-the-box Mac compatibility',
                     `iCloud Connect & Live Translation at just $${prices['pro3-v6-huilian']}`,
                     'Good ANC, spatial audio, iOS 27 support',
-                    `Step up to V7 Huilian ($${prices['pro3-v7-huilian']}) for heart rate, head gestures & stronger ANC`,
+                    `Step up to Pro 3 V7 TigerBuilder ($${prices['pro3-v7-tb']}) for our #1 pick overall (best ANC, heart rate, head gestures & iCloud Connect via AirReps Studio ULTRA v1.5.0)`,
                     `Also consider: AirPods 2 V3E ($${prices['gen2-v3e']}) for ultra-budget`,
                 ],
                 links: [
@@ -1563,74 +1521,28 @@ const product = computed<ProductRec | null>(() => {
                 ],
             };
         }
-        if (priority === 'anc') {
-            return {
-                title: 'AirPods Pro 3 V7 Huilian',
-                linksPageKey: 'airpods-pro-3',
-                subtitle: 'Huilian 377H3 — Strongest ANC with iCloud Connect',
-                priceKey: 'pro3-v7-huilian',
-                reasons: [
-                    'Dual-feed AI Hybrid ANC (~38–42 dB) — well above the Pro 2 V5.3 Huilian (30–32 dB)',
-                    'iCloud Connect for seamless Mac/iPhone switching',
-                    'Heart rate sensor, head gestures, Live Translation',
-                    ...v7UseCaseReasons,
-                    `Want the strongest pure ANC instead? Pro 3 V7 TigerBuilder ($${prices['pro3-v7-tb']}) is our #1 ANC pick, but lacks iCloud Connect`,
-                ],
-                links: [
-                    { text: 'AirPods Pro 3 Version Info', url: '/version-info/airpods-pro-3' },
-                    { text: 'ANC Explained', url: '/introduction/anc-explained' },
-                    { text: 'Connectivity Details', url: '/introduction/connectivity' },
-                    { text: 'Battery Life', url: '/introduction/battery-life' },
-                ],
-            };
-        }
-        // Mac stable
+        // Mac stable -> Pro 2 V5.3 TB (mature Pro 2 flagship with iCloud Connect via ULTRA v1.5.0, ~$12 cheaper than V7 TB)
         return {
-            title: 'AirPods Pro 2 V5.3 Huilian',
+            title: 'AirPods Pro 2 V5.3 TB',
             linksPageKey: 'airpods-pro-2',
-            subtitle: 'Huilian 277 — Best in-ear for Mac users',
-            priceKey: 'pro2-v5.3-huilian',
+            subtitle: 'Airoha 1571AM — Most mature Pro 2 with iCloud Connect (saves ~$12 vs V7 TB)',
+            priceKey: 'pro2-v5.3-tb',
             reasons: [
-                'Flawless macOS support — iCloud switching, proper volume control',
-                '1:1 hinge quality, solid build',
-                'ANC at 30-32 dB — good (TB has stronger ANC but lacks Mac support)',
-                '6h battery without ANC, 4.5h with ANC',
+                'Best ANC of the Pro 2 lineup: 34.5 dB average, 41 dB peak — proven multi-year stability',
+                'Real Apple iCloud Connect (via AirReps Studio V310.1.705.59.ULTRA.v1.5.0) plus 3-device multipoint',
+                '8h battery without ANC, 6h with ANC, sweatproof white case & ST gyroscope spatial audio',
+                `Want the newest Pro 3 features (heart rate, head gestures, stronger ANC)? Step up to our #1 pick, Pro 3 V7 TB ($${prices['pro3-v7-tb']}) — or Pro 2 V5.4 Huilian ($${prices['pro2-v5.4-huilian']}) if you don’t want to flash for iCloud Connect`,
             ],
             links: [
                 { text: 'AirPods Pro 2 Version Info', url: '/version-info/airpods-pro-2' },
-                {
-                    text: 'macOS Volume Fix (for non-Huilian)',
-                    url: '/troubleshooting/macOS-volume-slider-fixup',
-                },
+                { text: 'Connectivity Details', url: '/introduction/connectivity' },
                 { text: 'ANC Explained', url: '/introduction/anc-explained' },
                 { text: 'Battery Life', url: '/introduction/battery-life' },
             ],
         };
     }
 
-    // Non-Mac in-ear
-    if (priority === 'anc') {
-        return {
-            title: 'AirPods Pro 3 V7 TigerBuilder',
-            linksPageKey: 'airpods-pro-3',
-            subtitle: 'Airoha 1571AM — Best ANC overall with adaptive noise cancelling',
-            priceKey: 'pro3-v7-tb',
-            reasons: [
-                'Strongest overall ANC in the current lineup with adaptive noise cancelling',
-                'Newest AirPods Pro 3 form factor with almost 1:1 hinge, heart rate sensor, head gestures & Live Translation (865.10 / ULTRA firmware)',
-                'Multipoint for 3 devices, conversation awareness, AirReps Studio & FlyCC (a stock FlyCC update clears iOS popup & serial; restore both in one click in AirReps Studio — or flash V310.1.865.10.ULTRA — or use FlyCC on Android / the CLI tool)',
-                ...v7UseCaseReasons,
-                `Also consider: Pro 3 V7 Huilian ($${prices['pro3-v7-huilian']}) for iCloud Connect & smooth Mac integration, or Pro 3 SE ($${prices['pro3-se']}, Jenny-exclusive) for strong ANC under $50`,
-            ],
-            links: [
-                { text: 'AirPods Pro 3 Version Info', url: '/version-info/airpods-pro-3' },
-                { text: 'ANC Explained', url: '/introduction/anc-explained' },
-                { text: 'Features Overview', url: '/introduction/features' },
-                { text: 'Battery Life', url: '/introduction/battery-life' },
-            ],
-        };
-    }
-
+    // Non-Mac in-ear: stable
     if (priority === 'stable') {
         // HR listings are unavailable; recommend the available TB model.
         return {
@@ -1641,7 +1553,7 @@ const product = computed<ProductRec | null>(() => {
             reasons: [
                 'Best ANC of the Pro 2 lineup: 34.5 dB average, 41 dB peak',
                 '8h battery without ANC, 6h with ANC — longest in the Pro 2 lineup',
-                'Sweatproof white case, excellent spatial audio with ST gyroscope',
+                'Sweatproof white case, excellent spatial audio with ST gyroscope, 3-device multipoint & real Apple iCloud Connect (via AirReps Studio V310.1.705.59.ULTRA.v1.5.0)',
                 'The most tried-and-tested version — proven stability',
                 ...(useCase === 'gym'
                     ? ['Sweatproof design, durable build — great for workouts']
@@ -1650,28 +1562,6 @@ const product = computed<ProductRec | null>(() => {
             links: [
                 { text: 'AirPods Pro 2 Version Info', url: '/version-info/airpods-pro-2' },
                 { text: 'ANC Explained', url: '/introduction/anc-explained' },
-                { text: 'Battery Life', url: '/introduction/battery-life' },
-            ],
-        };
-    }
-
-    if (priority === 'features') {
-        return {
-            title: 'AirPods Pro 3 V7 Huilian',
-            linksPageKey: 'airpods-pro-3',
-            subtitle: 'Huilian 377H3 — Maximum features',
-            priceKey: 'pro3-v7-huilian',
-            reasons: [
-                'Heart rate sensor, head gestures, conversation awareness, Live Translation',
-                'iCloud Connect, Pro 3 iOS popup, Starfun app',
-                'AI Hybrid ANC, head-tracking spatial audio, low-latency gaming mode',
-                ...v7UseCaseReasons,
-                `Also consider: Pro 3 V7 TigerBuilder ($${prices['pro3-v7-tb']}) — the newest and best V7 build with adaptive ANC & multipoint for 3 devices, but no iCloud Connect; or Pro 2 V5.4 Huilian ($${prices['pro2-v5.4-huilian']}) for adaptive audio`,
-            ],
-            links: [
-                { text: 'AirPods Pro 3 Version Info', url: '/version-info/airpods-pro-3' },
-                { text: 'Features Overview', url: '/introduction/features' },
-                { text: 'Connectivity Details', url: '/introduction/connectivity' },
                 { text: 'Battery Life', url: '/introduction/battery-life' },
             ],
         };

@@ -24,10 +24,10 @@ Einige AirPods-Nachbildungen haben möglicherweise eine geringere Latenz als Ori
 
 ## Verbindung mit mehreren Geräten
 
-Derzeit unterstützen die meisten Nachbildungen die gleichzeitige Verbindung mit mehreren Geräten. Aber nur Huilian-Modelle können über iCloud Connect eine Verbindung zu mehreren Apple-Geräten herstellen.
+Derzeit unterstützen die meisten Nachbildungen die gleichzeitige Verbindung mit mehreren Geräten. Huilian-Modelle bieten **iCloud Connect** direkt ab Werk, und **AirPods Pro 3 V7 TB** sowie **AirPods Pro 2 V5.3 TB** unterstützen nach dem Flashen der `ULTRA v1.5.0`-Firmware über **[AirReps Studio](https://studio.airpodsreplicas.com)** jetzt ebenfalls echtes Apple **iCloud Connect**.
 
 ::: tip iCloud Connect im Vergleich zu Multipoint
-Die Verbindung mit mehreren Geräten über **iCloud Connect** (nahtlose Synchronisierung von Geräten mit derselben Apple-ID) ist auf fünf Huilian-basierte Modelle beschränkt: AirPods Pro 2 V5.3 Huilian und V5.4 Huilian, AirPods Pro 3 V6 Huilian und V7 Huilian sowie AirPods 4 V2 Huilian. Andere fortschrittliche Chipsätze (wie Airoha 1562AE/1571AM, darunter Pro 3 V7 TB und Pro 2 V5.3 TB) unterstützen standardmäßiges **Bluetooth-Multipoint** für 2–3 Geräte. Damit kannst du zwischen mehreren Geräten wechseln, ohne sie mit einer Apple-ID zu verknüpfen.
+Die Verbindung mit mehreren Geräten über **iCloud Connect** (nahtlose Synchronisierung von Geräten mit derselben Apple-ID) funktioniert ab Werk auf Huilian-basierten Modellen (AirPods Pro 2 V5.3 Huilian und V5.4 Huilian, AirPods Pro 3 V6 Huilian und V7 Huilian, AirPods 4 V2 Huilian sowie AirPods 5.1 Huilian) — und jetzt auch auf **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) und **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`) über **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`**. TigerBuilder-/Airoha-Modelle (wie 1562AE/1571AM) unterstützen zudem standardmäßiges **Bluetooth-Multipoint** für 2–3 Geräte, was nahtloses Wechseln auch mit Windows und Android ermöglicht.
 :::
 
 ## Erstmalige Verbindung mit iOS-Geräten

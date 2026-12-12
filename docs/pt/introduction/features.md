@@ -12,10 +12,10 @@ Todos os modelos atuais de réplicas de AirPods permitem alterar o nome, usar GP
 
 Os modelos mais recentes oferecem recursos adicionais:
 - **Carregamento USB-C** (AirPods Pro 2 V5.2+, AirPods Pro 3, AirPods 4, AirPods Max V3)
-- **iCloud Connect** (AirPods Pro 2 V5.3 Huilian e V5.4 Huilian, AirPods Pro 3 V6 Huilian e V7 Huilian, AirPods 4 V2 Huilian)
+- **iCloud Connect** (pronto de fábrica nos AirPods Pro 2 V5.3 Huilian e V5.4 Huilian, AirPods Pro 3 V6 Huilian e V7 Huilian, AirPods 4 V2 Huilian e AirPods 5.1 Huilian; e também nos **AirPods Pro 3 V7 TB** e **AirPods Pro 2 V5.3 TB** via [AirReps Studio](https://studio.airpodsreplicas.com) `ULTRA v1.5.0`)
 - **Áudio adaptativo** (AirPods Pro 2 V5.2+, AirPods 4 V2 Huilian e V3 TB)
 - **Detecção de conversas** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 Huilian, V7 TB e V6 Huilian, AirPods 4 V2 Huilian e V3 TB)
-- **Tradução ao vivo** (AirPods Pro 3 V7 Huilian, V7 TB no firmware `865.10` / `ULTRA`, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
+- **Tradução ao vivo** (AirPods Pro 3 V7 Huilian, V7 TB no firmware `865.10` / `ULTRA v1.5.0`, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
 - **Monitoramento da frequência cardíaca** (AirPods Pro 3 V7 Huilian e V7 TB, Pro 3 SE)
 - **Controles por gestos da cabeça** (AirPods Pro 2 V5.4 Huilian, AirPods Pro 3 V7 Huilian e V7 TB)
 

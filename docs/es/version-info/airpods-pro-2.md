@@ -10,8 +10,8 @@ Los fabricantes están trasladando poco a poco su enfoque de desarrollo a modelo
 
 <div class="pick-cards">
 
-- <span class="pick-label">Mejor en general</span> **V5.3 TB** · $55–57<br>La cancelación activa de ruido más potente de la línea Pro 2, seguimiento de cabeza y conexión a 3 dispositivos. [Detalles de V5.3](#v5-3-version-differences)<span class="pick-buy">Comprar en [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
-- <span class="pick-label">Mejor para cambiar con iCloud</span> **V5.4 Huilian** · $58<br>Conexión con iCloud, audio adaptativo y cancelación de ruido similar a la de los originales, con un gran rendimiento general. [Detalles de V5.4](#v5-4-version-differences)<span class="pick-buy">Comprar en [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span>
+- <span class="pick-label">Mejor en general</span> **V5.3 TB** · $55–57<br>La cancelación activa de ruido más potente de la línea Pro 2, seguimiento de cabeza, multipunto para 3 dispositivos e iCloud Connect real de Apple (mediante AirReps Studio `ULTRA v1.5.0`). [Detalles de V5.3](#v5-3-version-differences)<span class="pick-buy">Comprar en [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-label">iCloud de fábrica</span> **V5.4 Huilian** · $58<br>iCloud Connect de fábrica sin flashear, audio adaptativo y cancelación de ruido similar a la de los originales, con un gran rendimiento general. [Detalles de V5.4](#v5-4-version-differences)<span class="pick-buy">Comprar en [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span>
 - <span class="pick-label">Precio más bajo</span> **V5.2 TB** · $49–52<br>Potente cancelación de ruido y seguimiento de cabeza por menos, con conexión a un dispositivo a la vez. [Detalles de V5.2](#v5-2-version-differences)<span class="pick-buy">Comprar en [Earhive](https://airreps.link/eprov52tb) [HiCity](https://airreps.link/hcprov52tb) [Jenny](https://airreps.link/jprov52tb)</span>
 
 </div>
@@ -29,7 +29,8 @@ Los precios son los que cobraban los vendedores el 26 de noviembre de 2026; cons
 | **Audio adaptativo** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Detección de conversación** | ✅ | ✅ | ✅ | ✅ | Versión Huilian² |
 | **Gestos con la cabeza (asentir / sacudir)** | ✅ | ❌ | Anunciados¹ | ❌ | ❌ |
-| **Cambio entre dispositivos** | Conexión con iCloud | 3 dispositivos | Conexión con iCloud | 1 dispositivo | 1 dispositivo |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Requiere flashear ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) mediante AirReps Studio para obtener iCloud Connect real con Apple MagicPairing." href="https://studio.airpodsreplicas.com" linkLabel="Abrir AirReps Studio" /> | ✅ | ❌ | ❌ |
+| **Cambio entre dispositivos** | Conexión con iCloud | 3 dispositivos + iCloud³ | Conexión con iCloud | 1 dispositivo | 1 dispositivo |
 | **Aplicación para ecualización y ajustes** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/es/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/es/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / depende del chip |
 
 </div>
@@ -39,6 +40,8 @@ Los precios son los que cobraban los vendedores el 26 de noviembre de 2026; cons
 ¹ La V5.3 Huilian es una variante distinta de TB y HR. [La página del producto de Jenny](https://jenny.airreps.info/product/v5-3-huilian/) especifica el chipset Huilian 277 Pro Max, seguimiento de cabeza, audio adaptativo, detección de conversación y conectividad con iCloud; las funciones de gestos anunciadas pueden depender del firmware. Página consultada el 22 de septiembre de 2026.
 
 ² Solo la versión Huilian de V5.3 Lite incluye esta función.
+
+³ **iCloud Connect** real de Apple (`MagicPairing`) funciona en la V5.3 TB tras flashear **`V310.1.705.59.ULTRA.v1.5.0`** mediante **[AirReps Studio](https://studio.airpodsreplicas.com)** (los modelos Huilian incluyen iCloud Connect de fábrica sin flashear).
 
 La V5.3 y la V5.2 también están disponibles en una versión HR, descrita en los detalles más abajo. Actualmente, los vendedores de confianza ofrecen las versiones TB.
 
@@ -81,7 +84,7 @@ Esta versión solo supone una mejora para los modelos Huilian; incluye algunos c
 
 ## Diferencias de la versión V5.3: {#v5-3-version-differences}
 
-**TB** - Los auriculares TB son conocidos por su estuche blanco y más resistente, que soporta mejor el sudor que el modelo HR. También incorporan un giroscopio ST, similar al de las versiones V4.7 y originales, que ofrece un excelente audio espacial. La batería del modelo TB dura 8 horas sin cancelación activa de ruido y 6 horas con ella activada. El sonido está ajustado para destacar los graves. TB tiene la mejor cancelación activa de ruido entre los modelos 5.3 (34,5 dB de promedio y 41 dB de pico).
+**TB** - Los auriculares TB son conocidos por su estuche blanco y más resistente, que soporta mejor el sudor que el modelo HR. También incorporan un giroscopio ST, similar al de las versiones V4.7 y originales, que ofrece un excelente audio espacial. La batería del modelo TB dura 8 horas sin cancelación activa de ruido y 6 horas con ella activada. El sonido está ajustado para destacar los graves. TB tiene la mejor cancelación activa de ruido entre los modelos 5.3 (34,5 dB de promedio y 41 dB de pico), y con **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`** (`V310.1.705.59.ULTRA.v1.5.0`) ahora también admite **iCloud Connect** real de Apple (`MagicPairing`) junto con multipunto para 3 dispositivos y sonidos de AirPods Pro de 48 kHz con relleno.
 
 **HR** - Los auriculares HR tienen un estuche amarillento y más blando, menos resistente al sudor que el modelo TB. La batería del modelo HR dura 7,5 horas sin cancelación activa de ruido y 5,5 horas con ella activada. El sonido está ajustado para ser equilibrado, con un ligero énfasis en los graves. HR también ofrece el mejor modo de sonido ambiente. La cancelación activa de ruido es inferior a la de TB debido al chipset 1562AE, más antiguo (34,4 dB y 39 dB de pico).
 

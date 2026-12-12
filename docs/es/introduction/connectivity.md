@@ -24,10 +24,10 @@ Algunas réplicas de AirPods pueden tener menos latencia que los AirPods origina
 
 ## Conectividad con varios dispositivos
 
-Actualmente, la mayoría de las réplicas admiten la conexión simultánea a varios dispositivos. Sin embargo, solo los modelos Huilian pueden conectarse a varios dispositivos Apple mediante iCloud Connect.
+Actualmente, la mayoría de las réplicas admiten la conexión simultánea a varios dispositivos. Los modelos Huilian incluyen **iCloud Connect** de fábrica, y los **AirPods Pro 3 V7 TB** y **AirPods Pro 2 V5.3 TB** ahora también admiten **iCloud Connect** real de Apple tras flashear el firmware `ULTRA v1.5.0` en **[AirReps Studio](https://studio.airpodsreplicas.com)**.
 
 ::: tip iCloud Connect frente a multipunto
-La conectividad con varios dispositivos mediante **iCloud Connect** (sincronización fluida de dispositivos con el ID de Apple) es exclusiva de cinco modelos basados en Huilian: AirPods Pro 2 V5.3 Huilian y V5.4 Huilian, AirPods Pro 3 V6 Huilian y V7 Huilian, y AirPods 4 V2 Huilian. Otros chipsets avanzados (como Airoha 1562AE/1571AM, incluidos los Pro 3 V7 TB y Pro 2 V5.3 TB) admiten **Bluetooth Multipoint** estándar en 2–3 dispositivos, lo que permite cambiar entre varios dispositivos sin integrarse con el ID de Apple.
+La conectividad con varios dispositivos mediante **iCloud Connect** (sincronización fluida de dispositivos con el ID de Apple) funciona de fábrica en los modelos basados en Huilian (AirPods Pro 2 V5.3 Huilian y V5.4 Huilian, AirPods Pro 3 V6 Huilian y V7 Huilian, AirPods 4 V2 Huilian y AirPods 5.1 Huilian) — y ahora también funciona en los **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) y **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`) mediante **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`**. Los modelos TigerBuilder / Airoha (como 1562AE/1571AM) también admiten **Bluetooth Multipoint** estándar en 2–3 dispositivos, permitiendo alternar entre dispositivos incluso con Windows y Android.
 :::
 
 ## Conexión inicial con dispositivos iOS

@@ -24,10 +24,10 @@ Certaines répliques d’AirPods peuvent avoir une latence inférieure à celle 
 
 ## Connectivité multiappareil
 
-Actuellement, la plupart des répliques permettent de se connecter à plusieurs appareils à la fois. Cependant, seuls les modèles Huilian peuvent se connecter à plusieurs appareils Apple via iCloud Connect.
+Actuellement, la plupart des répliques permettent de se connecter à plusieurs appareils à la fois. Les modèles Huilian intègrent **iCloud Connect** dès la sortie de la boîte, et les **AirPods Pro 3 V7 TB** ainsi que les **AirPods Pro 2 V5.3 TB** prennent désormais aussi en charge le véritable **iCloud Connect** d’Apple après avoir flashé le firmware `ULTRA v1.5.0` dans **[AirReps Studio](https://studio.airpodsreplicas.com)**.
 
 ::: tip iCloud Connect ou Bluetooth Multipoint
-La connectivité multiappareil via **iCloud Connect** (synchronisation transparente des appareils avec l’identifiant Apple) est réservée à cinq modèles basés sur Huilian : AirPods Pro 2 V5.3 Huilian et V5.4 Huilian, AirPods Pro 3 V6 Huilian et V7 Huilian, et AirPods 4 V2 Huilian. D’autres chipsets avancés (comme Airoha 1562AE/1571AM, notamment ceux des Pro 3 V7 TB et Pro 2 V5.3 TB) prennent en charge le **Bluetooth Multipoint** standard sur 2 à 3 appareils, permettant de passer de l’un à l’autre sans intégration à l’identifiant Apple.
+La connectivité multiappareil via **iCloud Connect** (synchronisation transparente des appareils avec l’identifiant Apple) fonctionne dès la sortie de la boîte sur les modèles basés sur Huilian (AirPods Pro 2 V5.3 Huilian et V5.4 Huilian, AirPods Pro 3 V6 Huilian et V7 Huilian, AirPods 4 V2 Huilian et AirPods 5.1 Huilian) — et fonctionne désormais aussi sur les **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) et **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`) via **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`**. Les modèles TigerBuilder / Airoha (comme 1562AE/1571AM) prennent également en charge le **Bluetooth Multipoint** standard sur 2 à 3 appareils, permettant de basculer entre appareils y compris sous Windows et Android.
 :::
 
 ## Première connexion aux appareils iOS

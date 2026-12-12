@@ -24,10 +24,10 @@ description: 'Подробности подключения: всплывающ�
 
 ## Подключение к нескольким устройствам
 
-В настоящее время большинство реплик поддерживают одновременное подключение к нескольким устройствам. Но только модели Huilian могут подключаться к нескольким устройствам Apple через iCloud Connect.
+В настоящее время большинство реплик поддерживают одновременное подключение к нескольким устройствам. Модели Huilian поддерживают **iCloud Connect** сразу из коробки, а **AirPods Pro 3 V7 TB** и **AirPods Pro 2 V5.3 TB** теперь также поддерживают настоящий Apple **iCloud Connect** после установки прошивки `ULTRA v1.5.0` в **[AirReps Studio](https://studio.airpodsreplicas.com)**.
 
 ::: tip iCloud Connect и Multipoint
-Подключение к нескольким устройствам через **iCloud Connect** (бесшовная синхронизация устройств с Apple ID) доступно только в пяти моделях на базе Huilian: AirPods Pro 2 V5.3 Huilian и V5.4 Huilian, AirPods Pro 3 V6 Huilian и V7 Huilian, а также AirPods 4 V2 Huilian. Другие продвинутые чипсеты (например, Airoha 1562AE/1571AM, включая Pro 3 V7 TB и Pro 2 V5.3 TB) поддерживают стандартный **Bluetooth Multipoint** для 2–3 устройств, позволяя переключаться между ними без интеграции с Apple ID.
+Подключение к нескольким устройствам через **iCloud Connect** (бесшовная синхронизация устройств с Apple ID) работает из коробки на моделях на базе Huilian (AirPods Pro 2 V5.3 Huilian и V5.4 Huilian, AirPods Pro 3 V6 Huilian и V7 Huilian, AirPods 4 V2 Huilian и AirPods 5.1 Huilian) — а теперь также работает на **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) и **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`) через **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`**. Модели TigerBuilder / Airoha (например, 1562AE/1571AM) также поддерживают стандартный **Bluetooth Multipoint** для 2–3 устройств, позволяя переключаться между устройствами даже на Windows и Android.
 :::
 
 ## Первое подключение к устройствам iOS

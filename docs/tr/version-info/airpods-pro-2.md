@@ -10,8 +10,8 @@ description: 'AirPods Pro 2 replika sürümlerini çip, özellikler ve eksik öz
 
 <div class="pick-cards">
 
-- <span class="pick-label">Genel olarak en iyisi</span> **V5.3 TB** · $55–57<br>Pro 2 serisindeki en güçlü ANC, kafa takibi ve 3 cihaz arasında geçiş. [V5.3 ayrıntıları](#v5-3-version-differences)<span class="pick-buy">[Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb) üzerinden satın alın</span>
-- <span class="pick-label">iCloud geçişi için en iyisi</span> **V5.4 Huilian** · $58<br>iCloud Connect, uyarlanabilir ses ve perakende sürümüne yakın gürültü engelleme; genel performansı da güçlü. [V5.4 ayrıntıları](#v5-4-version-differences)<span class="pick-buy">[Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl) üzerinden satın alın</span>
+- <span class="pick-label">Genel olarak en iyisi</span> **V5.3 TB** · $55–57<br>Pro 2 serisindeki en güçlü ANC, kafa takibi, 3 cihazlı çoklu bağlantı ve gerçek Apple iCloud Connect (AirReps Studio `ULTRA v1.5.0` ile). [V5.3 ayrıntıları](#v5-3-version-differences)<span class="pick-buy">[Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb) üzerinden satın alın</span>
+- <span class="pick-label">Kutudan çıktığı gibi iCloud</span> **V5.4 Huilian** · $58<br>Yazılım yüklemeden kutudan çıktığı gibi iCloud Connect, uyarlanabilir ses ve perakende sürümüne yakın gürültü engelleme; genel performansı da güçlü. [V5.4 ayrıntıları](#v5-4-version-differences)<span class="pick-buy">[Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl) üzerinden satın alın</span>
 - <span class="pick-label">En düşük fiyat</span> **V5.2 TB** · $49–52<br>Tek seferde tek cihazda daha düşük fiyata güçlü gürültü engelleme ve kafa takibi. [V5.2 ayrıntıları](#v5-2-version-differences)<span class="pick-buy">[Earhive](https://airreps.link/eprov52tb) [HiCity](https://airreps.link/hcprov52tb) [Jenny](https://airreps.link/jprov52tb) üzerinden satın alın</span>
 
 </div>
@@ -29,7 +29,8 @@ Fiyatlar, satıcıların 26 Kasım 2026 tarihinde sunduğu fiyatlardır; güncel
 | **Uyarlanabilir ses** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Konuşma farkındalığı** | ✅ | ✅ | ✅ | ✅ | Huilian sürümü² |
 | **Kafa hareketleri (baş sallama / sağa sola sallama)** | ✅ | ❌ | Listelenmiş¹ | ❌ | ❌ |
-| **Cihazlar arasında geçiş** | iCloud Connect | 3 cihaz | iCloud Connect | 1 cihaz | 1 cihaz |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Gerçek Apple MagicPairing iCloud Connect için AirReps Studio üzerinden ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) yüklemeniz gerekir." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ✅ | ❌ | ❌ |
+| **Cihazlar arasında geçiş** | iCloud Connect | 3 cihaz + iCloud³ | iCloud Connect | 1 cihaz | 1 cihaz |
 | **EQ ve ayarlar için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/tr/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / çipe bağlı |
 
 </div>
@@ -39,6 +40,8 @@ Fiyatlar, satıcıların 26 Kasım 2026 tarihinde sunduğu fiyatlardır; güncel
 ¹ V5.3 Huilian, TB ve HR'den ayrı bir sürümdür. [Jenny'nin ürün ilanında](https://jenny.airreps.info/product/v5-3-huilian/) Huilian 277 Pro Max yonga seti, kafa takibi, uyarlanabilir ses, konuşma farkındalığı ve iCloud bağlantısı belirtiliyor; tanıtılan hareket özellikleri yazılıma bağlı olabilir. İlan 22 Eylül 2026 tarihinde kontrol edildi.
 
 ² Bu özellik yalnızca V5.3 Lite'ın Huilian sürümünde bulunur.
+
+³ Gerçek Apple **iCloud Connect** (`MagicPairing`), **[AirReps Studio](https://studio.airpodsreplicas.com)** üzerinden **`V310.1.705.59.ULTRA.v1.5.0`** yüklendikten sonra V5.3 TB'de çalışır (Huilian modelleri yazılım yüklemeden kutudan çıktığı gibi iCloud Connect içerir).
 
 V5.3 ve V5.2, aşağıdaki ayrıntılarda ele alınan HR sürümüyle de sunuluyor. Güvenilir satıcılar şu anda TB sürümlerini listeliyor.
 
@@ -81,7 +84,7 @@ Bu sürüm yalnızca Huilian modelleri için bir yükseltmedir ve birkaç iyile�
 
 ## V5.3 sürüm farklılıkları: {#v5-3-version-differences}
 
-**TB** - TB kulaklıklar, HR modeline kıyasla terlemeye daha dayanıklı, beyaz ve daha sert kutularıyla bilinir. Ayrıca V4.7 ve perakende sürümlerine benzer bir ST jiroskopları bulunur; bu da mükemmel uzamsal ses sağlar. TB modelinin pil ömrü ANC kapalıyken 8 saat, ANC açıkken 6 saattir. Ses ayarı bas ağırlıklıdır. TB, 5.3 modelleri arasında en iyi ANC'ye sahiptir (ortalama 34.5 dB, tepe 41 dB).
+**TB** - TB kulaklıklar, HR modeline kıyasla terlemeye daha dayanıklı, beyaz ve daha sert kutularıyla bilinir. Ayrıca V4.7 ve perakende sürümlerine benzer bir ST jiroskopları bulunur; bu da mükemmel uzamsal ses sağlar. TB modelinin pil ömrü ANC kapalıyken 8 saat, ANC açıkken 6 saattir. Ses ayarı bas ağırlıklıdır. TB, 5.3 modelleri arasında en iyi ANC'ye sahiptir (ortalama 34.5 dB, tepe 41 dB) ve **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`** (`V310.1.705.59.ULTRA.v1.5.0`) ile artık 3 cihazlı çoklu bağlantı ve dolgu sonlu 48 kHz AirPods Pro seslerinin yanı sıra gerçek Apple **iCloud Connect** (`MagicPairing`) özelliğini de destekler.
 
 **HR** - HR kulaklıkların sarımsı, daha yumuşak kutusu TB modeline kıyasla terlemeye daha az dayanıklıdır. HR modelinin pil ömrü ANC kapalıyken 7.5 saat, ANC açıkken 5.5 saattir. Ses ayarı dengelidir ve baslar hafifçe öne çıkar. HR ayrıca en iyi Şeffaflık Modu'na sahiptir. Daha eski 1562AE yonga seti nedeniyle ANC performansı TB'den sonra gelir (34.4 dB, tepe 39 dB).
 
