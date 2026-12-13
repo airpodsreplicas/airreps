@@ -106,7 +106,12 @@ AirReps Studio requires **zero software installation** on macOS, Windows, or Lin
 2. **Take both earbuds out of the charging case** so left and right stay linked and active.
 3. **Close any mobile companion app** (`FlyCC`, `StarFun`, or `BullSuper`) on your phone — Bluetooth RFCOMM control channels allow only one app connection at a time.
 4. Open **[studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)** in **Google Chrome** or **Microsoft Edge** (desktop browsers with Web Serial Bluetooth RFCOMM and Web Bluetooth support).
-5. Click **Connect earbuds**, pick your paired AirPods replica from the browser's Bluetooth port prompt, and wait a couple of seconds for Studio to identify your chipset and load your live settings. *(On macOS with an **AB1562AE** pair where RFCOMM isn't listed, use the built-in **BLE GATT (Beta)** fallback option.)*
+5. Click **Connect earbuds**, pick your paired AirPods replica from the browser's Bluetooth port prompt, and wait a couple of seconds for Studio to identify your chipset and load your live settings. *(On macOS with a Huilian or **AB1562AE** pair where RFCOMM isn't listed, use **Connect via macOS Bridge** or **Connect via BLE (Beta)**.)*
+
+### Using AirReps Studio on Android or iPhone (no computer needed)
+
+- **Android (Chrome, Edge, or Brave):** Open **[studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)** directly on your Android phone, take both buds out of the case (close FlyCC / StarFun first), and tap **Connect via BLE (Beta)**. TigerBuilder earbuds support live controls, ANC, 10-band EQ, popup, Pro Live Tuning, and BLE firmware updates *(~15–20 min over BLE vs ~8 min on desktop)*; Huilian supports BLE controls/settings.
+- **iPhone / iPad (via Bluefy — experimental):** Apple blocks Web Bluetooth in Safari and all standard iOS browsers. If you don't have a computer, install the free **[Bluefy – Web BLE Browser](https://apps.apple.com/app/bluefy-web-ble-browser/id1492822055)** from the App Store, open `studio.airpodsreplicas.com` inside Bluefy, and tap **Connect via BLE (Beta)**. Keep your screen awake while flashing; desktop Chrome/Edge is still fastest and most reliable when available.
 
 ::: tip No earbuds handy yet? Try the offline tools and simulators
 The **10-band Equalizer**, **Acoustic Sound Check Lab**, and **Firmware catalog** work in any modern browser without connecting hardware. You can also explore the full interface right now using built-in hardware simulators: [TigerBuilder demo](https://studio.airpodsreplicas.com/?demo=tb), [Huilian demo](https://studio.airpodsreplicas.com/?demo=huilian), or [HR demo](https://studio.airpodsreplicas.com/?demo=hr).
@@ -126,8 +131,8 @@ The **10-band Equalizer**, **Acoustic Sound Check Lab**, and **Firmware catalog*
 Yes. AirReps Studio is 100% free, MIT-licensed open-source software maintained by the AirReps community on [GitHub](https://github.com/airpodsreplicas/airreps-studio). Everything runs locally inside your browser — no accounts, no tracking, and no firmware files are uploaded to any server.
 :::
 
-::: details Does AirReps Studio work on Mac, Windows, and Linux?
-Yes. AirReps Studio works on **macOS, Windows, and Linux** inside desktop **Google Chrome** or **Microsoft Edge** (which support Web Serial over Bluetooth RFCOMM, plus a **BLE GATT (Beta) fallback** for macOS AB1562AE models). Safari, Firefox, and mobile browsers cannot connect to earbuds over Bluetooth RFCOMM yet, though offline tools like the EQ designer, Sound Check Lab, and firmware catalog work in any modern browser.
+::: details Does AirReps Studio work on Mac, Windows, Linux, Android, and iPhone?
+Yes. On **macOS, Windows, and Linux**, AirReps Studio works inside desktop **Google Chrome**, **Microsoft Edge**, or **Brave** (Web Serial Bluetooth RFCOMM + optional macOS Bridge for Huilian / AB1562AE). On **Android**, it works directly in **Chrome, Edge, or Brave** via **Web Bluetooth (BLE)** for TigerBuilder and Huilian (including BLE firmware flashing on TigerBuilder). On **iPhone / iPad**, Apple blocks Web Bluetooth in Safari, but you can experimentally open `studio.airpodsreplicas.com` inside the free **[Bluefy – Web BLE Browser](https://apps.apple.com/app/bluefy-web-ble-browser/id1492822055)** from the App Store if you don't have a computer. Offline tools (EQ designer, Sound Check Lab, and firmware catalog) work in any modern browser.
 :::
 
 ::: details Does AirReps Studio replace FlyCC, StarFun, and BullSuper?
