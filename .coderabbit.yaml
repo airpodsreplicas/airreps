@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-US
+reviews:
+  profile: chill
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: true
+  auto_review:
+    enabled: true
+    drafts: false
+    ignore_title_keywords:
+      - "sync translated docs"
+  path_filters:
+    - "!docs/da/**"
+    - "!docs/de/**"
+    - "!docs/es/**"
+    - "!docs/fr/**"
+    - "!docs/pl/**"
+    - "!docs/pt/**"
+    - "!docs/ru/**"
+    - "!docs/tr/**"
+    - "!docs/public/og/**"
+    - "!package-lock.json"
+  path_instructions:
+    - path: "docs/**"
+      instructions: >-
+        Check for broken internal links, outdated firmware/app safety claims,
+        clear Markdown/VitePress syntax, and flag any accidentally committed secrets
+        or personal identifiers.
+chat:
+  auto_reply: true
