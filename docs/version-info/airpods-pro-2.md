@@ -30,7 +30,7 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 | **Adaptive audio** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Conversation awareness** | ✅ | ✅ | ✅ | ✅ | Huilian build² |
 | **Head gestures (nod / shake)** | ✅ | ❌ | Listed¹ | ❌ | ❌ |
-| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Requires flashing ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) via AirReps Studio for real Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Open AirReps Studio" /> | ✅ | ❌ | ❌ |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Requires flashing ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) via AirReps Studio for real Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Open AirReps Studio" /> | ✅ | Beta <InfoTip text="Experimental Beta Apple iCloud Connect (Xtensa MagicPairing) is available via AirReps Studio v1.8.0." href="https://studio.airpodsreplicas.com" linkLabel="Open AirReps Studio" /> | ❌ |
 | **Switch between devices** | iCloud Connect | 3 devices + iCloud³ | iCloud Connect | 1 device | 1 device |
 | **App for EQ & settings** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / depends on chip |
 
@@ -97,7 +97,7 @@ Ready to buy a V5.3? See the [AirPods Pro 2 purchase links](/links/airpods-pro-2
 
 ## V5.2 Version Differences: {#v5-2-version-differences}
 
-**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has significantly better ANC than Huilian (average 33.6 dB, peak 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) also now supports 1-click official FlyCC OTA updates (no Android required) plus verified **48 kHz Chime & Identity Packs** (`"AirPods Pro"` default name fix) for Pro 2 V5.2 TB (`S505`).
+**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has significantly better ANC than Huilian (average 33.6 dB, peak 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) now offers **Experimental Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods Chime & Name** builds (`"AirPods Pro"` default name fix), alongside 1-click official FlyCC OTA updates (no Android required), for Pro 2 V5.2 TB (`S505`).
 
 **HR** - The HR earbuds have a yellowish, softer case that is less sweatproof than the TB model. The battery life of the HR model is 7 hours without ANC and 5 hours with ANC turned on. Tuned to be bass heavy. HR also has the best transparency and ANC performance (average 34.2 dB, peak 39 dB), although it is similar to TB in most situations.
 

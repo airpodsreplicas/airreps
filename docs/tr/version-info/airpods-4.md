@@ -24,7 +24,7 @@ Fiyatlar, satıcıların 26 Kasım 2026'da talep ettiği fiyatlardır; güncel f
 | **Kafa takibi özellikli uzamsal ses** | ✅ | ✅ | ❌¹ | ❌ |
 | **Konuşma farkındalığı** | ✅ | ✅ | ❌ | ❌ |
 | **Uyarlanabilir ses** | ✅ | ✅ | ❌ | ❌ |
-| **iCloud Connect** | ✅² <InfoTip text="Gerçek Apple MagicPairing iCloud Connect için AirReps Studio üzerinden ULTRA v1.5.0 (V310.1.605.27.ULTRA.v1.5.0) yüklemeniz gerekir." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ✅ | ❌ | ❌ |
+| **iCloud Connect** | ✅² <InfoTip text="Gerçek Apple MagicPairing iCloud Connect için AirReps Studio üzerinden ULTRA v1.5.0 (V310.1.605.27.ULTRA.v1.5.0) yüklemeniz gerekir." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ✅ | Beta <InfoTip text="Deneysel Beta Apple iCloud Connect (Xtensa MagicPairing), AirReps Studio v1.8.0 üzerinden kullanılabilir." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ❌ |
 | **Aygıtlar arasında geçiş** | 3 cihaz + iCloud² | iCloud Connect | 2 aygıt | 1 aygıt |
 | **Kılıf hoparlörü** | ✅ | ✅ | ✅ | Temel |
 | **Sap kontrolleri** | Force Touch | Force Touch | Force Touch | Dokunmatik |
@@ -67,6 +67,6 @@ V3 TigerBuilder (TB), yüksek performanslı **Airoha 1571AM** yonga setini temel
 V2 serisi, üreticiye bağlı olarak küçük farklılıklar gösteren güvenilir açık tasarımlı ses sunar:
 
 - **Huilian 247**: Aynı Apple Hesabı ile oturum açılmış Apple aygıtları arasında sorunsuz geçiş için kutudan çıktığı gibi iCloud Connect, uyarlanabilir ses ve özel EQ profillerinin doğrudan iOS ile eşitlenmesini sağlayan StarFun uygulaması desteği sunar.
-- **TigerBuilder / HR (Airoha 1563E)**: Güçlü açık tasarımlı ses ve tek mikrofonlu ANC ile günlük kullanım için güvenilir modellerdir. HR sürümünde çalışan kafa takibi bulunurken TB modeli sabit uzamsal ses kullanır ve daha güçlü bas vurgusuyla ayarlanmıştır. AirPods 4 V2 TB (`S62` / `S65`) artık **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) üzerinden tek tıkla resmi FlyCC OTA güncellemelerini ve doğrulanmış 48 kHz Ses ve Kimlik Paketlerini de destekler.
+- **TigerBuilder / HR (Airoha 1563E)**: Güçlü açık tasarımlı ses ve tek mikrofonlu ANC ile günlük kullanım için güvenilir modellerdir. HR sürümünde çalışan kafa takibi bulunurken TB modeli sabit uzamsal ses kullanır ve daha güçlü bas vurgusuyla ayarlanmıştır. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) artık AirPods 4 V2 TB (`S62` / `S65`) için tek tıkla resmi FlyCC OTA güncellemelerinin yanı sıra **Deneysel Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods Ses ve Ad** sürümlerini sunuyor.
 
 Satın almaya hazır mısınız? [AirPods 4 satın alma bağlantılarımıza](/tr/links/airpods-4) ve [sipariş kılavuzumuza](/tr/ordering/how-to-buy) göz atın.

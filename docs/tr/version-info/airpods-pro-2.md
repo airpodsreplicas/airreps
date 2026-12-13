@@ -29,7 +29,7 @@ Fiyatlar, satıcıların 26 Kasım 2026 tarihinde sunduğu fiyatlardır; güncel
 | **Uyarlanabilir ses** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Konuşma farkındalığı** | ✅ | ✅ | ✅ | ✅ | Huilian sürümü² |
 | **Kafa hareketleri (baş sallama / sağa sola sallama)** | ✅ | ❌ | Listelenmiş¹ | ❌ | ❌ |
-| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Gerçek Apple MagicPairing iCloud Connect için AirReps Studio üzerinden ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) yüklemeniz gerekir." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ✅ | ❌ | ❌ |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Gerçek Apple MagicPairing iCloud Connect için AirReps Studio üzerinden ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) yüklemeniz gerekir." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ✅ | Beta <InfoTip text="Deneysel Beta Apple iCloud Connect (Xtensa MagicPairing), AirReps Studio v1.8.0 üzerinden kullanılabilir." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ❌ |
 | **Cihazlar arasında geçiş** | iCloud Connect | 3 cihaz + iCloud³ | iCloud Connect | 1 cihaz | 1 cihaz |
 | **EQ ve ayarlar için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/tr/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / çipe bağlı |
 
@@ -96,7 +96,7 @@ V5.3 satın almaya hazır mısınız? [AirPods Pro 2 satın alma bağlantıları
 
 ## V5.2 sürüm farklılıkları: {#v5-2-version-differences}
 
-**TB** - TB kulaklıklar, HR modeline kıyasla terlemeye daha dayanıklı, beyaz ve daha sert kutularıyla bilinir. Ayrıca V4.7 ve perakende sürümlerine benzer bir ST jiroskopları bulunur; bu da mükemmel uzamsal ses sağlar. TB modelinin pil ömrü ANC kapalıyken 8 saat, ANC açıkken 6 saattir. Ses ayarı bas ağırlıklıdır. TB'nin ANC performansı Huilian'dan belirgin ölçüde iyidir (ortalama 33.6 dB, tepe 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) ayrıca artık Pro 2 V5.2 TB (`S505`) için tek tıkla resmi FlyCC OTA güncellemelerini (Android gerekmez) ve doğrulanmış **48 kHz Ses ve Kimlik Paketlerini** (`"AirPods Pro"` varsayılan ad düzeltmesi) destekliyor.
+**TB** - TB kulaklıklar, HR modeline kıyasla terlemeye daha dayanıklı, beyaz ve daha sert kutularıyla bilinir. Ayrıca V4.7 ve perakende sürümlerine benzer bir ST jiroskopları bulunur; bu da mükemmel uzamsal ses sağlar. TB modelinin pil ömrü ANC kapalıyken 8 saat, ANC açıkken 6 saattir. Ses ayarı bas ağırlıklıdır. TB'nin ANC performansı Huilian'dan belirgin ölçüde iyidir (ortalama 33.6 dB, tepe 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) artık Pro 2 V5.2 TB (`S505`) için tek tıkla resmi FlyCC OTA güncellemelerinin (Android gerekmez) yanı sıra **Deneysel Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods Ses ve Ad** sürümlerini (`"AirPods Pro"` varsayılan ad düzeltmesi) sunuyor.
 
 **HR** - HR kulaklıkların sarımsı, daha yumuşak kutusu TB modeline kıyasla terlemeye daha az dayanıklıdır. HR modelinin pil ömrü ANC kapalıyken 7 saat, ANC açıkken 5 saattir. Ses ayarı bas ağırlıklıdır. HR ayrıca en iyi Şeffaflık Modu'na ve ANC performansına sahiptir (ortalama 34.2 dB, tepe 39 dB); ancak çoğu durumda TB'ye benzer performans gösterir.
 

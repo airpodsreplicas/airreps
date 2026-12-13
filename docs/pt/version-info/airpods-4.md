@@ -24,7 +24,7 @@ Os preços são os cobrados pelos vendedores em 26 de novembro de 2026; consulte
 | **Áudio espacial com rastreamento da cabeça** | ✅ | ✅ | ❌¹ | ❌ |
 | **Reconhecimento de conversas** | ✅ | ✅ | ❌ | ❌ |
 | **Áudio adaptativo** | ✅ | ✅ | ❌ | ❌ |
-| **iCloud Connect** | ✅² <InfoTip text="Requer instalar o ULTRA v1.5.0 (V310.1.605.27.ULTRA.v1.5.0) pelo AirReps Studio para Apple MagicPairing iCloud Connect real." href="https://studio.airpodsreplicas.com" linkLabel="Abrir AirReps Studio" /> | ✅ | ❌ | ❌ |
+| **iCloud Connect** | ✅² <InfoTip text="Requer instalar o ULTRA v1.5.0 (V310.1.605.27.ULTRA.v1.5.0) pelo AirReps Studio para Apple MagicPairing iCloud Connect real." href="https://studio.airpodsreplicas.com" linkLabel="Abrir AirReps Studio" /> | ✅ | Beta <InfoTip text="Beta experimental do Apple iCloud Connect (Xtensa MagicPairing) disponível via AirReps Studio v1.8.0." href="https://studio.airpodsreplicas.com" linkLabel="Abrir AirReps Studio" /> | ❌ |
 | **Alternância entre dispositivos** | 3 dispositivos + iCloud² | iCloud Connect | 2 dispositivos | 1 dispositivo |
 | **Alto-falante no estojo** | ✅ | ✅ | ✅ | Básico |
 | **Controles na haste** | Force Touch | Force Touch | Force Touch | Toque |
@@ -67,6 +67,6 @@ O V3 TigerBuilder (TB) é equipado com o chipset de alto desempenho **Airoha 157
 A linha V2 oferece áudio aberto confiável, com pequenas diferenças conforme o fabricante:
 
 - **Huilian 247**: inclui iCloud Connect pronto de fábrica para alternar sem interrupções entre dispositivos Apple conectados à mesma Conta Apple, áudio adaptativo e compatibilidade com o app StarFun, que permite sincronizar perfis de equalização personalizados diretamente com o iOS.
-- **TigerBuilder / HR (Airoha 1563E)**: opções confiáveis para o uso diário, com som aberto encorpado e cancelamento de ruído com microfone único. A versão HR inclui rastreamento da cabeça funcional, enquanto o modelo TB usa áudio espacial fixo e tem uma afinação com graves mais pronunciados. Os AirPods 4 V2 TB (`S62` / `S65`) agora também suportam atualizações OTA oficiais do FlyCC em 1 clique e pacotes verificados de Sons e Identidade de 48 kHz no **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`).
+- **TigerBuilder / HR (Airoha 1563E)**: opções confiáveis para o uso diário, com som aberto encorpado e cancelamento de ruído com microfone único. A versão HR inclui rastreamento da cabeça funcional, enquanto o modelo TB usa áudio espacial fixo e tem uma afinação com graves mais pronunciados. O **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) agora oferece compilações de **Beta experimental do Apple iCloud Connect (`MagicPairing`) + sons dos AirPods de 48 kHz e nome**, além de atualizações OTA oficiais do FlyCC em 1 clique, para os AirPods 4 V2 TB (`S62` / `S65`).
 
 Pronto para comprar? Confira nossos [links de compra dos AirPods 4](/pt/links/airpods-4) e o [guia de pedidos](/pt/ordering/how-to-buy).

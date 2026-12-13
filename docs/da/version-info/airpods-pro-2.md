@@ -29,7 +29,7 @@ Priserne er dem, sælgerne opkrævede den 26. november 2026; se [købslinksene](
 | **Adaptiv lyd** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Samtaleopmærksomhed** | ✅ | ✅ | ✅ | ✅ | Huilian-version² |
 | **Hovedbevægelser (nik / ryst)** | ✅ | ❌ | Angivet¹ | ❌ | ❌ |
-| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Kræver flashing af ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) via AirReps Studio for ægte Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> | ✅ | ❌ | ❌ |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Kræver flashing af ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) via AirReps Studio for ægte Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> | ✅ | Beta <InfoTip text="Eksperimentel Beta Apple iCloud Connect (Xtensa MagicPairing) er tilgængelig via AirReps Studio v1.8.0." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> | ❌ |
 | **Skift mellem enheder** | iCloud Connect | 3 enheder + iCloud³ | iCloud Connect | 1 enhed | 1 enhed |
 | **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/da/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / afhænger af chippen |
 
@@ -96,7 +96,7 @@ Klar til at købe en V5.3? Se [købslinksene til AirPods Pro 2](/da/links/airpod
 
 ## Forskelle mellem V5.2-versioner: {#v5-2-version-differences}
 
-**TB** - TB-øretelefonerne er kendt for deres hvide, hårdere etui, som er mere modstandsdygtigt over for sved end HR-modellen. De har også et ST-gyroskop, som minder om V4.7 og detailversionerne, og giver fremragende rumlig lyd. TB-modellen har en batteritid på 8 timer uden ANC og 6 timer med ANC slået til. Lyden er tunet til at have meget bas. TB har betydeligt bedre ANC end Huilian (gennemsnitligt 33,6 dB, op til 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) understøtter nu også 1-kliks officielle FlyCC OTA-opdateringer (ingen Android påkrævet) samt verificerede **48 kHz Chime & Identity Packs** (rettelse af standardnavnet `"AirPods Pro"`) til Pro 2 V5.2 TB (`S505`).
+**TB** - TB-øretelefonerne er kendt for deres hvide, hårdere etui, som er mere modstandsdygtigt over for sved end HR-modellen. De har også et ST-gyroskop, som minder om V4.7 og detailversionerne, og giver fremragende rumlig lyd. TB-modellen har en batteritid på 8 timer uden ANC og 6 timer med ANC slået til. Lyden er tunet til at have meget bas. TB har betydeligt bedre ANC end Huilian (gennemsnitligt 33,6 dB, op til 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) tilbyder nu **Eksperimentel Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods-lyde & navn**-builds (rettelse af standardnavnet `"AirPods Pro"`), sammen med 1-kliks officielle FlyCC OTA-opdateringer (ingen Android påkrævet), til Pro 2 V5.2 TB (`S505`).
 
 **HR** - HR-øretelefonerne har et gulligt, blødere etui, som er mindre modstandsdygtigt over for sved end TB-modellen. HR-modellen har en batteritid på 7 timer uden ANC og 5 timer med ANC slået til. Lyden er tunet til at have meget bas. HR har også den bedste transparens- og ANC-ydelse (gennemsnitligt 34,2 dB, op til 39 dB), selvom den i de fleste situationer minder om TB.
 

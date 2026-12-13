@@ -80,7 +80,7 @@ Satıcılar V3 Metal'i **Max V3 TB** olarak listeler. Amiral gemisi AirPods Max 
 - **Kafa takibi özellikli uzamsal ses:** evet
 - **Şeffaflık modu:** doğal
 - **Geçiş:** 2 cihaz arasında
-- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.7.0`, masaüstü — Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrollerinin yanı sıra `H25` için tek tıkla resmi FlyCC OTA güncellemeleri ve ANC/DSP'ye sıfır riskle yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi sunan doğrulanmış **Ses ve Kimlik Paketleri**) ve FlyCC (Android ve iOS); [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın
+- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, masaüstü — `H25` için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri, kod değişikliği gerektirmeyen **Ses ve Kimlik Paketleri** (yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemeleri ile Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrolleri) ve FlyCC (Android ve iOS); [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın
 - **Pil:** satıcı listesine göre 20 saat
 
 <span class="pick-buy">Max V3 TB'yi [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb) üzerinden satın alın</span>
@@ -95,7 +95,7 @@ V3P, daha düşük fiyatlı sürümdür ve Earhive ile Jenny tarafından satıl�
 - **Kafa takibi özellikli uzamsal ses:** hayır
 - **Şeffaflık modu:** iyi
 - **Geçiş:** 1 cihaz
-- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.7.0`, masaüstü — Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrollerinin yanı sıra `H230` için tek tıkla resmi FlyCC OTA güncellemeleri ve ANC/DSP'ye sıfır riskle yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi sunan doğrulanmış **Ses ve Kimlik Paketleri**) ve FlyCC (Android ve iOS)
+- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, masaüstü — `H230` için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri, kod değişikliği gerektirmeyen **Ses ve Kimlik Paketleri** (yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemeleri ile Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrolleri) ve FlyCC (Android ve iOS)
 - **Pil:** satıcı listesine göre 20 saat
 
 <span class="pick-buy">V3P'yi [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p) üzerinden satın alın</span>
@@ -104,7 +104,7 @@ V3P, daha düşük fiyatlı sürümdür ve Earhive ile Jenny tarafından satıl�
 
 ## V2 ve V2.5 sürümleri arasındaki farklar: {#v2-v2-5-version-differences}
 
-**V2 TB**: V2 modeli, FlyCC ve **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) üzerinden EQ ayarlarını destekleyerek tatmin edici ses kalitesi sunar; AirReps Studio artık Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrollerinin yanı sıra tek tıkla resmi FlyCC OTA güncellemelerini ve doğrulanmış **Ses ve Kimlik Paketlerini** (`H20` için yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi, ANC/DSP'ye sıfır risk) destekler. Daha sağlam bir kasaya sahiptir ve aygıt yazılımı güncelleme özelliğiyle geleceğe dönük kullanım olanağı sağlar.
+**V2 TB**: V2 modeli, FlyCC ve **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) üzerinden EQ ayarlarını destekleyerek tatmin edici ses kalitesi sunar; AirReps Studio artık `H20` için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümlerini, kod değişikliği gerektirmeyen **Ses ve Kimlik Paketlerini** (yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemelerini ve Digital Crown, ANC düğme döngüsü ile Kulaklık Stili kontrollerini içerir. Daha sağlam bir kasaya sahiptir ve aygıt yazılımı güncelleme özelliğiyle geleceğe dönük kullanım olanağı sağlar.
 
 **V2.5**: Bu yükseltilmiş sürüm, daha iyi Aktif Gürültü Engelleme (ANC) ve geliştirilmiş şeffaflık modu sunar. Ayrıca V2'ye kıyasla daha üstün bir baş bandı tasarımına sahiptir. Realtek 8763ESE sürümü OTA aygıt yazılımı güncellemelerini ve iki cihaza bağlanmayı destekler. Satın almaya hazır mısınız? [AirPods Max satın alma bağlantılarımıza](/tr/links/airpods-max) bakın.
 
@@ -119,9 +119,9 @@ V3P, daha düşük fiyatlı sürümdür ve Earhive ile Jenny tarafından satıl�
 :::
 
 ::: details AirPods Max replikaları iCloud Connect veya Find My özelliğini destekler mi?
-Hayır. Max V3 TB, Apple iCloud Connect'i değil, 2 cihaz arasında standart Bluetooth çoklu nokta bağlantısını destekler. Hiçbir AirPods replikası Apple'ın şifreli Find My ağını desteklemez.
+Kutudan çıktığı haliyle hayır — Max V3 TB, 2 cihaz arasında standart Bluetooth çoklu nokta bağlantısıyla gelir. Ancak **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) artık V3 Metal (`H25`), V3P (`H230`) ve V2 TB (`H20`) için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri sunmaktadır (Xtensa iCloud Connect şu anda **Deneysel Beta** aşamasındadır). Hiçbir AirPods replikası Apple'ın şifreli Find My ağını desteklemez.
 :::
 
 ::: details AirPods Max V3 TB ile hangi uygulama çalışır?
-Masaüstünde Chrome veya Edge'de **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) (tek tıkla resmi FlyCC OTA güncellemeleri, `H25`/`H230`/`H20` genelinde yükseltilmiş sesler + `"AirPods Max"` varsayılan ad düzeltmesi sunan doğrulanmış Ses ve Kimlik Paketleri, Digital Crown, ANC düğme döngüsü, Kulaklık Stili, 10 bant EQ ve aygıt yazılımı araçları dahil) ya da Android ve iOS App Store'da **FlyCC** kullanın; [Kullanışlı uygulamalar](/tr/useful-apps) ve [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın.
+Masaüstünde Chrome veya Edge'de **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) (**Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri, `H25`/`H230`/`H20` genelinde kod değişikliği gerektirmeyen Ses ve Kimlik Paketleri (yükseltilmiş sesler + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemeleri, Digital Crown, ANC düğme döngüsü, Kulaklık Stili, 10 bant EQ ve aygıt yazılımı araçları dahil) ya da Android ve iOS App Store'da **FlyCC** kullanın; [Kullanışlı uygulamalar](/tr/useful-apps) ve [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın.
 :::

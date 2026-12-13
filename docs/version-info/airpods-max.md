@@ -81,7 +81,7 @@ The sellers list the V3 Metal as **Max V3 TB**. It is the flagship AirPods Max r
 - **Head-tracking spatial audio:** yes
 - **Transparency mode:** natural
 - **Switching:** between 2 devices
-- **App for EQ and updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.7.0`, desktop — 1-click official FlyCC OTA updates and verified **Chime & Identity Packs** with upgraded AirPods chimes + `"AirPods Max"` default name fix for `H25` with zero risk to ANC/DSP, alongside Digital Crown, ANC button cycle & Headset Style controls) and FlyCC (Android & iOS); see the [FlyCC guide](/articles/flycc-app-guide)
+- **App for EQ and updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, desktop — **Experimental Beta** Apple iCloud Connect (`MagicPairing`) Xtensa firmware builds for `H25`, alongside zero-code-edit **Chime & Identity Packs** with upgraded AirPods chimes + `"AirPods Max"` default name fix, 1-click official FlyCC OTA updates, and Digital Crown, ANC button cycle & Headset Style controls) and FlyCC (Android & iOS); see the [FlyCC guide](/articles/flycc-app-guide)
 - **Battery:** 20 hours, seller-listed
 
 <span class="pick-buy">Buy the Max V3 TB at [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
@@ -96,7 +96,7 @@ The V3P is the lower-priced version, sold by Earhive and Jenny. It has a plastic
 - **Head-tracking spatial audio:** no
 - **Transparency mode:** decent
 - **Switching:** 1 device
-- **App for EQ and updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.7.0`, desktop — 1-click official FlyCC OTA updates and verified **Chime & Identity Packs** with upgraded AirPods chimes + `"AirPods Max"` default name fix for `H230` with zero risk to ANC/DSP, alongside Digital Crown, ANC button cycle & Headset Style controls) and FlyCC (Android & iOS)
+- **App for EQ and updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, desktop — **Experimental Beta** Apple iCloud Connect (`MagicPairing`) Xtensa firmware builds for `H230`, alongside zero-code-edit **Chime & Identity Packs** with upgraded AirPods chimes + `"AirPods Max"` default name fix, 1-click official FlyCC OTA updates, and Digital Crown, ANC button cycle & Headset Style controls) and FlyCC (Android & iOS)
 - **Battery:** 20 hours, seller-listed
 
 <span class="pick-buy">Buy the V3P at [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
@@ -105,7 +105,7 @@ Choosing between them? [AirPods Max V3 vs V3P](/articles/airpods-max-v3-vs-v3p) 
 
 ## V2 & V2.5 Version Differences: {#v2-v2-5-version-differences}
 
-**V2 TB**: The V2 model delivers satisfactory sound quality with support for EQ adjustments via FlyCC and **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`), which now supports 1-click official FlyCC OTA updates plus verified **Chime & Identity Packs** (upgraded AirPods chimes + `"AirPods Max"` default name fix for `H20`, zero risk to ANC/DSP) alongside Digital Crown, ANC button cycle, and Headset Style controls. It features a firmer shell and offers future-proofing through firmware update capability.
+**V2 TB**: The V2 model delivers satisfactory sound quality with support for EQ adjustments via FlyCC and **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`), which now also includes **Experimental Beta** Apple iCloud Connect (`MagicPairing`) Xtensa firmware builds for `H20` alongside zero-code-edit **Chime & Identity Packs** (upgraded AirPods chimes + `"AirPods Max"` default name fix), 1-click official FlyCC OTA updates, and Digital Crown, ANC button cycle, and Headset Style controls. It features a firmer shell and offers future-proofing through firmware update capability.
 
 **V2.5**: This upgraded version provides enhanced Active Noise Cancellation (ANC) and improved transparency mode. It also features a superior headband design compared to the V2. The Realtek 8763ESE version supports OTA firmware updates and dual-device connection. Ready to buy? Check our [AirPods Max purchase links](/links/airpods-max).
 
@@ -120,9 +120,9 @@ Yes on the **V3 Metal (Max V3 TB)**, V2.5, and V2 Metal. The cheaper **V3P** use
 :::
 
 ::: details Do AirPods Max replicas support iCloud Connect or Find My?
-No. Max V3 TB supports standard Bluetooth multipoint across 2 devices, not Apple iCloud Connect, and no AirPods replica supports Apple's encrypted Find My network.
+Out of the box, no — Max V3 TB ships with standard 2-device Bluetooth multipoint. However, **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) now offers **Experimental Beta** Apple iCloud Connect (`MagicPairing`) Xtensa firmware builds for V3 Metal (`H25`), V3P (`H230`), and V2 TB (`H20`) (Xtensa iCloud Connect is currently in **Experimental Beta**). No AirPods replica supports Apple's encrypted Find My network.
 :::
 
 ::: details Which app works with AirPods Max V3 TB?
-Use **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) in desktop Chrome or Edge (including 1-click official FlyCC OTA updates, verified Chime & Identity Packs with upgraded chimes + `"AirPods Max"` default name fix across `H25`/`H230`/`H20`, Digital Crown, ANC button cycle, Headset Style, 10-band EQ & firmware tools) or **FlyCC** on Android and the iOS App Store; see [Useful Apps](/useful-apps) and the [FlyCC guide](/articles/flycc-app-guide).
+Use **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) in desktop Chrome or Edge (including **Experimental Beta** Apple iCloud Connect (`MagicPairing`) Xtensa firmware builds, zero-code-edit Chime & Identity Packs with upgraded chimes + `"AirPods Max"` default name fix across `H25`/`H230`/`H20`, 1-click official FlyCC OTA updates, Digital Crown, ANC button cycle, Headset Style, 10-band EQ & firmware tools) or **FlyCC** on Android and the iOS App Store; see [Useful Apps](/useful-apps) and the [FlyCC guide](/articles/flycc-app-guide).
 :::
