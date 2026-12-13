@@ -6,8 +6,8 @@ description: 'Comparez les différentes versions de répliques d’AirPods 4 sel
 
 <div class="pick-cards">
 
-- <span class="pick-label">Meilleur choix global</span> **V3 TB** · $52–53<br>La meilleure réduction de bruit à oreilles ouvertes, l’audio spatial avec suivi de la tête, la détection des conversations et le basculement entre 3 appareils. [Présentation du V3](#v3-overview)<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-label">Idéal pour le basculement iCloud</span> **V2 Huilian** · $39–42<br>iCloud Connect entre vos appareils Apple et l’égaliseur StarFun, qui se synchronise avec iOS. [Présentation du V2](#v2-overview)<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
+- <span class="pick-label">Meilleur choix global</span> **V3 TB** · $52–53<br>La meilleure réduction de bruit à oreilles ouvertes, l’audio spatial avec suivi de la tête, la détection des conversations, le multipoint 3 appareils et le véritable iCloud Connect d’Apple (via AirReps Studio `ULTRA v1.5.0`). [Présentation du V3](#v3-overview)<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
+- <span class="pick-label">iCloud dès la sortie</span> **V2 Huilian** · $39–42<br>iCloud Connect dès la sortie de la boîte sans flashage entre vos appareils Apple, plus l’égaliseur StarFun qui se synchronise avec iOS. [Présentation du V2](#v2-overview)<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 - <span class="pick-label">Prix le plus bas</span> **V2 TB** · $29–30<br>Un excellent son à oreilles ouvertes avec une réduction de bruit basique. Pas de suivi de la tête.<span class="pick-buy">Acheter chez [Earhive](https://airreps.link/e4v2tb) [HiCity](https://airreps.link/hc4v2tb) [Jenny](https://airreps.link/j4v2tb)</span>
 
 </div>
@@ -24,7 +24,8 @@ Les prix sont ceux pratiqués par les vendeurs le 26 novembre 2026 ; consultez l
 | **Audio spatial avec suivi de la tête** | ✅ | ✅ | ❌¹ | ❌ |
 | **Détection des conversations** | ✅ | ✅ | ❌ | ❌ |
 | **Audio adaptatif** | ✅ | ✅ | ❌ | ❌ |
-| **Basculement entre appareils** | 3 appareils | iCloud Connect | 2 appareils | 1 appareil |
+| **iCloud Connect** | ✅² <InfoTip text="Nécessite de flasher ULTRA v1.5.0 (V310.1.605.27.ULTRA.v1.5.0) via AirReps Studio pour le véritable iCloud Connect Apple MagicPairing." href="https://studio.airpodsreplicas.com" linkLabel="Ouvrir AirReps Studio" /> | ✅ | ❌ | ❌ |
+| **Basculement entre appareils** | 3 appareils + iCloud² | iCloud Connect | 2 appareils | 1 appareil |
 | **Haut-parleur du boîtier** | ✅ | ✅ | ✅ | Basique |
 | **Commandes sur la tige** | Force Touch | Force Touch | Force Touch | Tactiles |
 | **App pour l’égaliseur et les réglages** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/fr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/fr/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
@@ -34,6 +35,8 @@ Les prix sont ceux pratiqués par les vendeurs le 26 novembre 2026 ; consultez l
 <div class="compare-notes">
 
 ¹ La version V2 HR offre le suivi de la tête ; la version TB utilise un audio spatial fixe. Les vendeurs de confiance proposent actuellement la V2 TB.
+
+² Le véritable **iCloud Connect** d’Apple (`MagicPairing`), les sons AirPods 48 kHz et le pop-up iOS débloqué fonctionnent sur les AirPods 4 V3 TB (`S605`) après flashage de **`V310.1.605.27.ULTRA.v1.5.0`** via **[AirReps Studio](https://studio.airpodsreplicas.com)** (le V2 Huilian inclut iCloud Connect dès la sortie de la boîte sans flashage).
 
 </div>
 
@@ -57,13 +60,13 @@ Tous les modèles d’AirPods 4 sont dotés d’une conception ouverte (sans emb
 
 ## Présentation du V3 {#v3-overview}
 
-Le TigerBuilder (TB) V3 repose sur le chipset haute performance **Airoha 1571AM** et constitue la meilleure réplique ouverte disponible. Il est doté de deux gyroscopes ST à empreinte vocale osseuse, qui assurent un suivi de la tête précis en temps réel pour l’audio spatial, d’une détection des conversations par IA qui baisse automatiquement le volume lorsque vous parlez, ainsi que d’effets sonores réactifs émis par le haut-parleur du boîtier. Il prend également en charge le basculement fluide entre un maximum de 3 appareils jumelés et utilise [AirReps Studio](https://studio.airpodsreplicas.com) (ordinateur) et l’app FlyCC (Android et iOS) pour l’égaliseur et les mises à jour.
+Le TigerBuilder (TB) V3 repose sur le chipset haute performance **Airoha 1571AM** et constitue la meilleure réplique ouverte disponible. Il est doté de deux gyroscopes ST à empreinte vocale osseuse, qui assurent un suivi de la tête précis en temps réel pour l’audio spatial, d’une détection des conversations par IA qui baisse automatiquement le volume lorsque vous parlez, ainsi que d’effets sonores réactifs émis par le haut-parleur du boîtier. Il prend également en charge le basculement fluide entre un maximum de 3 appareils jumelés, le véritable **iCloud Connect** d’Apple (`MagicPairing`) + les sons AirPods 48 kHz + le pop-up iOS débloqué après flashage de `V310.1.605.27.ULTRA.v1.5.0` via **[AirReps Studio](https://studio.airpodsreplicas.com)** (ordinateur), ainsi que FlyCC (Android et iOS) pour l’égaliseur et les mises à jour.
 
 ## Présentation du V2 {#v2-overview}
 
 La gamme V2 propose un son ouvert fiable, avec de légères différences selon le fabricant :
 
-- **Huilian 247** : intègre iCloud Connect pour basculer facilement entre des appareils Apple connectés au même identifiant Apple, l’audio adaptatif et la prise en charge de l’app StarFun, qui permet de synchroniser directement avec iOS des profils d’égaliseur personnalisés.
-- **TigerBuilder / HR (Airoha 1563E)** : des écouteurs fiables au quotidien, offrant un son ouvert dynamique et une réduction de bruit à un micro. La version HR intègre un suivi de la tête fonctionnel, tandis que le modèle TB utilise un audio spatial fixe et privilégie davantage les basses.
+- **Huilian 247** : intègre iCloud Connect dès la sortie de la boîte pour basculer facilement entre des appareils Apple connectés au même identifiant Apple, l’audio adaptatif et la prise en charge de l’app StarFun, qui permet de synchroniser directement avec iOS des profils d’égaliseur personnalisés.
+- **TigerBuilder / HR (Airoha 1563E)** : des écouteurs fiables au quotidien, offrant un son ouvert dynamique et une réduction de bruit à un micro. La version HR intègre un suivi de la tête fonctionnel, tandis que le modèle TB utilise un audio spatial fixe et privilégie davantage les basses. Les AirPods 4 V2 TB (`S62` / `S65`) prennent également désormais en charge les mises à jour OTA officielles FlyCC en 1 clic et les packs vérifiés Sons et Identité 48 kHz dans **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`).
 
 Prêt à acheter ? Consultez nos [liens d’achat pour les AirPods 4](/fr/links/airpods-4) et notre [guide de commande](/fr/ordering/how-to-buy).

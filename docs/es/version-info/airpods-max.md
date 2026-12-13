@@ -80,7 +80,7 @@ Los vendedores ofrecen la V3 Metal como **Max V3 TB**. Es la réplica insignia d
 - **Audio espacial con seguimiento de la cabeza:** sí
 - **Modo de transparencia:** natural
 - **Cambio:** entre 2 dispositivos
-- **Aplicación para ecualización y actualizaciones:** [AirReps Studio](https://studio.airpodsreplicas.com) (escritorio, incluidos los controles de Digital Crown, ciclo del botón ANC y Headset Style) y FlyCC (Android e iOS); consulta la [guía de FlyCC](/es/articles/flycc-app-guide)
+- **Aplicación para ecualización y actualizaciones:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.7.0`, escritorio — actualizaciones OTA oficiales de FlyCC en 1 clic y **paquetes verificados de sonidos e identidad** con sonidos de AirPods mejorados + corrección del nombre predeterminado `"AirPods Max"` para `H25` sin riesgo para la ANC ni el DSP, junto con los controles de Digital Crown, ciclo del botón ANC y Headset Style) y FlyCC (Android e iOS); consulta la [guía de FlyCC](/es/articles/flycc-app-guide)
 - **Batería:** 20 horas, según el vendedor
 
 <span class="pick-buy">Compra la Max V3 TB en [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
@@ -95,7 +95,7 @@ La V3P es la versión más económica, que venden Earhive y Jenny. Tiene una car
 - **Audio espacial con seguimiento de la cabeza:** no
 - **Modo de transparencia:** aceptable
 - **Cambio:** 1 dispositivo
-- **Aplicación para ecualización y actualizaciones:** [AirReps Studio](https://studio.airpodsreplicas.com) (escritorio) y FlyCC (Android e iOS)
+- **Aplicación para ecualización y actualizaciones:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.7.0`, escritorio — actualizaciones OTA oficiales de FlyCC en 1 clic y **paquetes verificados de sonidos e identidad** con sonidos de AirPods mejorados + corrección del nombre predeterminado `"AirPods Max"` para `H230` sin riesgo para la ANC ni el DSP, junto con los controles de Digital Crown, ciclo del botón ANC y Headset Style) y FlyCC (Android e iOS)
 - **Batería:** 20 horas, según el vendedor
 
 <span class="pick-buy">Compra la V3P en [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
@@ -104,7 +104,7 @@ La V3P es la versión más económica, que venden Earhive y Jenny. Tiene una car
 
 ## Diferencias entre las versiones V2 y V2.5: {#v2-v2-5-version-differences}
 
-**V2 TB**: el modelo V2 ofrece una calidad de sonido satisfactoria y admite ajustes de ecualización mediante FlyCC. Tiene una carcasa más rígida y permite estar preparado para el futuro gracias a la posibilidad de actualizar el firmware.
+**V2 TB**: el modelo V2 ofrece una calidad de sonido satisfactoria y admite ajustes de ecualización mediante FlyCC y **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`), que ahora admite actualizaciones OTA oficiales de FlyCC en 1 clic y **paquetes verificados de sonidos e identidad** (sonidos de AirPods mejorados + corrección del nombre predeterminado `"AirPods Max"` para `H20`, sin riesgo para la ANC ni el DSP) junto con los controles de Digital Crown, ciclo del botón ANC y Headset Style. Tiene una carcasa más rígida y permite estar preparado para el futuro gracias a la posibilidad de actualizar el firmware.
 
 **V2.5**: esta versión mejorada ofrece una cancelación activa de ruido (ANC) más avanzada y un modo de transparencia mejorado. También tiene un diseño de diadema superior al de la V2. La versión Realtek 8763ESE admite actualizaciones de firmware OTA y conexión a dos dispositivos. ¿Listo para comprar? Consulta nuestros [enlaces de compra de AirPods Max](/es/links/airpods-max).
 
@@ -123,5 +123,5 @@ No. La Max V3 TB admite conexión multipunto Bluetooth estándar entre 2 disposi
 :::
 
 ::: details ¿Qué aplicación funciona con AirPods Max V3 TB?
-Usa **[AirReps Studio](https://studio.airpodsreplicas.com)** en Chrome o Edge de escritorio (incluidos Digital Crown, ciclo del botón ANC, Headset Style, ecualizador de 10 bandas y herramientas de firmware) o **FlyCC** en Android y en la App Store de iOS; consulta [Aplicaciones útiles](/es/useful-apps) y la [guía de FlyCC](/es/articles/flycc-app-guide).
+Usa **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) en Chrome o Edge de escritorio (incluidas actualizaciones OTA oficiales de FlyCC en 1 clic, paquetes verificados de sonidos e identidad con sonidos mejorados + corrección del nombre predeterminado `"AirPods Max"` en `H25`/`H230`/`H20`, Digital Crown, ciclo del botón ANC, Headset Style, ecualizador de 10 bandas y herramientas de firmware) o **FlyCC** en Android y en la App Store de iOS; consulta [Aplicaciones útiles](/es/useful-apps) y la [guía de FlyCC](/es/articles/flycc-app-guide).
 :::

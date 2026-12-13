@@ -8,7 +8,7 @@ description: 'Sammenlign AirPods 3-replikaversioner efter chip, funktioner og ma
 Ingen af vores betroede sælgere har i øjeblikket AirPods 3-kopier på lager, da udvikling og lagerbeholdning er flyttet til de nyere åbne **[AirPods 4](/da/version-info/airpods-4)**. Denne sammenligning er bevaret som reference.
 :::
 
-**Kort dom:** **V1E (Airoha 1562E)** var den definitive AirPods 3-kopi — med skift mellem flere enheder, rumlig lyd med hovedsporing, 7–8 timers batteritid og MagSafe-trådløs opladning — men den er **ikke på lager** hos betroede sælgere i øjeblikket. Se [købslinks til AirPods 4](/da/links/airpods-4) for et åbent alternativ, der er på lager.
+**Kort dom:** **V1E (Airoha 1562E)** var den definitive AirPods 3-kopi — med skift mellem flere enheder, rumlig lyd med hovedsporing, 7–8 timers batteritid og MagSafe-trådløs opladning — men den er **ikke på lager** hos betroede sælgere i øjeblikket. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) understøtter nu 1-kliks officielle FlyCC OTA-opdateringer (ingen Android påkrævet) samt verificerede **48 kHz Chime & Identity Packs** (rettelse af standardnavnet `"AirPods"`) til Gen 3 V1E (`S45`). Se [købslinks til AirPods 4](/da/links/airpods-4) for et åbent alternativ, der er på lager.
 
 ::: tip Fælles grundfunktioner for AirPods 3
 Alle AirPods 3-modeller har et åbent, konturformet design med kortere stilke, Force Sensor-afspilningsknapper, registrering i øret, trådløs opladning og understøttelse af iOS 27 med pop op-vindue på siden Om. Bemærk, at AirPods 3-kopier ikke har Aktiv støjreduktion (ANC).

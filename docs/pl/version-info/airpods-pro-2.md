@@ -96,7 +96,7 @@ Chcesz kupić V5.3? Zobacz [linki do zakupu AirPods Pro 2](/pl/links/airpods-pro
 
 ## Różnice między wersjami V5.2: {#v5-2-version-differences}
 
-**TB** — Słuchawki TB mają białe, twardsze etui, które jest bardziej odporne na pot niż etui modelu HR. Wyposażono je również w żyroskop ST, podobnie jak modele V4.7 i wersje oryginalne, co zapewnia doskonały dźwięk przestrzenny. Bateria modelu TB działa 8 godzin bez ANC i 6 godzin przy włączonym ANC. Strojone z naciskiem na basy. ANC w TB działa znacznie lepiej niż w Huilian (średnio 33,6 dB, szczytowo 39 dB).
+**TB** — Słuchawki TB mają białe, twardsze etui, które jest bardziej odporne na pot niż etui modelu HR. Wyposażono je również w żyroskop ST, podobnie jak modele V4.7 i wersje oryginalne, co zapewnia doskonały dźwięk przestrzenny. Bateria modelu TB działa 8 godzin bez ANC i 6 godzin przy włączonym ANC. Strojone z naciskiem na basy. ANC w TB działa znacznie lepiej niż w Huilian (średnio 33,6 dB, szczytowo 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) obsługuje teraz również oficjalne aktualizacje OTA FlyCC jednym kliknięciem (bez potrzeby posiadania Androida) oraz zweryfikowane **pakiety dźwięków i identyfikacji 48 kHz** (poprawka domyślnej nazwy `"AirPods Pro"`) dla Pro 2 V5.2 TB (`S505`).
 
 **HR** — Słuchawki HR mają żółtawe, bardziej miękkie etui, które jest mniej odporne na pot niż etui modelu TB. Bateria modelu HR działa 7 godzin bez ANC i 5 godzin przy włączonym ANC. Strojone z naciskiem na basy. HR oferuje również najlepszy tryb kontaktu i najskuteczniejszą redukcję hałasu (średnio 34,2 dB, szczytowo 39 dB), choć w większości sytuacji wynik jest podobny do TB.
 

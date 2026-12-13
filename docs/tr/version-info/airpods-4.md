@@ -6,8 +6,8 @@ description: 'AirPods 4 kopya sürümlerini çip, özellikler ve eksik özellikl
 
 <div class="pick-cards">
 
-- <span class="pick-label">Genel olarak en iyisi</span> **V3 TB** · $52–53<br>Açık tasarımlı kulaklıklarda en iyi gürültü engelleme, kafa takibi özellikli uzamsal ses, konuşma farkındalığı ve 3 cihaz arasında geçiş. [V3 genel bakış](#v3-overview)<span class="pick-buy">Şuradan satın alın: [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-label">iCloud ile geçiş için en iyisi</span> **V2 Huilian** · $39–42<br>Apple aygıtlarınız arasında iCloud Connect ve iOS ile eşitlenen StarFun EQ. [V2 genel bakış](#v2-overview)<span class="pick-buy">Şuradan satın alın: [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
+- <span class="pick-label">Genel olarak en iyisi</span> **V3 TB** · $52–53<br>Açık tasarımlı kulaklıklarda en iyi gürültü engelleme, kafa takibi özellikli uzamsal ses, konuşma farkındalığı, 3 cihazlı çoklu bağlantı ve gerçek Apple iCloud Connect (AirReps Studio `ULTRA v1.5.0` ile). [V3 genel bakış](#v3-overview)<span class="pick-buy">Şuradan satın alın: [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
+- <span class="pick-label">Kutudan çıktığı gibi iCloud</span> **V2 Huilian** · $39–42<br>Apple aygıtlarınız arasında yazılım yüklemeden kutudan çıktığı gibi iCloud Connect ve iOS ile eşitlenen StarFun EQ. [V2 genel bakış](#v2-overview)<span class="pick-buy">Şuradan satın alın: [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 - <span class="pick-label">En düşük fiyat</span> **V2 TB** · $29–30<br>Temel gürültü engelleme özelliğiyle açık tasarımda harika ses. Kafa takibi yok.<span class="pick-buy">Şuradan satın alın: [Earhive](https://airreps.link/e4v2tb) [HiCity](https://airreps.link/hc4v2tb) [Jenny](https://airreps.link/j4v2tb)</span>
 
 </div>
@@ -24,7 +24,8 @@ Fiyatlar, satıcıların 26 Kasım 2026'da talep ettiği fiyatlardır; güncel f
 | **Kafa takibi özellikli uzamsal ses** | ✅ | ✅ | ❌¹ | ❌ |
 | **Konuşma farkındalığı** | ✅ | ✅ | ❌ | ❌ |
 | **Uyarlanabilir ses** | ✅ | ✅ | ❌ | ❌ |
-| **Aygıtlar arasında geçiş** | 3 aygıt | iCloud Connect | 2 aygıt | 1 aygıt |
+| **iCloud Connect** | ✅² <InfoTip text="Gerçek Apple MagicPairing iCloud Connect için AirReps Studio üzerinden ULTRA v1.5.0 (V310.1.605.27.ULTRA.v1.5.0) yüklemeniz gerekir." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio'yu Aç" /> | ✅ | ❌ | ❌ |
+| **Aygıtlar arasında geçiş** | 3 cihaz + iCloud² | iCloud Connect | 2 aygıt | 1 aygıt |
 | **Kılıf hoparlörü** | ✅ | ✅ | ✅ | Temel |
 | **Sap kontrolleri** | Force Touch | Force Touch | Force Touch | Dokunmatik |
 | **EQ ve ayarlar için uygulama** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/tr/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
@@ -34,6 +35,8 @@ Fiyatlar, satıcıların 26 Kasım 2026'da talep ettiği fiyatlardır; güncel f
 <div class="compare-notes">
 
 ¹ V2 HR sürümünde kafa takibi vardır; TB sürümü sabit uzamsal ses kullanır. Güvenilir satıcılar şu anda V2 TB'yi listeliyor.
+
+² Gerçek Apple **iCloud Connect** (`MagicPairing`), 48 kHz AirPods sesleri ve kilidi açılmış iOS açılır penceresi, **[AirReps Studio](https://studio.airpodsreplicas.com)** üzerinden **`V310.1.605.27.ULTRA.v1.5.0`** yüklendikten sonra AirPods 4 V3 TB'de (`S605`) çalışır (V2 Huilian yazılım yüklemeden kutudan çıktığı gibi iCloud Connect içerir).
 
 </div>
 
@@ -57,13 +60,13 @@ Tüm AirPods 4 modellerinde açık tasarım (kulak içi olmayan), hoparlörlü U
 
 ## V3 genel bakış {#v3-overview}
 
-V3 TigerBuilder (TB), yüksek performanslı **Airoha 1571AM** yonga setini temel alır ve piyasadaki en üst düzey açık tasarımlı replika modelidir. Uzamsal ses için doğru ve gerçek zamanlı kafa takibi sağlayan çift ST kemik iletimli ses izi jiroskopu, konuştuğunuzda ses seviyesini otomatik olarak düşüren yapay zekâ destekli Konuşma Farkındalığı ve hızlı tepki veren kılıf hoparlörü ses efektleri sunar. Ayrıca eşleştirilmiş en fazla 3 aygıt arasında sorunsuz geçişi destekler ve EQ ile güncellemeler için [AirReps Studio](https://studio.airpodsreplicas.com) (masaüstü) ile FlyCC uygulamasını (Android ve iOS) kullanır.
+V3 TigerBuilder (TB), yüksek performanslı **Airoha 1571AM** yonga setini temel alır ve piyasadaki en üst düzey açık tasarımlı replika modelidir. Uzamsal ses için doğru ve gerçek zamanlı kafa takibi sağlayan çift ST kemik iletimli ses izi jiroskopu, konuştuğunuzda ses seviyesini otomatik olarak düşüren yapay zekâ destekli Konuşma Farkındalığı ve hızlı tepki veren kılıf hoparlörü ses efektleri sunar. Ayrıca eşleştirilmiş en fazla 3 aygıt arasında sorunsuz geçişi, **[AirReps Studio](https://studio.airpodsreplicas.com)** (masaüstü) üzerinden `V310.1.605.27.ULTRA.v1.5.0` yüklendikten sonra gerçek Apple **iCloud Connect** (`MagicPairing`) + 48 kHz AirPods sesleri + kilidi açılmış iOS açılır penceresini ve EQ ile güncellemeler için FlyCC uygulamasını (Android ve iOS) destekler.
 
 ## V2 genel bakış {#v2-overview}
 
 V2 serisi, üreticiye bağlı olarak küçük farklılıklar gösteren güvenilir açık tasarımlı ses sunar:
 
-- **Huilian 247**: Aynı Apple Hesabı ile oturum açılmış Apple aygıtları arasında sorunsuz geçiş için iCloud Connect, uyarlanabilir ses ve özel EQ profillerinin doğrudan iOS ile eşitlenmesini sağlayan StarFun uygulaması desteği sunar.
-- **TigerBuilder / HR (Airoha 1563E)**: Güçlü açık tasarımlı ses ve tek mikrofonlu ANC ile günlük kullanım için güvenilir modellerdir. HR sürümünde çalışan kafa takibi bulunurken TB modeli sabit uzamsal ses kullanır ve daha güçlü bas vurgusuyla ayarlanmıştır.
+- **Huilian 247**: Aynı Apple Hesabı ile oturum açılmış Apple aygıtları arasında sorunsuz geçiş için kutudan çıktığı gibi iCloud Connect, uyarlanabilir ses ve özel EQ profillerinin doğrudan iOS ile eşitlenmesini sağlayan StarFun uygulaması desteği sunar.
+- **TigerBuilder / HR (Airoha 1563E)**: Güçlü açık tasarımlı ses ve tek mikrofonlu ANC ile günlük kullanım için güvenilir modellerdir. HR sürümünde çalışan kafa takibi bulunurken TB modeli sabit uzamsal ses kullanır ve daha güçlü bas vurgusuyla ayarlanmıştır. AirPods 4 V2 TB (`S62` / `S65`) artık **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) üzerinden tek tıkla resmi FlyCC OTA güncellemelerini ve doğrulanmış 48 kHz Ses ve Kimlik Paketlerini de destekler.
 
 Satın almaya hazır mısınız? [AirPods 4 satın alma bağlantılarımıza](/tr/links/airpods-4) ve [sipariş kılavuzumuza](/tr/ordering/how-to-buy) göz atın.

@@ -96,7 +96,7 @@ Quer comprar um V5.3? Consulte os [links de compra dos AirPods Pro 2](/pt/links/
 
 ## Diferenças entre as versões V5.2: {#v5-2-version-differences}
 
-**TB** - Os fones TB são conhecidos pelo estojo branco e mais resistente, que suporta melhor o suor do que o modelo HR. Eles também contam com um giroscópio ST, semelhante ao das versões V4.7 e original de varejo, que proporciona excelente áudio espacial. A bateria do modelo TB dura 8 horas sem ANC e 6 horas com o ANC ativado. O som é ajustado para dar ênfase aos graves. O ANC do TB é significativamente melhor que o do Huilian (média de 33,6 dB, pico de 39 dB).
+**TB** - Os fones TB são conhecidos pelo estojo branco e mais resistente, que suporta melhor o suor do que o modelo HR. Eles também contam com um giroscópio ST, semelhante ao das versões V4.7 e original de varejo, que proporciona excelente áudio espacial. A bateria do modelo TB dura 8 horas sem ANC e 6 horas com o ANC ativado. O som é ajustado para dar ênfase aos graves. O ANC do TB é significativamente melhor que o do Huilian (média de 33,6 dB, pico de 39 dB). O **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) agora também suporta atualizações OTA oficiais do FlyCC em 1 clique (sem precisar de Android) e **pacotes verificados de Sons e Identidade de 48 kHz** (correção do nome padrão `"AirPods Pro"`) para o Pro 2 V5.2 TB (`S505`).
 
 **HR** - Os fones HR têm um estojo amarelado e mais macio, menos resistente ao suor do que o modelo TB. A bateria do modelo HR dura 7 horas sem ANC e 5 horas com o ANC ativado. O som é ajustado para dar ênfase aos graves. O HR também tem o melhor modo Transparência e o melhor desempenho de ANC (média de 34,2 dB, pico de 39 dB), embora seja semelhante ao TB na maioria das situações.
 

@@ -80,7 +80,7 @@ Sælgerne angiver V3 Metal som **Max V3 TB**. Det er den førende AirPods Max-re
 - **Rumlig lyd med hovedsporing:** ja
 - **Transparent tilstand:** naturlig
 - **Skift:** mellem 2 enheder
-- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop, inkl. Digital Crown, ANC-knapcyklus og Headset Style-indstillinger) og FlyCC (Android og iOS); se [FlyCC-vejledningen](/da/articles/flycc-app-guide)
+- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.7.0`, desktop — 1-kliks officielle FlyCC OTA-opdateringer og verificerede **Chime & Identity Packs** med opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"` til `H25` uden risiko for ANC/DSP, sammen med Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger) og FlyCC (Android og iOS); se [FlyCC-vejledningen](/da/articles/flycc-app-guide)
 - **Batteri:** 20 timer ifølge sælgeren
 
 <span class="pick-buy">Køb Max V3 TB hos [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
@@ -95,7 +95,7 @@ V3P er den billigere version og sælges af Earhive og Jenny. Den har en skal af 
 - **Rumlig lyd med hovedsporing:** nej
 - **Transparent tilstand:** god
 - **Skift:** 1 enhed
-- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop) og FlyCC (Android og iOS)
+- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.7.0`, desktop — 1-kliks officielle FlyCC OTA-opdateringer og verificerede **Chime & Identity Packs** med opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"` til `H230` uden risiko for ANC/DSP, sammen med Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger) og FlyCC (Android og iOS)
 - **Batteri:** 20 timer ifølge sælgeren
 
 <span class="pick-buy">Køb V3P hos [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
@@ -104,7 +104,7 @@ Skal du vælge mellem dem? [AirPods Max V3 sammenlignet med V3P](/da/articles/ai
 
 ## Forskelle på versionerne V2 og V2.5: {#v2-v2-5-version-differences}
 
-**V2 TB**: V2-modellen leverer tilfredsstillende lydkvalitet og understøtter EQ-justeringer via FlyCC. Den har et mere solidt hus og er fremtidssikret med mulighed for firmwareopdateringer.
+**V2 TB**: V2-modellen leverer tilfredsstillende lydkvalitet og understøtter EQ-justeringer via FlyCC og **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`), som nu understøtter 1-kliks officielle FlyCC OTA-opdateringer samt verificerede **Chime & Identity Packs** (opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"` til `H20`, nul risiko for ANC/DSP) sammen med Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger. Den har et mere solidt hus og er fremtidssikret med mulighed for firmwareopdateringer.
 
 **V2.5**: Denne opgraderede version har forbedret aktiv støjreduktion (ANC) og en bedre transparent tilstand. Den har også et bedre hovedbøjledesign end V2. Realtek 8763ESE-versionen understøtter OTA-firmwareopdateringer og forbindelse til to enheder. Klar til at købe? Se vores [købslinks til AirPods Max](/da/links/airpods-max).
 
@@ -123,5 +123,5 @@ Nej. Max V3 TB understøtter almindelig Bluetooth-multipunktforbindelse på tvæ
 :::
 
 ::: details Hvilken app fungerer med AirPods Max V3 TB?
-Brug **[AirReps Studio](https://studio.airpodsreplicas.com)** i Chrome eller Edge på computeren (inkl. Digital Crown, ANC-knapcyklus, Headset Style, 10-bånds EQ og firmwareværktøjer) eller **FlyCC** på Android og i iOS App Store; se [Nyttige apps](/da/useful-apps) og [FlyCC-vejledningen](/da/articles/flycc-app-guide).
+Brug **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) i Chrome eller Edge på computeren (inkl. 1-kliks officielle FlyCC OTA-opdateringer, verificerede Chime & Identity Packs med opgraderede lyde + rettelse af standardnavnet `"AirPods Max"` på tværs af `H25`/`H230`/`H20`, Digital Crown, ANC-knapcyklus, Headset Style, 10-bånds EQ og firmwareværktøjer) eller **FlyCC** på Android og i iOS App Store; se [Nyttige apps](/da/useful-apps) og [FlyCC-vejledningen](/da/articles/flycc-app-guide).
 :::

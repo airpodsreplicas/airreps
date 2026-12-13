@@ -96,7 +96,7 @@ Klar til at købe en V5.3? Se [købslinksene til AirPods Pro 2](/da/links/airpod
 
 ## Forskelle mellem V5.2-versioner: {#v5-2-version-differences}
 
-**TB** - TB-øretelefonerne er kendt for deres hvide, hårdere etui, som er mere modstandsdygtigt over for sved end HR-modellen. De har også et ST-gyroskop, som minder om V4.7 og detailversionerne, og giver fremragende rumlig lyd. TB-modellen har en batteritid på 8 timer uden ANC og 6 timer med ANC slået til. Lyden er tunet til at have meget bas. TB har betydeligt bedre ANC end Huilian (gennemsnitligt 33,6 dB, op til 39 dB).
+**TB** - TB-øretelefonerne er kendt for deres hvide, hårdere etui, som er mere modstandsdygtigt over for sved end HR-modellen. De har også et ST-gyroskop, som minder om V4.7 og detailversionerne, og giver fremragende rumlig lyd. TB-modellen har en batteritid på 8 timer uden ANC og 6 timer med ANC slået til. Lyden er tunet til at have meget bas. TB har betydeligt bedre ANC end Huilian (gennemsnitligt 33,6 dB, op til 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) understøtter nu også 1-kliks officielle FlyCC OTA-opdateringer (ingen Android påkrævet) samt verificerede **48 kHz Chime & Identity Packs** (rettelse af standardnavnet `"AirPods Pro"`) til Pro 2 V5.2 TB (`S505`).
 
 **HR** - HR-øretelefonerne har et gulligt, blødere etui, som er mindre modstandsdygtigt over for sved end TB-modellen. HR-modellen har en batteritid på 7 timer uden ANC og 5 timer med ANC slået til. Lyden er tunet til at have meget bas. HR har også den bedste transparens- og ANC-ydelse (gennemsnitligt 34,2 dB, op til 39 dB), selvom den i de fleste situationer minder om TB.
 

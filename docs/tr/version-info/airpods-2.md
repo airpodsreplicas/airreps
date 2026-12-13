@@ -8,7 +8,7 @@ description: 'AirPods 2 replika sürümlerini çip, özellikler ve eksik özelli
 Geliştirme daha yeni modellere kaydığı için üreticiler bu ürün serisini artık etkin olarak güncellemiyor. AirPods 2 replikaları hâlâ mükemmel ürünler ve popüler seçenekler olmaya devam ediyor. En yeni özellikleri ve iyileştirmeleri arıyorsanız [AirPods 3](/tr/version-info/airpods-3) veya [AirPods 4](/tr/version-info/airpods-4) modellerine göz atabilirsiniz.
 :::
 
-**Kısa değerlendirme:** **V3E (Airoha 1562E)**, aktif olarak üretilmeye devam eden tek AirPods Gen 2 replikasıdır; rakipsiz bütçe dostu fiyatıyla çift cihaz bağlantısı, [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) EQ özelleştirmesi, güvenilir 5–6 saat pil ömrü ve iOS 27 desteği sunar. [AirPods 2 satın alma bağlantılarına](/tr/links/airpods-2) göz atın.
+**Kısa değerlendirme:** **V3E (Airoha 1562E)**, aktif olarak üretilmeye devam eden tek AirPods Gen 2 replikasıdır; rakipsiz bütçe dostu fiyatıyla çift cihaz bağlantısı, [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) EQ özelleştirmesi, güvenilir 5–6 saat pil ömrü ve iOS 27 desteği sunar. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) artık Gen 2 V3E (`S235`) için tek tıkla resmi FlyCC OTA güncellemelerini (Android gerekmez) ve doğrulanmış **48 kHz Ses ve Kimlik Paketlerini** (`"AirPods"` varsayılan ad düzeltmesi) destekliyor. [AirPods 2 satın alma bağlantılarına](/tr/links/airpods-2) göz atın.
 
 <span class="pick-buy">V3E'yi [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e) üzerinden satın alın</span>
 

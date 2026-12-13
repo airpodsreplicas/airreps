@@ -97,7 +97,7 @@ Ready to buy a V5.3? See the [AirPods Pro 2 purchase links](/links/airpods-pro-2
 
 ## V5.2 Version Differences: {#v5-2-version-differences}
 
-**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has significantly better ANC than Huilian (average 33.6 dB, peak 39 dB).
+**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has significantly better ANC than Huilian (average 33.6 dB, peak 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) also now supports 1-click official FlyCC OTA updates (no Android required) plus verified **48 kHz Chime & Identity Packs** (`"AirPods Pro"` default name fix) for Pro 2 V5.2 TB (`S505`).
 
 **HR** - The HR earbuds have a yellowish, softer case that is less sweatproof than the TB model. The battery life of the HR model is 7 hours without ANC and 5 hours with ANC turned on. Tuned to be bass heavy. HR also has the best transparency and ANC performance (average 34.2 dB, peak 39 dB), although it is similar to TB in most situations.
 

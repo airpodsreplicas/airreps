@@ -6,8 +6,8 @@ description: 'Sammenlign AirPods 4-replikaversioner efter chip, funktioner og ma
 
 <div class="pick-cards">
 
-- <span class="pick-label">Bedste samlet</span> **V3 TB** · $52–53<br>Den bedste støjreduktion blandt åbne øretelefoner, rumlig lyd med hovedsporing, samtalebevidsthed og skift mellem 3 enheder. [V3-oversigt](#v3-overview)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-label">Bedst til skift via iCloud</span> **V2 Huilian** · $39–42<br>iCloud Connect mellem dine Apple-enheder og StarFun EQ, der synkroniseres med iOS. [V2-oversigt](#v2-overview)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
+- <span class="pick-label">Bedste samlet</span> **V3 TB** · $52–53<br>Den bedste støjreduktion blandt åbne øretelefoner, rumlig lyd med hovedsporing, samtalebevidsthed, 3-enheds multipoint og ægte Apple iCloud Connect (via AirReps Studio `ULTRA v1.5.0`). [V3-oversigt](#v3-overview)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
+- <span class="pick-label">iCloud direkte ud af æsken</span> **V2 Huilian** · $39–42<br>iCloud Connect direkte ud af æsken uden flashing mellem dine Apple-enheder samt StarFun EQ, der synkroniseres med iOS. [V2-oversigt](#v2-overview)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 - <span class="pick-label">Laveste pris</span> **V2 TB** · $29–30<br>Flot lyd fra åbne øretelefoner med grundlæggende støjreduktion. Ingen hovedsporing.<span class="pick-buy">Køb hos [Earhive](https://airreps.link/e4v2tb) [HiCity](https://airreps.link/hc4v2tb) [Jenny](https://airreps.link/j4v2tb)</span>
 
 </div>
@@ -24,7 +24,8 @@ Priserne er dem, sælgerne tog den 26. november 2026; se [købslinksene](/da/lin
 | **Rumlig lyd med hovedsporing** | ✅ | ✅ | ❌¹ | ❌ |
 | **Samtalebevidsthed** | ✅ | ✅ | ❌ | ❌ |
 | **Adaptiv lyd** | ✅ | ✅ | ❌ | ❌ |
-| **Skift mellem enheder** | 3 enheder | iCloud Connect | 2 enheder | 1 enhed |
+| **iCloud Connect** | ✅² <InfoTip text="Kræver flashing af ULTRA v1.5.0 (V310.1.605.27.ULTRA.v1.5.0) via AirReps Studio for ægte Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> | ✅ | ❌ | ❌ |
+| **Skift mellem enheder** | 3 enheder + iCloud² | iCloud Connect | 2 enheder | 1 enhed |
 | **Højttaler i etuiet** | ✅ | ✅ | ✅ | Grundlæggende |
 | **Betjening på stilken** | Force Touch | Force Touch | Force Touch | Berøring |
 | **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/da/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | — |
@@ -34,6 +35,8 @@ Priserne er dem, sælgerne tog den 26. november 2026; se [købslinksene](/da/lin
 <div class="compare-notes">
 
 ¹ V2 HR-udgaven har hovedsporing; TB-udgaven bruger fast rumlig lyd. De betroede sælgere fører i øjeblikket V2 TB.
+
+² Ægte Apple **iCloud Connect** (`MagicPairing`), 48 kHz AirPods-lyde og det oplåste iOS-pop op-vindue fungerer på AirPods 4 V3 TB (`S605`) efter flashing af **`V310.1.605.27.ULTRA.v1.5.0`** via **[AirReps Studio](https://studio.airpodsreplicas.com)** (V2 Huilian har iCloud Connect direkte ud af æsken uden flashing).
 
 </div>
 
@@ -57,13 +60,13 @@ Alle AirPods 4-modeller har åbent design (sidder ikke inde i øret), opladnings
 
 ## V3-oversigt {#v3-overview}
 
-V3 TigerBuilder (TB) er bygget på det højtydende chipsæt **Airoha 1571AM** og er den bedste åbne kopi, der findes. Den har gyroskoper med dobbelt ST-knoglestemmeaftryk, som giver præcis hovedsporing i realtid til rumlig lyd, AI-samtalebevidsthed, der automatisk skruer ned for lyden, når du taler, samt responsive lydeffekter fra højttaleren i etuiet. Den understøtter også problemfrit skift mellem op til 3 parrede enheder og bruger [AirReps Studio](https://studio.airpodsreplicas.com) (desktop) og appen FlyCC (Android og iOS) til EQ og opdateringer.
+V3 TigerBuilder (TB) er bygget på det højtydende chipsæt **Airoha 1571AM** og er den bedste åbne kopi, der findes. Den har gyroskoper med dobbelt ST-knoglestemmeaftryk, som giver præcis hovedsporing i realtid til rumlig lyd, AI-samtalebevidsthed, der automatisk skruer ned for lyden, når du taler, samt responsive lydeffekter fra højttaleren i etuiet. Den understøtter også problemfrit skift mellem op til 3 parrede enheder, ægte Apple **iCloud Connect** (`MagicPairing`) + 48 kHz AirPods-lyde + oplåst iOS-pop op-vindue efter flashing af `V310.1.605.27.ULTRA.v1.5.0` via **[AirReps Studio](https://studio.airpodsreplicas.com)** (desktop) samt FlyCC (Android og iOS) til EQ og opdateringer.
 
 ## V2-oversigt {#v2-overview}
 
 V2-serien tilbyder pålidelig lyd fra åbne øretelefoner med mindre forskelle afhængigt af producenten:
 
-- **Huilian 247**: Har iCloud Connect, der giver problemfrit skift mellem Apple-enheder, som er logget ind med samme Apple-id, adaptiv lyd og understøttelse af StarFun-appen, så brugerdefinerede EQ-profiler kan synkroniseres direkte med iOS.
-- **TigerBuilder / HR (Airoha 1563E)**: Pålidelige til daglig brug med slagkraftig lyd fra åbne øretelefoner og ANC med en enkelt mikrofon. HR-udgaven har fungerende hovedsporing, mens TB-modellen bruger fast rumlig lyd og er indstillet med mere markant bas.
+- **Huilian 247**: Har iCloud Connect direkte ud af æsken, der giver problemfrit skift mellem Apple-enheder, som er logget ind med samme Apple-id, adaptiv lyd og understøttelse af StarFun-appen, så brugerdefinerede EQ-profiler kan synkroniseres direkte med iOS.
+- **TigerBuilder / HR (Airoha 1563E)**: Pålidelige til daglig brug med slagkraftig lyd fra åbne øretelefoner og ANC med en enkelt mikrofon. HR-udgaven har fungerende hovedsporing, mens TB-modellen bruger fast rumlig lyd og er indstillet med mere markant bas. AirPods 4 V2 TB (`S62` / `S65`) understøtter nu også 1-kliks officielle FlyCC OTA-opdateringer og verificerede 48 kHz Chime & Identity Packs i **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`).
 
 Klar til at købe? Se vores [købslinks til AirPods 4](/da/links/airpods-4) og [bestillingsvejledning](/da/ordering/how-to-buy).

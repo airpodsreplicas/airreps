@@ -8,7 +8,7 @@ description: 'Sammenlign kopiversioner af AirPods 2 efter chip, funktioner og ma
 Producenterne opdaterer ikke længere aktivt denne produktserie, da udviklingen er flyttet videre til nyere modeller. AirPods 2-kopier er stadig fremragende produkter og fortsat populære valg. Hvis du leder efter de nyeste funktioner og forbedringer, kan du overveje at se nærmere på [AirPods 3](/da/version-info/airpods-3) eller [AirPods 4](/da/version-info/airpods-4).
 :::
 
-**Kort dom:** **V3E (Airoha 1562E)** er den eneste AirPods Gen 2-kopi, der stadig produceres aktivt — med tilslutning til to enheder, tilpasning af EQ i [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder), pålidelig batteritid på 5–6 timer og solid understøttelse af iOS 27 til en uovertruffen budgetpris. Se [købslinks til AirPods 2](/da/links/airpods-2).
+**Kort dom:** **V3E (Airoha 1562E)** er den eneste AirPods Gen 2-kopi, der stadig produceres aktivt — med tilslutning til to enheder, tilpasning af EQ i [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder), pålidelig batteritid på 5–6 timer og solid understøttelse af iOS 27 til en uovertruffen budgetpris. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) understøtter nu 1-kliks officielle FlyCC OTA-opdateringer (ingen Android påkrævet) samt verificerede **48 kHz Chime & Identity Packs** (rettelse af standardnavnet `"AirPods"`) til Gen 2 V3E (`S235`). Se [købslinks til AirPods 2](/da/links/airpods-2).
 
 <span class="pick-buy">Køb V3E hos [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 

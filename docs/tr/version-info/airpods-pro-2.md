@@ -96,7 +96,7 @@ V5.3 satın almaya hazır mısınız? [AirPods Pro 2 satın alma bağlantıları
 
 ## V5.2 sürüm farklılıkları: {#v5-2-version-differences}
 
-**TB** - TB kulaklıklar, HR modeline kıyasla terlemeye daha dayanıklı, beyaz ve daha sert kutularıyla bilinir. Ayrıca V4.7 ve perakende sürümlerine benzer bir ST jiroskopları bulunur; bu da mükemmel uzamsal ses sağlar. TB modelinin pil ömrü ANC kapalıyken 8 saat, ANC açıkken 6 saattir. Ses ayarı bas ağırlıklıdır. TB'nin ANC performansı Huilian'dan belirgin ölçüde iyidir (ortalama 33.6 dB, tepe 39 dB).
+**TB** - TB kulaklıklar, HR modeline kıyasla terlemeye daha dayanıklı, beyaz ve daha sert kutularıyla bilinir. Ayrıca V4.7 ve perakende sürümlerine benzer bir ST jiroskopları bulunur; bu da mükemmel uzamsal ses sağlar. TB modelinin pil ömrü ANC kapalıyken 8 saat, ANC açıkken 6 saattir. Ses ayarı bas ağırlıklıdır. TB'nin ANC performansı Huilian'dan belirgin ölçüde iyidir (ortalama 33.6 dB, tepe 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.7.0`) ayrıca artık Pro 2 V5.2 TB (`S505`) için tek tıkla resmi FlyCC OTA güncellemelerini (Android gerekmez) ve doğrulanmış **48 kHz Ses ve Kimlik Paketlerini** (`"AirPods Pro"` varsayılan ad düzeltmesi) destekliyor.
 
 **HR** - HR kulaklıkların sarımsı, daha yumuşak kutusu TB modeline kıyasla terlemeye daha az dayanıklıdır. HR modelinin pil ömrü ANC kapalıyken 7 saat, ANC açıkken 5 saattir. Ses ayarı bas ağırlıklıdır. HR ayrıca en iyi Şeffaflık Modu'na ve ANC performansına sahiptir (ortalama 34.2 dB, tepe 39 dB); ancak çoğu durumda TB'ye benzer performans gösterir.
 
