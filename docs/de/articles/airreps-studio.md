@@ -1,151 +1,155 @@
 ---
-title: "AirReps Studio: Kostenlose Browser-App für AirPods-Replikate"
-description: "AirReps Studio v1.5.0 in Chrome oder Edge als kostenlose FlyCC-, StarFun- & BullSuper-Alternative für PC und Mac — ULTRA v1.5.0 für echtes Apple iCloud Connect auf Pro 3 V7 TB & Pro 2 V5.3 TB, 10-Band-EQ & ANC."
-category: "Deine Replikate verwenden"
+title: 'AirReps Studio: Kostenlose Browser-App für AirPods-Repliken'
+description: 'Nutze AirReps Studio v1.5.0 in Chrome oder Edge als kostenlose FlyCC-, StarFun- und BullSuper-Alternative auf PC und Mac – flashe ULTRA v1.5.0 für echtes Apple iCloud Connect auf Pro 3 V7 TB und Pro 2 V5.3 TB, 10-Band-EQ und ANC.'
+category: Deine Reps verwenden
 order: 1
 ---
-
-# AirReps Studio: Die kostenlose Browser-Companion-App für AirPods-Replikate
+# AirReps Studio: Die kostenlose Browser-Begleit-App für AirPods-Nachbauten
 
 ![AirReps Studio — Deine AirReps, vollständig freigeschaltet](/images/airreps-studio/banner.png)
 
-::: tip AirReps Studio v1.5.0 starten — Echtes Apple iCloud Connect für TigerBuilder, kostenlos & ohne Installation
-Kein Sideloading von APKs und kein ständiges Wechseln zwischen Smartphone-Apps mehr: **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.5.0`) verbindet sich direkt im Desktop-**Chrome oder Edge** mit **TigerBuilder (Airoha)**-, **Huilian**- und **HR**-AirPods-Replikaten — und bringt **echtes Apple iCloud Connect (`MagicPairing CID 0x0030`)** auf **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) und **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), 100 % lokal im Browser und vollständig Open-Source auf **[GitHub](https://github.com/airpodsreplicas/airreps-studio)**.
+::: tip AirReps Studio v1.5.0 starten — echte Apple-iCloud-Verbindung für TigerBuilder, kostenlos und ohne Installation
+Kein Sideloading von APKs oder Wechseln zwischen separaten Smartphone-Apps mehr. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.5.0`) verbindet sich direkt mit **TigerBuilder (Airoha)**-, **Huilian**- und **HR**-AirPods-Nachbauten in **Chrome oder Edge** auf dem Desktop — und bringt **echte Apple-iCloud-Verbindung (`MagicPairing CID 0x0030`)** auf **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) und **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), vollständig lokal in deinem Browser und mit Open-Source-Code auf **[GitHub](https://github.com/airpodsreplicas/airreps-studio)**.
 :::
 
 <p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">AirReps Studio öffnen →</a></p>
 
-> **Kurzantwort:** **AirReps Studio `v1.5.0`** ([studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)) ist eine kostenlose Open-Source-Web-App für **Mac, Windows und Linux** (Chrome oder Edge), die **volle Funktionsparität** mit **FlyCC** (TigerBuilder), **StarFun** (Huilian) und **BullSuper** (HR) liefert — ganz ohne Installation. In **`v1.5.0`** führt es **echtes Apple iCloud Connect (`MagicPairing CID 0x0030` mit AES-SIV, L/R-Bud-AWS-Sync und BLE-RPA-Rotation)** für **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) und **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), **On-Bud-`0x0431`-SHA-256-Verifizierung**, **15 % sanftere gepufferte 48-kHz-AirPods-Pro-Töne ohne Abschneiden**, explizite **`.v1.5.0`-Revisions-Tags** und einen **BLE-GATT-(Beta)-Fallback** für macOS AB1562AE ein — neben dauerhaftem **10-Band-Live-EQ**, dem **Acoustic Sound Check Lab**, ANC-Szenen & Stärkereglern, 3×3-Hörhilfe, AirPods Max-Steuerung, Stiel-Remappern, Kopfgesten, Live-Laderingen und Ein-Klick-Wiederherstellung von iOS-Popup/Seriennummer.
+> **Kurzantwort:** **AirReps Studio `v1.5.0`** ([studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)) ist eine kostenlose Open-Source-Web-Begleit-App für **Mac, Windows und Linux** (Chrome oder Edge), die **den vollen Funktionsumfang** von **FlyCC** (TigerBuilder), **StarFun** (Huilian) und **BullSuper** (HR) bietet — ganz ohne Installation. In **`v1.5.0`** wird **echte Apple-iCloud-Verbindung (`MagicPairing CID 0x0030` mit AES-SIV, AWS-Synchronisierung der linken und rechten Ohrhörer sowie BLE-RPA-Rotation)** für **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) und **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), **`0x0431`-SHA-256-Verifizierung direkt auf den Ohrhörern**, **15 % sanftere, gepolsterte 48-kHz-AirPods-Pro-Töne ohne Abschneiden**, explizite **`.v1.5.0`-Revisionskennzeichnungen** und eine **BLE-GATT-Ausweichoption (Beta)** für macOS AB1562AE eingeführt — zusätzlich zu dauerhaftem **10-Band-Live-EQ**, dem **Acoustic Sound Check Lab**, ANC-Szenen und -Reglern, 3×3-Hörunterstützung, AirPods-Max-Steuerung, Stielgesten-Belegung, Kopfgesten, Live-Laderingen und der Wiederherstellung von iOS-Popup und Seriennummer mit einem Klick.
 
-Jahrelang musste man für AirPods-Replikate mehrere Closed-Source-Handy-Apps parallel nutzen — FlyCC für TigerBuilder, StarFun für Huilian, BullSuper für HR — und brauchte für manche Popup- oder Firmware-Korrekturen zwingend ein Android-Gerät. **AirReps Studio** vereint alle drei Chipsatz-Ökosysteme in einem schnellen Desktop-Webstudio über Web Serial Bluetooth RFCOMM (plus einem **BLE-GATT-(Beta)-Fallback** für macOS AB1562AE). Es wird nichts auf externe Server hochgeladen: Jedes Protokollpaket, jede On-Bud-`0x0431`-SHA-256-Firmware-Prüfung und jeder Audiotest läuft vollständig lokal im Browser.
+Jahrelang bedeutete das Abstimmen von AirPods-Nachbauten, zwischen proprietären Mobil-Tools zu wechseln — FlyCC für TigerBuilder, StarFun für Huilian, BullSuper für HR — und für bestimmte Firmware-Anpassungen oder Popup-Reparaturen ein Android-Gerät zu benötigen. **AirReps Studio** vereint alle drei Chipsatz-Ökosysteme in einem schnellen, transparenten Desktop-Webstudio, das direkt über Web Serial Bluetooth RFCOMM mit deinen gekoppelten Ohrhörern kommuniziert (zuzüglich einer **BLE-GATT-Ausweichoption (Beta)** für macOS AB1562AE). Es wird nichts auf einen Server hochgeladen; jedes Protokoll-Frame, jede `0x0431`-SHA-256-Firmwareprüfung direkt auf den Ohrhörern und jeder Audiotest laufen lokal in deinem Browser.
 
 <CommunityCta variant="apps" />
 
 ## Neu in AirReps Studio v1.5.0
 
-- **Echtes Apple iCloud Connect (`MagicPairing CID 0x0030`):** Sowohl **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) als auch **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`) unterstützen jetzt authentisches Apple MagicPairing mit **AES-SIV-Verschlüsselung**, **L/R-Bud-AWS-Schlüsselsynchronisation** und **BLE-RPA-Rotation** — für nahtloses iCloud-Connect-Wechseln zwischen iPhone, iPad und Mac bei gleichzeitigem Erhalt des 3-Geräte-Bluetooth-Multipoint.
-- **On-Bud-`0x0431`-SHA-256-Verifizierung:** Verifiziert die geschriebene Firmware-Partition über RACE `0x0431` SHA-256 direkt auf dem Chip der Ohrhörer, bevor der Neustart bestätigt wird.
-- **15 % sanftere gepufferte 48-kHz-AirPods-Pro-Töne ohne Abschneiden:** Die enthaltene `ULTRA v1.5.0`-Firmware verwendet 15 % sanftere, gepufferte 48-kHz-Töne ohne Abschneiden, sodass Signaltöne niemals übersteuern oder abrupt abbrechen.
-- **Explizite `.v1.5.0`-Revisions-Tags:** Enthaltene ULTRA-Builds tragen eindeutige `.v1.5.0`-Versionssuffixe (`V310.1.865.10.ULTRA.v1.5.0` und `V310.1.705.59.ULTRA.v1.5.0`), sodass du auf einen Blick erkennst, welche Revision auf deinen Hörern geflasht ist.
-- **BLE-GATT-(Beta)-Fallback für macOS AB1562AE:** Verbindet sich über Web Bluetooth BLE GATT mit Airoha-AB1562AE-Modellen (wie AirPods Pro 2 V5.2 TB oder AirPods Max V3 TB), wenn macOS keinen RFCOMM-Seriellport bereitstellt.
+- **Echte Apple-iCloud-Verbindung (`MagicPairing CID 0x0030`):** Sowohl **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) als auch **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`) unterstützen jetzt authentisches Apple MagicPairing mit **AES-SIV-Verschlüsselung**, **AWS-Schlüsselsynchronisierung zwischen linkem und rechtem Ohrhörer** und **BLE-RPA-Rotation** — für nahtloses Umschalten der iCloud-Verbindung zwischen iPhone, iPad und Mac bei gleichzeitiger Bluetooth-Multipoint-Verbindung mit drei Geräten.
+- **`0x0431`-SHA-256-Verifizierung direkt auf den Ohrhörern:** Überprüft die geschriebene Firmware-Partition direkt auf dem Silizium der Ohrhörer mittels RACE-`0x0431`-SHA-256, bevor der Neustart bestätigt wird.
+- **15 % sanftere, gepolsterte 48-kHz-AirPods-Pro-Töne ohne Abschneiden:** Die mitgelieferte Firmware `ULTRA v1.5.0` nutzt um 15 % sanftere, gepolsterte 48-kHz-Töne ohne Abschneiden, damit Töne niemals verzerren oder abrupt abgeschnitten werden.
+- **Explizite `.v1.5.0`-Revisionskennzeichnungen:** Mitgelieferte ULTRA-Builds haben eindeutige `.v1.5.0`-Versionssuffixe (`V310.1.865.10.ULTRA.v1.5.0` und `V310.1.705.59.ULTRA.v1.5.0`), damit du auf einen Blick erkennen kannst, welche Revision auf deinen Ohrhörern installiert ist.
+- **BLE-GATT-Ausweichoption (Beta) für macOS AB1562AE:** Verbindet sich über Web Bluetooth BLE GATT mit Airoha-AB1562AE-Modellen (wie AirPods Pro 2 V5.2 TB oder AirPods Max V3 TB), wenn macOS RFCOMM Serial nicht bereitstellt.
 
-## Unterstützte Chipsätze & ersetzte Companion-Apps
+## Unterstützte Chipsätze und ersetzte Begleit-Apps
 
-AirReps Studio erkennt automatisch das Protokoll deiner Kopfhörer und dient als universelle **FlyCC-Alternative für PC und Mac**, **StarFun-Web-Alternative** und **HR-BullSuper-Ersatz**:
+AirReps Studio erkennt automatisch, welches Chipsatzprotokoll deine Ohrhörer verwenden. Damit ist es eine echte **FlyCC-Alternative für PC und Mac**, **StarFun-Web-Alternative** und ein **Ersatz für HR BullSuper**:
 
-| Chipsatz-Familie | Ersetzte Handy-App | Beispielmodelle | Protokoll | Wichtige Funktionen in AirReps Studio v1.5.0 |
+| Chipsatzfamilie | Ersetzte Mobil-App | Beispielmodelle der Nachbauten | Protokoll | Wichtige Funktionen von AirReps Studio v1.5.0 |
 | :--- | :--- | :--- | :--- | :--- |
-| **TigerBuilder / Airoha** (`AB157x`, `AB1562`) | [FlyCC](/de/articles/flycc-app-guide) | Pro 3 V7 TB, Pro 3 V6 TB, Pro 2 V5.3 TB / V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods Max V3 TB | Airoha RACE + YFY über SPP (+ BLE-GATT-Beta-Fallback auf macOS AB1562AE) | Auto-Commit Dual-Bud-FOTA mit On-Bud-`0x0431`-SHA-256-Verifizierung, **`ULTRA v1.5.0`**-Firmware (**echtes Apple iCloud Connect `MagicPairing CID 0x0030`** auf Pro 3 V7 TB & Pro 2 V5.3 TB, Live Translation, Popup-Wiederherstellung & 15 % sanftere gepufferte 48-kHz-Töne), Ein-Klick-Wiederherstellung von iOS-Popup & Seriennummer, 10-Band-Live-PEQ (4 Flash-Slots), ANC & FlyCC ANC-Szenen (`Traffic / Indoor / Meditation`), Windempfindlichkeit, 3D-Audio-Gyro-Kalibrierung/Sync, Anrufsteuerung (Anruf beenden), L/R-Regler für In-Ear-Empfindlichkeit (mit 40-%-Reset), Druckempfindlichkeit & Timing, AirPods Max-Steuerung (Digital Crown, ANC-Tastenzyklus, Headset Style), Find My Buds, NVKEY Lab |
-| **Huilian** (`377H3`, `247`, `277`) | [StarFun](/de/articles/starfun-app-guide) | Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian | StarFun `0xC0` LFSR + `55 AA` OTA | LFSR-Handshake, ANC / Adaptiv / Wind, Konversationserkennung, Personalisierte Lautstärke, Reduzierung lauter Geräusche, 3D-Audio, 3×3-Hörhilfe + getrennte L/R-Regler, integrierter & 10-Band-Live-EQ + **SLEQ v2 Flash-Speicher/Lesezugriff** (bleibt nach Neustarts erhalten), kontextabhängiger Stiel-Remapper, Live-Laderinge & Status-Pushes, experimentelles `.up`-OTA-Flashen *(Auf eigenes Risiko)* |
-| **HR** (BullSuper Airoha-Builds) | BullSuper / G&Link | Pro 2 V5.3 HR, Pro 2 V5.2 HR, ältere HR-Modelle | BullSuper AT über SPP `0x1101` | Volle AT-über-SPP-Parität: ANC / Aus / Transparenz / Adaptiv, ANC- & Transparenz-Stärkeregler, integrierte EQ-Presets, Stiel-Remapper + 4-Modi-ANC-Zyklusmaske, Druckempfindlichkeit pro Hörer, Gaming-Modus, Sprachaktivierung, iOS-Popup, In-Ear, Konversationserkennung, Kopfgesten (Nicken/Schütteln annehmen), Case-/Links-/Rechts-Seriennummern schreiben, Live-Laderinge, Hardware-/Case-Metadaten & QC-Karten-Export |
+| **TigerBuilder / Airoha** (`AB157x`, `AB1562`) | [FlyCC](/de/articles/flycc-app-guide) | Pro 3 V7 TB, Pro 3 V6 TB, Pro 2 V5.3 TB / V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods Max V3 TB | Airoha RACE + YFY über SPP (+ BLE-GATT-Ausweichoption Beta auf macOS AB1562AE) | Automatische Dual-Ohrhörer-FOTA mit `0x0431`-SHA-256-Verifizierung direkt auf den Ohrhörern, **`ULTRA v1.5.0`**-Firmware (**echte Apple-iCloud-Verbindung `MagicPairing CID 0x0030` für Pro 3 V7 TB und Pro 2 V5.3 TB**, Live-Übersetzung, Popup-Wiederherstellung und 15 % sanftere, gepolsterte 48-kHz-Töne), iOS-Popup- und Seriennummern-Wiederherstellung mit einem Klick, 10-Band-Live-PEQ (4 Flash-Speicherplätze), ANC und FlyCC-ANC-Szenen (`Traffic / Indoor / Meditation`), Windempfindlichkeit, Kalibrierung/Synchronisierung des Raumklang-Gyroskops, Anrufsteuerung (Anruf beenden), Links-/Rechts-Regler für die In-Ear-Empfindlichkeit (mit 40-%-Zurücksetzung), Druckempfindlichkeit und Timing, AirPods-Max-Steuerung (Digital Crown, ANC-Tastenzyklus, Headset-Stil), „Wo ist?“-Ohrhörersuche, NVKEY Lab |
+| **Huilian** (`377H3`, `247`, `277`) | [StarFun](/de/articles/starfun-app-guide) | Pro 3 V7 Huilian, Pro 3 V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian | StarFun `0xC0` LFSR + `55 AA` OTA | LFSR-Handshake, ANC / Adaptive / Wind, Gesprächserkennung, personalisierte Lautstärke, Reduktion lauter Geräusche, Raumklang, 3×3-Hörunterstützung + getrennte Links-/Rechts-Regler, integrierter und 10-Band-Live-EQ + **SLEQ-v2-Flash-Speichern/-Lesen** (bleibt nach Neustarts erhalten), kontextabhängige Stielgesten-Belegung, Live-Laderinge und Statusmeldungen, experimentelles `.up`-OTA-Flashen *(mit Vorsicht verwenden)* |
+| **HR** (BullSuper-Airoha-Builds) | BullSuper / G&Link | Pro 2 V5.3 HR, Pro 2 V5.2 HR, ältere HR-Geräte | BullSuper AT über SPP `0x1101` | Vollständige AT-über-SPP-Funktionsparität: ANC / Aus / Transparenz / Adaptiv, ANC- und Transparenz-Stärkeregler, integrierte EQ-Voreinstellungen, Stielgesten-Belegung + ANC-Zyklusmaske mit 4 Modi, Druckempfindlichkeit für jeden Ohrhörer, Spielemodus, Sprachaktivierung, iOS-Popup, In-Ear, Gesprächserkennung, Kopfgesten (Nicken/Schütteln zum Annehmen), Schreiben von Seriennummern für Case / Links / Rechts, Live-Laderinge, Export von Hardware-/Case-Metadaten und QC-Karten |
 
-Reagieren deine Kopfhörer auf keines dieser drei Protokolle, enthalten sie vermutlich einen günstigen Jieli- oder Bluetrum-Chip ohne App-Protokoll.
+Wenn deine Ohrhörer nicht auf TigerBuilder-, Huilian- oder HR-Protokolle reagieren, verwenden sie wahrscheinlich einen günstigen Jieli- oder Bluetrum-Chip ohne Begleit-App-Protokoll.
 
-![AirReps Studio Desktop-Oberfläche für TigerBuilder-, Huilian- und HR-Kopfhörer](/images/airreps-studio/studio-hero.png)
+![AirReps-Studio-Desktop-Oberfläche für TigerBuilder-, Huilian- und HR-Ohrhörer](/images/airreps-studio/studio-hero.png)
 
 ## Hauptfunktionen von AirReps Studio
 
-### 1. Custom-Firmware flashen, echtes iCloud Connect & iOS-Popup wiederherstellen
+### 1. Benutzerdefinierte Firmware installieren, echte iCloud-Verbindung und iOS-Popup wiederherstellen
 
-Mit AirReps Studio kannst du **AirPods-Replikat-Firmware direkt im Browser aktualisieren**, ohne unbekannte APKs oder Terminal-Befehle zu verwenden:
+Mit AirReps Studio kannst du **die Firmware von AirPods-Nachbauten direkt in deinem Browser aktualisieren**, ohne nicht vertrauenswürdige APKs per Sideloading zu installieren oder Terminalbefehle auszuführen:
 
-- **Auto-Commit Dual-Bud-verifiziertes TigerBuilder-/Airoha-FOTA:** Jede enthaltene offizielle und Community-Firmware wird lokal per SHA-256-Prüfsumme geprüft, mit dem Ziel-Chipsatz abgeglichen und nach dem Flashen über **On-Bud-`0x0431`-SHA-256-Verifizierung** bestätigt, bevor übernommen wird — beide Hörer bleiben beim Neustart sauber synchron.
-- **Enthaltene `ULTRA v1.5.0`-Firmware mit echtem Apple iCloud Connect:**
-  - **AirPods Pro 3 V7 TB (`V310.1.865.10.ULTRA.v1.5.0`):** Fügt **echtes Apple iCloud Connect (`MagicPairing CID 0x0030` mit AES-SIV, L/R-Bud-AWS-Sync und BLE-RPA-Rotation)**, **Live Translation** (mit einem Apple-Intelligence-kompatiblen iPhone), **15 % sanftere gepufferte 48-kHz-AirPods-Pro-Töne ohne Abschneiden**, **kein Grundrauschen im Leerlauf** und das **wiederhergestellte native iOS-Popup** hinzu — mit expliziter `.v1.5.0`-Revisionskennung.
-  - **AirPods Pro 2 V5.3 TB (`V310.1.705.59.ULTRA.v1.5.0`):** Bringt dasselbe **echte Apple iCloud Connect (`MagicPairing CID 0x0030`)**, **15 % sanftere gepufferte 48-kHz-AirPods-Pro-Töne ohne Abschneiden** und explizite `.v1.5.0`-Revisionskennung auf das Pro-2-Flaggschiff von TigerBuilder.
-- **Ein-Klick-iOS-Popup-Schalter & Seriennummern-Verwaltung:** Möchtest du das animierte iOS-Verbindungs-Popup auf einem Pro 3 V7 TB ohne Android-Handy wieder aktivieren oder abschalten? Schalte das Popup-Flag um und stelle deine Seriennummer mit einem Klick direkt in Studio wieder her (siehe auch unseren [iOS-Popup-Ratgeber](/de/articles/airpods-popup-toggle)).
-- **Experimentelles Huilian `.up`-OTA-Flashen (Discretion Advised):** Huilian-Nutzer können eine StarFun-`.up`-Datei direkt in den Firmware-Tab ziehen. AirReps Studio prüft lokal `CONFIG`-Header, `FIRM`/`OTAP`-Partitionstabelle, CRC-16/CCITT und SHA-256 und erzwingt strenge Vorab-Checks (beide Hörer außerhalb des Cases verbunden, Akku **≥ 40 % und nicht ladend**, bestätigte `C013`-OTA-Unterstützung) sowie eine bewusste **Discretion Advised**-Bestätigung.
+- **Automatisch bestätigte, verifizierte TigerBuilder-/Airoha-FOTA für beide Ohrhörer:** Jeder mitgelieferte offizielle und Community-Build wird lokal per SHA-256-Prüfsumme überprüft, mit dem Zielchipsatz abgeglichen und nach dem Flashen mit **`0x0431`-SHA-256-Verifizierung direkt auf den Ohrhörern** bestätigt, bevor das Update übernommen wird — so bleiben linker und rechter Ohrhörer beim Neustart synchronisiert.
+- **Mitgelieferte `ULTRA v1.5.0`-Firmware mit echter Apple-iCloud-Verbindung:**
+  - **AirPods Pro 3 V7 TB (`V310.1.865.10.ULTRA.v1.5.0`):** Bietet **echte Apple-iCloud-Verbindung (`MagicPairing CID 0x0030` mit AES-SIV, AWS-Synchronisierung zwischen linkem und rechtem Ohrhörer sowie BLE-RPA-Rotation)**, **Live-Übersetzung** (mit einem Apple-Intelligence-kompatiblen iPhone), **15 % sanftere, gepolsterte 48-kHz-AirPods-Pro-Töne ohne Abschneiden**, **kein Leerlaufrauschen** und das wiederhergestellte **native iOS-Kopplungs-Popup** — mit expliziter `.v1.5.0`-Revisionskennzeichnung.
+  - **AirPods Pro 2 V5.3 TB (`V310.1.705.59.ULTRA.v1.5.0`):** Bringt dieselbe **echte Apple-iCloud-Verbindung (`MagicPairing CID 0x0030`)**, **15 % sanftere, gepolsterte 48-kHz-AirPods-Pro-Töne ohne Abschneiden** und die explizite `.v1.5.0`-Revisionskennzeichnung in den Flaggschiff-Build für Pro 2 TigerBuilder.
+- **iOS-Popup mit einem Klick umschalten und Seriennummern verwalten:** Möchtest du die animierte iOS-Verbindungskarte auf einem Pro 3 V7 TB wiederherstellen oder deaktivieren, hast aber kein Android-Smartphone? Ändere das Popup-Flag und stelle deine Seriennummer mit einem Klick direkt in Studio wieder her (siehe auch unseren speziellen [Leitfaden zum iOS-Popup](/de/articles/airpods-popup-toggle)).
+- **Experimentelles Huilian-`.up`-OTA-Flashen (mit Vorsicht verwenden):** Huilian-Besitzer können ein StarFun-`.up`-Firmwarepaket direkt im Firmware-Tab ablegen. AirReps Studio prüft lokal den `CONFIG`-Header, die `FIRM`-/`OTAP`-Partitionstabelle, CRC-16/CCITT und SHA-256 und erzwingt dann strenge Vorabprüfungen (beide Ohrhörer aus dem Case und verbunden, Akku **≥ 40 % und nicht am Laden** sowie bestätigte `C013`-OTA-Unterstützung), bevor es vor dem Flashen ausdrücklich auf die Risiken hinweist und eine Bestätigung verlangt.
 
-![AirReps Studio experimenteller Huilian-StarFun-.up-OTA-Flasher mit Sicherheitsprüfungen](/images/airreps-studio/huilian-ota.png)
+![Experimenteller .up-OTA-Firmware-Flasher von AirReps Studio für Huilian StarFun mit Sicherheitsprüfungen vor dem Start](/images/airreps-studio/huilian-ota.png)
 
 ::: warning Huilian-OTA-Flashen ist riskanter als TigerBuilder-FOTA
-Anders als bei TigerBuilders Dual-Sync flasht StarFun Huilian-Kopfhörer **nacheinander pro Hörer**: Nachdem der erste Hörer fertig ist und neu startet, verbindest du erneut und flasht den zweiten Hörer mit exakt derselben `.up`-Datei (sofern deine Firmware kein Dual-Sync unterstützt). Trenne immer Multipoint von anderen Handys, lass beide Hörer außerhalb des Cases und lies vor jedem Update [Fake-AirPods-Firmware sicher aktualisieren](/de/articles/how-to-update-fake-airpods-firmware).
+Anders als bei synchronisierten TigerBuilder-Updates flasht StarFun Huilian-Ohrhörer **nacheinander, einen Ohrhörer nach dem anderen**: Nachdem der erste Ohrhörer fertig ist und neu gestartet wurde, verbindest du dich erneut und flashst den zweiten Ohrhörer mit exakt demselben `.up`-Image (sofern deine Firmware keine synchronisierten Updates unterstützt). Deaktiviere Multipoint auf anderen Smartphones, lasse beide Ohrhörer aus dem Case und flashe niemals eine ungeprüfte `.up`-Datei. Lies vor dem Flashen eines Chipsatzes [So aktualisierst du die Firmware gefälschter AirPods sicher](/de/articles/how-to-update-fake-airpods-firmware).
 :::
 
-### 2. Parametrischer 10-Band-Live-EQ & Acoustic Sound Check Lab
+### 2. Live-parametrischer 10-Band-EQ und Acoustic Sound Check Lab
 
-Viele Replikate klingen ab Werk etwas basslastig oder in den oberen Mitten zu spitz. AirReps Studio bietet einen **parametrischen 10-Band-Echtzeit-EQ**, der direkt in den Hardware-DSP deiner Kopfhörer geschrieben wird und so auf iPhone, iPad, Android und Mac aktiv bleibt:
+Viele Nachbauten klingen standardmäßig basslastig oder in den oberen Mitten etwas scharf. AirReps Studio bietet dir einen **parametrischen 10-Band-EQ** in Echtzeit, der direkt auf den Hardware-DSP deiner Ohrhörer schreibt, sodass deine Abstimmung mit den Ohrhörern auf iPhone, iPad, Android und Mac erhalten bleibt:
 
-- **Echtzeit-Kurve & kuratierte Presets:** Starte mit **Flat**, **Pro 3 Balanced**, **Deep Bass**, **Vocal Clarity**, **Energetic V** oder **Warm & Smooth** und regle alle 10 Bänder live während Musik läuft.
-- **Dauerhafter Hardware-EQ für alle 3 Chipsätze:** Speichere bis zu **4 eigene PEQ-Flash-Slots** auf TigerBuilder-Hörern, nutze integrierten & 10-Band-Live-EQ mit **SLEQ v2 Flash-Speicher/Lesezugriff** (bleibt nach Neustarts erhalten) bei Huilian oder wechsle integrierte EQ-Presets bei HR.
-- **Einzeilige Discord-Share-Codes:** Exportiere deine EQ-Kurve als einzelnen `AIRREPS-EQ1:...`-Code für den AirReps-Discord oder füge Codes aus der Community ein, um exakt dieselben 10 Bänder sofort zu laden.
+- **Echtzeit-Kurve und ausgewählte Voreinstellungen:** Beginne mit **Flat**, **Pro 3 Balanced**, **Deep Bass**, **Vocal Clarity**, **Energetic V** oder **Warm & Smooth** und ziehe dann während der Musikwiedergabe beliebige der 10 Bänder live.
+- **Dauerhafter Hardware-EQ auf allen drei Chipsätzen:** Speichere bis zu **4 benutzerdefinierte PEQ-Flash-Speicherplätze** auf TigerBuilder-Ohrhörern, verwende integrierten und 10-Band-Live-EQ mit **SLEQ-v2-Flash-Speichern/-Lesen** (bleibt nach Neustarts erhalten) auf Huilian oder wechsle auf HR zwischen integrierten EQ-Voreinstellungen.
+- **Einzeilige Discord-Freigabecodes:** Exportiere jede EQ-Kurve als einzelne Zeichenfolge `AIRREPS-EQ1:...`, um sie im AirReps-Discord zu teilen, oder füge den Code einer anderen Person ein, um sofort deren genaue 10 Bänder zu laden.
 
-Direkt unter dem Equalizer liegt das abhängigkeitsfreie **Acoustic Sound Check & Audition Lab** — ein Web-Audio-Studio für EQ-Abgleich und Hardware-QC:
+Direkt unter dem Equalizer befindet sich das **Acoustic Sound Check & Audition Lab** ohne Abhängigkeiten — ein Web-Audio-Studio zum Testen deines EQ und der Qualitätskontrolle deiner Hardware:
 
-- **Stereo- & Balance-Check (`L`, `L+R`, `R`, `L → C → R`):** Hart gepannte Studio-Töne prüfen Links/Rechts-Ausrichtung, Mittenfokus und Lautstärkegleichheit beider Treiber.
-- **ANC- & Dichtungs-Rauschgenerator:** Erzeuge **Cabin Rumble** (Tiefpass-Braunrauschen mit 95-Hz-Kabinenbrummen für ANC-Tests), **Cafe & Street** (warmes Rosa-Rauschen im Sprachbereich für Transparenz-Tests) und **White Noise** (für Ohrstöpsel-Sitz und Grundrauschen).
-- **20 Hz–20 kHz Treiber-Sweep & Frequenzanker:** Fahre den gesamten Hörbereich ab oder tippe auf feste Töne (**40 Hz** Sub-Bass, **100 Hz** Punch, **1 kHz** Stimme, **4 kHz** Präsenz, **10 kHz** Air), um Treiber-Rasseln oder Ungleichgewichte aufzudecken.
-- **Live-EQ-Referenz-Loop:** Teste **Bass**, **Mids** und **Air** im Loop; die Browser-EQ-Vorschau schaltet sich bei verbundenen Hörern automatisch aus, damit dein Hardware-EQ nicht doppelt angewendet wird.
+- **Stereo- und Balanceprüfung (`L`, `L+R`, `R`, `L → C → R`):** Hart nach links oder rechts gepannte Studio-Klänge prüfen die Ausrichtung links/rechts, die Zentrierung und ob beide Treiber gleich laut sind.
+- **ANC- und Abdichtungs-Isolationsrauschgenerator:** Erzeuge **Kabinengrollen** (tiefpassgefiltertes braunes Rauschen mit einem Kabinensummen bei 95 Hz für ANC-Tests), **Café und Straße** (warmes rosa Rauschen, abgestimmt auf Umgebungsstimmen für Transparenztests) und **weißes Rauschen** (zur Prüfung von Ohrpassstück-Abdichtung und Rauschen).
+- **20-Hz–20-kHz-Treiberdurchlauf und Frequenzanker:** Durchlaufe den gesamten hörbaren Frequenzbereich oder tippe auf schnelle Töne (**40 Hz** Subbass, **100 Hz** Druck, **1 kHz** Stimme, **4 kHz** Präsenz, **10 kHz** Luft), um Treiberrasseln oder Ungleichgewicht zu erkennen.
+- **Live-EQ-Referenzschleife:** Höre **Bass**, **Mitten** und **Höhen** in einer Live-Schleife an; die optionale EQ-Vorschau im Browser wird automatisch ausgeschaltet, wenn Hardware verbunden ist, damit dein EQ nicht doppelt angewendet wird.
 
-![AirReps Studio 10-Band-Parametrik-EQ und Acoustic Sound Check Audition Lab](/images/airreps-studio/sound-check-lab.png)
+![10-Band-parametrische EQ-Voreinstellungen und Acoustic Sound Check Audition Lab von AirReps Studio](/images/airreps-studio/sound-check-lab.png)
 
-### 3. Volle ANC-, Audio-, Hörhilfe-, Gesten- & AirPods Max-Parität
+### 3. Volle Unterstützung für ANC, Audio, Hörunterstützung, Gesten und AirPods Max
 
-AirReps Studio `v1.5.0` macht jede hardwarenahe Option über alle drei Begleit-Ökosysteme hinweg zugänglich — einschließlich Einstellungen, die iOS bei Replikaten versteckt oder nicht synchronisiert:
+AirReps Studio `v1.5.0` bietet Zugriff auf alle Low-Level-Steuerungen der drei Begleit-App-Ökosysteme — einschließlich Einstellungen, die iOS bei Nachbauten ausblendet oder nicht synchronisiert:
 
-- **Geräuschkontrolle, Szenen & Stärkeregler:** Wechsle auf allen drei Chipsätzen zwischen ANC, Transparenz, Adaptiv und Aus; wähle bei TigerBuilder FlyCC **ANC-Szenen (`Traffic / Indoor / Meditation`)** und Windempfindlichkeit; steuere bei Huilian **ANC / Adaptiv / Wind**; und justiere bei HR **ANC- & Transparenz-Stärkeregler** samt **4-Modi-ANC-Zyklusmaske**.
-- **Huilian-Hörhilfe & Smart Audio:** Schalte **3×3-Hörhilfe + getrennte L/R-Regler**, **Konversationserkennung**, **Personalisierte Lautstärke** und **Reduzierung lauter Geräusche** über den nativen StarFun-LFSR-Handshake frei.
-- **3D-Audio, Sensoren & AirPods Max-Steuerung:** Kalibriere/synchronisiere das 3D-Audio-Gyroskop, stelle **L/R-Regler für In-Ear-Empfindlichkeit** (mit 40-%-Reset) ein, starte **Find My Buds** und konfiguriere **AirPods Max-Steuerungen** (Digital-Crown-Richtung, ANC-Tastenzyklus und Headset Style) bei TigerBuilder.
-- **Stiel-Remapper, Anrufsteuerung & HR-Extras:** Passe Druckempfindlichkeit & Timing sowie **Anrufsteuerung (Anruf beenden)** bei TigerBuilder an; belege Stiel-Aktionen mit dem **kontextabhängigen Stiel-Remapper** bei Huilian neu; und schalte bei HR **Druckempfindlichkeit pro Hörer**, **Gaming-Modus**, **Sprachaktivierung**, **iOS-Popup**, **In-Ear**, **Konversationserkennung** und **Kopfgesten (Nicken/Schütteln annehmen)** um.
+- **Geräuschsteuerung, Szenen und Stärkeregler:** Wechsle auf allen drei Chipsätzen zwischen ANC, Transparenz, Adaptiv und Aus; wähle TigerBuilder-FlyCC-**ANC-Szenen (`Traffic / Indoor / Meditation`)** und Windempfindlichkeit, passe **ANC / Adaptive / Wind** auf Huilian an und stelle auf HR **ANC- und Transparenz-Stärkeregler** sowie eine **ANC-Zyklusmaske mit 4 Modi** ein.
+- **Hörunterstützung und intelligentes Audio von Huilian:** Schalte über den nativen StarFun-LFSR-Handshake **3×3-Hörunterstützung + getrennte Links-/Rechts-Regler**, **Gesprächserkennung**, **personalisierte Lautstärke** und **Reduktion lauter Geräusche** frei.
+- **Raumklang, Sensoren und AirPods-Max-Steuerung:** Kalibriere/synchronisiere das Raumklang-Gyroskop, passe die **Links-/Rechts-Regler für die In-Ear-Empfindlichkeit** an (mit 40-%-Zurücksetzung), aktiviere die **„Wo ist?“-Ohrhörersuche** und konfiguriere die **AirPods-Max-Steuerung** (Drehrichtung der Digital Crown, ANC-Tastenzyklus und Headset-Stil) auf TigerBuilder.
+- **Stielgesten-Belegung, Anrufsteuerung und HR-Extras:** Passe auf TigerBuilder Druckempfindlichkeit und Timing sowie die **Anrufsteuerung (Anruf beenden)** an; belege auf Huilian Stielgesten mit dem **kontextabhängigen Stielgesten-Editor** neu; und schalte auf HR **Druckempfindlichkeit für jeden Ohrhörer**, **Spielemodus**, **Sprachaktivierung**, **iOS-Popup**, **In-Ear**, **Gesprächserkennung** und **Kopfgesten (Nicken/Schütteln zum Annehmen)** um.
 
-### 4. Identitätsreparatur, Live-Laderinge, teilbare QC-Karten & Advanced Lab
+### 4. Identitätsreparatur, Live-Laderinge, teilbare QC-Karten und Advanced Lab
 
-Jedes verbundene Paar erhält eine vollständige Diagnose- und Wartungsansicht:
+Jedes verbundene Paar erhält eine vollständige Hardwareübersicht und ein Wartungs-Toolkit:
 
-- **Chipsatz, Firmware & Case-Metadaten prüfen:** Sieh sofort, welcher Chip, welche Firmware (einschließlich expliziter `.v1.5.0`-ULTRA-Revisions-Tags) und welche HR-Hardware-/Case-Metadaten wirklich verbaut sind — ideal direkt nach dem Auspacken zur Kontrolle.
-- **Bluetooth-Namen & Seriennummern reparieren:** Korrigiere abweichende Links-/Rechts-Bluetooth-Namen über alle gespeicherten Einträge beider Hörer und lies oder schreibe Case-, Links- und Rechts-Seriennummern auf TigerBuilder- und HR-Modellen.
-- **Live-Laderinge & Status-Pushes:** Verfolge Echtzeit-Laderinge für linken Hörer, rechten Hörer und Case sowie passive Status-Pushes ohne Audiounterbrechung.
-- **Teilbare QC-Karten:** Exportiere eine übersichtliche Hardware-Verifizierungskarte für Reddit oder Discord.
-- **Advanced Lab:** Für Power-User und Entwickler gibt es **NVKEY-Inspektor**, **Firmware-Dumper** und **Live-Paketkonsole**.
+- **Chipsatz, Firmware und Case-Metadaten überprüfen:** Prüfe sofort das genaue Silizium, die Firmwareversion (einschließlich expliziter `.v1.5.0`-ULTRA-Revisionskennzeichnungen) und HR-Hardware-/Case-Metadaten — nützlich direkt nach der Lieferung, um sicherzustellen, dass du genau das bestellte Modell erhalten hast.
+- **Bluetooth-Namen und Seriennummern je Ohrhörer reparieren:** Korrigiere abweichende linke/rechte Bluetooth-Namen in allen gespeicherten Datensätzen beider Ohrhörer und prüfe oder schreibe Case- sowie linke und rechte Seriennummern auf TigerBuilder- und HR-Builds.
+- **Live-Laderinge und Statusmeldungen:** Beobachte in Echtzeit die Laderinge des linken und rechten Ohrhörers sowie des Case und passive Statusmeldungen, ohne die Audiowiedergabe zu unterbrechen.
+- **Teilbare QC-Karten:** Exportiere eine übersichtliche Hardware-Prüfkarte mit Chipsatz, Firmware und Status, die du bei Fragen zu QC-Prüfungen auf Reddit oder Discord teilen kannst.
+- **Advanced Lab:** Power-User und Entwickler erhalten einen **NVKEY-Inspektor**, einen **Firmware-Dumper** und eine **Live-Paketkonsole** für ausführliche Diagnosen.
 
-## So verbindest du deine Kopfhörer (Schritt für Schritt)
+## So verbindest du deine Ohrhörer (Schritt für Schritt)
 
-AirReps Studio benötigt **keine Installation** auf macOS, Windows oder Linux:
+AirReps Studio erfordert **keine Softwareinstallation** unter macOS, Windows oder Linux:
 
-1. **Kopple deine Kopfhörer mit deinem Computer** in den Bluetooth-Einstellungen von macOS, Windows oder Linux.
-2. **Nimm beide Hörer aus dem Ladecase**, damit linker und rechter Hörer gekoppelt und aktiv bleiben.
-3. **Schließe alle Handy-Companion-Apps** (`FlyCC`, `StarFun` oder `BullSuper`) auf deinem Smartphone — der Bluetooth-RFCOMM-Steuerkanal erlaubt nur eine App gleichzeitig.
-4. Öffne **[studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)** in **Google Chrome** oder **Microsoft Edge** (Desktop-Browser mit Web-Serial-Bluetooth-RFCOMM- und Web-Bluetooth-Unterstützung).
-5. Klicke auf **Connect earbuds**, wähle deine gekoppelten AirPods-Replikate im Bluetooth-Auswahlfenster des Browsers und warte kurz, bis Studio Chipsatz und Live-Einstellungen lädt. *(Nutze unter macOS bei einem **AB1562AE**-Paar, falls RFCOMM nicht aufgelistet wird, den integrierten **BLE-GATT-(Beta)**-Fallback.)*
+1. **Kopple deine Ohrhörer mit deinem Computer** in den Systemeinstellungen von macOS, den Bluetooth-Einstellungen von Windows oder deinem Linux-Bluetooth-Manager.
+2. **Nimm beide Ohrhörer aus dem Ladecase**, damit der linke und rechte Ohrhörer verbunden und aktiv bleiben.
+3. **Schließe alle Mobil-Begleit-Apps** (`FlyCC`, `StarFun` oder `BullSuper`) auf deinem Smartphone — Bluetooth-RFCOMM-Steuerkanäle können jeweils nur eine App-Verbindung zulassen.
+4. Öffne **[studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)** in **Google Chrome** oder **Microsoft Edge** (Desktopbrowser mit Unterstützung für Web Serial Bluetooth RFCOMM und Web Bluetooth).
+5. Klicke auf **Ohrhörer verbinden**, wähle deinen gekoppelten AirPods-Nachbau im Bluetooth-Portdialog des Browsers aus und warte ein paar Sekunden, bis Studio den Chipsatz erkannt und deine aktuellen Einstellungen geladen hat. *(Wenn auf macOS bei einem Huilian- oder **AB1562AE**-Paar RFCOMM nicht angezeigt wird, verwende **Über macOS Bridge verbinden** oder **Über BLE verbinden (Beta)**.)*
 
-::: tip Gerade keine Kopfhörer zur Hand? Offline-Tools & Simulatoren testen
-Der **10-Band-Equalizer**, das **Acoustic Sound Check Lab** und der **Firmware-Katalog** funktionieren in jedem modernen Browser auch ohne verbundene Hardware. Außerdem kannst du die komplette Oberfläche mit integrierten Simulatoren ausprobieren: [TigerBuilder-Demo](https://studio.airpodsreplicas.com/?demo=tb), [Huilian-Demo](https://studio.airpodsreplicas.com/?demo=huilian) oder [HR-Demo](https://studio.airpodsreplicas.com/?demo=hr).
+### AirReps Studio auf Android oder iPhone verwenden (ohne Computer)
+
+- **Android (Chrome, Edge oder Brave):** Öffne **[studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)** direkt auf deinem Android-Smartphone, nimm beide Ohrhörer aus dem Case (schließe zuerst FlyCC / StarFun) und tippe auf **Über BLE verbinden (Beta)**. TigerBuilder-Ohrhörer unterstützen Live-Steuerung, ANC, 10-Band-EQ, Popup, Pro Live Tuning und BLE-Firmwareupdates *(über BLE etwa 15–20 Minuten gegenüber etwa 8 Minuten auf dem Desktop)*; Huilian unterstützt BLE-Steuerungen/Einstellungen.
+- **iPhone / iPad (über Bluefy — experimentell):** Apple blockiert Web Bluetooth in Safari und allen standardmäßigen iOS-Browsern. Wenn du keinen Computer hast, installiere den kostenlosen **[Bluefy – Web-BLE-Browser](https://apps.apple.com/app/bluefy-web-ble-browser/id1492822055)** aus dem App Store, öffne `studio.airpodsreplicas.com` in Bluefy und tippe auf **Über BLE verbinden (Beta)**. Lass den Bildschirm beim Flashen eingeschaltet; wenn verfügbar, ist Chrome/Edge auf dem Desktop nach wie vor am schnellsten und zuverlässigsten.
+
+::: tip Noch keine Ohrhörer zur Hand? Probiere die Offline-Tools und Simulatoren aus
+Der **10-Band-Equalizer**, das **Acoustic Sound Check Lab** und der **Firmwarekatalog** funktionieren in jedem modernen Browser, ohne dass Hardware verbunden sein muss. Du kannst die gesamte Oberfläche auch jetzt mit den integrierten Hardware-Simulatoren erkunden: [TigerBuilder-Demo](https://studio.airpodsreplicas.com/?demo=tb), [Huilian-Demo](https://studio.airpodsreplicas.com/?demo=huilian) oder [HR-Demo](https://studio.airpodsreplicas.com/?demo=hr).
 :::
 
-## Passende Ratgeber
+## Verwandte Anleitungen
 
-- Alle Handy- und Desktop-Tools findest du unter [Nützliche Apps](/de/useful-apps).
-- Du suchst die Handy-App für Airoha-Modelle? Lies unseren [FlyCC App Guide](/de/articles/flycc-app-guide).
-- Huilian-Modell auf Android oder iPhone? Lies unseren [StarFun App Guide](/de/articles/starfun-app-guide).
-- Wichtige Sicherheitsregeln gegen Bricking findest du in [Fake-AirPods-Firmware sicher aktualisieren](/de/articles/how-to-update-fake-airpods-firmware).
-- Du willst nur das iOS-Popup oder die Seriennummer ändern? Siehe [iOS AirPods-Pop-up ein- oder ausschalten](/de/articles/airpods-popup-toggle).
+- Entdecke alle Mobil- und Desktop-Begleit-Tools unter [Nützliche Apps](/de/useful-apps).
+- Brauchst du die Mobil-App für Airoha-Modelle? Lies unseren [FlyCC-App-Leitfaden](/de/articles/flycc-app-guide).
+- Verwendest du ein Huilian-Paar mit Android oder iPhone? Lies unseren [StarFun-App-Leitfaden](/de/articles/starfun-app-guide).
+- Lies die wichtigen Regeln zur Vermeidung eines Geräteausfalls in [So aktualisierst du die Firmware gefälschter AirPods sicher](/de/articles/how-to-update-fake-airpods-firmware).
+- Möchtest du nur die iOS-Verbindungskarte oder die Seriennummer ändern? Siehe [Das iOS-AirPods-Popup ein- oder ausschalten](/de/articles/airpods-popup-toggle).
 
 ## FAQ
 
-::: details Ist AirReps Studio kostenlos und Open-Source?
-Ja. AirReps Studio ist 100 % kostenlose, MIT-lizenzierte Open-Source-Software der AirReps-Community auf [GitHub](https://github.com/airpodsreplicas/airreps-studio). Alles läuft lokal in deinem Browser — ohne Konto, ohne Tracking und ohne Upload deiner Firmware-Dateien auf einen Server.
+::: details Ist AirReps Studio kostenlos und Open Source?
+Ja. AirReps Studio ist zu 100 % kostenlose, MIT-lizenzierte Open-Source-Software, die von der AirReps-Community auf [GitHub](https://github.com/airpodsreplicas/airreps-studio) gepflegt wird. Alles läuft lokal in deinem Browser — ohne Konten, Tracking oder Uploads von Firmwaredateien auf Server.
 :::
 
-::: details Funktioniert AirReps Studio auf Mac, Windows und Linux?
-Ja. AirReps Studio läuft auf **macOS, Windows und Linux** im Desktop-**Google Chrome** oder **Microsoft Edge** (die Web Serial über Bluetooth RFCOMM sowie einen **BLE-GATT-(Beta)-Fallback** für macOS-AB1562AE-Modelle unterstützen). Safari, Firefox und mobile Browser können noch keine RFCOMM-Verbindung zu Hörern aufbauen, aber Offline-Tools wie EQ, Sound Check Lab und Firmware-Katalog laufen in jedem modernen Browser.
+::: details Funktioniert AirReps Studio auf Mac, Windows, Linux, Android und iPhone?
+Ja. Unter **macOS, Windows und Linux** funktioniert AirReps Studio in **Google Chrome**, **Microsoft Edge** oder **Brave** auf dem Desktop (Web Serial Bluetooth RFCOMM + optionale macOS Bridge für Huilian / AB1562AE). Unter **Android** funktioniert es direkt in **Chrome, Edge oder Brave** über **Web Bluetooth (BLE)** für TigerBuilder und Huilian (einschließlich BLE-Firmwareflashen für TigerBuilder). Auf **iPhone / iPad** blockiert Apple Web Bluetooth in Safari, aber du kannst experimentell `studio.airpodsreplicas.com` im kostenlosen **[Bluefy – Web-BLE-Browser](https://apps.apple.com/app/bluefy-web-ble-browser/id1492822055)** aus dem App Store öffnen, wenn du keinen Computer hast. Offline-Tools (EQ-Designer, Sound Check Lab und Firmwarekatalog) funktionieren in jedem modernen Browser.
 :::
 
 ::: details Ersetzt AirReps Studio FlyCC, StarFun und BullSuper?
-Am Desktop ja — AirReps Studio `v1.5.0` erreicht volle Parität mit **FlyCC** (TigerBuilder / Airoha), **StarFun** (Huilian) und **BullSuper** (HR) in einer einheitlichen Browser-Oberfläche ohne APK-Sideloading. Alle gespeicherten Einstellungen — EQ-Kurven (4 TB-Flash-Slots & Huilian SLEQ v2 Flash-Speicher), Stiel-Belegungen, ANC-Szenen/Regler, Firmware und Popup-Status — werden direkt im Speicher der Kopfhörer abgelegt und bleiben auf iPhone, iPad, Android und Mac erhalten.
+Auf dem Desktop: ja — AirReps Studio `v1.5.0` bietet in einer einheitlichen Browseroberfläche den vollen Funktionsumfang von **FlyCC** (TigerBuilder / Airoha), **StarFun** (Huilian) und **BullSuper** (HR), ohne APKs per Sideloading zu installieren. Alle Einstellungen, die du speicherst — einschließlich EQ-Kurven (4 TB-Flash-Speicherplätze und Huilian-SLEQ-v2-Flash-Speichern), Stielgesten-Neubelegungen, ANC-Szenen/Reglern, Firmware und Popup-Status — werden direkt im internen Speicher der Ohrhörer abgelegt und bleiben bei der Verwendung mit iPhone, iPad, Android und Mac erhalten.
 :::
 
-::: details Fügt AirReps Studio v1.5.0 echtes Apple iCloud Connect zu TigerBuilder-Modellen hinzu?
-Ja. Das Flashen der enthaltenen Firmware **`V310.1.865.10.ULTRA.v1.5.0`** (AirPods Pro 3 V7 TB) oder **`V310.1.705.59.ULTRA.v1.5.0`** (AirPods Pro 2 V5.3 TB) in AirReps Studio `v1.5.0` aktiviert **echtes Apple iCloud Connect (`MagicPairing CID 0x0030`)** mit AES-SIV-Verschlüsselung, L/R-Bud-AWS-Sync und BLE-RPA-Rotation — zusammen mit On-Bud-`0x0431`-SHA-256-Verifizierung und 15 % sanfteren gepufferten 48-kHz-AirPods-Pro-Tönen ohne Abschneiden. Auf der Pro 3 V7 TB enthält `ULTRA v1.5.0` außerdem Live Translation (mit einem Apple-Intelligence-kompatiblen iPhone) und das wiederhergestellte iOS-Popup.
+::: details Fügt AirReps Studio v1.5.0 TigerBuilder-Modellen echte Apple-iCloud-Verbindung hinzu?
+Ja. Wenn du die mitgelieferte Firmware **`V310.1.865.10.ULTRA.v1.5.0`** (AirPods Pro 3 V7 TB) oder **`V310.1.705.59.ULTRA.v1.5.0`** (AirPods Pro 2 V5.3 TB) in AirReps Studio `v1.5.0` installierst, wird **echte Apple-iCloud-Verbindung (`MagicPairing CID 0x0030`)** mit AES-SIV-Verschlüsselung, AWS-Synchronisierung zwischen linkem und rechtem Ohrhörer sowie BLE-RPA-Rotation aktiviert — zusätzlich zu `0x0431`-SHA-256-Verifizierung direkt auf den Ohrhörern und 15 % sanfteren, gepolsterten 48-kHz-AirPods-Pro-Tönen ohne Abschneiden. Auf Pro 3 V7 TB enthält `ULTRA v1.5.0` außerdem Live-Übersetzung (mit einem Apple-Intelligence-kompatiblen iPhone) und das wiederhergestellte iOS-Kopplungs-Popup.
 :::
 
 ::: details Kann AirReps Studio das iOS-Popup auf AirPods Pro 3 V7 TB wiederherstellen?
-Ja. Bei **AirPods Pro 3 V7 TB** (TigerBuilder) kannst du in AirReps Studio das iOS-Popup wieder einschalten und deine Seriennummer mit einem Klick wiederherstellen oder die Community-Firmware **`V310.1.865.10.ULTRA.v1.5.0`** mit **echtem Apple iCloud Connect**, **Live Translation** (mit einem Apple-Intelligence-kompatiblen iPhone), 15 % sanfteren gepufferten 48-kHz-AirPods-Pro-Tönen, ohne Grundrauschen und mit wiederhergestelltem iOS-Popup direkt über Chrome oder Edge flashen — ganz ohne Android-Handy.
+Ja. Bei **AirPods Pro 3 V7 TB** (TigerBuilder) kannst du mit AirReps Studio das iOS-Kopplungs-Popup wieder einschalten und deine Seriennummer mit einem Klick wiederherstellen oder die Community-Firmware **`V310.1.865.10.ULTRA.v1.5.0`** mit **echter Apple-iCloud-Verbindung**, **Live-Übersetzung** (auf einem Apple-Intelligence-kompatiblen iPhone), 15 % sanfteren, gepolsterten 48-kHz-AirPods-Pro-Tönen, ohne Leerlaufrauschen und mit wiederhergestelltem iOS-Popup installieren — direkt über Chrome oder Edge, ganz ohne Android-Smartphone.
 :::
 
 ::: details Ist das Flashen von Huilian-Firmware in AirReps Studio sicher?
-Huilian-`.up`-OTA-Flashen ist als **Experimentell (Auf eigenes Risiko)** gekennzeichnet, da StarFuns Huilian-Protokoll jeden Hörer einzeln nacheinander flasht und ein höheres Risiko birgt als TigerBuilders Dual-Bud-FOTA. AirReps Studio minimiert das Risiko durch lokale Prüfung von `CONFIG`, Partitionstabellen, CRC-16 und SHA-256 sowie verpflichtende Vorab-Checks (beide Hörer außerhalb des Cases, mindestens 40 % Akku) — flashe dennoch nur verifizierte `.up`-Dateien für dein exaktes Modell und trenne Multipoint.
+Huilian-`.up`-OTA-Flashen ist als **Experimentell (mit Vorsicht verwenden)** gekennzeichnet, da StarFuns Huilian-Protokoll jeweils nur einen Ohrhörer nach dem anderen flasht und ein höheres Risiko birgt, die Geräte unbrauchbar zu machen, als TigerBuilder-FOTA für beide Ohrhörer. AirReps Studio verringert das Risiko, indem es `CONFIG`, Partitionstabellen, CRC-16 und SHA-256 lokal überprüft und sicherstellt, dass beide Ohrhörer aus dem Case genommen wurden und mindestens 40 % Akkuladung haben, bevor die Flash-Schaltfläche freigeschaltet wird — du solltest jedoch nur verifizierte `.up`-Builds für dein exaktes Modell flashen und Multipoint trennen.
 :::
 
-::: details Warum erkennt AirReps Studio meine AirPods-Replikate nicht?
-Prüfe zuerst, ob du Desktop-**Chrome oder Edge** nutzt, ob die Kopfhörer **bereits in den Bluetooth-Einstellungen deines Computers gekoppelt** sind, **beide Hörer außerhalb des Cases** liegen und **FlyCC, StarFun oder BullSuper auf deinem Smartphone geschlossen** sind (nur eine App darf den Bluetooth-Steuerkanal belegen). Probiere unter macOS bei einem **AB1562AE**-Paar den **BLE-GATT-(Beta)**-Fallback aus. Wenn Studio weiterhin keine Verbindung findet, nutzt dein Paar wahrscheinlich einen günstigen Jieli- oder Bluetrum-Chip statt TigerBuilder, Huilian oder HR.
+::: details Warum erkennt AirReps Studio meine AirPods-Nachbauten nicht?
+Vergewissere dich zuerst, dass du **Chrome oder Edge** auf dem Desktop verwendest, deine Ohrhörer **bereits** in den Bluetooth-Einstellungen deines Computers **gekoppelt** sind und **beide Ohrhörer aus dem Case genommen wurden**. Außerdem müssen **FlyCC, StarFun oder BullSuper auf deinem Smartphone geschlossen** sein (nur eine App kann den Bluetooth-Steuerkanal belegen). Wenn du unter macOS ein **AB1562AE**-Paar verwendest, probiere die **BLE-GATT-Ausweichoption (Beta)**. Wenn Studio weiterhin nicht mit den Ohrhörern kommunizieren kann, verwendet dein Paar wahrscheinlich einen günstigen Jieli- oder Bluetrum-Chip statt TigerBuilder-, Huilian- oder HR-Silizium.
 :::
