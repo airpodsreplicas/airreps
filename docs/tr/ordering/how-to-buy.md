@@ -5,7 +5,7 @@ faq:
   - q: Güvenilir satıcılar hangi ödeme yöntemlerini kabul ediyor?
     a: 'Güvenilir satıcılar kredi kartları, Alipay, Revolut, Wise ve Bitcoin''i kabul eder. Tüm satıcıların ZentBuy gibi aracılar aracılığıyla erişilebilen Weidian vitrinleri vardır. PayPal, Earhive ve HiCity''de bazen kullanılabilir ve ZentBuy acentesi de PayPal''ı kabul eder.'
   - q: Kredi kartı ile ödeme yaparken neden bir kripto web sitesine yönlendiriliyorum?
-    a: Güvenilir satıcılar kredi kartı ödemelerini işlemek için güvenli bir kripto ödeme geçidi kullanır. Kartınız kripto satın alır; bu da siparişi tamamlar. Normal bir ödeme mi tercih ediyorsunuz? ZentBuy üzerinden sipariş verin - PayPal ve uluslararası kredi/banka kartlarını kabul eden bir acente.
+    a: Güvenilir satıcılar kredi kartı ödemelerini işlemek için güvenli bir kripto ödeme geçidi kullanır. Kartınız kripto satın alır; bu da siparişi tamamlar. Normal bir ödeme mi tercih ediyorsunuz? ZentBuy üzerinden sipariş verin - PayPal ve uluslararası kredi/banka kartlarını kabul eden bir acente. HiCity ayrıca Visa ve Mastercard kartları, kripto adımı olmadan normal bir kart ödeme sayfasında doğrudan kabul ediyor.
   - q: Alibaba Linkleri ve Ambalaj Hakkında Not
     a: 'Apple, AliExpress ve Alibaba''daki replik bağlantılarına karşı sert önlemler alıyor. Alibaba üzerinden verilen siparişler her zaman nötr ambalajla gelir (Apple logolu kutu yok). Satıcıların doğrudan web siteleri ve Weidian mağazaları daha fazla ambalaj seçeneği sunar.'
 ---
@@ -47,6 +47,8 @@ Güvenilir satıcılar Kredi kartları, Alipay, Revolut, Wise ve Bitcoin dahil o
 <span id="credit-card-note"></span>
 ::: details Kredi kartı ile ödeme yaparken neden beni kripto bir siteye yönlendiriyorlar?
 Güvenilir satıcılar, kredi kartı ödemelerini işlemek için güvenli bir kripto ödeme geçidi kullanır. Kartınız kripto satın almak için kullanılır ve bu kripto siparişinizi güvenli ve verimli bir şekilde tamamlamak için kullanılır.
+
+**HiCity** ayrıca **Visa ve Mastercard** kartları doğrudan kabul ediyor: ödeme sırasındaki **Visa / Mastercard** seçeneği, kripto adımı olmayan normal bir kart ödeme sayfasıdır.
 
 **Not: Bazı ödeme işlemcileri yerel düzenlemelere uymak için zaman zaman kimlik kontrolü (KYC) isteyebilir, ancak bu her zaman gerekli değildir.**
 

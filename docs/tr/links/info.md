@@ -13,7 +13,7 @@ faq:
   - q: Kartım çalışmıyor. Ne yapmalıyım?
     a: Alternatif ödeme yöntemlerini sormak için satıcıyla iletişime geçin. Wise gibi bazı yöntemler alıcı koruması sunmaz. Farklı bir kart deneyebilir veya başka bir satıcıdan satın alabilirsiniz.
   - q: Kredi Kartıyla ödeme yaparken neden bir kripto web sitesine yönlendiriliyorum?
-    a: 'Güvenilir satıcılar, Kredi Kartı ödemelerini işleme almak için güvenli bir kripto ödeme altyapısı kullanır. Kartınız kripto satın alır ve bu da siparişi tamamlar. Normal ödeme sayfasını mı tercih edersiniz? PayPal ve uluslararası kredi/banka kartlarını kabul eden bir aracı olan ZentBuy üzerinden sipariş verin.'
+    a: 'Güvenilir satıcılar, Kredi Kartı ödemelerini işleme almak için güvenli bir kripto ödeme altyapısı kullanır. Kartınız kripto satın alır ve bu da siparişi tamamlar. Normal ödeme sayfasını mı tercih edersiniz? PayPal ve uluslararası kredi/banka kartlarını kabul eden bir aracı olan ZentBuy üzerinden sipariş verin. HiCity ayrıca Visa ve Mastercard kartları, kripto adımı olmadan normal bir kart ödeme sayfasında doğrudan kabul ediyor.'
 ---
 # AirPods replikaları nereden satın alınır
 
@@ -83,6 +83,8 @@ Tüm güvenilir satıcılar kolaylığınız için birden fazla ödeme yöntemin
 
 Her satıcının etkin ödeme ağ geçitleri en son 26 Kasım 2026'da kontrol edilmiştir. Satıcının ödeme sayfasındaki bilgiler esas alınmalıdır; kullanılabilirlik ülkeye veya siparişe göre değişebilir. Revolut, AB/AEA ve Birleşik Krallık fatura adresleri için gösterilir; Jenny'nin banka havalesi seçeneği yalnızca Birleşik Krallık'ta geçerlidir.
 
+14 Aralık 2026'dan beri HiCity ayrıca Visa ve Mastercard kartları doğrudan kabul ediyor: **Visa / Mastercard** seçeneği, kripto adımı olmayan normal bir kart ödeme sayfasıdır. Earhive ve Jenny'deki kartlı ödemeler bir kripto ödeme geçidinden geçer ([neden](#credit-card)).
+
 HiCity'nin Alipay ödemeleri doğrudan satıcıya gider ve elle onaylanır; bu nedenle satıcı ödemeyi kontrol edene kadar siparişiniz beklemede kalır. Earhive ve Jenny'nin Alipay ödemeleri otomatik olarak onaylanır.
 
 HiCity'nin OnlyPay yöntemleri fatura ülkesine bağlıdır: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX ve Boleto (BR). Bu ülke seçenekleri HiCity'nin ödeme ekranından alınmıştır ve en son 29 Ekim 2026'da tamamlanmış ödemelerle karşılaştırılarak kontrol edilmiştir. Her sipariş için nihai kullanılabilirliği OnlyPay belirler. Birleşik Krallık'taki alıcılar ödeme ekranında Trustly'yi görür; ancak Birleşik Krallık ödemeleri tamamlanamadığından başka bir yöntem seçin. ABD, Kanada, Avustralya veya Fransa için OnlyPay seçeneği sunulmaz.
@@ -127,6 +129,8 @@ Kartınız çalışmıyorsa satıcıyla iletişime geçip farklı bir ödeme yö
 
 ::: details Kredi kartıyla ödeme yaparken neden bir kripto para sitesine yönlendiriliyorum?
 Güvenilir satıcılar, kredi kartı ödemelerini işleme almak için güvenli bir kripto para ödeme ağ geçidi kullanır. Kartınızla kripto para satın alınır ve bu para siparişinizi güvenli ve verimli bir şekilde tamamlamak için kullanılır.
+
+**HiCity** ayrıca **Visa ve Mastercard** kartları doğrudan kabul ediyor: ödeme sırasındaki **Visa / Mastercard** seçeneği, kripto adımı olmayan normal bir kart ödeme sayfasıdır.
 
 **Not: Bazı ödeme işlemcileri yerel düzenlemelere uymak için zaman zaman kimlik doğrulaması (KYC) isteyebilir; ancak bu her zaman gerekli değildir.**
 

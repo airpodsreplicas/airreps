@@ -5,7 +5,7 @@ faq:
   - q: ¿Qué métodos de pago aceptan los vendedores de confianza?
     a: 'Los vendedores de confianza aceptan tarjetas de crédito, Alipay, Revolut, Wise y Bitcoin. Todos los vendedores tienen tiendas en Weidian accesibles a través de agentes como ZentBuy. PayPal está disponible a veces en Earhive y HiCity, y el agente ZentBuy también lo acepta.'
   - q: ¿Por qué me redirigen a un sitio web de criptomonedas cuando pago con tarjeta de crédito?
-    a: 'Los vendedores de confianza usan una pasarela de pago cripto segura para procesar los pagos con tarjeta de crédito. Tu tarjeta compra cripto, lo que completa el pedido. ¿Prefieres un pago normal? Haz el pedido a través de ZentBuy — un agente que acepta PayPal y tarjetas de crédito/débito internacionales.'
+    a: 'Los vendedores de confianza usan una pasarela de pago cripto segura para procesar los pagos con tarjeta de crédito. Tu tarjeta compra cripto, lo que completa el pedido. ¿Prefieres un pago normal? Haz el pedido a través de ZentBuy — un agente que acepta PayPal y tarjetas de crédito/débito internacionales. HiCity también acepta Visa y Mastercard directamente en una página de tarjeta normal, sin paso por cripto.'
   - q: Nota Sobre Enlaces de Alibaba y Embalaje
     a: Apple toma medidas contra los enlaces de réplicas en AliExpress y Alibaba. Los pedidos a través de Alibaba siempre llegan con embalaje neutro (sin caja con el logotipo de Apple). Los sitios web directos de los vendedores y las tiendas en Weidian ofrecen más opciones de embalaje.
 ---
@@ -47,6 +47,8 @@ Los vendedores de confianza aceptan múltiples métodos de pago, incluidos Credi
 <span id="credit-card-note"></span>
 ::: details ¿Por qué me redirigen a un sitio de criptomonedas al pagar con tarjeta de crédito?
 Los vendedores de confianza utilizan una pasarela de pago cripto segura para procesar los pagos con Credit Card. Tu tarjeta se usa para comprar cripto, que luego se utiliza para completar tu pedido de forma segura y eficiente.
+
+**HiCity** también acepta **Visa y Mastercard** directamente: su opción **Visa / Mastercard** al pagar es una página de tarjeta normal, sin paso por cripto.
 
 **Nota: algunos procesadores de pago pueden solicitar ocasionalmente una comprobación de identidad (KYC) para cumplir con las regulaciones locales, aunque esto no siempre es necesario.**
 

@@ -5,7 +5,7 @@ faq:
   - q: Welche Zahlungsmethoden akzeptieren vertrauenswürdige Verkäufer?
     a: 'Vertrauenswürdige Verkäufer akzeptieren Kreditkarten, Alipay, Revolut, Wise und Bitcoin. Alle Verkäufer haben Weidian-Shops, die über Agenten wie ZentBuy zugänglich sind. PayPal ist bei Earhive und HiCity manchmal verfügbar, und der ZentBuy-Agent akzeptiert es ebenfalls.'
   - q: Warum werde ich beim Bezahlen mit Kreditkarte auf eine Krypto-Webseite weitergeleitet?
-    a: 'Vertrauenswürdige Verkäufer nutzen ein sicheres Krypto-Zahlungs-Gateway, um Kreditkartenzahlungen abzuwickeln. Ihre Karte kauft Krypto, womit die Bestellung abgeschlossen wird. Lieber ganz normal bezahlen? Bestellen Sie über ZentBuy — einen Agenten, der PayPal und internationale Kredit-/Debitkarten akzeptiert.'
+    a: 'Vertrauenswürdige Verkäufer nutzen ein sicheres Krypto-Zahlungs-Gateway, um Kreditkartenzahlungen abzuwickeln. Ihre Karte kauft Krypto, womit die Bestellung abgeschlossen wird. Lieber ganz normal bezahlen? Bestellen Sie über ZentBuy — einen Agenten, der PayPal und internationale Kredit-/Debitkarten akzeptiert. HiCity akzeptiert außerdem Visa und Mastercard direkt auf einer regulären Kartenseite ohne Krypto-Schritt.'
   - q: Hinweis zu Alibaba-Links und Verpackung
     a: Apple geht gegen Replica-Links auf AliExpress und Alibaba vor. Bestellungen über Alibaba werden stets in neutraler Verpackung geliefert (kein Apple-Logo-Karton). Die direkten Webseiten der Verkäufer und Weidian-Shops bieten mehr Verpackungsoptionen.
 ---
@@ -47,6 +47,8 @@ Vertrauenswürdige Verkäufer akzeptieren mehrere Zahlungsmethoden, darunter Kre
 <span id="credit-card-note"></span>
 ::: details Warum werde ich beim Bezahlen mit Kreditkarte auf eine Krypto-Website weitergeleitet?
 Vertrauenswürdige Verkäufer verwenden ein sicheres Krypto-Zahlungsgateway, um Kreditkartenzahlungen zu verarbeiten. Ihre Karte wird verwendet, um Krypto zu kaufen, das dann zur sicheren und effizienten Abwicklung Ihrer Bestellung verwendet wird.
+
+**HiCity** akzeptiert außerdem **Visa und Mastercard** direkt: Die Option **Visa / Mastercard** im Bezahlvorgang ist eine reguläre Kartenseite ohne Krypto-Schritt.
 
 **Hinweis: Manche Zahlungsdienstleister können gelegentlich eine Identitätsprüfung (KYC) anfordern, um lokale Vorschriften einzuhalten, obwohl dies nicht immer erforderlich ist.**
 

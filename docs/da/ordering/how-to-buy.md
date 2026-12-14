@@ -5,7 +5,7 @@ faq:
   - q: Hvilke betalingsmetoder accepterer betroede sælgere?
     a: 'Betroede sælgere accepterer Kreditkort, Alipay, Revolut, Wise og Bitcoin. Alle sælgere har Weidian-butikker, der kan tilgås gennem agenter som ZentBuy. PayPal er nogle gange tilgængelig hos Earhive og HiCity, og ZentBuy-agenten accepterer det også.'
   - q: 'Hvorfor bliver jeg omdirigeret til et krypto-websted, når jeg betaler med Kreditkort?'
-    a: 'Betroede sælgere bruger en sikker krypto-betalingsgateway til at behandle Kreditkortbetalinger. Dit kort køber krypto, hvilket fuldfører ordren. Vil du hellere betale på almindelig vis? Bestil gennem ZentBuy — en agent, der accepterer PayPal og internationale kredit-/debetkort.'
+    a: 'Betroede sælgere bruger en sikker krypto-betalingsgateway til at behandle Kreditkortbetalinger. Dit kort køber krypto, hvilket fuldfører ordren. Vil du hellere betale på almindelig vis? Bestil gennem ZentBuy — en agent, der accepterer PayPal og internationale kredit-/debetkort. HiCity tager også imod Visa og Mastercard direkte på en almindelig kortside uden krypto-trin.'
   - q: Bemærkning om Alibaba-links og emballage
     a: Apple går hårdt ind mod links til kopivarer på AliExpress og Alibaba. Ordrer via Alibaba leveres altid i neutral emballage (ingen Apple-logoæske). Sælgeres direkte hjemmesider og Weidian-butikker tilbyder flere emballagemuligheder.
 ---
@@ -47,6 +47,8 @@ Betroede sælgere accepterer flere betalingsmetoder, herunder kreditkort, Alipay
 <span id="credit-card-note"></span>
 ::: details Hvorfor bliver jeg omdirigeret til en crypto-hjemmeside, når jeg betaler med kreditkort?
 Betroede sælgere bruger en sikker crypto-betalingsgateway til at behandle kreditkortbetalinger. Dit kort bruges til at købe crypto, som derefter bruges til at færdiggøre din ordre sikkert og effektivt.
+
+**HiCity** tager også imod **Visa og Mastercard** direkte: muligheden **Visa / Mastercard** ved betalingen er en almindelig kortside uden krypto-trin.
 
 **Bemærk:** Nogle betalingsudbydere kan lejlighedsvis bede om en ID-kontrol (KYC) for at overholde lokale regler, selvom dette ikke altid er påkrævet.
 

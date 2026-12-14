@@ -13,7 +13,7 @@ faq:
   - q: Moja karta nie działa. Co zrobić?
     a: 'Skontaktuj się ze sprzedawcą i zapytaj o alternatywne metody płatności. Niektóre metody, takie jak Wise, nie zapewniają ochrony kupującego. Możesz też spróbować użyć innej karty lub kupić produkt u innego sprzedawcy.'
   - q: Dlaczego podczas płatności kartą kredytową przekierowuje mnie na stronę z kryptowalutami?
-    a: 'Zaufani sprzedawcy korzystają z bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Twoja karta kupuje kryptowalutę, która służy do sfinalizowania zamówienia. Wolisz standardową płatność? Złóż zamówienie przez ZentBuy, pośrednika akceptującego PayPal oraz międzynarodowe karty kredytowe i debetowe.'
+    a: 'Zaufani sprzedawcy korzystają z bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Twoja karta kupuje kryptowalutę, która służy do sfinalizowania zamówienia. Wolisz standardową płatność? Złóż zamówienie przez ZentBuy, pośrednika akceptującego PayPal oraz międzynarodowe karty kredytowe i debetowe. HiCity przyjmuje też Visa i Mastercard bezpośrednio, na zwykłej stronie płatności kartą, bez kroku z kryptowalutami.'
 ---
 # Gdzie kupić repliki AirPods
 
@@ -83,6 +83,8 @@ Wszyscy zaufani sprzedawcy akceptują różne metody płatności, aby ułatwić 
 
 Dostępność bramek płatniczych u każdego sprzedawcy sprawdzono ostatnio 26 listopada 2026 r. Decydujące informacje znajdziesz w kasie sprzedawcy; aktualna dostępność może zależeć od kraju lub zamówienia. Revolut jest dostępny dla adresów rozliczeniowych w UE/EOG i UK, a przelew bankowy u Jenny jest dostępny wyłącznie w UK.
 
+Od 14 grudnia 2026 r. HiCity przyjmuje też Visa i Mastercard bezpośrednio: opcja **Visa / Mastercard** to zwykła strona płatności kartą, bez kroku z kryptowalutami. Płatności kartą w Earhive i Jenny przechodzą przez bramkę płatności kryptowalutowych ([dlaczego](#credit-card)).
+
 Płatności Alipay w HiCity trafiają bezpośrednio do sprzedawcy i są potwierdzane ręcznie, więc zamówienie pozostaje wstrzymane do czasu sprawdzenia płatności przez sprzedawcę. Płatności Alipay w Earhive i Jenny są potwierdzane automatycznie.
 
 Metody płatności OnlyPay w HiCity zależą od kraju rozliczeniowego: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX i Boleto (BR). Te opcje krajowe pochodzą z kasy HiCity i ostatnio zostały zweryfikowane na podstawie zrealizowanych płatności 29 października 2026 r. OnlyPay potwierdza ostateczną dostępność dla każdego zamówienia. Kupujący z UK widzą Trustly w kasie, ale płatności z UK nie są realizowane, więc należy wybrać inną metodę. OnlyPay nie jest dostępny w USA, Kanadzie, Australii ani Francji.
@@ -127,6 +129,8 @@ Jeśli Twoja karta nie działa, skontaktuj się ze sprzedawcą i zapytaj, czy za
 
 ::: details Dlaczego podczas płatności kartą kredytową przekierowuje mnie do strony z kryptowalutami?
 Zaufani sprzedawcy korzystają z bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Karta służy do zakupu kryptowaluty, która następnie jest wykorzystywana do bezpiecznej i sprawnej realizacji zamówienia.
+
+**HiCity** przyjmuje też **Visa i Mastercard** bezpośrednio: opcja **Visa / Mastercard** przy płatności to zwykła strona płatności kartą, bez kroku z kryptowalutami.
 
 **Uwaga: Niektóre podmioty przetwarzające płatności mogą czasami poprosić o weryfikację tożsamości (KYC) w celu spełnienia lokalnych wymogów prawnych, choć nie zawsze jest to wymagane.**
 

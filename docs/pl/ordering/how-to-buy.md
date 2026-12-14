@@ -5,7 +5,7 @@ faq:
   - q: Jakie metody płatności akceptują zaufani sprzedawcy?
     a: 'Zaufani sprzedawcy akceptują karty kredytowe, Alipay, Revolut, Wise i Bitcoin. Wszyscy sprzedawcy mają sklepy Weidian dostępne przez agentów takich jak ZentBuy. PayPal jest czasami dostępny w Earhive i HiCity, a agent ZentBuy również go akceptuje.'
   - q: Dlaczego jestem przekierowywany na stronę kryptowalutową przy płatności kartą kredytową?
-    a: 'Zaufani sprzedawcy używają bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Twoja karta kupuje kryptowaluty, które finalizują zamówienie. Wolisz zwykłą płatność? Zamów przez ZentBuy — agenta, który przyjmuje PayPal oraz międzynarodowe karty kredytowe i debetowe.'
+    a: 'Zaufani sprzedawcy używają bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Twoja karta kupuje kryptowaluty, które finalizują zamówienie. Wolisz zwykłą płatność? Zamów przez ZentBuy — agenta, który przyjmuje PayPal oraz międzynarodowe karty kredytowe i debetowe. HiCity przyjmuje też Visa i Mastercard bezpośrednio, na zwykłej stronie płatności kartą, bez kroku z kryptowalutami.'
   - q: Uwaga dotycząca linków na Alibaba i opakowań
     a: Apple zwalcza linki do replik na AliExpress i Alibaba. Zamówienia przez Alibaba zawsze przychodzą w neutralnym opakowaniu (bez pudełka z logo Apple). Bezpośrednie strony sprzedawców i sklepy Weidian oferują więcej opcji opakowań.
 ---
@@ -47,6 +47,8 @@ Zaufani sprzedawcy akceptują wiele metod płatności, w tym karty kredytowe, Al
 <span id="credit-card-note"></span>
 ::: details Dlaczego jestem przekierowywany na stronę z kryptowalutami podczas płatności kartą kredytową?
 Zaufani sprzedawcy używają bezpiecznej bramki płatniczej do kryptowalut do przetwarzania płatności kartą kredytową. Twoja karta jest używana do zakupu kryptowalut, które następnie są używane do sfinalizowania zamówienia w bezpieczny i efektywny sposób.
+
+**HiCity** przyjmuje też **Visa i Mastercard** bezpośrednio: opcja **Visa / Mastercard** przy płatności to zwykła strona płatności kartą, bez kroku z kryptowalutami.
 
 **Uwaga: niektórzy dostawcy płatności mogą czasami poprosić o weryfikację tożsamości (KYC), aby spełnić lokalne przepisy, choć nie zawsze jest to wymagane.**
 

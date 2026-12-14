@@ -13,7 +13,7 @@ faq:
   - q: "My card is not working. What should I do?"
     a: "Contact the seller to ask about alternative payment methods. Some methods like Wise do not offer buyer protection. You can also try a different card or purchase from a different seller."
   - q: "Why am I redirected to a crypto website when paying via Credit Card?"
-    a: "Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card buys crypto, which completes the order. Prefer a regular checkout? Order through ZentBuy, an agent that accepts PayPal and international credit/debit cards."
+    a: "Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card buys crypto, which completes the order. Prefer a regular checkout? Order through ZentBuy, an agent that accepts PayPal and international credit/debit cards. HiCity also takes Visa and Mastercard directly on a regular card page, with no crypto step."
 ---
 
 # Where to Buy AirPods Replicas
@@ -84,6 +84,8 @@ All trusted sellers accept multiple payment methods for your convenience:
 
 Each seller's enabled payment gateways were last checked on 26 November 2026. The seller's checkout is authoritative, and current availability can change by country or order. Revolut is shown for EU/EEA and UK billing addresses, and Jenny's bank transfer option is UK-only.
 
+Since 14 December 2026, HiCity also takes Visa and Mastercard directly: its **Visa / Mastercard** option is a regular card page with no crypto step. Card payments at Earhive and Jenny go through a crypto payment gateway ([why](#credit-card)).
+
 HiCity's Alipay payments go straight to the seller and are confirmed by hand, so your order stays on hold until the seller checks the payment. Earhive's and Jenny's Alipay payments are confirmed automatically.
 
 HiCity's OnlyPay methods depend on the billing country: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX and Boleto (BR). These country options come from HiCity's cashier and were last checked against completed payments on 29 October 2026. OnlyPay confirms final availability for each order. UK buyers see Trustly in the cashier, but UK payments don't go through, so choose another method there. No OnlyPay option is offered for the US, Canada, Australia or France.
@@ -128,6 +130,8 @@ If your card is not working, you should contact the seller and ask if they will 
 
 ::: details Why am I redirected to a crypto website when paying via Credit Card?
 Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card is used to buy crypto, which is then used to complete your order safely and efficiently.
+
+**HiCity** also takes **Visa and Mastercard** directly: its **Visa / Mastercard** option at checkout is a regular card page, with no crypto step.
 
 **Note: Some payment processors may occasionally prompt for an ID check (KYC) to comply with local regulations, though this is not always required.**
 
