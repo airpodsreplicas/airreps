@@ -5,7 +5,7 @@ faq:
   - q: Quais métodos de pagamento os vendedores confiáveis aceitam?
     a: 'Vendedores confiáveis aceitam Cartões de Crédito, Alipay, Revolut, Wise e Bitcoin. Todos os vendedores têm lojas Weidian acessíveis através de agentes como ZentBuy. PayPal às vezes está disponível na Earhive e na HiCity, e o agente ZentBuy também o aceita.'
   - q: Por que sou redirecionado para um site de cripto ao pagar com Cartão de Crédito?
-    a: 'Vendedores confiáveis usam um gateway de pagamento cripto seguro para processar pagamentos com Cartão de Crédito. Seu cartão compra criptomoeda, que conclui o pedido. Prefere um pagamento comum? Peça pelo ZentBuy — um agente que aceita PayPal e cartões de crédito/débito internacionais.'
+    a: 'Vendedores confiáveis usam um gateway de pagamento cripto seguro para processar pagamentos com Cartão de Crédito. Seu cartão compra criptomoeda, que conclui o pedido. Prefere um pagamento comum? Peça pelo ZentBuy — um agente que aceita PayPal e cartões de crédito/débito internacionais. A HiCity também aceita Visa e Mastercard diretamente, em uma página de cartão normal, sem etapa de cripto.'
   - q: Nota sobre links do Alibaba e embalagem
     a: A Apple reprime links de réplicas no AliExpress e no Alibaba. Pedidos feitos pelo Alibaba sempre vêm com embalagem neutra (sem caixa com logotipo da Apple). Os sites diretos dos vendedores e as lojas Weidian oferecem mais opções de embalagem.
 ---
@@ -47,6 +47,8 @@ Os vendedores confiáveis aceitam múltiplos métodos de pagamento, incluindo Ca
 <span id="credit-card-note"></span>
 ::: details Por que sou redirecionado para um site de cripto ao pagar com Cartão de crédito?
 Vendedores confiáveis usam um gateway de pagamento cripto seguro para processar pagamentos com Cartão de crédito. Seu cartão é usado para comprar cripto, que então é usada para completar seu pedido de forma segura e eficiente.
+
+A **HiCity** também aceita **Visa e Mastercard** diretamente: a opção **Visa / Mastercard** no checkout é uma página de cartão normal, sem etapa de cripto.
 
 **Nota: Alguns processadores de pagamento podem ocasionalmente solicitar verificação de identidade (KYC) para cumprir regulamentos locais, embora isso nem sempre seja necessário.**
 

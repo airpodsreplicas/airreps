@@ -5,7 +5,7 @@ faq:
   - q: Quelles méthodes de paiement les vendeurs fiables acceptent-ils ?
     a: 'Les vendeurs fiables acceptent les cartes de crédit, Alipay, Revolut, Wise et Bitcoin. Tous les vendeurs ont des boutiques Weidian accessibles via des agents comme ZentBuy. PayPal est parfois disponible chez Earhive et HiCity, et l''agent ZentBuy l''accepte également.'
   - q: Pourquoi suis-je redirigé vers un site crypto lorsque je paie par carte de crédit ?
-    a: 'Les vendeurs fiables utilisent une passerelle de paiement crypto sécurisée pour traiter les paiements par carte de crédit. Votre carte achète des crypto-monnaies, ce qui complète la commande. Vous préférez un paiement classique ? Commandez via ZentBuy — un agent qui accepte PayPal et les cartes de crédit/débit internationales.'
+    a: 'Les vendeurs fiables utilisent une passerelle de paiement crypto sécurisée pour traiter les paiements par carte de crédit. Votre carte achète des crypto-monnaies, ce qui complète la commande. Vous préférez un paiement classique ? Commandez via ZentBuy — un agent qui accepte PayPal et les cartes de crédit/débit internationales. HiCity accepte aussi Visa et Mastercard directement, sur une page de carte classique, sans étape crypto.'
   - q: Remarque sur les liens Alibaba et l'emballage
     a: Apple réprime les liens vers des répliques sur AliExpress et Alibaba. Les commandes via Alibaba sont toujours livrées dans un emballage neutre (pas de boîte avec le logo Apple). Les sites directs des vendeurs et les boutiques Weidian offrent plus d'options d'emballage.
 ---
@@ -47,6 +47,8 @@ Les vendeurs de confiance acceptent plusieurs moyens de paiement, notamment les 
 <span id="credit-card-note"></span>
 ::: details Pourquoi suis-je redirigé vers un site crypto lorsque je paie par carte de crédit ?
 Les vendeurs de confiance utilisent une passerelle de paiement crypto sécurisée pour traiter les paiements par carte bancaire. Votre carte est utilisée pour acheter des cryptos, qui servent ensuite à finaliser votre commande de manière sûre et efficace.
+
+**HiCity** accepte aussi **Visa et Mastercard** directement : son option **Visa / Mastercard** au paiement ouvre une page de carte classique, sans étape crypto.
 
 **Remarque : certains processeurs de paiement peuvent occasionnellement demander une vérification d'identité (KYC) pour se conformer aux régulations locales, bien que cela ne soit pas toujours requis.**
 

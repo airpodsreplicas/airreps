@@ -5,7 +5,7 @@ faq:
   - q: "What payment methods do trusted sellers accept?"
     a: "Trusted sellers accept Credit Cards, Alipay, Revolut, Wise, and Bitcoin. All sellers have Weidian storefronts accessible through agents like ZentBuy. PayPal is sometimes available at Earhive and HiCity, and the ZentBuy agent also accepts it."
   - q: "Why am I redirected to a crypto website when paying via Credit Card?"
-    a: "Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card buys crypto, which completes the order. Prefer a regular checkout? Order through ZentBuy — an agent that accepts PayPal and international credit/debit cards."
+    a: "Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card buys crypto, which completes the order. Prefer a regular checkout? Order through ZentBuy — an agent that accepts PayPal and international credit/debit cards. HiCity also takes Visa and Mastercard directly on a regular card page, with no crypto step."
   - q: "Note on Alibaba links and packaging"
     a: "Apple cracks down on replica links on AliExpress and Alibaba. Orders through Alibaba always come with neutral packaging (no Apple logo box). Sellers' direct websites and Weidian stores offer more packaging options."
 ---
@@ -32,7 +32,7 @@ Payments via Wise require manual review by the seller, which can take up to 24 h
 
 - **Box choice & customs risk:** Choose a **no-logo** or **double/decoy box** rather than a bare Apple-logo box. The "with Apple box" option carries a higher risk of the package being seized at customs, and you may not receive a refund if it is. When you pick the Apple box option on a trusted seller's website, they ship it inside a decoy outer box; orders placed through Alibaba always ship in a neutral, no-logo box. See the [packaging guide](/introduction/packaging) for photos.
 - **No-KYC payment option:** Direct credit card gateways occasionally prompt for an ID check (KYC). To avoid KYC, pay with [Alipay](#paying-with-alipay).
-- **Regular PayPal or card checkout:** If you would rather not use the sellers' crypto card gateway, order through [ZentBuy](/ordering/zentbuy), which accepts PayPal and international credit/debit cards.
+- **Regular PayPal or card checkout:** If you would rather not use the sellers' crypto card gateway, order through [ZentBuy](/ordering/zentbuy), which accepts PayPal and international credit/debit cards. HiCity also takes Visa and Mastercard directly on a regular card page, with no crypto step.
 - **EU VAT & customs declarations:** Our trusted sellers take care of VAT/taxes beforehand for European buyers, so you won't have to pay VAT when the package arrives in the EU. On direct seller websites like HiCity and Jenny, customs declarations and decoy packaging are handled automatically. For the full customs breakdown, read [AirPods Replica Customs and VAT](/articles/airpods-replica-customs-and-vat).
 
 ## Paying with Alipay
@@ -53,6 +53,8 @@ Trusted sellers accept multiple payment methods including Credit Cards, Alipay, 
 <span id="credit-card-note"></span>
 ::: details Why am I redirected to a crypto website when paying via Credit Card?
 Trusted sellers use a secure crypto payment gateway to process Credit Card payments. Your card is used to buy crypto, which is then used to complete your order safely and efficiently.
+
+**HiCity** also takes **Visa and Mastercard** directly: its **Visa / Mastercard** option at checkout is a regular card page, with no crypto step.
 
 **Note: Some payment processors may occasionally prompt for an ID check (KYC) to comply with local regulations, though this is not always required.**
 

@@ -410,7 +410,7 @@ Paying with Alipay: All three trusted sellers accept Alipay for easy card paymen
 
 FAQ:
 - What payment methods do trusted sellers accept? Credit/Debit Card, Alipay, Revolut (EU/EEA & UK), Wise, Cash App (Lightning), Bitcoin/Crypto. PayPal is sometimes available at Earhive and HiCity, not Jenny. Bank Transfer is available at Earhive, and UK-only at Jenny. All three have Weidian storefronts via ZentBuy (which accepts PayPal and international credit/debit cards).
-- Why am I redirected to a crypto website when paying via Credit Card? Direct seller card checkouts use crypto payment gateways that may prompt for KYC. Alternative: pay with Alipay to avoid KYC, or order through ZentBuy (https://airreps.link/zentbuy), which takes PayPal and international credit/debit cards.
+- Why am I redirected to a crypto website when paying via Credit Card? Most direct seller card checkouts use crypto payment gateways that may prompt for KYC. HiCity also takes Visa and Mastercard directly on a regular card page (its Visa / Mastercard option), with no crypto step. Alternative: pay with Alipay to avoid KYC, or order through ZentBuy (https://airreps.link/zentbuy), which takes PayPal and international credit/debit cards.
 - Note on Alibaba: Orders through Alibaba always ship in a neutral No-Logo box.
 
 ---
@@ -450,6 +450,8 @@ Boleto                  No        Yes       No
 PayU                    No        Yes       No
 Bancontact              No        Yes       No
 EPS                     No        Yes       No
+
+Since 14 December 2026, HiCity also takes Visa and Mastercard directly: its Visa / Mastercard option is a regular card page with no crypto step. Card payments at Earhive and Jenny go through a crypto payment gateway.
 
 HiCity's Alipay payments go straight to the seller and are confirmed manually, so your order stays on hold until the seller verifies payment. Earhive's and Jenny's Alipay payments confirm automatically.
 

@@ -13,7 +13,7 @@ faq:
   - q: Meu cartão não está funcionando. O que devo fazer?
     a: 'Entre em contato com o vendedor para perguntar sobre métodos de pagamento alternativos. Alguns métodos, como o Wise, não oferecem proteção ao comprador. Você também pode tentar outro cartão ou comprar de outro vendedor.'
   - q: Por que sou redirecionado para um site de criptomoedas ao pagar com cartão de crédito?
-    a: 'Vendedores confiáveis usam um gateway seguro de pagamento em criptomoedas para processar pagamentos com cartão de crédito. Seu cartão compra criptomoedas, que concluem o pedido. Prefere um checkout convencional? Faça o pedido pelo ZentBuy, um agente que aceita PayPal e cartões de crédito/débito internacionais.'
+    a: 'Vendedores confiáveis usam um gateway seguro de pagamento em criptomoedas para processar pagamentos com cartão de crédito. Seu cartão compra criptomoedas, que concluem o pedido. Prefere um checkout convencional? Faça o pedido pelo ZentBuy, um agente que aceita PayPal e cartões de crédito/débito internacionais. A HiCity também aceita Visa e Mastercard diretamente, em uma página de cartão normal, sem etapa de cripto.'
 ---
 # Onde comprar réplicas de AirPods
 
@@ -83,6 +83,8 @@ Todos os vendedores confiáveis aceitam várias formas de pagamento para sua con
 
 As opções de pagamento ativadas de cada vendedor foram verificadas pela última vez em 26 de novembro de 2026. As informações exibidas no checkout do vendedor são definitivas, e a disponibilidade atual pode variar conforme o país ou o pedido. O Revolut está disponível para endereços de cobrança na UE/EEE e no Reino Unido, e a opção de transferência bancária da Jenny está disponível somente no Reino Unido.
 
+Desde 14 de dezembro de 2026, a HiCity também aceita Visa e Mastercard diretamente: a opção **Visa / Mastercard** é uma página de cartão normal, sem etapa de cripto. Os pagamentos com cartão na Earhive e na Jenny passam por um gateway de pagamento em cripto ([por quê](#credit-card)).
+
 Os pagamentos via Alipay da HiCity vão diretamente para o vendedor e são confirmados manualmente, por isso seu pedido fica retido até que o vendedor verifique o pagamento. Os pagamentos via Alipay da Earhive e da Jenny são confirmados automaticamente.
 
 As formas de pagamento do OnlyPay da HiCity dependem do país de cobrança: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX e Boleto (BR). Essas opções por país são fornecidas pelo caixa da HiCity e foram verificadas pela última vez com base em pagamentos concluídos em 29 de outubro de 2026. O OnlyPay confirma a disponibilidade final para cada pedido. Os compradores do Reino Unido veem o Trustly no caixa, mas os pagamentos do Reino Unido não são processados; portanto, escolha outra forma de pagamento. Nenhuma opção do OnlyPay é oferecida para os EUA, Canadá, Austrália ou França.
@@ -127,6 +129,8 @@ Se o seu cartão não estiver funcionando, entre em contato com o vendedor e per
 
 ::: details Por que sou redirecionado para um site de criptomoedas ao pagar com cartão de crédito?
 Os vendedores confiáveis usam um gateway seguro de pagamento em criptomoedas para processar pagamentos com cartão de crédito. Seu cartão é usado para comprar criptomoedas, que então são usadas para concluir seu pedido de forma segura e eficiente.
+
+A **HiCity** também aceita **Visa e Mastercard** diretamente: a opção **Visa / Mastercard** no checkout é uma página de cartão normal, sem etapa de cripto.
 
 **Observação: alguns processadores de pagamento podem ocasionalmente solicitar uma verificação de identidade (KYC) para cumprir as regulamentações locais, embora isso nem sempre seja necessário.**
 
