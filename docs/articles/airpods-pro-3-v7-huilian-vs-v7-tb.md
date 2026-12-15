@@ -71,7 +71,7 @@ Because both V7 builds now support Live Translation and iCloud Connect, the real
 
 ## Difference 4: the app and firmware updates
 
-Both builds work in **[AirReps Studio](https://studio.airpodsreplicas.com)** straight from Chrome or Edge on desktop (Mac, Windows, or Linux) with zero app installs. On mobile:
+Both builds work in **[AirReps Studio](https://studio.airpodsreplicas.com)** straight from Chrome or Edge on a computer (Mac, Windows, or Linux) with zero app installs. The V7 TB also works in Studio on Android (Chrome) and on iPhone ([Bluefy](/articles/airreps-studio#on-iphone-or-ipad)). The stock mobile apps are:
 
 - **V7 Huilian → StarFun.** Huilian chipsets, including the 377H3, use StarFun for EQ and firmware updates on Android and the iOS App Store. See the [StarFun guide](/articles/starfun-app-guide).
 - **V7 TB → FlyCC.** TigerBuilder models use [FlyCC](/useful-apps#tigerbuilder) on Android and the iOS App Store. See the [FlyCC guide](/articles/flycc-app-guide).
@@ -140,5 +140,5 @@ After a stock firmware update in the FlyCC app, the V7 TB's iOS popup and serial
 :::
 
 ::: details Which app does each V7 build use?
-On desktop (Mac, Windows, Linux), both builds work in **[AirReps Studio](https://studio.airpodsreplicas.com)** right in Chrome or Edge with zero installs. On mobile, the V7 Huilian uses StarFun and the V7 TB uses FlyCC — both are on Android and the iOS App Store. Download links are on [Useful Apps](/useful-apps).
+On desktop (Mac, Windows, Linux), both builds work in **[AirReps Studio](https://studio.airpodsreplicas.com)** right in Chrome or Edge with zero installs. The V7 TB also works in Studio on Android (Chrome) and on iPhone ([Bluefy](/articles/airreps-studio#on-iphone-or-ipad)). For the stock apps, the V7 Huilian uses StarFun and the V7 TB uses FlyCC — both are on Android and the iOS App Store. Download links are on [Useful Apps](/useful-apps).
 :::
