@@ -30,7 +30,7 @@ hero:
 features:
   - icon: 🎛️
     title: AirReps Studio
-    details: Full FlyCC, StarFun & BullSuper parity in your browser on Windows, Mac, Android & iPhone (HR needs a computer) — Ultra firmware, 10-band EQ & SLEQ flash save, Sound Check Lab, ANC scenes & gestures, zero installs.
+    details: Full FlyCC, StarFun & BullSuper parity in Chrome or Edge on Windows & Mac, plus Android & iPhone for TigerBuilder — Ultra firmware, 10-band EQ & SLEQ flash save, Sound Check Lab, ANC scenes & gestures, zero installs.
     link: https://studio.airpodsreplicas.com
     linkText: Open AirReps Studio
   - icon: 🤝
