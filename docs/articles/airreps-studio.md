@@ -1,6 +1,6 @@
 ---
 title: "AirReps Studio: Free Browser App for AirPods Replicas"
-description: "Use AirReps Studio v1.5.0 in Chrome or Edge as a free FlyCC, StarFun & BullSuper alternative on PC, Mac, Android and iPhone — flash ULTRA v1.5.0 for real Apple iCloud Connect on Pro 3 V7 TB & Pro 2 V5.3 TB, 10-band EQ & ANC."
+description: "Use AirReps Studio v1.5.0 in Chrome or Edge (Bluefy on iPhone) as a free FlyCC, StarFun & BullSuper alternative on PC, Mac, Android and iPhone — flash ULTRA v1.5.0 for real Apple iCloud Connect on Pro 3 V7 TB & Pro 2 V5.3 TB, 10-band EQ & ANC."
 category: "Using your reps"
 order: 1
 ---
@@ -10,7 +10,7 @@ order: 1
 ![AirReps Studio — Your AirReps, fully unlocked](/images/airreps-studio/banner.png)
 
 ::: tip Launch AirReps Studio v1.5.0 — Real Apple iCloud Connect for TigerBuilder, Free & Zero Installs
-Skip sideloading APKs or switching between separate phone apps. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.5.0`) connects directly to **TigerBuilder (Airoha)**, **Huilian**, and **HR** AirPods replicas in **Chrome or Edge** on Windows, Mac and Android, or in the free **Bluefy** browser on iPhone and iPad — bringing **real Apple iCloud Connect (`MagicPairing CID 0x0030`)** to **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) and **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), 100% locally in your browser with open-source code on **[GitHub](https://github.com/airpodsreplicas/airreps-studio)**.
+Skip sideloading APKs or switching between separate phone apps. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.5.0`) connects directly to **TigerBuilder (Airoha)**, **Huilian**, and **HR** AirPods replicas in **Chrome or Edge** on Windows, Mac and Android, or in the free **Bluefy** browser on iPhone and iPad (HR buds need a computer) — bringing **real Apple iCloud Connect (`MagicPairing CID 0x0030`)** to **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) and **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), 100% locally in your browser with open-source code on **[GitHub](https://github.com/airpodsreplicas/airreps-studio)**.
 :::
 
 <p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Open AirReps Studio →</a></p>
@@ -170,7 +170,7 @@ Yes. AirReps Studio is 100% free, MIT-licensed open-source software maintained b
 :::
 
 ::: details Does AirReps Studio work on Mac, Windows, Linux, Android, and iPhone?
-Yes. On **Windows, Mac and Linux**, use **Chrome** or **Edge**: everything works, including firmware flashing. On **Android**, use **Chrome**: it connects over Bluetooth LE for settings, EQ and flashing. On **iPhone and iPad**, use the free **[Bluefy](https://apps.apple.com/app/id1492822055)** browser: connect, EQ, ANC and controls work (tested on AirPods Pro 3 V7 TB). Safari, Chrome and Firefox on iOS can't connect. For HR (BullSuper) buds and for firmware flashing, use a computer. The EQ designer, Sound Check Lab and firmware catalog work in any modern browser. See [Works on every platform](#works-on-every-platform).
+Yes. On **Windows, Mac and Linux**, use **Chrome** or **Edge**: everything works, including firmware flashing. On **Android**, use **Chrome**: it connects over Bluetooth LE for settings, EQ and flashing. On **iPhone and iPad**, use the free **[Bluefy](https://apps.apple.com/app/id1492822055)** browser: connect, EQ, ANC and controls work (tested on AirPods Pro 3 V7 TB). Safari, Chrome and Firefox on iOS can't connect. HR (BullSuper) buds need a computer on every platform, and on iPhone you flash firmware from a computer too. The EQ designer, Sound Check Lab and firmware catalog work in any modern browser. See [Works on every platform](#works-on-every-platform).
 :::
 
 ::: details Does AirReps Studio replace FlyCC, StarFun, and BullSuper?
