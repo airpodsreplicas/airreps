@@ -1,6 +1,6 @@
 ---
 title: "AirReps Studio: Free Browser App for AirPods Replicas"
-description: "Use AirReps Studio v1.5.0 in Chrome or Edge as a free FlyCC, StarFun & BullSuper alternative on PC and Mac — flash ULTRA v1.5.0 for real Apple iCloud Connect on Pro 3 V7 TB & Pro 2 V5.3 TB, 10-band EQ & ANC."
+description: "Use AirReps Studio v1.5.0 in Chrome or Edge (Bluefy on iPhone) as a free FlyCC, StarFun & BullSuper alternative on PC, Mac, Android and iPhone — flash ULTRA v1.5.0 (from a computer or Android) for real Apple iCloud Connect on Pro 3 V7 TB & Pro 2 V5.3 TB, 10-band EQ & ANC."
 category: "Using your reps"
 order: 1
 ---
@@ -10,16 +10,35 @@ order: 1
 ![AirReps Studio — Your AirReps, fully unlocked](/images/airreps-studio/banner.png)
 
 ::: tip Launch AirReps Studio v1.5.0 — Real Apple iCloud Connect for TigerBuilder, Free & Zero Installs
-Skip sideloading APKs or switching between separate phone apps. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.5.0`) connects directly to **TigerBuilder (Airoha)**, **Huilian**, and **HR** AirPods replicas inside desktop **Chrome or Edge** — bringing **real Apple iCloud Connect (`MagicPairing CID 0x0030`)** to **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) and **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), 100% locally in your browser with open-source code on **[GitHub](https://github.com/airpodsreplicas/airreps-studio)**.
+Skip sideloading APKs or switching between separate phone apps. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.5.0`) connects directly to **TigerBuilder (Airoha)**, **Huilian**, and **HR** AirPods replicas in **Chrome or Edge** on Windows and Mac. On phones, it runs in **Chrome** on Android and the free **Bluefy** browser on iPhone and iPad for TigerBuilder (Huilian on phones is untested; HR buds need a computer) — bringing **real Apple iCloud Connect (`MagicPairing CID 0x0030`)** to **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) and **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), 100% locally in your browser with open-source code on **[GitHub](https://github.com/airpodsreplicas/airreps-studio)**.
 :::
 
 <p><a class="app-download" href="https://studio.airpodsreplicas.com" target="_blank" rel="noreferrer">Open AirReps Studio →</a></p>
 
-> **Quick Answer:** **AirReps Studio `v1.5.0`** ([studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)) is a free, open-source web companion app for **Mac, Windows, and Linux** (Chrome or Edge) that delivers **full feature parity** with **FlyCC** (TigerBuilder), **StarFun** (Huilian), and **BullSuper** (HR) — with zero installs. In **`v1.5.0`**, it introduces **real Apple iCloud Connect (`MagicPairing CID 0x0030` with AES-SIV, L/R bud AWS sync, and BLE RPA rotation)** for **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) and **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), **on-bud `0x0431` SHA-256 verification**, **15% gentler padded zero-cutoff 48 kHz AirPods Pro chimes**, explicit **`.v1.5.0` revision tags**, and a **BLE GATT (Beta) fallback** for macOS AB1562AE — alongside persistent **10-band live EQ**, the **Acoustic Sound Check Lab**, ANC scenes & strength sliders, 3×3 Hearing Assistance, AirPods Max controls, stem remappers, head gestures, live charging rings, and one-click iOS popup/serial restore.
+> **Quick Answer:** **AirReps Studio `v1.5.0`** ([studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)) is a free, open-source web companion app for **Windows, Mac, Linux, Android, and iPhone/iPad** (Chrome or Edge; Bluefy on iPhone) that delivers, on a computer, **full feature parity** with **FlyCC** (TigerBuilder), **StarFun** (Huilian), and **BullSuper** (HR) — with zero installs. In **`v1.5.0`**, it introduces **real Apple iCloud Connect (`MagicPairing CID 0x0030` with AES-SIV, L/R bud AWS sync, and BLE RPA rotation)** for **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) and **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`), **on-bud `0x0431` SHA-256 verification**, **15% gentler padded zero-cutoff 48 kHz AirPods Pro chimes**, explicit **`.v1.5.0` revision tags**, and a **BLE GATT (Beta) fallback** for macOS AB1562AE — alongside persistent **10-band live EQ**, the **Acoustic Sound Check Lab**, ANC scenes & strength sliders, 3×3 Hearing Assistance, AirPods Max controls, stem remappers, head gestures, live charging rings, and one-click iOS popup/serial restore.
 
-For years, tuning AirPods replicas meant juggling closed-source mobile utilities — FlyCC for TigerBuilder, StarFun for Huilian, BullSuper for HR — and needing an Android device for certain firmware tweaks or popup fixes. **AirReps Studio** unifies all three chipset ecosystems into one fast, transparent desktop web studio that talks directly to your paired earbuds over Web Serial Bluetooth RFCOMM (plus a **BLE GATT (Beta) fallback** for macOS AB1562AE). Nothing is uploaded to a server; every protocol frame, on-bud `0x0431` SHA-256 firmware check, and audio test runs locally in your browser.
+For years, tuning AirPods replicas meant juggling closed-source mobile utilities — FlyCC for TigerBuilder, StarFun for Huilian, BullSuper for HR — and needing an Android device for certain firmware tweaks or popup fixes. **AirReps Studio** unifies all three chipset ecosystems into one fast, transparent web studio that talks directly to your paired earbuds over Web Serial Bluetooth RFCOMM (plus a **BLE GATT (Beta) fallback** for macOS AB1562AE). Nothing is uploaded to a server; every protocol frame, on-bud `0x0431` SHA-256 firmware check, and audio test runs locally in your browser.
 
 <CommunityCta variant="apps" />
+
+## Works on every platform
+
+AirReps Studio runs in the browser, so there is nothing to install. Pick the row for your device:
+
+| Platform | Browser | What works | Notes |
+| :--- | :--- | :--- | :--- |
+| **Windows** | Chrome or Edge | Everything: settings, EQ, firmware flashing | The most reliable choice for flashing. Linux works the same way. |
+| **Mac** | Chrome or Edge | Everything: settings, EQ, firmware flashing | Connects through the browser over Web Serial or Bluetooth. See [connect on a computer](#on-a-computer-windows-mac-linux). |
+| **Android** | Chrome | Settings, EQ and firmware flashing (TigerBuilder) | Connects over Bluetooth LE. Flashing takes longer than on a computer. Huilian over BLE is untested. HR (BullSuper) buds: use a computer. |
+| **iPhone / iPad** | [Bluefy](https://apps.apple.com/app/id1492822055) (free) | Connect, EQ, ANC and controls | Tested on AirPods Pro 3 V7 TB. Safari, Chrome and Firefox on iOS can't connect. See [the iPhone steps](#on-iphone-or-ipad). |
+
+::: tip Flashing firmware? Use a computer
+Firmware flashing is most reliable in Chrome or Edge on Windows or Mac. On iPhone, use Studio for settings, EQ and ANC, and flash from a computer.
+:::
+
+::: info Native iPhone app
+The community is discussing a native iOS port, and that work is welcome. You don't need to wait for it: Studio already works on iPhone today through Bluefy.
+:::
 
 ## What's new in AirReps Studio v1.5.0
 
@@ -100,7 +119,9 @@ Every connected pair gets a complete hardware readout and maintenance toolkit:
 
 ## How to connect your earbuds (step by step)
 
-AirReps Studio requires **zero software installation** on macOS, Windows, or Linux:
+AirReps Studio requires **zero software installation**. Follow the steps for your device.
+
+### On a computer (Windows, Mac, Linux)
 
 1. **Pair your earbuds with your computer** in macOS System Settings, Windows Bluetooth Settings, or your Linux Bluetooth manager.
 2. **Take both earbuds out of the charging case** so left and right stay linked and active.
@@ -108,10 +129,27 @@ AirReps Studio requires **zero software installation** on macOS, Windows, or Lin
 4. Open **[studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)** in **Google Chrome** or **Microsoft Edge** (desktop browsers with Web Serial Bluetooth RFCOMM and Web Bluetooth support).
 5. Click **Connect earbuds**, pick your paired AirPods replica from the browser's Bluetooth port prompt, and wait a couple of seconds for Studio to identify your chipset and load your live settings. *(On macOS with a Huilian or **AB1562AE** pair where RFCOMM isn't listed, use **Connect via macOS Bridge** or **Connect via BLE (Beta)**.)*
 
-### Using AirReps Studio on Android or iPhone (no computer needed)
+### On Android
 
-- **Android (Chrome, Edge, or Brave):** Open **[studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)** directly on your Android phone, take both buds out of the case (close FlyCC / StarFun first), and tap **Connect via BLE (Beta)**. TigerBuilder earbuds support live controls, ANC, 10-band EQ, popup, Pro Live Tuning, and BLE firmware updates *(~15–20 min over BLE vs ~8 min on desktop)*; Huilian supports BLE controls/settings.
-- **iPhone / iPad (via Bluefy — experimental):** Apple blocks Web Bluetooth in Safari and all standard iOS browsers. If you don't have a computer, install the free **[Bluefy – Web BLE Browser](https://apps.apple.com/app/bluefy-web-ble-browser/id1492822055)** from the App Store, open `studio.airpodsreplicas.com` inside Bluefy, and tap **Connect via BLE (Beta)**. Keep your screen awake while flashing; desktop Chrome/Edge is still fastest and most reliable when available.
+1. Open **[studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)** in **Chrome** on your phone.
+2. Take both buds out of the case and close FlyCC or StarFun.
+3. Tap **Connect via BLE (Beta)** and pick your buds from the list.
+
+TigerBuilder buds get live controls, ANC, EQ, the iOS popup toggle and firmware updates over Bluetooth LE. A BLE firmware update takes about 15–20 minutes, against about 8 on a computer. Huilian over BLE is untested. For HR (BullSuper) buds, use a computer.
+
+### On iPhone or iPad
+
+Studio works on iPhone and iPad in the free **[Bluefy](https://apps.apple.com/app/id1492822055)** browser, over Bluetooth LE. Safari, Chrome and Firefox on iOS have no Web Bluetooth, so they can't connect.
+
+1. Install **[Bluefy](https://apps.apple.com/app/id1492822055)** from the App Store.
+2. Open **[studio.airpodsreplicas.com](https://studio.airpodsreplicas.com)** in Bluefy.
+3. Take the buds out of the case.
+4. In iOS **Settings → Bluetooth**, tap **ⓘ** next to them and choose **Disconnect**.
+5. Keep any real AirPods in their case.
+6. In Studio, tap **Connect via BLE (Beta)** and pick your buds from the list. Ignore speakers (a Sonos speaker shows up as "S24 … LE") and other devices.
+7. If nothing shows up, put the buds back in the case for 5 seconds, take them out and try again.
+
+Tested on AirPods Pro 3 V7 TB (TigerBuilder): connect, EQ, ANC and controls all work. Huilian over Bluetooth on iPhone is untested. For HR (BullSuper) buds and for firmware flashing, use a computer with Chrome or Edge.
 
 ::: tip No earbuds handy yet? Try the offline tools and simulators
 The **10-band Equalizer**, **Acoustic Sound Check Lab**, and **Firmware catalog** work in any modern browser without connecting hardware. You can also explore the full interface right now using built-in hardware simulators: [TigerBuilder demo](https://studio.airpodsreplicas.com/?demo=tb), [Huilian demo](https://studio.airpodsreplicas.com/?demo=huilian), or [HR demo](https://studio.airpodsreplicas.com/?demo=hr).
@@ -132,7 +170,7 @@ Yes. AirReps Studio is 100% free, MIT-licensed open-source software maintained b
 :::
 
 ::: details Does AirReps Studio work on Mac, Windows, Linux, Android, and iPhone?
-Yes. On **macOS, Windows, and Linux**, AirReps Studio works inside desktop **Google Chrome**, **Microsoft Edge**, or **Brave** (Web Serial Bluetooth RFCOMM + optional macOS Bridge for Huilian / AB1562AE). On **Android**, it works directly in **Chrome, Edge, or Brave** via **Web Bluetooth (BLE)** for TigerBuilder and Huilian (including BLE firmware flashing on TigerBuilder). On **iPhone / iPad**, Apple blocks Web Bluetooth in Safari, but you can experimentally open `studio.airpodsreplicas.com` inside the free **[Bluefy – Web BLE Browser](https://apps.apple.com/app/bluefy-web-ble-browser/id1492822055)** from the App Store if you don't have a computer. Offline tools (EQ designer, Sound Check Lab, and firmware catalog) work in any modern browser.
+Yes. On **Windows, Mac and Linux**, use **Chrome** or **Edge**: everything works, including firmware flashing. On **Android**, use **Chrome**: it connects over Bluetooth LE for settings, EQ and flashing. On **iPhone and iPad**, use the free **[Bluefy](https://apps.apple.com/app/id1492822055)** browser: connect, EQ, ANC and controls work (tested on AirPods Pro 3 V7 TB). Safari, Chrome and Firefox on iOS can't connect. HR (BullSuper) buds need a computer on every platform, and on iPhone you flash firmware from a computer too. The EQ designer, Sound Check Lab and firmware catalog work in any modern browser. See [Works on every platform](#works-on-every-platform).
 :::
 
 ::: details Does AirReps Studio replace FlyCC, StarFun, and BullSuper?
@@ -152,5 +190,5 @@ Huilian `.up` OTA flashing is labeled **Experimental (Discretion Advised)** beca
 :::
 
 ::: details Why won't AirReps Studio detect my AirPods replicas?
-First confirm you are using desktop **Chrome or Edge**, that your earbuds are **already paired** in your computer's Bluetooth settings with **both buds out of the case**, and that **FlyCC, StarFun, or BullSuper are closed** on your phone (only one app can hold the Bluetooth control channel). On macOS with an **AB1562AE** pair, try the **BLE GATT (Beta)** fallback option. If Studio still cannot talk to the earbuds, your pair likely uses a budget Jieli or Bluetrum chip rather than TigerBuilder, Huilian, or HR silicon.
+On iPhone, use Bluefy and follow [the iPhone steps](#on-iphone-or-ipad). On a computer, first confirm you are using **Chrome or Edge**, that your earbuds are **already paired** in your computer's Bluetooth settings with **both buds out of the case**, and that **FlyCC, StarFun, or BullSuper are closed** on your phone (only one app can hold the Bluetooth control channel). On macOS with an **AB1562AE** pair, try the **BLE GATT (Beta)** fallback option. If Studio still cannot talk to the earbuds, your pair likely uses a budget Jieli or Bluetrum chip rather than TigerBuilder, Huilian, or HR silicon.
 :::

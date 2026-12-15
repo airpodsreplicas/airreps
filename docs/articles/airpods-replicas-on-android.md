@@ -7,8 +7,8 @@ order: 4
 
 # Do AirPods Replicas Work With Android?
 
-::: tip Desktop Browser Option: AirReps Studio
-On a computer, you don't even need an Android APK — **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) works right in Chrome or Edge with full **TigerBuilder (FlyCC)**, **Huilian (StarFun)**, and **HR (BullSuper)** parity: `V310.1.865.10.ULTRA` firmware (Live Translation, 48 kHz AirPods Pro chimes & one-click popup/serial restore), 10-band EQ + Huilian SLEQ v2 flash save, Sound Check Lab, ANC scenes & strength sliders, 3×3 hearing assistance, stem remappers, AirPods Max controls, and Huilian experimental OTA flashing. **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
+::: tip Browser Option: AirReps Studio
+You don't even need an APK. **[AirReps Studio](https://studio.airpodsreplicas.com)** works in Chrome on your Android phone (over Bluetooth LE, TigerBuilder; Huilian is untested and HR buds need a computer) and in Chrome or Edge on a computer, with full **TigerBuilder (FlyCC)**, **Huilian (StarFun)**, and **HR (BullSuper)** parity: `V310.1.865.10.ULTRA` firmware (Live Translation, 48 kHz AirPods Pro chimes & one-click popup/serial restore), 10-band EQ + Huilian SLEQ v2 flash save, Sound Check Lab, ANC scenes & strength sliders, 3×3 hearing assistance, stem remappers, AirPods Max controls, and Huilian experimental OTA flashing. **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 Yes. AirPods replicas pair with Android like any Bluetooth earbuds — connect, play music, take calls, adjust volume. The iOS-only parts of the experience are the ones tied to Apple software, and a few of them have workarounds. Android also supports every community companion APK — from [FlyCC](/useful-apps#tigerbuilder) and StarFun to legacy tools like CloudCC and BullSuper. Here's the full picture.

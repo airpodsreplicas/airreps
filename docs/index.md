@@ -30,7 +30,7 @@ hero:
 features:
   - icon: 🎛️
     title: AirReps Studio
-    details: Full FlyCC, StarFun & BullSuper parity right in Chrome or Edge — Ultra firmware, 10-band EQ & SLEQ flash save, Sound Check Lab, ANC scenes & gestures, zero installs.
+    details: Full FlyCC, StarFun & BullSuper parity in Chrome or Edge on Windows & Mac, plus Android & iPhone for TigerBuilder — Ultra firmware, 10-band EQ & SLEQ flash save, Sound Check Lab, ANC scenes & gestures, zero installs.
     link: https://studio.airpodsreplicas.com
     linkText: Open AirReps Studio
   - icon: 🤝
@@ -53,7 +53,7 @@ features:
 <Contributor></Contributor>
 
 ::: tip New: AirReps Studio v1.5.0 — Real Apple iCloud Connect for Pro 3 V7 TB & Pro 2 V5.3 TB
-Configure **TigerBuilder (FlyCC)**, **Huilian (StarFun)**, and **HR (BullSuper)** replicas straight in Chrome or Edge — **zero app installs**. Flash **`ULTRA v1.5.0`** (`V310.1.865.10.ULTRA.v1.5.0` on Pro 3 V7 TB & `V310.1.705.59.ULTRA.v1.5.0` on Pro 2 V5.3 TB) for **real Apple iCloud Connect (`MagicPairing CID 0x0030`)**, on-bud `0x0431` SHA-256 verification, Live Translation, 15% gentler padded 48 kHz AirPods Pro chimes & one-click iOS popup/serial restore, plus BLE GATT (Beta) fallback for macOS AB1562AE, 10-band EQ, Sound Check Lab, ANC scenes, and Huilian experimental OTA: **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
+Configure **TigerBuilder (FlyCC)**, **Huilian (StarFun)**, and **HR (BullSuper)** replicas in Chrome or Edge on a computer or Android, or in Bluefy on iPhone (HR buds and iPhone flashing need a computer) — **zero app installs**. Flash **`ULTRA v1.5.0`** (`V310.1.865.10.ULTRA.v1.5.0` on Pro 3 V7 TB & `V310.1.705.59.ULTRA.v1.5.0` on Pro 2 V5.3 TB) for **real Apple iCloud Connect (`MagicPairing CID 0x0030`)**, on-bud `0x0431` SHA-256 verification, Live Translation, 15% gentler padded 48 kHz AirPods Pro chimes & one-click iOS popup/serial restore, plus BLE GATT (Beta) fallback for macOS AB1562AE, 10-band EQ, Sound Check Lab, ANC scenes, and Huilian experimental OTA: **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 ## Current top picks
