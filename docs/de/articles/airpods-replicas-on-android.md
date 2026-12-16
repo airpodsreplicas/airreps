@@ -1,81 +1,81 @@
 ---
-title: Funktionieren AirPods-Nachbildungen mit Android? (2026)
-description: 'Ja — AirPods-Nachbildungen funktionieren mit Android mit vollem Audio, Anrufen und ANC. Erfahre, wofür ein iPhone benötigt wird, wie FlyCC und StarFun funktionieren und welche Modelle am besten sind.'
-category: Deine Reps verwenden
+title: Funktionieren AirPods-Replikate mit Android? (2026)
+description: 'Ja — AirPods-Repliken funktionieren unter Android mit vollem Audioumfang, Anrufen und ANC. Erfahre, wofür ein iPhone nötig ist, wie FlyCC und StarFun funktionieren und welche Modelle die besten sind.'
+category: Deine Replikate verwenden
 order: 4
 ---
-# Funktionieren AirPods-Repliken mit Android?
+# Funktionieren AirPods-Nachbildungen mit Android?
 
-::: tip Desktop-Browser-Option: AirReps Studio
-Am Computer brauchst du nicht einmal eine Android-APK — **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) funktioniert direkt in Chrome oder Edge mit voller Parität für **TigerBuilder (FlyCC)**, **Huilian (StarFun)** und **HR (BullSuper)**: `V310.1.865.10.ULTRA`-Firmware (Live Translation, 48 kHz AirPods Pro-Töne & Ein-Klick-Wiederherstellung von Pop-up/Seriennummer), 10-Band-EQ + Huilian SLEQ v2 Flash-Speicher, Sound Check Lab, ANC-Szenen & Stärkeregler, 3×3-Hörhilfe, Stiel-Remapper, AirPods Max-Steuerung und experimentelles OTA-Flashen für Huilian. **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
+::: tip Browser-Option: AirReps Studio
+Du brauchst nicht einmal eine APK. **[AirReps Studio](https://studio.airpodsreplicas.com)** läuft in Chrome auf deinem Android-Smartphone (über Bluetooth LE, TigerBuilder; Huilian ist nicht getestet und HR-Ohrhörer benötigen einen Computer) sowie in Chrome oder Edge auf einem Computer und bietet vollständige Funktionsparität für **TigerBuilder (FlyCC)**, **Huilian (StarFun)** und **HR (BullSuper)**: Firmware `V310.1.865.10.ULTRA` (Live-Übersetzung, AirPods-Pro-Signaltöne mit 48 kHz und Wiederherstellung von Popup/Seriennummer mit einem Klick), 10-Band-EQ + Flash-Speicherung von Huilian SLEQ v2, Sound Check Lab, ANC-Szenen und Schieberegler für die Stärke, 3×3-Hörunterstützung, Stielsteuerungs-Neubelegung, AirPods-Max-Steuerung und experimentelles OTA-Flashen für Huilian. **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
 :::
 
-Ja. AirPods-Repliken lassen sich wie alle Bluetooth-Ohrhörer mit Android koppeln — verbinden, Musik abspielen, Anrufe entgegennehmen und die Lautstärke anpassen. Die iOS-exklusiven Funktionen hängen mit Apple-Software zusammen, und für einige davon gibt es Umgehungslösungen. Android unterstützt außerdem alle Community-Begleit-APKs — von FlyCC und StarFun bis hin zu älteren Tools wie CloudCC und BullSuper. Hier ist der vollständige Überblick.
+Ja. AirPods-Nachbildungen lassen sich wie alle Bluetooth-Ohrhörer mit Android koppeln — verbinden, Musik abspielen, telefonieren und die Lautstärke anpassen. Nur die an Apple-Software gebundenen iOS-Funktionen des Nutzungserlebnisses unterscheiden sich, und für einige davon gibt es Umgehungslösungen. Android unterstützt außerdem alle Community-Begleit-APKs — von [FlyCC](/de/useful-apps#tigerbuilder) und StarFun bis hin zu älteren Tools wie CloudCC und BullSuper. Hier findest du den vollständigen Überblick.
 
-> **Kurzantwort:** Ja, AirPods-Repliken funktionieren unter Android als ganz normale Bluetooth-Ohrhörer. Die grundlegende Wiedergabe, Telefonate, die In-Ohr-Erkennung und die aktive Geräuschunterdrückung (ANC) funktionieren nativ. Android unterstützt außerdem alle Community-Begleit-APKs für Chipsätze (darunter FlyCC für TigerBuilder/Airoha, StarFun für Huilian und ältere Tools wie CloudCC und BullSuper) für benutzerdefinierte EQ-Einstellungen und OTA-Firmware-Updates.
+> **Kurze Antwort:** Ja, AirPods-Nachbildungen funktionieren unter Android vollständig als normale Bluetooth-Ohrhörer. Die grundlegende Wiedergabe, Telefonate, die In-Ear-Erkennung und die aktive Geräuschunterdrückung (ANC) funktionieren nativ. Android unterstützt außerdem alle Community-Begleit-APKs für Chipsätze (einschließlich FlyCC für TigerBuilder/Airoha, StarFun für Huilian und älteren Tools wie CloudCC und BullSuper) zur Anpassung des Equalizers und für OTA-Firmware-Updates.
 
 <CommunityCta variant="ask" />
 
-## Koppeln: kein Pop-up, dasselbe Ergebnis
+## Koppeln: kein Popup, gleiches Ergebnis
 
-Das bekannte Kopplungs-Pop-up ist eine iPhone-Funktion — unter Android koppelst du die Ohrhörer wie jedes andere Headset über das Bluetooth-Menü. Das ist ein optischer Unterschied, kein funktionaler: Nach dem Koppeln verhält sich alles wie bei normalen Ohrhörern. (Wenn du auch ein iPhone besitzt, kannst du es für die Einrichtung mit einem Fingertipp verwenden und die Ohrhörer anschließend mit deinem Android-Gerät verbinden.)
+Das bekannte Kopplungs-Popup ist eine iPhone-Funktion — unter Android koppelst du die Ohrhörer wie jedes andere Headset über das Bluetooth-Menü. Das ist ein kosmetischer Unterschied, kein funktionaler: Nach dem Koppeln verhalten sie sich wie normale Ohrhörer. (Falls du auch ein iPhone besitzt, kannst du es für die Einrichtung mit einem Fingertipp verwenden und anschließend zu deinem Android-Gerät wechseln.)
 
 ## Was unter Android funktioniert
 
 - **Grundlegende Wiedergabe** — Musik, Anrufe, Lautstärke und Titelsteuerung funktionieren.
-- **ANC und Transparenzmodus** — das sind Chip-Funktionen, keine Apple-Funktionen, daher funktionieren sie unter Android genauso.
-- **Reichweite und Latenz** — dieselbe Reichweite von etwa 10 Metern wie bei echten AirPods, bei einer Latenz, die oft genauso gut oder besser ist.
-- **Multipoint-Verbindungen** — die meisten Repliken lassen sich gleichzeitig mit mehreren Geräten verbinden. Das ist praktisch, wenn du zwischen Telefon und Laptop wechselst.
+- **ANC und Transparenzmodus** — das sind Chipfunktionen, keine Apple-Funktionen, daher funktionieren sie unter Android genauso.
+- **Reichweite und Latenz** — dieselbe Reichweite von etwa 10 Metern wie bei echten AirPods, bei einer Latenz, die häufig gleichwertig oder besser ist.
+- **Mehrpunktverbindungen** — die meisten Nachbildungen lassen sich gleichzeitig mit mehreren Geräten verbinden. Das ist praktisch, wenn du zwischen Smartphone und Laptop wechselst.
 
 ## Was ein iPhone erfordert
 
-Ein paar Komfortfunktionen gehören zur Apple-Software und verhalten sich außerhalb von iOS anders:
+Einige Komfortfunktionen basieren auf Apple-Software und verhalten sich außerhalb von iOS anders:
 
-- **Namensänderungen und die Konfiguration der Tippsteuerung** erfolgen über iOS. Der Trick aus unserem [Funktionsleitfaden](/de/introduction/features): Leih dir einmal ein iPhone, nimm dort die gewünschten Einstellungen vor und sie werden auf die Ohrhörer übertragen — meistens bleiben sie gespeichert.
-- **GPS-Standortanzeige** in den Apple-Diensten gibt es nur unter iOS.
-- **Gerätewechsel über iCloud Connect** (automatischer Gerätewechsel zwischen Apple-Geräten) funktioniert nur mit Apple-Hardware und nur bei Huilian-Modellen — unter Android wechselst du wie bei allen Ohrhörern manuell zwischen den Geräten.
+- **Namensänderungen und die Konfiguration der Tippsteuerung** werden über iOS vorgenommen. Der Trick aus unserem [Funktionsleitfaden](/de/introduction/features): Leih dir einmal ein iPhone, nimm dort deine Einstellungen vor und sie werden auf die Ohrhörer übertragen — meistens bleiben sie gespeichert.
+- **Die GPS-Standortanzeige** in Apples Diensten ist nur unter iOS verfügbar.
+- **Gerätewechsel per iCloud Connect** (automatischer Wechsel zwischen Apple-Geräten) ist nur auf Apple-Geräten verfügbar und funktioniert nur mit Huilian-Modellen — unter Android wechselst du wie bei allen Ohrhörern manuell zwischen den Geräten.
 
-Nichts davon beeinträchtigt die tägliche Nutzung mit Android; es handelt sich um praktische Einrichtungshilfen und Extras des Apple-Ökosystems.
+Nichts davon beeinträchtigt die tägliche Nutzung unter Android; es handelt sich um Komfortfunktionen bei der Einrichtung und Extras im Apple-Ökosystem.
 
 ## Der Android-Vorteil: voller Zugriff auf Begleit-APKs
 
-Die beiden wichtigsten Begleit-Apps (**FlyCC** und **StarFun**) sind zwar mittlerweile sowohl für Android als auch im iOS App Store verfügbar, aber **Android unterstützt alle Community-Utility-APKs** — darunter ältere Tools wie BullSuper und KKX sowie die CloudCC-Umgehungslösung — und ermöglicht vollständige OTA-Firmware-Updates und EQ-Anpassungen ohne iOS-Einschränkungen.
+Die beiden wichtigsten Begleit-Apps (**FlyCC** und **StarFun**) sind inzwischen sowohl für Android als auch im iOS App Store verfügbar. **Android unterstützt jedoch jedes Community-Hilfsprogramm als APK** — einschließlich älterer Tools wie BullSuper, KKX und der CloudCC-Umgehungslösung — und ermöglicht vollständige OTA-Firmware-Updates und Equalizer-Anpassungen ohne iOS-Einschränkungen.
 
-Die wichtigsten — [FlyCC](/de/articles/flycc-app-guide), [StarFun](/de/articles/starfun-app-guide), BullSuper, KKX und CloudCC (nur als Umgehungslösung) — sind auf unserer Seite zu [nützlichen Apps](/de/useful-apps) mit Download-Links und Tabellen zur Chipsatzunterstützung aufgeführt. Vor der Installation solltest du zwei Dinge beachten:
+Die wichtigsten Apps — [FlyCC](/de/articles/flycc-app-guide), [StarFun](/de/articles/starfun-app-guide), BullSuper, KKX und CloudCC (nur mit Umgehungslösung) — sind auf unserer Seite [nützliche Apps](/de/useful-apps) mit Download-Links und Tabellen zur Chipsatzunterstützung aufgeführt. Vor der Installation solltest du zwei Dinge wissen:
 
-1. Sie sind nicht im Play Store verfügbar. Aktiviere zuerst in deinen Sicherheitseinstellungen **„Installation aus unbekannten Quellen“**.
-2. Wähle die App passend zu deinem Chip aus. Du weißt nicht, welchen Chip du hast? Die Apps selbst dienen als Test — probiere sie nacheinander aus und schau, welche eine Verbindung herstellt, oder lies zuerst die Seite mit den [Versionsinformationen](/de/version-info/general).
+1. Sie sind nicht im Play Store. Aktiviere zuerst in den Sicherheitseinstellungen **„Installation aus unbekannten Quellen“**.
+2. Die App muss zu deinem Chip passen. Du weißt nicht, welchen Chip du hast? Die Apps selbst dienen als Test — probiere sie nacheinander aus und schau, welche eine Verbindung herstellt, oder lies zuerst die Seite mit den [Versionsinformationen](/de/version-info/general).
 
 <CommunityCta variant="apps" />
 
-## Repliken als Android-Nutzer kaufen
+## AirPods-Nachbildungen als Android-Nutzer kaufen
 
-Alle Informationen in den Kaufleitfäden gelten unverändert: Wähle auf der Seite zum [Versionsvergleich](/de/version-info/general) eine Version aus (oder mach das [Quiz](/de/quiz)), kaufe bei einem [vertrauenswürdigen Händler](/de/links/info) und befolge den [Bestellleitfaden](/de/ordering/how-to-buy) zu Zahlungsmethoden und Versand. Ein Hinweis speziell für Android: Da iCloud Connect nur mit Apple-Geräten funktioniert, sind TigerBuilder-Modelle mit **Bluetooth-Multipoint für drei Geräte** (wie **Pro 3 V7 TB** oder **Pro 2 V5.3 TB**) besonders praktisch für Nutzer von Android und Windows, während das **Pro 3 V7 Huilian** mit StarFun-Unterstützung weiterhin ein vielseitiger Favorit ist.
+Alles in den Kaufleitfäden gilt unverändert: Wähle auf der Seite zum [Versionsvergleich](/de/version-info/general) eine Version aus (oder mach das [Quiz](/de/quiz)), kaufe bei einem [vertrauenswürdigen Händler](/de/links/info) und befolge den [Bestellleitfaden](/de/ordering/how-to-buy) für Zahlungen und Versand. Ein Hinweis speziell für Android: Da iCloud Connect nur auf Apple-Geräten funktioniert, sind TigerBuilder-Modelle mit **Bluetooth-Mehrpunktverbindung für 3 Geräte** (wie die **Pro 3 V7 TB** oder **Pro 2 V5.3 TB**) besonders praktisch für Android- und Windows-Nutzer. Die **Pro 3 V7 Huilian** bleibt mit StarFun-Unterstützung ein hervorragender Allrounder.
 
-<span class="pick-buy">Pro 3 V7 TB (67–68 $) bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB (55–57 $) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">Pro 3 V7 Huilian (67–68 $) bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
+<span class="pick-buy">Pro 3 V7 TB ($67–68) bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">Pro 3 V7 Huilian ($67–68) bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
 
-Und wenn du Geräte aus verschiedenen Ökosystemen verwendest (Android-Telefon, Mac oder iPad), lies unsere [Hinweise zur Konnektivität](/de/introduction/connectivity): Bei einem MacBook sind Huilian-Modelle die Empfehlung.
+Wenn du Geräte aus verschiedenen Ökosystemen nutzt (Android-Smartphone, Mac oder iPad), lies unsere [Hinweise zur Konnektivität](/de/introduction/connectivity): Sobald ein MacBook im Spiel ist, empfehlen wir Huilian-Modelle.
 
 Weitere Anleitungen für Android-Nutzer:
-- Probleme beim Koppeln oder Verbindungsabbrüche? Folge der Anleitung [Gefälschte AirPods verbinden sich nicht](/de/articles/fake-airpods-wont-connect).
+- Gibt es Probleme beim Koppeln oder Verbindungsabbrüche? Folge der Anleitung [Gefälschte AirPods lassen sich nicht verbinden](/de/articles/fake-airpods-wont-connect).
 - Möchtest du gespeicherte Kopplungen löschen oder einen störrischen Ohrhörer neu starten? Sieh dir [Gefälschte AirPods zurücksetzen](/de/articles/how-to-reset-fake-airpods) an.
-- Vergleichst du Repliken mit handelsüblichen Android-Ohrhörern? Lies [Gefälschte AirPods vs. günstige Ohrhörer](/de/articles/fake-airpods-vs-budget-earbuds).
-- Suchst du nach geprüften günstigen Empfehlungen? Sieh dir [Die besten AirPods-Repliken unter 50 $](/de/articles/best-airpods-replicas-under-50) an.
+- Vergleichst du Nachbildungen mit günstigen Android-Ohrhörern? Lies [Gefälschte AirPods vs. günstige Ohrhörer](/de/articles/fake-airpods-vs-budget-earbuds).
+- Suchst du nach geprüften günstigen Modellen? Sieh dir [Die besten AirPods-Nachbildungen unter 50 $](/de/articles/best-airpods-replicas-under-50) an.
 
-## FAQ
+## Häufig gestellte Fragen
 
-::: details Verbinden sich gefälschte AirPods mit Android?
-Ja — Repliken lassen sich wie alle Bluetooth-Ohrhörer mit Android koppeln. Es fehlt lediglich das iOS-Kopplungs-Pop-up von Apple. Das ist eine iPhone-Funktion, die es bei echten AirPods unter Android ebenfalls nicht gibt.
+::: details Lassen sich gefälschte AirPods mit Android verbinden?
+Ja — Nachbildungen lassen sich wie alle Bluetooth-Ohrhörer mit Android koppeln. Es fehlt lediglich Apples iOS-Kopplungs-Popup. Das ist eine iPhone-Funktion, die es bei echten AirPods unter Android ebenfalls nicht gibt.
 :::
 
 ::: details Kann man den Namen gefälschter AirPods unter Android ändern?
-Nicht direkt — das Umbenennen und die Einstellungen für die Tippsteuerung erfolgen über iOS. Als Umgehungslösung kannst du die Änderungen einmalig auf einem beliebigen iPhone vornehmen; sie werden in den Ohrhörern gespeichert und gelten dann auch für dein Android-Gerät. Einige Chipsätze haben außerdem eigene Android-Apps, die noch mehr Funktionen bieten.
+Nicht direkt — die Namensänderung und die Einstellungen der Tippsteuerung werden über iOS vorgenommen. Als Umgehungslösung kannst du die Änderungen einmal auf einem beliebigen iPhone vornehmen; sie werden auf den Ohrhörern gespeichert und auf dein Android-Gerät übertragen. Einige Chipsätze haben außerdem eigene Android-Apps, mit denen sich weitere Einstellungen vornehmen lassen.
 :::
 
-::: details Warum verbindet sich meine Replik nicht mit den Firmware-Apps?
-Entweder passt die App nicht zu deinem Chip oder deine Repliken verwenden einen einfachen Jieli-Chipsatz, der von keiner Community-App unterstützt wird. Probiere die Apps auf der Seite zu [nützlichen Apps](/de/useful-apps) nacheinander aus — wenn keine eine Verbindung herstellt, hast du einen Clone der unteren Preisklasse.
+::: details Warum verbinden sich meine Nachbildungen nicht mit den Firmware-Apps?
+Entweder passt die App nicht zu deinem Chip oder deine Nachbildungen verwenden einen einfachen Jieli-Chipsatz, den keine Community-App unterstützt. Probiere die Apps auf der Seite [nützliche Apps](/de/useful-apps) nacheinander aus — wenn sich keine davon verbindet, hast du eine einfache Nachbildung.
 :::
 
-::: details Klingen AirPods-Repliken unter Android schlechter?
-Nein. Die Klangqualität hängt von den Treibern und dem Chip in den Ohrhörern ab, nicht vom Telefon. Mit Begleit-Apps wie FlyCC und StarFun kannst du unter Android außerdem benutzerdefinierte EQ-Profile einstellen und direkt auf den Ohrhörern speichern.
+::: details Klingen AirPods-Nachbildungen unter Android schlechter?
+Nein. Die Klangqualität hängt vom Treiber und Chip in den Ohrhörern ab, nicht vom Smartphone. Mit Begleit-Apps wie FlyCC und StarFun kannst du unter Android außerdem benutzerdefinierte EQ-Profile einstellen, die direkt auf den Ohrhörern gespeichert werden.
 :::

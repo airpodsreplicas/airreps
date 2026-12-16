@@ -1,143 +1,143 @@
 ---
-title: 'AirPods Pro 3 V7 Huilian vs V7 TB: Hvilken V7-replika skal du købe?'
-description: 'Pro 3 V7 Huilian vs V7 TB ($67–68) sammenlignet: iCloud Connect direkte ud af æsken og problemfri Mac-understøttelse vs. Bedste ANC, 3-enheds multipoint, Live Translation og iCloud Connect via AirReps Studio v1.5.0.'
+title: 'AirPods Pro 3 V7 Huilian vs V7 TB: Hvilken skal du købe?'
+description: 'Pro 3 V7 Huilian vs V7 TB ($67–68) sammenlignet: iCloud Connect og problemfri Mac-understøttelse direkte fra æsken vs. den bedste ANC, multipoint til 3 enheder, Live Translation og iCloud Connect via AirReps Studio v1.5.0.'
 category: Sammenligning
 order: 18
 ---
-# AirPods Pro 3 V7 Huilian vs. V7 TB: Hvilken V7-kopi skal du købe?
+# AirPods Pro 3 V7 Huilian vs V7 TB: Hvilken V7-replika skal du købe?
 
-V7 er den nyeste AirPods Pro 3-kopi, og den fås i to versioner fra to producenter til samme pris ($67–68). Efter at **AirReps Studio `v1.5.0`** tilføjede ægte Apple **iCloud Connect (`MagicPairing`)** og **Live Translation** til TigerBuilder, er **V7 TigerBuilder (TB)** (Airoha 1571AM) nu vores **#1-anbefaling samlet set** på tværs af hele guiden — den slår **V7 Huilian** (Huilian 377H3) på ANC, tilføjer 3-enheds ikke-Apple-multipoint og matcher den på iCloud Connect, Live Translation, pulsmåling og hovedbevægelser. De eneste resterende grunde til at vælge V7 Huilian er, hvis du absolut ikke vil flashe firmware for iCloud Connect ud af æsken eller bruger en ældre Intel-Mac.
+V7 er den nyeste AirPods Pro 3-replika, og den fås i to udgaver fra to producenter til samme pris på $67–68. Med **AirReps Studio `v1.5.0`**, der tilføjer ægte Apple **iCloud Connect (`MagicPairing`)** og **Live Translation** til TigerBuilder, er **V7 TigerBuilder (TB)** (Airoha 1571AM) nu vores **#1 samlede anbefaling** i hele guiden — den slår **V7 Huilian** (Huilian 377H3) på ANC, tilføjer multipoint til 3 enheder, der ikke er fra Apple, og matcher den på iCloud Connect, Live Translation, puls og hovedbevægelser. De eneste grunde til stadig at vælge V7 Huilian er, hvis du bestemt ikke vil flashe firmware for at få iCloud Connect fra start, eller hvis du bruger en ældre Intel Mac.
 
-> **Kort svar:** **Køb V7 TB ($67–68)** — det er nu vores **#1-valg samlet set**. Flash **`V310.1.865.10.ULTRA.v1.5.0`** i **[AirReps Studio](https://studio.airpodsreplicas.com)**, så får du den **bedste ANC** på nogen kopi, **ægte Apple iCloud Connect**, **Live Translation**, **multipoint til 3 enheder** (inkl. Windows og Android), pulsmåling, hovedbevægelser, gendannet iOS-pop op og 15 % blødere 48 kHz AirPods Pro-lyde. Vælg kun **V7 Huilian** ($67–68), hvis du ikke vil flashe firmware for iCloud Connect eller bruger en ældre Intel-Mac.
+> **Kort svar:** **Køb V7 TB ($67–68)** — den er nu vores **#1 valg samlet set**. Flash **`V310.1.865.10.ULTRA.v1.5.0`** i **[AirReps Studio](https://studio.airpodsreplicas.com)**, så får du den **bedste ANC** blandt alle replikaer, **ægte Apple iCloud Connect**, **Live Translation**, **multipoint til 3 enheder** (herunder Windows og Android), pulsmåling, hovedbevægelser, en iOS-pop-up, der altid er låst op, og 15 % blødere, polstrede AirPods Pro-lyde ved 48 kHz. Vælg kun **V7 Huilian** ($67–68), hvis du nægter at flashe firmware for at få iCloud Connect eller bruger en ældre Intel Mac.
 
-## V7 Huilian vs. V7 TB kort fortalt
+## V7 Huilian vs V7 TB kort fortalt
 
 | | V7 Huilian | V7 TB (TigerBuilder) |
 | :--- | :--- | :--- |
 | **Chipset** | Huilian 377H3 | Airoha 1571AM |
 | **Pris (26. nov. 2026)** | $67–68 | $67–68 |
 | **Sælges af** | Earhive, HiCity, Jenny | Earhive, HiCity, Jenny |
-| **iOS-pop op** | ✅ | ✅ ([ét-kliks gendannelse](/da/articles/airpods-popup-toggle) i AirReps Studio efter en standard FlyCC-opdatering) |
+| **iOS-pop-up** | ✅ | ✅ ([gendannelse med ét klik](/da/articles/airpods-popup-toggle) i AirReps Studio efter en standardopdatering med FlyCC) |
 | **Støjreduktion** | Meget effektiv (~38–42 dB) | **Bedste ANC** (adaptiv) |
 | **Rumlig lyd med hovedsporing** | ✅ | ✅ |
-| **Pulsmåling** | ✅ | ✅ |
-| **Hovedbevægelser (nik / ryst på hovedet)** | ✅ | ✅ |
+| **Puls** | ✅ | ✅ |
+| **Hovedbevægelser (nik / ryst)** | ✅ | ✅ |
 | **Samtalebevidsthed** | ✅ | ✅ |
-| **Liveoversættelse** | ✅ | ✅ <InfoTip text="Verificeret på 865.10 / ULTRA v1.5.0-firmware via AirReps Studio (samt en iPhone med Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> (`865.10` / `ULTRA v1.5.0`) |
-| **iCloud Connect** | ✅ (ud af æsken) | ✅ <InfoTip text="Kræver flashing af ULTRA v1.5.0 (V310.1.865.10.ULTRA.v1.5.0) via AirReps Studio for ægte Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> (`ULTRA v1.5.0`) |
+| **Live Translation** | ✅ | ✅ <InfoTip text="Verificeret fungerende med firmware 865.10 / ULTRA v1.5.0 via AirReps Studio (samt en iPhone med Apple Intelligence)." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> (`865.10` / `ULTRA v1.5.0`) |
+| **iCloud Connect** | ✅ (fra start) | ✅ <InfoTip text="Kræver flashing af ULTRA v1.5.0 (V310.1.865.10.ULTRA.v1.5.0) via AirReps Studio for ægte Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Åbn AirReps Studio" /> (`ULTRA v1.5.0`) |
 | **Skift mellem enheder** | iCloud Connect | 3 enheder (multipoint) + iCloud Connect (`ULTRA v1.5.0`) |
 | **App til EQ og indstillinger** | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 
-Priserne er dem, sælgerne tog den 26. november 2026. Se [købslinks til AirPods Pro 3](/da/links/pro#airpods-pro-3) for aktuelle priser og [versionsoversigten for AirPods Pro 3](/da/version-info/pro#v7-overview) for hele Pro 3-serien.
+Priserne er dem, sælgerne tog den 26. november 2026. Se [købslinks til AirPods Pro 3](/da/links/pro#airpods-pro-3) for aktuelle priser og [versionsoplysninger om AirPods Pro 3](/da/version-info/pro#v7-overview) for hele Pro 3-serien.
 
-## Det, begge V7-versioner har til fælles
+## Det, begge V7-udgaver har til fælles
 
-Du får den samme grundlæggende Pro 3-hardware med begge versioner:
+Du får den samme grundlæggende Pro 3-hardware med begge udgaver:
 
-- **Pulssensor.** Begge V7-versioner har en. V7's optiske sensor måler langt mere præcist end SE'ens, men målingerne halter stadig efter dedikerede fitnessmålere.
+- **Pulssensor.** Begge V7-udgaver har en. V7's optiske sensor måler væsentligt mere præcist end SE'ens, men målingerne halter stadig efter dedikerede fitness-trackere.
 - **Hovedbevægelser.** Nik for at besvare et indgående opkald, og ryst på hovedet for at afvise det.
-- **Samtalebevidsthed, Live Translation, rumlig lyd med hovedsporing og iCloud Connect** på begge (V7 Huilian har det ud af æsken; V7 TB tilføjer Live Translation og ægte Apple iCloud Connect med `V310.1.865.10.ULTRA.v1.5.0` i [AirReps Studio](https://studio.airpodsreplicas.com)).
-- **Meget effektiv støjreduktion** på begge versioner (~38–42 dB), med **V7 TB** som vores bedste ANC-valg samlet set.
-- **De grundlæggende Pro 3-funktioner**, som alle versioner har: USB-C-opladning, lydstyrkekontrol ved at skubbe på stilken, aktiv støjreduktion, Transparens-tilstand, registrering i øret, Pro 3-iOS-pop op og understøttelse af iOS 27.
+- **Samtalebevidsthed, Live Translation, rumlig lyd med hovedsporing og iCloud Connect** på begge (V7 Huilian har funktionerne fra start; V7 TB får Live Translation og ægte Apple iCloud Connect, når den flashes til `V310.1.865.10.ULTRA.v1.5.0` i [AirReps Studio](https://studio.airpodsreplicas.com)).
+- **Effektiv støjreduktion** på begge udgaver (~38–42 dB), og **V7 TB** er vores samlede valg for bedste ANC.
+- **De grundlæggende Pro 3-funktioner**, som alle versioner har: USB-C-opladning, lydstyrkekontrol ved at stryge på stilken, aktiv støjreduktion, transparensfunktion, registrering i øret, Pro 3-iOS-pop-up og understøttelse af iOS 27.
 
-Ingen af versionerne virker med Apples Find My-netværk. Det gør ingen kopier; se [Virker falske AirPods med Find My?](/da/articles/do-fake-airpods-work-with-find-my)
+Ingen af udgaverne fungerer med Apples Find My-netværk. Det gør ingen replika; se [Fungerer falske AirPods med Find My?](/da/articles/do-fake-airpods-work-with-find-my)
 
-## Forskel 1: Skift mellem enheder
+## Forskel 1: skift mellem enheder
 
-Tidligere var iCloud Connect forbeholdt Huilian-modeller — **AirReps Studio `v1.5.0`** har ændret det:
+Tidligere var iCloud Connect kun tilgængelig på Huilian-modeller — **AirReps Studio `v1.5.0`** ændrede på det:
 
-- **V7 Huilian: iCloud Connect direkte ud af æsken.** Virker med det samme uden firmware-flashing. Funktionen synkroniserer øretelefonerne mellem Apple-enheder med samme Apple-id, så de automatisk dukker op på din Mac eller iPad efter parring med iPhone.
-- **V7 TB: 3-enheds multipoint + ægte Apple iCloud Connect (`ULTRA v1.5.0`).** Fra fabrikken kan Airoha 1571AM tilsluttes op til 3 enheder (inkl. Windows og Android) via standard Bluetooth Multipoint. Flashing af **`V310.1.865.10.ULTRA.v1.5.0`** i **[AirReps Studio](https://studio.airpodsreplicas.com)** tilføjer **ægte Apple iCloud Connect (`MagicPairing CID 0x0030`)** oven på 3-enheds multipoint, så du får både problemfrit Apple-id-skift og ikke-Apple-multipoint i ét par.
+- **V7 Huilian: iCloud Connect fra start.** Fungerer direkte uden flashing af firmware. Den synkroniserer øretelefonerne på tværs af Apple-enheder, der er logget ind med samme Apple-id, så efter parring med din iPhone vises de automatisk på din Mac eller iPad.
+- **V7 TB: multipoint til 3 enheder + ægte Apple iCloud Connect (`ULTRA v1.5.0`).** Airoha 1571AM kan fra start oprette forbindelse til op til 3 enheder (herunder Windows og Android) via standard Bluetooth Multipoint. Hvis du flasher **`V310.1.865.10.ULTRA.v1.5.0`** i **[AirReps Studio](https://studio.airpodsreplicas.com)**, tilføjes **ægte Apple iCloud Connect (`MagicPairing CID 0x0030`)** oven i multipoint til 3 enheder. Dermed får du problemfrit skift med Apple-id mellem iPhone, iPad og Mac *samt* multipoint med enheder, der ikke er fra Apple, i ét par.
 
-Hvis du aldrig vil flashe firmware, giver V7 Huilian dig iCloud Connect fra dag ét. Hvis du gerne bruger to minutter i Chrome eller Edge med AirReps Studio, giver V7 TB både **3-enheds multipoint** og **iCloud Connect**.
+Hvis du aldrig vil flashe firmware, giver V7 Huilian dig iCloud Connect fra første dag. Hvis du gerne bruger to minutter i Chrome eller Edge med AirReps Studio, giver V7 TB dig både **multipoint til 3 enheder** og **iCloud Connect**.
 
-## Forskel 2: Brug sammen med en Mac
+## Forskel 2: brug med en Mac
 
-Med **`V310.1.865.10.ULTRA.v1.5.0`** understøtter **V7 TB** nu ægte Apple **iCloud Connect** og problemfrit skift på macOS ligesom V7 Huilian — især på Apple Silicon-Macs.
+Med **`V310.1.865.10.ULTRA.v1.5.0`** understøtter **V7 TB** nu ægte Apple **iCloud Connect** og problemfrit skift i macOS ligesom V7 Huilian — især problemfrit på Mac-computere med Apple Silicon.
 
-Én macOS-særhed består på ældre **Intel-Macs**: ikke-Huilian-modeller (inkl. TB) kan få lydstyrkeskyderen låst fast på 100 % i Intel-macOS. En gratis tredjepartsapp (`proxy-audio-device`) løser det delvist, men lydstyrkebevægelserne på øretelefonerne virker ikke med den løsning. Se [rettelse af lydstyrkeskyderen i macOS](/da/troubleshooting/macOS-volume-slider-fixup) og [Virker falske AirPods med Mac?](/da/articles/fake-airpods-on-mac).
+Der er stadig en lille macOS-udfordring på ældre **Intel Macs**: lydstyrkereguleringen kan sidde fast på 100 % på Intel-macOS med modeller, der ikke er Huilian, herunder TB. En gratis tredjepartsapp (`proxy-audio-device`) løser problemet delvist, men på TB-modeller fungerer lydstyrkebevægelserne på stilken ikke med denne løsning. Se [løsningen på problemet med lydstyrkereguleringen i macOS](/da/troubleshooting/macOS-volume-slider-fixup) og [Fungerer falske AirPods med Mac?](/da/articles/fake-airpods-on-mac).
 
-Bruger du en Intel-Mac eller vil du undgå flashing, er **V7 Huilian** stadig det enkleste valg. På Apple Silicon-Macs matcher en V7 TB med `ULTRA v1.5.0` iCloud-skiftet og bevarer stærkere ANC og 3-enheds multipoint.
+Hvis du bruger en Intel Mac eller vil have Mac-understøttelse uden opsætning og uden flashing, er **V7 Huilian** stadig det enkleste valg. På Mac-computere med Apple Silicon matcher en V7 TB, der er flash’et til `ULTRA v1.5.0`, iCloud-skift og har samtidig bedre ANC og multipoint til 3 enheder.
 
-## Forskel 3: Liveoversættelse
+## Forskel 3: Live Translation
 
-**Begge V7-versioner understøtter Live Translation** (kræver en Apple Intelligence-kompatibel iPhone):
+**Begge V7-udgaver understøtter Live Translation** (kræver en iPhone, der er kompatibel med Apple Intelligence):
 
-- **V7 Huilian:** virker direkte ud af æsken.
-- **V7 TB:** verificeret på **`865.10` / `ULTRA`-firmware**. Ved at opdatere til den medfølgende **`V310.1.865.10.ULTRA.v1.5.0`**-udgave i **[AirReps Studio](https://studio.airpodsreplicas.com)** får du Live Translation, ægte Apple iCloud Connect, det gendannede iOS-pop op-vindue og 15 % blødere 48 kHz AirPods Pro-lyde i én og samme flashing.
+- **V7 Huilian:** fungerer fra start.
+- **V7 TB:** verificeret fungerende med **`865.10` / `ULTRA`-firmware**. Opdatering til den medfølgende version **`V310.1.865.10.ULTRA.v1.5.0`** i **[AirReps Studio](https://studio.airpodsreplicas.com)** giver dig Live Translation, ægte Apple iCloud Connect, den gendannede iOS-pop-up og 15 % blødere, polstrede AirPods Pro-lyde ved 48 kHz i én flashing.
 
-Fordi begge V7-versioner nu håndterer både Live Translation og iCloud Connect, handler valget om **iCloud Connect direkte ud af æsken uden flashing og Intel-Mac-komfort (V7 Huilian)** kontra **Bedste ANC + 3-enheds multipoint + iCloud Connect via AirReps Studio `v1.5.0` (V7 TB)**.
+Da begge V7-udgaver nu understøtter Live Translation og iCloud Connect, afhænger valget reelt af, om du foretrækker **iCloud Connect fra start uden flashing og problemfri brug med Intel Mac (V7 Huilian)** eller **bedste ANC + multipoint til 3 enheder + iCloud Connect via AirReps Studio `v1.5.0` (V7 TB)**.
 
-## Forskel 4: Appen og firmwareopdateringer
+## Forskel 4: appen og firmwareopdateringer
 
-Begge versioner fungerer i **[AirReps Studio](https://studio.airpodsreplicas.com)** direkte fra Chrome eller Edge på computeren (Mac, Windows eller Linux) helt uden at installere apps. På mobilen:
+Begge udgaver fungerer i **[AirReps Studio](https://studio.airpodsreplicas.com)** direkte fra Chrome eller Edge på en computer (Mac, Windows eller Linux) uden installation af apps. V7 TB fungerer også i Studio på Android (Chrome) og iPhone ([Bluefy](/da/articles/airreps-studio#on-iphone-or-ipad)). De almindelige mobilapps er:
 
-- **V7 Huilian → StarFun.** Huilian-chipsets, herunder 377H3, bruger StarFun til EQ og firmwareopdateringer på Android og i iOS App Store. Se [StarFun-guiden](/da/articles/starfun-app-guide).
-- **V7 TB → FlyCC.** TigerBuilder-modeller bruger [FlyCC](/da/useful-apps#tigerbuilder) på Android og i iOS App Store. Se [FlyCC-guiden](/da/articles/flycc-app-guide).
+- **V7 Huilian → StarFun.** Huilian-chipset, herunder 377H3, bruger StarFun til EQ og firmwareopdateringer på Android og iOS App Store. Se [StarFun-guiden](/da/articles/starfun-app-guide).
+- **V7 TB → FlyCC.** TigerBuilder-modeller bruger [FlyCC](/da/useful-apps#tigerbuilder) på Android og iOS App Store. Se [FlyCC-guiden](/da/articles/flycc-app-guide).
 
-TB leveres med iOS-pop op og et serienummer. Efter en standard firmwareopdatering i FlyCC-appen forsvinder begge dele og skal tilføjes igen. Den hurtigste løsning er **[AirReps Studio](https://studio.airpodsreplicas.com)** i Chrome eller Edge — den gendanner både iOS-pop op-vinduet og serienummeret med ét klik og inkluderer fællesskabets **`V310.1.865.10.ULTRA.v1.5.0`**-firmware med ægte Apple iCloud Connect, Live Translation, gendannet pop op, on-bud `0x0431` SHA-256-verifikation og 15 % blødere 48 kHz AirPods Pro-lyde. FlyCC på Android eller det gratis Mac/Windows CLI-værktøj fungerer også som alternativer til pop op: se [Slå iOS-pop op-vinduet til eller fra](/da/articles/airpods-popup-toggle). V7 Huilian er ikke påvirket.
+TB leveres med iOS-pop-up og et serienummer. Efter en standardopdatering af firmware i FlyCC-appen forsvinder begge dele og skal tilføjes igen. Den hurtigste løsning er **[AirReps Studio](https://studio.airpodsreplicas.com)** i Chrome eller Edge — den gendanner både iOS-pop-up og serienummer med ét klik og indeholder fællesskabets **`V310.1.865.10.ULTRA.v1.5.0`**-firmware med ægte Apple iCloud Connect, Live Translation, gendannet pop-up, SHA-256-verificering på øretelefonerne med `0x0431` og 15 % blødere, polstrede AirPods Pro-lyde ved 48 kHz. FlyCC på Android eller det gratis CLI-værktøj til Mac/Windows fungerer også som alternativer til at gendanne pop-up'en: se [Slå iOS-pop-up til eller fra](/da/articles/airpods-popup-toggle). V7 Huilian påvirkes ikke.
 
-Uanset hvilken version du vælger, gælder fællesskabets regel for firmware: Hvis dine øretelefoner fungerer godt, og du ikke har brug for `ULTRA v1.5.0`-funktionerne, så lad være med at opdatere unødigt. [Guiden til firmwareopdatering](/da/articles/how-to-update-fake-airpods-firmware) gennemgår den sikre fremgangsmåde for begge apps.
+Uanset hvad gælder fællesskabets regel for firmware: Hvis dine øretelefoner fungerer godt, og du ikke har brug for funktionerne i `ULTRA v1.5.0`, skal du ikke opdatere uden grund. [Guiden til firmwareopdatering](/da/articles/how-to-update-fake-airpods-firmware) gennemgår den sikre fremgangsmåde for begge apps.
 
-## Forskel 5: Oplistede hardwarespecifikationer
+## Forskel 5: angivet hardware
 
-Guiden angiver forskellige hardwaredetaljer for hver version:
+Guiden angiver forskellige hardwaredetaljer for hver udgave:
 
-- **V7 Huilian:** AI Hybrid ANC og en tilstand med lav latenstid til gaming. Øretelefonerne på 45 mAh er vurderet til omkring 7 timers afspilning, og etuiet på 500 mAh giver 3–4 fulde opladninger.
-- **V7 TB (oplyst af sælgerne):** adaptiv ANC, lydstyrkekontrol med strygning, ENC med dobbelt mikrofon, en 10 mm-driver, øretelefoner på 45 mAh, et Qi-etui på 550 mAh og en højttaler i etuiet.
+- **V7 Huilian:** AI Hybrid ANC og en spiltilstand med lav latenstid. Øretelefonerne på 45 mAh er angivet til omkring 7 timers afspilning, og etuiet på 500 mAh giver 3–4 fulde opladninger.
+- **V7 TB (angivet af sælgeren):** adaptiv ANC, lydstyrkekontrol ved at stryge, dual-mic ENC, en 10 mm-driver, øretelefoner på 45 mAh med et 550 mAh Qi-etui og en højttaler i etuiet.
 
-TB-tallene stammer fra sælgerne, mens Huilians driftstid er en vurdering, så du bør ikke udlede en forskel i batterikapacitet ud fra etuiernes størrelser.
+TB-tallene stammer fra sælgerne, og Huilians driftstid er en angivelse, så lad dig ikke forlede til at tro, at etuiernes kapacitet betyder forskel på batterierne.
 
 ## Hvilken V7 skal du købe?
 
-### Vælg V7 TB (#1-anbefaling samlet set), hvis:
+### Vælg V7 TB (vores #1 anbefaling):
 
-- Du vil have det bedste samlede par i hele guiden: **bedste ANC**, pulsmåling, hovedbevægelser, samtalebevidsthed, **3-enheds multipoint** (inkl. Windows/Android) **plus ægte Apple iCloud Connect** og Live Translation ved at flashe `V310.1.865.10.ULTRA.v1.5.0` i **[AirReps Studio](https://studio.airpodsreplicas.com)** (som også har ét-kliks gendannelse af pop op og serienummer samt 15 % blødere 48 kHz AirPods Pro-lyde) sammen med [FlyCC](/da/useful-apps#tigerbuilder) på mobilen.
+- Du vil have **den bedste AirPods-replika samlet set** — med **den bedste ANC** blandt alle replikaer, **ægte Apple iCloud Connect**, **Live Translation**, **multipoint til 3 enheder** (herunder Windows/Android), pulsmåling, hovedbevægelser og 15 % blødere, polstrede AirPods Pro-lyde ved 48 kHz via **`V310.1.865.10.ULTRA.v1.5.0`** i **[AirReps Studio](https://studio.airpodsreplicas.com)** (samt [FlyCC](/da/useful-apps#tigerbuilder) på mobilen).
 
 <span class="pick-buy">Køb V7 TB hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
 
 ### Vælg kun V7 Huilian, hvis:
 
-- Du absolut vil have **iCloud Connect** og Live Translation **direkte ud af æsken** uden at flashe firmware.
-- Du bruger en ældre **Intel-Mac** (problemfri lydstyrkestyring uden omveje) eller helt vil undgå forbeholdet for pop op ved standard FlyCC-opdateringer.
+- Du bestemt vil have **iCloud Connect** og Live Translation **fra start** uden at flashe firmware i Chrome/Edge.
+- Du bruger en ældre **Intel Mac** (indbygget lydstyrkeregulering uden løsninger).
 
 <span class="pick-buy">Køb V7 Huilian hos [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
 
 ### Eller spring V7 over: Pro 3 SE
 
-Hvis det vigtigste er at holde sig under $50, så se på den **Pro 3 SE**, som kun sælges af Jenny ($48). Den er vores bedste værdi under $50 med kraftig støjreduktion til prisen, fungerende hovedsporing og liveoversættelse. Til gengæld kan den kun oprette forbindelse til én enhed ad gangen, mangler samtalebevidsthed og hovedbevægelser, og pulsmålingen afviger med 15–20 bpm. Se [oversigten over SE](/da/version-info/pro#se-overview).
+Hvis det vigtigste er at holde dig under $50, kan du overveje **Pro 3 SE**, som kun sælges af Jenny ($48). Det er vores bedste køb til under $50 med effektiv støjreduktion i forhold til prisen samt fungerende hovedsporing og Live Translation. Til gengæld kan den kun oprette forbindelse til én enhed ad gangen, har ingen samtalebevidsthed eller hovedbevægelser, og pulsmålingen afviger med 15–20 slag i minuttet. Se [oversigten over SE](/da/version-info/pro#se-overview).
 
 <span class="pick-buy">Køb SE hos [Jenny](https://airreps.link/jpro3se)</span>
 
 ## Relateret læsning
 
-- Vil du først sammenligne generationerne? Læs [AirPods Pro 2 vs. AirPods Pro 3-kopier](/da/articles/airpods-pro-2-vs-airpods-pro-3).
-- Alle Pro 3-versioner side om side: [versionsoversigten for AirPods Pro 3](/da/version-info/pro#airpods-pro-3).
-- Vil du have en anbefaling, der passer til dit eget setup? Tag [quizzen](/da/quiz).
+- Sammenligner du først generationerne? Læs [AirPods Pro 2 vs AirPods Pro 3-replikaer](/da/articles/airpods-pro-2-vs-airpods-pro-3).
+- Alle Pro 3-versioner side om side: [versionsoplysninger om AirPods Pro 3](/da/version-info/pro#airpods-pro-3).
+- Vil du have en anbefaling til dit eget udstyr? Tag [quizzen](/da/quiz).
 - Klar til at bestille? Se [sælgerlinks til AirPods Pro 3](/da/links/pro#airpods-pro-3) og [bestillingsguiden](/da/ordering/how-to-buy).
 
 ## Spørg fællesskabet
 
-Stadig i tvivl? Skriv om dit setup i **#replica-discussion** på [AirReps Discord](https://airreps.link/dghelp). Fortæl, hvilken telefon og computer du bruger, og om du foretrækker iCloud Connect direkte ud af æsken (V7 Huilian) eller bedste ANC + 3-enheds multipoint + iCloud Connect via AirReps Studio `v1.5.0` (V7 TB), og spørg V7-ejere om deres erfaringer.
+Er du stadig i tvivl? Skriv om dit udstyr i **#replica-discussion** på [AirReps Discord](https://airreps.link/dghelp). Fortæl, hvilken telefon og computer du bruger, og om du foretrækker iCloud Connect fra start (V7 Huilian) eller bedste ANC + multipoint til 3 enheder + iCloud Connect via AirReps Studio `v1.5.0` (V7 TB), og spørg ejere af V7-modeller, hvordan deres udgave fungerer med dit udstyr.
 
 ## Ofte stillede spørgsmål
 
 ::: details Er V7 Huilian eller V7 TB bedst?
-**V7 TB** er nu vores **#1-anbefaling samlet set** til næsten alle. Begge koster $67–68 og deler pulssensor, hovedbevægelser, samtalebevidsthed, Live Translation og **iCloud Connect** — men **V7 TB** vinder på **ANC**, tilføjer 3-enheds multipoint på tværs af platforme og får 15 % blødere 48 kHz AirPods Pro-lyde med `V310.1.865.10.ULTRA.v1.5.0` i AirReps Studio. Vælg kun **V7 Huilian**, hvis du absolut vil have iCloud Connect uden at flashe eller bruger en ældre Intel-Mac.
+Vi anbefaler **V7 TB** ($67–68) frem for V7 Huilian til næsten alle. Med **`V310.1.865.10.ULTRA.v1.5.0`** i AirReps Studio matcher V7 TB nu V7 Huilian med hensyn til ægte Apple **iCloud Connect** og **Live Translation**, samtidig med at den slår den på **ANC**, tilføjer **multipoint til 3 enheder** på tværs af forskellige økosystemer og giver 15 % blødere, polstrede AirPods Pro-lyde ved 48 kHz. Vælg kun **V7 Huilian**, hvis du ikke vil flashe firmware eller bruger en ældre Intel Mac.
 :::
 
-::: details Har AirPods Pro 3 V7 TB liveoversættelse og iCloud Connect?
-Ja — både **Live Translation** (med en Apple Intelligence-kompatibel iPhone) og **ægte Apple iCloud Connect (`MagicPairing`)** fungerer på V7 TB efter flashing af **`V310.1.865.10.ULTRA.v1.5.0`** i **[AirReps Studio](https://studio.airpodsreplicas.com)**, som også gendanner iOS-pop op og giver 15 % blødere 48 kHz AirPods Pro-lyde. V7 Huilian har begge funktioner direkte ud af æsken uden flashing.
+::: details Har AirPods Pro 3 V7 TB Live Translation og iCloud Connect?
+Ja — både **Live Translation** (med en iPhone, der er kompatibel med Apple Intelligence) og **ægte Apple iCloud Connect (`MagicPairing`)** fungerer på V7 TB, når du har flash’et **`V310.1.865.10.ULTRA.v1.5.0`** i **[AirReps Studio](https://studio.airpodsreplicas.com)**. Det gendanner også iOS-pop-up'en og tilføjer 15 % blødere, polstrede AirPods Pro-lyde ved 48 kHz. V7 Huilian har begge funktioner fra start uden flashing.
 :::
 
-::: details Hvilken V7-version fungerer bedst med en Mac?
-**V7 Huilian** er det enkleste valg ud af æsken til Mac, fordi den har iCloud Connect uden flashing og undgår Intel-Mac-fejlen med 100 % lydstyrke. På **Apple Silicon-Macs** understøtter **V7 TB** flashet til **`V310.1.865.10.ULTRA.v1.5.0`** i AirReps Studio nu også ægte Apple iCloud Connect og problemfrit skift på macOS, mens den bevarer stærkere ANC og 3-enheds multipoint.
+::: details Hvilken V7-udgave fungerer bedst med en Mac?
+**V7 Huilian** er det enkleste Mac-valg fra start, fordi den har iCloud Connect uden flashing og undgår problemet med lydstyrken på 100 % på Intel Mac. På **Mac-computere med Apple Silicon** understøtter **V7 TB**, der er flash’et til **`V310.1.865.10.ULTRA.v1.5.0`** i AirReps Studio, nu også ægte Apple iCloud Connect og problemfrit skift i macOS, samtidig med at den bevarer bedre ANC og multipoint til 3 enheder.
 :::
 
-::: details Hvad sker der med V7 TB's iOS-pop op efter en firmwareopdatering?
-Efter en standard firmwareopdatering i FlyCC-appen forsvinder V7 TB's iOS-pop op og serienummer. Gendan begge med ét klik direkte i Chrome/Edge med **[AirReps Studio](https://studio.airpodsreplicas.com)** — eller flash fællesskabets medfølgende `V310.1.865.10.ULTRA.v1.5.0`-firmware der (som inkluderer ægte Apple iCloud Connect, Live Translation, gendannet pop op og blødere 48 kHz AirPods Pro-lyde). FlyCC på Android og det gratis Mac/Windows CLI-værktøj virker også som alternativer: se [Slå iOS-pop op-vinduet til eller fra](/da/articles/airpods-popup-toggle). V7 Huilian er ikke påvirket.
+::: details Hvad sker der med V7 TB's iOS-pop-up efter en firmwareopdatering?
+Efter en standardopdatering af firmware i FlyCC-appen forsvinder V7 TB's iOS-pop-up og serienummer. Gendan begge dele med ét klik direkte i Chrome/Edge med **[AirReps Studio](https://studio.airpodsreplicas.com)** — eller flash den medfølgende firmware fra fællesskabet `V310.1.865.10.ULTRA.v1.5.0` dér (den indeholder ægte Apple iCloud Connect, Live Translation, den gendannede pop-up og polstrede AirPods Pro-lyde ved 48 kHz). FlyCC på Android og det gratis CLI-værktøj til Mac/Windows fungerer også som alternativer: se [Slå iOS-pop-up til eller fra](/da/articles/airpods-popup-toggle). V7 Huilian påvirkes ikke.
 :::
 
-::: details Hvilken app bruger de forskellige V7-versioner?
-På computeren (Mac, Windows, Linux) fungerer begge udgaver i **[AirReps Studio](https://studio.airpodsreplicas.com)** direkte i Chrome eller Edge uden installation. På mobilen bruger V7 Huilian StarFun, og V7 TB bruger FlyCC — begge findes til Android og i iOS App Store. Hentningslinks findes under [Nyttige apps](/da/useful-apps).
+::: details Hvilken app bruger hver V7-udgave?
+På computere (Mac, Windows, Linux) fungerer begge udgaver i **[AirReps Studio](https://studio.airpodsreplicas.com)** direkte i Chrome eller Edge uden installation. V7 TB fungerer også i Studio på Android (Chrome) og iPhone ([Bluefy](/da/articles/airreps-studio#on-iphone-or-ipad)). Hvad angår standardapps, bruger V7 Huilian StarFun, og V7 TB bruger FlyCC — begge findes til Android og i iOS App Store. Du finder downloadlinks under [Nyttige apps](/da/useful-apps).
 :::
