@@ -19,7 +19,7 @@ Yalnızca AirPods replikalarını satın alma bağlantılarını arıyorsanız d
 
 </div>
 
-Telefonunuza, Mac'inize veya bütçenize hangi modelin uygun olduğundan emin değil misiniz? Size özel bir öneri için [1 dakikalık testi](/tr/quiz) çözün veya [sürüm bilgileri](/tr/version-info/general) sayfasında tüm nesilleri karşılaştırın. Taklit dolandırıcılık siteleri Earhive, HiCity ve Jenny'yi taklit ettiğinden, doğrulanmış mağaza URL'lerini her zaman [Satın Alma Bağlantıları dizininden](/tr/links/info) açın.
+Telefonunuza, Mac'inize veya bütçenize hangi modelin uygun olduğundan emin değil misiniz? Size özel bir öneri için [1 dakikalık testi](/tr/quiz) çözün veya [sürüm bilgileri](/tr/version-info/general) sayfasında tüm nesilleri karşılaştırın.
 
 ## AirReps nedir?
 

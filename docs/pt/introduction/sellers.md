@@ -14,10 +14,6 @@ Hay muchos vendedores de réplicas de AirPods, pero la mejor experiencia se cons
 
 Aunque puedes encontrar vendedores en sitios chinos de comercio electrónico como AliExpress o DHgate, es posible que las reseñas de estas plataformas no siempre sean imparciales o legítimas. Comprar a vendedores no verificados conlleva más riesgos, ya que la calidad de los productos y la atención al cliente pueden variar mucho. Si compras a un vendedor no verificado y tienes algún problema, comparte tu experiencia con nuestro equipo.
 
-::: warning Cuidado con los sitios web de vendedores impostores
-Los dominios falsos que imitan a **Earhive**, **HiCity** y **Jenny** aparecen con frecuencia en los resultados de búsqueda y en anuncios. No intentes adivinar de memoria la URL de un vendedor ni confíes en enlaces aleatorios: abre siempre directamente los enlaces verificados de las [ofertas de compra de AirReps](/pt/links/info) o empieza con el [cuestionario de 1 minuto](/pt/quiz).
-:::
-
 ::: tip Lista de vendedores verificados
 Consulta aquí la [lista de vendedores reputados y verificados por la comunidad](/pt/links/info). Algunos enlaces de vendedores y agentes de compra pueden generar una comisión para AirReps.
 :::

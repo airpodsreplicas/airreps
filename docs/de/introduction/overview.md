@@ -19,7 +19,7 @@ Wenn du nur nach Links zum Kauf von AirPods-Nachbildungen suchst, gehe direkt zu
 
 </div>
 
-Du bist dir nicht sicher, welches Modell zu deinem Smartphone, Mac oder Budget passt? Mach das [1-Minuten-Quiz](/de/quiz) für eine maßgeschneiderte Empfehlung oder vergleiche alle Generationen auf der Seite [Versionsinformationen](/de/version-info/general). Da betrügerische Nachahmer-Websites Earhive, HiCity und Jenny imitieren, öffne immer die verifizierten Shop-URLs im Verzeichnis [Kauflinks](/de/links/info).
+Du bist dir nicht sicher, welches Modell zu deinem Smartphone, Mac oder Budget passt? Mach das [1-Minuten-Quiz](/de/quiz) für eine maßgeschneiderte Empfehlung oder vergleiche alle Generationen auf der Seite [Versionsinformationen](/de/version-info/general).
 
 ## Was ist AirReps?
 

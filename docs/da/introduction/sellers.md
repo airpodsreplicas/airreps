@@ -14,10 +14,6 @@ Der findes mange sælgere af AirPods-replikaer, men den bedste oplevelse får du
 
 Du kan finde sælgere på kinesiske e-handelswebsteder som AliExpress eller DHgate, men anmeldelser på disse platforme er ikke altid upartiske eller ægte. Køb fra ikke-verificerede sælgere indebærer større risiko, da produktkvalitet og kundeservice kan variere betydeligt. Hvis du køber fra en ikke-verificeret sælger og oplever problemer, må du gerne dele din oplevelse med vores team.
 
-::: warning Pas på kopisælgeres websteder
-Falske, efterlignende domæner udgiver sig jævnligt for at være **Earhive**, **HiCity** og **Jenny** i søgeresultater og annoncer. Gæt aldrig en sælgers URL ud fra hukommelsen, og stol ikke på tilfældige links — åbn altid de verificerede butiksl links direkte fra [AirReps' oversigt over købslinks](/da/links/info), eller start med [1-minutsquizzen](/da/quiz).
-:::
-
 ::: tip Liste over verificerede sælgere
 Find en [liste over community-verificerede og velrenommerede sælgere her](/da/links/info). Nogle links til sælgere og indkøbsagenter kan give AirReps provision.
 :::

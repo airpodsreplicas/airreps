@@ -14,10 +14,6 @@ Il existe de nombreux vendeurs de répliques d’AirPods, mais la meilleure exp�
 
 Vous trouverez peut-être des vendeurs sur des sites de commerce électronique chinois comme AliExpress ou DHgate, mais les avis sur ces plateformes ne sont pas toujours impartiaux ou authentiques. Acheter auprès de vendeurs non vérifiés comporte davantage de risques, car la qualité des produits et le service client peuvent varier considérablement. Si vous achetez auprès d’un vendeur non vérifié et rencontrez des problèmes, veuillez faire part de votre expérience à notre équipe.
 
-::: warning Méfiez-vous des sites de vendeurs imitateurs
-De faux domaines ressemblant aux sites d’**Earhive**, **HiCity** et **Jenny** apparaissent régulièrement dans les résultats de recherche et les publicités. Ne devinez jamais l’URL d’un vendeur de mémoire et ne faites pas confiance aux liens aléatoires — ouvrez toujours directement les liens vérifiés des boutiques depuis le [répertoire des liens d’achat AirReps](/fr/links/info), ou commencez par le [quiz d’une minute](/fr/quiz).
-:::
-
 ::: tip Liste des vendeurs vérifiés
 Consultez [la liste des vendeurs réputés et vérifiés par la communauté](/fr/links/info). Certains liens vers des vendeurs et des agents d’achat peuvent rapporter une commission à AirReps.
 :::

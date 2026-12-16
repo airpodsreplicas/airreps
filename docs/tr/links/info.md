@@ -27,10 +27,6 @@ faq:
 Bu liste güncel tutulur. Daha yüksek bir sürüm genellikle daha iyi bir ürün anlamına gelir — ancak her zaman değil; bu nedenle satın almadan önce [sürüm bilgilerini](/tr/version-info/general) karşılaştırın.
 :::
 
-::: warning Taklit dolandırıcılık sitelerinden kaçının
-Resmî olmayan, benzer görünümlü web siteleri düzenli olarak Earhive, HiCity ve Jenny'nin kimliğine bürünüyor. Doğrulanmış mağaza bağlantıları için bu sayfayı ([airpodsreplicas.com/links/info](/tr/links/info)) yer imlerinize ekleyin — ya da doğrudan doğru modele ve satıcıya yönlendirilmek için [1 dakikalık testi](/tr/quiz) çözün.
-:::
-
 Aşağıdaki liste yalnızca doğrulanmış satıcıların bağlantılarını içerir. Güvenilir olduğunu düşündüğünüz ve doğrulamayı hak eden bir satıcı biliyorsanız lütfen bir Ultimate Guide yazarına bildirin ya da ürünü hakkında bir inceleme yazıp AirReps forumlarında yayımlayın. Apple AirPods replikalarınızın kalitesini ve orijinalliğini güvence altına almak için yalnızca bu doğrulanmış satıcılardan alışveriş yapmanızı öneririz.
 
 Bazı satıcı ve alışveriş aracısı bağlantıları AirReps'e komisyon kazandırabilir.

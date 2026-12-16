@@ -14,10 +14,6 @@ Pek çok AirPods replikası satıcısı vardır, ancak en iyi deneyimi topluluğ
 
 AliExpress veya DHgate gibi Çin e-ticaret sitelerinde satıcılar bulabilirsiniz, ancak bu platformlardaki yorumlar her zaman tarafsız veya gerçek olmayabilir. Doğrulanmamış satıcılardan alışveriş yapmak daha risklidir; ürün kalitesi ve müşteri hizmetleri büyük ölçüde değişebilir. Doğrulanmamış bir satıcıdan alışveriş yapar ve sorun yaşarsanız lütfen deneyiminizi ekibimizle paylaşın.
 
-::: warning Taklitçi satıcı sitelerine dikkat edin
-Sahte benzer alan adları, arama sonuçlarında ve reklamlarda düzenli olarak **Earhive**, **HiCity** ve **Jenny** markalarını taklit eder. Bir satıcının URL'sini hafızanızdan tahmin etmeyin veya rastgele bağlantılara güvenmeyin — doğrulanmış mağaza bağlantılarını her zaman doğrudan [AirReps Satın Alma Bağlantıları dizininden](/tr/links/info) açın ya da [1 dakikalık testle](/tr/quiz) başlayın.
-:::
-
 ::: tip Doğrulanmış satıcı listesi
 Topluluk tarafından doğrulanmış ve saygın satıcıların [listesini burada bulabilirsiniz](/tr/links/info). Bazı satıcı ve alışveriş aracısı bağlantıları AirReps'e komisyon kazandırabilir.
 :::

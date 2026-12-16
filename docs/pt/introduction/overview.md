@@ -19,7 +19,7 @@ Se você só está procurando links para comprar réplicas de AirPods, vá diret
 
 </div>
 
-Não sabe qual modelo combina com seu celular, Mac ou orçamento? Faça o [quiz de 1 minuto](/pt/quiz) para receber uma recomendação personalizada ou compare todas as gerações na página de [informações sobre versões](/pt/version-info/general). Como sites fraudulentos que imitam a Earhive, a HiCity e a Jenny são comuns, acesse sempre os URLs verificados das lojas pelo [diretório de links de compra](/pt/links/info).
+Não sabe qual modelo combina com seu celular, Mac ou orçamento? Faça o [quiz de 1 minuto](/pt/quiz) para receber uma recomendação personalizada ou compare todas as gerações na página de [informações sobre versões](/pt/version-info/general).
 
 ## O que é o AirReps?
 
