@@ -5,9 +5,10 @@ import path from 'node:path';
 // 45 are real pages with a trailing slash (/introduction/overview/,
 // /ordering/how-to-buy/, /useful-apps/ ...), and a dozen are links written in
 // other languages with text glued on (/links/info)de, /links/info)tuyển).
-// GitHub Pages serves `page.html` for /page and `page/index.html` for /page/
-// when both exist (the product-family stubs already rely on this), so each
-// page gets a slash stub that forwards to its canonical URL.
+// Cloudflare Pages (like GitHub Pages before it) serves `page.html` for /page
+// and `page/index.html` for /page/ when both exist (the product-family stubs
+// already rely on this), so each page gets a slash stub that forwards to its
+// canonical URL. pages-redirects.ts turns these stubs into real 301s.
 
 const SITE = 'https://airpodsreplicas.com';
 

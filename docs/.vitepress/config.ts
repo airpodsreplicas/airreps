@@ -13,6 +13,7 @@ import { stampLlmsFiles } from './llms-files.ts';
 import { createPageDates } from './page-dates.ts';
 import { productFamiliesPlugin } from './plugins/product-families.ts';
 import { redirectPlugin, writeProductRedirects } from './plugins/redirect.ts';
+import { writePagesRedirects } from './pages-redirects.ts';
 import { privacyLink } from './privacy-link.ts';
 import { productDestination, productRedirectScript } from './product-routes.ts';
 import { seasonScript } from './theme/season.ts';
@@ -865,6 +866,8 @@ export default defineConfigWithTheme<DefaultTheme.Config & { synthetic404Head: H
         writeSectionRootRedirects(site.outDir);
         injectNotFoundFix(site.outDir);
         stampLlmsFiles(site.outDir, repoRoot);
+        // Last: turns every HTML forward written above into a Cloudflare Pages 301.
+        writePagesRedirects(site.outDir);
     },
     cleanUrls: true,
     description: 'A community for the discussion and exploration of AirPods clones.',
