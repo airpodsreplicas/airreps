@@ -21,7 +21,7 @@ For years, tuning AirPods replicas meant juggling closed-source mobile utilities
 
 <CommunityCta variant="apps" />
 
-## Works on every platform
+## Works on every platform {#works-on-every-platform}
 
 AirReps Studio runs in the browser, so there is nothing to install. Pick the row for your device:
 
@@ -121,7 +121,7 @@ Every connected pair gets a complete hardware readout and maintenance toolkit:
 
 AirReps Studio requires **zero software installation**. Follow the steps for your device.
 
-### On a computer (Windows, Mac, Linux)
+### On a computer (Windows, Mac, Linux) {#on-a-computer-windows-mac-linux}
 
 1. **Pair your earbuds with your computer** in macOS System Settings, Windows Bluetooth Settings, or your Linux Bluetooth manager.
 2. **Take both earbuds out of the charging case** so left and right stay linked and active.
@@ -137,7 +137,7 @@ AirReps Studio requires **zero software installation**. Follow the steps for you
 
 TigerBuilder buds get live controls, ANC, EQ, the iOS popup toggle and firmware updates over Bluetooth LE. A BLE firmware update takes about 15–20 minutes, against about 8 on a computer. Huilian over BLE is untested. For HR (BullSuper) buds, use a computer.
 
-### On iPhone or iPad
+### On iPhone or iPad {#on-iphone-or-ipad}
 
 Studio works on iPhone and iPad in the free **[Bluefy](https://apps.apple.com/app/id1492822055)** browser, over Bluetooth LE. Safari, Chrome and Firefox on iOS have no Web Bluetooth, so they can't connect.
 
