@@ -26,7 +26,7 @@ hero:
 features:
   - icon: "🎛️"
     title: AirReps Studio
-    details: 'Полная функциональность FlyCC, StarFun и BullSuper прямо в Chrome или Edge — прошивка Ultra, 10-полосный EQ и сохранение SLEQ во флеш-память, Sound Check Lab, сцены ANC и жесты без установки.'
+    details: 'Настраивайте EQ, ANC, жесты и прошивку прямо в браузере — на компьютере, а для моделей TigerBuilder и на телефоне.'
     link: https://studio.airpodsreplicas.com
     linkText: Открыть AirReps Studio
   - icon: "🤝"
@@ -45,29 +45,38 @@ features:
     link: /ru/links/info
     linkText: Посмотреть продавцов
 ---
+
 <Contributor></Contributor>
 
-::: tip Новинка: AirReps Studio v1.5.0 — Настоящий Apple iCloud Connect для Pro 3 V7 TB и Pro 2 V5.3 TB
-Настраивайте реплики **TigerBuilder (FlyCC)**, **Huilian (StarFun)** и **HR (BullSuper)** прямо в Chrome или Edge — **без установки приложений**. Прошейте **`ULTRA v1.5.0`** (`V310.1.865.10.ULTRA.v1.5.0` на Pro 3 V7 TB и `V310.1.705.59.ULTRA.v1.5.0` на Pro 2 V5.3 TB), чтобы получить **настоящий Apple iCloud Connect (`MagicPairing CID 0x0030`)**, проверку SHA-256 `0x0431` на самих наушниках, Live Translation, на 15% более мягкие звуки AirPods Pro 48 кГц с плавным окончанием и восстановление всплывающего окна iOS / серийного номера в один клик, а также резервный режим BLE GATT (Beta) для macOS AB1562AE, 10-полосный EQ, Sound Check Lab, сцены ANC и экспериментальную OTA для Huilian: **[Открыть AirReps Studio →](https://studio.airpodsreplicas.com)**
-:::
+<!-- Keep the home page light: no release or announcement boxes here (owner decision, Dec 2026). -->
 
 ## Лучшие варианты на данный момент
 
-Рекомендации, проверенные сообществом, от трёх надёжных продавцов (Earhive, HiCity, Jenny). Сравните все поколения в [Общей информации о версиях](/ru/version-info/general) или пройдите [тест](/ru/quiz), чтобы подобрать вариант.
+Проверено сообществом, продаётся у трёх наших надёжных продавцов. Не знаете, что выбрать? [Пройдите тест](/ru/quiz).
 
-<div class="pick-cards">
+<div class="pick-cards home-picks">
 
-- <span class="pick-label">Лучший выбор в целом</span> **AirPods Pro 3 V7 TB** · $67–68<br>Наша рекомендация №1 в целом: лучшее шумоподавление среди всех копий, настоящий Apple iCloud Connect и Live Translation (через AirReps Studio `ULTRA v1.5.0`), подключение к 3 устройствам одновременно, датчик сердечного ритма, управление жестами головы и [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/ru/useful-apps#tigerbuilder). [Обзор V7](/ru/version-info/pro#v7-tb)<span class="pick-buy">Купить у [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
-- <span class="pick-label">Лучший вариант дешевле $50</span> **AirPods Pro 3 SE** · $48 · только у Jenny<br>Бюджетный выбор: эффективное для своей цены шумоподавление, работа отслеживания движений головы и Live Translation дешевле $50. [Обзор SE](/ru/version-info/pro#se-overview)<span class="pick-buy">Купить у [Jenny](https://airreps.link/jpro3se)</span>
-- <span class="pick-label">Лучшие Pro 2 (бюджетный флагман)</span> **AirPods Pro 2 V5.3 TB** · $55–57<br>Самая проверенная версия Pro 2 примерно на $12 дешевле V7 TB: шумоподавление в среднем 34,5 дБ / максимум 41 дБ, подключение к 3 устройствам и настоящий Apple iCloud Connect (через AirReps Studio `ULTRA v1.5.0`). [Сравнить Pro 2](/ru/version-info/pro#airpods-pro-2)<span class="pick-buy">Купить у [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
-- <span class="pick-label">Альтернатива iCloud без прошивки</span> **AirPods Pro 3 V7 Huilian** · $67–68<br>iCloud Connect прямо из коробки без перепрошивки, Live Translation, датчик сердечного ритма, управление жестами головы и StarFun. [Сравнить версии Pro](/ru/version-info/pro#airpods-pro-3)<span class="pick-buy">Купить у [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-- <span class="pick-label">Лучшие вкладыши открытого типа (без амбушюр)</span> **AirPods 4 V3 TB** · $52–53<br>Гибридное шумоподавление открытого типа с двумя микрофонами, пространственный звук с отслеживанием движений головы и подключение к 3 устройствам одновременно. [Сравнить AirPods 4](/ru/version-info/airpods#airpods-4)<span class="pick-buy">Купить у [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-label">Лучшие полноразмерные наушники</span> **AirPods Max V3 TB** · $126–127<br>Алюминиевые чашки, изготовленные на станке с ЧПУ, гибридное шумоподавление с четырьмя микрофонами, отслеживание движений головы и подключение к 2 устройствам одновременно. [Сравнить Max](/ru/version-info/airpods-max)<span class="pick-buy">Купить у [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
+- <span class="pick-label">Лучший в целом</span> **[AirPods Pro 3 V7 TB](/ru/version-info/pro#v7-tb)** <span class="pick-price">$67–68</span><span class="pick-blurb">Самое сильное шумоподавление среди реплик и настоящий iCloud Connect через AirReps Studio.</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+- <span class="pick-label">Лучший дешевле $50</span> **[AirPods Pro 3 SE](/ru/version-info/pro#se-overview)** <span class="pick-price">$48 · только у Jenny</span><span class="pick-blurb">Мощное ANC, отслеживание головы и Live Translation дешевле $50.</span><span class="pick-buy">Купить у [Jenny](https://airreps.link/jpro3se)</span>
+- <span class="pick-label">Лучшие Pro 2</span> **[AirPods Pro 2 V5.3 TB](/ru/version-info/pro#airpods-pro-2)** <span class="pick-price">$55–57</span><span class="pick-blurb">Проверенные Pro 2 с ANC до 41 дБ, примерно на $12 дешевле V7 TB.</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-label">iCloud без прошивки</span> **[AirPods Pro 3 V7 Huilian](/ru/version-info/pro#airpods-pro-3)** <span class="pick-price">$67–68</span><span class="pick-blurb">iCloud Connect сразу из коробки, без прошивки.</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
+- <span class="pick-label">Лучшие открытые</span> **[AirPods 4 V3 TB](/ru/version-info/airpods#airpods-4)** <span class="pick-price">$52–53</span><span class="pick-blurb">ANC открытого типа, пространственный звук и мультипоинт на 3 устройства.</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
+- <span class="pick-label">Лучшие полноразмерные</span> **[AirPods Max V3 TB](/ru/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Алюминиевые чашки, ANC с четырьмя микрофонами и отслеживание головы.</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
 </div>
 
 ## Изучите руководство
 
-[AirReps Studio](https://studio.airpodsreplicas.com) · [Версии AirPods Pro](/ru/version-info/pro) · [Версии AirPods 4 и 2](/ru/version-info/airpods) · [Версии AirPods Max](/ru/version-info/airpods-max) · [Общая информация о версиях](/ru/version-info/general) · [Полезные приложения (AirReps Studio, FlyCC и StarFun)](/ru/useful-apps) · [Руководство по агенту ZentBuy](/ru/ordering/zentbuy)
+<div class="home-explore">
+
+- [AirReps Studio](https://studio.airpodsreplicas.com)
+- [Версии AirPods Pro](/ru/version-info/pro)
+- [Версии AirPods 4 и 2](/ru/version-info/airpods)
+- [Версии AirPods Max](/ru/version-info/airpods-max)
+- [Общая информация о версиях](/ru/version-info/general)
+- [Полезные приложения](/ru/useful-apps)
+- [Руководство по агенту ZentBuy](/ru/ordering/zentbuy)
+
+</div>
 
 <Articles variant="home" :limit="6" />

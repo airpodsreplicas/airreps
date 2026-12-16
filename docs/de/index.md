@@ -26,7 +26,7 @@ hero:
 features:
   - icon: "🎛️"
     title: AirReps Studio
-    details: 'Volle FlyCC-, StarFun- & BullSuper-Parität direkt in Chrome oder Edge — Ultra-Firmware, 10-Band-EQ & SLEQ-Flash-Speicher, Sound Check Lab, ANC-Szenen & Gesten ganz ohne Installation.'
+    details: 'EQ, ANC, Gesten und Firmware direkt im Browser anpassen — am Computer oder bei TigerBuilder-Modellen auch am Handy.'
     link: https://studio.airpodsreplicas.com
     linkText: AirReps Studio öffnen
   - icon: "🤝"
@@ -45,29 +45,38 @@ features:
     link: /de/links/info
     linkText: Verkäufer ansehen
 ---
+
 <Contributor></Contributor>
 
-::: tip Neu: AirReps Studio v1.5.0 — Echtes Apple iCloud Connect für Pro 3 V7 TB & Pro 2 V5.3 TB
-Konfiguriere **TigerBuilder (FlyCC)**-, **Huilian (StarFun)**- und **HR (BullSuper)**-Klone direkt in Chrome oder Edge — **ganz ohne App-Installation**. Flashe **`ULTRA v1.5.0`** (`V310.1.865.10.ULTRA.v1.5.0` auf Pro 3 V7 TB & `V310.1.705.59.ULTRA.v1.5.0` auf Pro 2 V5.3 TB) für **echtes Apple iCloud Connect (`MagicPairing CID 0x0030`)**, On-Bud-`0x0431`-SHA-256-Verifizierung, Live Translation, 15 % sanftere gepufferte 48-kHz-AirPods-Pro-Töne & Ein-Klick-Wiederherstellung von iOS-Pop-up/Seriennummer, plus BLE-GATT-(Beta)-Fallback für macOS AB1562AE, 10-Band-EQ, Sound Check Lab, ANC-Szenen und experimentelles OTA für Huilian: **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
-:::
+<!-- Keep the home page light: no release or announcement boxes here (owner decision, Dec 2026). -->
 
 ## Aktuelle Top-Empfehlungen
 
-Von der Community geprüfte Empfehlungen von den drei vertrauenswürdigen Verkäufern (Earhive, HiCity, Jenny). Vergleiche alle Generationen in [Allgemeine Versionsinformationen](/de/version-info/general) oder lass das [Quiz](/de/quiz) für dich entscheiden.
+Von der Community getestet, bei unseren drei vertrauenswürdigen Verkäufern erhältlich. Unsicher, welches Modell passt? [Mach das Quiz](/de/quiz).
 
-<div class="pick-cards">
+<div class="pick-cards home-picks">
 
-- <span class="pick-label">Bester Allrounder</span> **AirPods Pro 3 V7 TB** · $67–68<br>Unsere #1-Empfehlung insgesamt: beste Geräuschunterdrückung aller Replica-Modelle, echtes Apple iCloud Connect &amp; Live Translation (über AirReps Studio `ULTRA v1.5.0`), Multipoint für 3 Geräte, Herzfrequenz, Kopfgesten und [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/de/useful-apps#tigerbuilder). [V7-Übersicht](/de/version-info/pro#v7-tb)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
-- <span class="pick-label">Bestes Preis-Leistungs-Verhältnis unter $50</span> **AirPods Pro 3 SE** · $48 · nur bei Jenny<br>Budget-Empfehlung: starke Geräuschunterdrückung für den Preis, funktionierendes Head-Tracking und Live Translation für unter $50. [SE-Übersicht](/de/version-info/pro#se-overview)<span class="pick-buy">Kaufen bei [Jenny](https://airreps.link/jpro3se)</span>
-- <span class="pick-label">Beste Pro 2 (Budget-Flaggschiff)</span> **AirPods Pro 2 V5.3 TB** · $55–57<br>Die ausgereiftesten Pro 2 für ca. $12 weniger als V7 TB: ANC mit 34,5 dB im Durchschnitt / 41 dB Spitzenwert, Multipoint für 3 Geräte &amp; echtes Apple iCloud Connect (über AirReps Studio `ULTRA v1.5.0`). [Pro 2 vergleichen](/de/version-info/pro#airpods-pro-2)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
-- <span class="pick-label">iCloud-Alternative ohne Flashen</span> **AirPods Pro 3 V7 Huilian** · $67–68<br>iCloud Connect direkt ab Werk ohne Flashen, Live Translation, Herzfrequenzsensor, Kopfgesten und StarFun. [Pro-Versionen vergleichen](/de/version-info/pro#airpods-pro-3)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-- <span class="pick-label">Beste Open-Ear-Kopfhörer (ohne Ohrstöpsel)</span> **AirPods 4 V3 TB** · $52–53<br>Hybrid-ANC mit zwei Mikrofonen, räumliches Audio mit Head-Tracking und Multipoint-Verbindung mit 3 Geräten. [AirPods 4 vergleichen](/de/version-info/airpods#airpods-4)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-label">Beste Over-Ear-Kopfhörer</span> **AirPods Max V3 TB** · $126–127<br>Ohrmuscheln aus CNC-Aluminium, Hybrid-ANC mit vier Mikrofonen, Head-Tracking und Multipoint-Verbindung mit 2 Geräten. [Max vergleichen](/de/version-info/airpods-max)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
+- <span class="pick-label">Bester Allrounder</span> **[AirPods Pro 3 V7 TB](/de/version-info/pro#v7-tb)** <span class="pick-price">$67–68</span><span class="pick-blurb">Stärkstes ANC aller Kopien, dazu echtes iCloud Connect über AirReps Studio.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+- <span class="pick-label">Preistipp unter $50</span> **[AirPods Pro 3 SE](/de/version-info/pro#se-overview)** <span class="pick-price">$48 · nur bei Jenny</span><span class="pick-blurb">Starkes ANC, Head-Tracking und Live Translation für unter $50.</span><span class="pick-buy">Kaufen bei [Jenny](https://airreps.link/jpro3se)</span>
+- <span class="pick-label">Beste Pro 2</span> **[AirPods Pro 2 V5.3 TB](/de/version-info/pro#airpods-pro-2)** <span class="pick-price">$55–57</span><span class="pick-blurb">Bewährte Pro 2 mit bis zu 41 dB ANC, rund $12 günstiger als V7 TB.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-label">iCloud ohne Flashen</span> **[AirPods Pro 3 V7 Huilian](/de/version-info/pro#airpods-pro-3)** <span class="pick-price">$67–68</span><span class="pick-blurb">iCloud Connect direkt ab Werk, ganz ohne Flashen.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
+- <span class="pick-label">Bester Open-Ear</span> **[AirPods 4 V3 TB](/de/version-info/airpods#airpods-4)** <span class="pick-price">$52–53</span><span class="pick-blurb">Open-Ear-ANC, 3D-Audio und Multipoint mit 3 Geräten.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
+- <span class="pick-label">Bester Over-Ear</span> **[AirPods Max V3 TB](/de/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Ohrmuscheln aus Aluminium, ANC mit vier Mikrofonen und Head-Tracking.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
 </div>
 
 ## Ratgeber entdecken
 
-[AirReps Studio](https://studio.airpodsreplicas.com) · [AirPods-Pro-Versionen](/de/version-info/pro) · [AirPods-4- und -2-Versionen](/de/version-info/airpods) · [AirPods-Max-Versionen](/de/version-info/airpods-max) · [Allgemeine Versionsinformationen](/de/version-info/general) · [Nützliche Apps (AirReps Studio, FlyCC und StarFun)](/de/useful-apps) · [ZentBuy-Agent-Leitfaden](/de/ordering/zentbuy)
+<div class="home-explore">
+
+- [AirReps Studio](https://studio.airpodsreplicas.com)
+- [AirPods-Pro-Versionen](/de/version-info/pro)
+- [AirPods-4- und -2-Versionen](/de/version-info/airpods)
+- [AirPods-Max-Versionen](/de/version-info/airpods-max)
+- [Allgemeine Versionsinformationen](/de/version-info/general)
+- [Nützliche Apps](/de/useful-apps)
+- [ZentBuy-Agent-Leitfaden](/de/ordering/zentbuy)
+
+</div>
 
 <Articles variant="home" :limit="6" />
