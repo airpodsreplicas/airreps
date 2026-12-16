@@ -19,7 +19,7 @@ Hvis du bare leder efter links til at købe AirPods-kopier, kan du gå direkte t
 
 </div>
 
-Er du usikker på, hvilken model der passer til din telefon, Mac eller dit budget? Tag [quizzen på 1 minut](/da/quiz) for at få et tilpasset forslag, eller sammenlign alle generationer på siden med [versionsoplysninger](/da/version-info/general). Svindelsider, der sælger kopier, efterligner Earhive, HiCity og Jenny, så åbn altid de bekræftede butiks-URL'er fra [oversigten over køb links](/da/links/info).
+Er du usikker på, hvilken model der passer til din telefon, Mac eller dit budget? Tag [quizzen på 1 minut](/da/quiz) for at få et tilpasset forslag, eller sammenlign alle generationer på siden med [versionsoplysninger](/da/version-info/general).
 
 ## Hvad er AirReps?
 

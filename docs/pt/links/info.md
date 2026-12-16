@@ -27,10 +27,6 @@ faq:
 Esta lista é mantida atualizada. Uma versão mais recente geralmente significa um produto melhor — mas nem sempre, então compare as [informações sobre as versões](/pt/version-info/general) antes de comprar.
 :::
 
-::: warning Evite domínios fraudulentos que imitam os originais
-Sites não oficiais com aparência semelhante se passam regularmente pela Earhive, HiCity e Jenny. Adicione esta página aos favoritos ([airpodsreplicas.com/links/info](/pt/links/info) para acessar os links verificados das lojas — ou responda ao [questionário de 1 minuto](/pt/quiz) para ir direto ao modelo e vendedor certos.
-:::
-
 A lista a seguir contém apenas links para vendedores verificados. Se você conhece algum vendedor confiável que merece ser verificado, informe um autor do Ultimate Guide ou escreva uma avaliação sobre o produto e publique-a nos fóruns do AirReps. Para garantir a qualidade e a autenticidade das suas réplicas de AirPods da Apple, recomendamos comprar apenas desses vendedores verificados.
 
 Alguns links de vendedores e agentes de compras podem render uma comissão ao AirReps.

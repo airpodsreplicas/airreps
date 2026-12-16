@@ -14,10 +14,6 @@ Dostępnych jest wielu sprzedawców replik AirPods, ale najlepsze doświadczenia
 
 Na chińskich platformach handlu elektronicznego, takich jak AliExpress czy DHgate, można znaleźć innych sprzedawców, ale opinie na tych platformach nie zawsze muszą być bezstronne lub prawdziwe. Kupowanie od niezweryfikowanych sprzedawców wiąże się z większym ryzykiem, ponieważ jakość produktów i obsługa klienta mogą znacznie się różnić. Jeśli kupisz produkt od niezweryfikowanego sprzedawcy i napotkasz problemy, podziel się swoim doświadczeniem z zespołem moderacyjnym.
 
-::: warning Uważaj na strony podszywające się pod sprzedawców
-Fałszywe domeny regularnie podszywają się pod **Earhive**, **HiCity** i **Jenny** w wynikach wyszukiwania i reklamach. Nigdy nie zgaduj adresu URL sprzedawcy z pamięci ani nie ufaj przypadkowym linkom — zawsze otwieraj zweryfikowane linki do sklepów bezpośrednio z [katalogu linków zakupowych AirReps](/pl/links/info) albo zacznij od [jednominutowego quizu](/pl/quiz).
-:::
-
 ::: tip Lista zweryfikowanych sprzedawców
 Tutaj znajdziesz [listę sprzedawców zweryfikowanych przez społeczność i cieszących się dobrą reputacją](/pl/links/info). Niektóre linki do sprzedawców i agentów zakupowych mogą przynosić AirReps prowizję.
 :::

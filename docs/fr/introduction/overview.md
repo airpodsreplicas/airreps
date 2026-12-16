@@ -19,7 +19,7 @@ Si vous cherchez simplement des liens pour acheter des répliques d’AirPods, r
 
 </div>
 
-Vous ne savez pas quel modèle choisir selon votre téléphone, votre Mac ou votre budget ? Répondez à notre [quiz d’une minute](/fr/quiz) pour obtenir une recommandation personnalisée, ou comparez toutes les générations sur la page [informations sur les versions](/fr/version-info/general). Des sites frauduleux imitant Earhive, HiCity et Jenny, ouvrez toujours les URL vérifiées des boutiques depuis le [répertoire des liens d’achat](/fr/links/info).
+Vous ne savez pas quel modèle choisir selon votre téléphone, votre Mac ou votre budget ? Répondez à notre [quiz d’une minute](/fr/quiz) pour obtenir une recommandation personnalisée, ou comparez toutes les générations sur la page [informations sur les versions](/fr/version-info/general).
 
 ## Qu’est-ce qu’AirReps ?
 

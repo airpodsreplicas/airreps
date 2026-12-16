@@ -14,10 +14,6 @@ Es gibt viele Anbieter von AirPods-Nachbauten, doch das beste Einkaufserlebnis b
 
 Auf chinesischen E-Commerce-Websites wie AliExpress oder DHgate findest du zwar ebenfalls Verkäufer, doch die Bewertungen auf diesen Plattformen sind nicht immer unabhängig oder echt. Der Kauf bei nicht geprüften Verkäufern ist riskanter, da Produktqualität und Kundenservice erheblich schwanken können. Wenn du bei einem nicht geprüften Verkäufer kaufst und Probleme hast, teile deine Erfahrungen bitte mit unserem Team.
 
-::: warning Vorsicht vor gefälschten Verkäufer-Websites
-Gefälschte, ähnlich aussehende Domains geben sich in Suchergebnissen und Anzeigen regelmäßig als **Earhive**, **HiCity** und **Jenny** aus. Rate niemals eine Verkäufer-URL aus dem Gedächtnis und vertraue keinen zufälligen Links – öffne die verifizierten Shop-Links immer direkt über das Verzeichnis [AirReps-Kauflinks](/de/links/info) oder beginne mit dem [1-Minuten-Quiz](/de/quiz).
-:::
-
 ::: tip Liste verifizierter Verkäufer
 Eine [Liste der von der Community geprüften und seriösen Verkäufer findest du hier](/de/links/info). Einige Links zu Verkäufern und Einkaufsagenten können AirReps eine Provision einbringen.
 :::
