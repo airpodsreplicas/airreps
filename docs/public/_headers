@@ -1,0 +1,12 @@
+# Cloudflare Pages response headers (https://developers.cloudflare.com/pages/configuration/headers/).
+
+# Keep the pages.dev copies out of search results; the site is airpodsreplicas.com.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+# VitePress fingerprints every file in /assets/, so browsers can keep them for a year.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
