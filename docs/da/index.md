@@ -26,7 +26,7 @@ hero:
 features:
   - icon: "🎛️"
     title: AirReps Studio
-    details: 'Fuld FlyCC-, StarFun- og BullSuper-paritet direkte i Chrome eller Edge — Ultra-firmware, 10-bånds EQ og SLEQ-flashlagring, Sound Check Lab, ANC-scener og bevægelser uden installation.'
+    details: 'Juster EQ, ANC, bevægelser og firmware direkte i browseren — på en computer eller på mobilen til TigerBuilder-modeller.'
     link: https://studio.airpodsreplicas.com
     linkText: Åbn AirReps Studio
   - icon: "🤝"
@@ -45,29 +45,38 @@ features:
     link: /da/links/info
     linkText: Se sælgere
 ---
+
 <Contributor></Contributor>
 
-::: tip Nyt: AirReps Studio v1.5.0 — Ægte Apple iCloud Connect til Pro 3 V7 TB & Pro 2 V5.3 TB
-Konfigurer **TigerBuilder (FlyCC)**-, **Huilian (StarFun)**- og **HR (BullSuper)**-kopier direkte i Chrome eller Edge — **helt uden at installere apps**. Flash **`ULTRA v1.5.0`** (`V310.1.865.10.ULTRA.v1.5.0` på Pro 3 V7 TB og `V310.1.705.59.ULTRA.v1.5.0` på Pro 2 V5.3 TB) for **ægte Apple iCloud Connect (`MagicPairing CID 0x0030`)**, on-bud `0x0431` SHA-256-verifikation, Live Translation, 15 % blødere 48 kHz AirPods Pro-lyde og ét-kliks gendannelse af iOS-pop op/serienummer samt BLE GATT (Beta)-fallback til macOS AB1562AE, 10-bånds EQ, Sound Check Lab, ANC-scener og eksperimentel Huilian OTA: **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
-:::
+<!-- Keep the home page light: no release or announcement boxes here (owner decision, Dec 2026). -->
 
 ## Aktuelle topvalg
 
-Anbefalinger verificeret af fællesskabet blandt de tre betroede sælgere (Earhive, HiCity, Jenny). Sammenlign alle generationer i [Generel versionsinfo](/da/version-info/general), eller lad [Quizzen](/da/quiz) vælge for dig.
+Testet af fællesskabet og solgt af vores tre betroede sælgere. I tvivl om, hvilken der passer til dig? [Tag quizzen](/da/quiz).
 
-<div class="pick-cards">
+<div class="pick-cards home-picks">
 
-- <span class="pick-label">Bedst samlet</span> **AirPods Pro 3 V7 TB** · $67–68<br>Vores #1-anbefaling over alt andet: den bedste støjreduktion blandt alle kopier, ægte Apple iCloud Connect og Live Translation (via AirReps Studio `ULTRA v1.5.0`), multipoint til 3 enheder, pulsmåling, hovedbevægelser og [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder). [Oversigt over V7](/da/version-info/pro#v7-tb)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
-- <span class="pick-label">Alternativ til iCloud uden flash</span> **AirPods Pro 3 V7 Huilian** · $67–68<br>Kun til købere, der vil have iCloud Connect direkte ud af æsken uden at flashe eller bruger en ældre Intel-Mac. [Sammenlign Pro-versioner](/da/version-info/pro#airpods-pro-3)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-- <span class="pick-label">Bedste budget under $50</span> **AirPods Pro 3 SE** · $48 · kun hos Jenny<br>Vinder kun på prisen: kraftig støjreduktion, fungerende hovedsporing og Live Translation til under $50. [Oversigt over SE](/da/version-info/pro#se-overview)<span class="pick-buy">Køb hos [Jenny](https://airreps.link/jpro3se)</span>
-- <span class="pick-label">Bedste budget-Pro 2</span> **AirPods Pro 2 V5.3 TB** · $55–57<br>Spar ~$12 i forhold til V7 TB — gennemprøvet Pro 2 med stærk ANC (34,5 dB gns. / 41 dB maks.), 3-enheds multipoint og ægte Apple iCloud Connect (via AirReps Studio `ULTRA v1.5.0`). [Sammenlign Pro 2](/da/version-info/pro#airpods-pro-2)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
-- <span class="pick-label">Bedste open-ear (uden ørepropper)</span> **AirPods 4 V3 TB** · $52–53<br>Hybrid ANC med to mikrofoner og open-ear-design, rumlig lyd med hovedsporing og multipoint til 3 enheder. [Sammenlign AirPods 4](/da/version-info/airpods#airpods-4)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-label">Bedste over-ear</span> **AirPods Max V3 TB** · $126–127<br>Ørekopper i CNC-aluminium, hybrid ANC med fire mikrofoner, hovedsporing og multipoint til 2 enheder. [Sammenlign Max](/da/version-info/airpods-max)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
+- <span class="pick-label">Bedst samlet</span> **[AirPods Pro 3 V7 TB](/da/version-info/pro#v7-tb)** <span class="pick-price">$67–68</span><span class="pick-blurb">Den stærkeste ANC blandt alle kopier plus ægte iCloud Connect via AirReps Studio.</span><span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+- <span class="pick-label">Bedste budget under $50</span> **[AirPods Pro 3 SE](/da/version-info/pro#se-overview)** <span class="pick-price">$48 · kun hos Jenny</span><span class="pick-blurb">Kraftig ANC, hovedsporing og Live Translation til under $50.</span><span class="pick-buy">Køb hos [Jenny](https://airreps.link/jpro3se)</span>
+- <span class="pick-label">Bedste Pro 2</span> **[AirPods Pro 2 V5.3 TB](/da/version-info/pro#airpods-pro-2)** <span class="pick-price">$55–57</span><span class="pick-blurb">Gennemprøvet Pro 2 med op til 41 dB ANC, ca. $12 billigere end V7 TB.</span><span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-label">iCloud uden flash</span> **[AirPods Pro 3 V7 Huilian](/da/version-info/pro#airpods-pro-3)** <span class="pick-price">$67–68</span><span class="pick-blurb">iCloud Connect direkte ud af æsken, uden at flashe.</span><span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
+- <span class="pick-label">Bedste open-ear</span> **[AirPods 4 V3 TB](/da/version-info/airpods#airpods-4)** <span class="pick-price">$52–53</span><span class="pick-blurb">Open-ear-ANC, rumlig lyd og multipoint til 3 enheder.</span><span class="pick-buy">Køb hos [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
+- <span class="pick-label">Bedste over-ear</span> **[AirPods Max V3 TB](/da/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Ørekopper i aluminium, ANC med fire mikrofoner og hovedsporing.</span><span class="pick-buy">Køb hos [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
 </div>
 
 ## Gå på opdagelse i guiden
 
-[AirReps Studio](https://studio.airpodsreplicas.com) · [AirPods Pro-versioner](/da/version-info/pro) · [AirPods 4- og 2-versioner](/da/version-info/airpods) · [AirPods Max-versioner](/da/version-info/airpods-max) · [Generel versionsinfo](/da/version-info/general) · [Nyttige apps (AirReps Studio, FlyCC og StarFun)](/da/useful-apps) · [ZentBuy-agentguide](/da/ordering/zentbuy)
+<div class="home-explore">
+
+- [AirReps Studio](https://studio.airpodsreplicas.com)
+- [AirPods Pro-versioner](/da/version-info/pro)
+- [AirPods 4- og 2-versioner](/da/version-info/airpods)
+- [AirPods Max-versioner](/da/version-info/airpods-max)
+- [Generel versionsinfo](/da/version-info/general)
+- [Nyttige apps](/da/useful-apps)
+- [ZentBuy-agentguide](/da/ordering/zentbuy)
+
+</div>
 
 <Articles variant="home" :limit="6" />

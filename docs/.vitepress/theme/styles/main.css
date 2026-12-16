@@ -356,6 +356,160 @@ iframe[src*="youtube"] {
   }
 }
 
+/* Home page: short pick cards in three columns, buy buttons aligned at the
+   bottom, the #1 pick lightly highlighted. Scoped to .home-picks so the
+   pick cards on version pages keep their longer two-column layout. */
+.vp-doc .home-picks ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.vp-doc .home-picks li {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 18px 16px;
+  border-radius: 14px;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.vp-doc .home-picks li:hover {
+  border-color: color-mix(
+    in srgb,
+    var(--vp-c-brand-1) 45%,
+    var(--vp-c-divider)
+  );
+  box-shadow: 0 10px 28px -16px rgba(0, 0, 0, 0.55);
+  transform: translateY(-2px);
+}
+
+.vp-doc .home-picks li:first-child {
+  background:
+    linear-gradient(
+      155deg,
+      color-mix(in srgb, var(--vp-c-brand-1) 13%, transparent),
+      transparent 55%
+    ),
+    var(--vp-c-bg-soft);
+  border-color: color-mix(
+    in srgb,
+    var(--vp-c-brand-1) 38%,
+    var(--vp-c-divider)
+  );
+}
+
+.vp-doc .home-picks .pick-label {
+  margin-bottom: 6px;
+}
+
+.vp-doc .home-picks li > strong:first-of-type {
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.vp-doc .home-picks li > strong a {
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.vp-doc .home-picks li > strong a:hover {
+  color: var(--vp-c-brand-1);
+}
+
+.vp-doc .home-picks .pick-price {
+  margin-top: 2px;
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--vp-c-text-1);
+}
+
+.vp-doc .home-picks .pick-blurb {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
+}
+
+.vp-doc .home-picks .pick-buy {
+  padding-top: 14px;
+  margin-top: auto;
+}
+
+/* "Explore the guide": one row of chips instead of a dotted line of links. */
+.vp-doc .home-explore ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 16px 0 8px;
+  list-style: none;
+}
+
+.vp-doc .home-explore li {
+  margin: 0;
+}
+
+.vp-doc .home-explore a {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 999px;
+  transition:
+    border-color 0.2s,
+    color 0.2s,
+    transform 0.2s ease;
+}
+
+.vp-doc .home-explore a::after {
+  color: var(--vp-c-text-3);
+  content: "→";
+  transition:
+    color 0.2s,
+    transform 0.2s ease;
+}
+
+.vp-doc .home-explore a:hover {
+  color: var(--vp-c-brand-1);
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-1px);
+}
+
+.vp-doc .home-explore a:hover::after {
+  color: var(--vp-c-brand-1);
+  transform: translateX(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vp-doc .home-picks li:hover,
+  .vp-doc .home-explore a:hover,
+  .vp-doc .home-explore a:hover::after {
+    transform: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .vp-doc .home-picks ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .vp-doc .home-picks ul {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Version comparison matrix: one column per build, centred cells and a
    feature column that stays put while the table scrolls sideways. */
 .vp-doc .compare-table {
