@@ -1,6 +1,8 @@
-# Customized workflow for building and deploying a VitePress site to GitHub Pages
+# Builds the VitePress site and deploys it to Cloudflare Pages (project
+# `airpodsreplicas`, Direct Upload). Pushes and manual runs on main are
+# production; a manual run on any other branch makes a preview deployment.
 
-name: Deploy VitePress site to Pages
+name: Deploy VitePress site to Cloudflare Pages
 
 on:
   push:
@@ -11,8 +13,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   # Separate group per ref so PR build checks never queue ahead of a production
@@ -43,9 +43,6 @@ jobs:
       - name: Check Bun version
         run: bun --version
 
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v6
-
       - name: Install dependencies
         run: bun install --frozen-lockfile
 
@@ -70,21 +67,33 @@ jobs:
         run: ls -la docs/.vitepress/dist
 
       - name: Upload site artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
+          name: site
           path: docs/.vitepress/dist
+          retention-days: 7
 
   deploy:
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write # GitHub deployment status for the Cloudflare deploy
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
+      - name: Download site artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: site
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: pages deploy site --project-name=airpodsreplicas --branch=${{ github.ref_name }} --commit-hash=${{ github.sha }} --commit-dirty=true
 
   indexnow:
     # Ping IndexNow with the pages changed in this push so Bing-family engines
