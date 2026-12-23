@@ -356,57 +356,168 @@ iframe[src*="youtube"] {
   }
 }
 
-/* Home page: short pick cards in three columns, buy buttons aligned at the
-   bottom, the #1 pick lightly highlighted. Scoped to .home-picks so the
-   pick cards on version pages keep their longer two-column layout. */
-.vp-doc .home-picks ul {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+/* Home page, below the community section. */
+.VPHome .vp-doc:has(.home-picks) h2[id] {
+  padding-top: 0;
+  margin: 56px 0 0;
+  border-top: 0;
+}
+
+.VPHome .vp-doc .contributors-section {
+  padding-bottom: 0;
+}
+
+/* Current top picks (HomePicks.vue): one pick shown large on a slow-moving
+   light in the logo's two colors. Scoped to .home-picks so the pick cards on
+   version pages keep their two-column layout. */
+@keyframes pick-glow-a {
+  0% {
+    transform: translate(-26%, -8%);
+  }
+
+  50% {
+    transform: translate(14%, 12%) scale(1.25);
+  }
+
+  100% {
+    transform: translate(-10%, 20%) scale(0.95);
+  }
+}
+
+@keyframes pick-glow-b {
+  0% {
+    transform: translate(24%, 14%) scale(1.1);
+  }
+
+  50% {
+    transform: translate(-16%, -10%) scale(0.9);
+  }
+
+  100% {
+    transform: translate(12%, -16%) scale(1.2);
+  }
+}
+
+@keyframes pick-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.92);
+  }
+}
+
+@keyframes pick-text-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+.vp-doc .home-picks ul,
+.vp-doc .home-picks ul:has(> li:nth-child(3):last-child) {
+  display: block;
+  margin: 20px 0 12px;
+}
+
+.vp-doc .home-picks.is-ready li:not(.is-on) {
+  display: none;
+}
+
+/* Until the tiles are in, only the first pick shows and their room is kept.
+   Without JavaScript there are no tiles, so every pick stays visible. */
+@media (scripting: enabled) {
+  .vp-doc .home-picks:not(.is-ready) {
+    padding-bottom: 88px;
+  }
+
+  .vp-doc .home-picks:not(.is-ready) li:not(:first-child) {
+    display: none;
+  }
 }
 
 .vp-doc .home-picks li {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto auto auto auto 1fr;
+  grid-template-columns: 1.1fr 1fr;
+  column-gap: 40px;
+  min-height: 340px;
+  padding: 0 40px 0 0;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.vp-doc .home-picks li > * {
+  z-index: 1;
+  grid-column: 2;
+  animation: pick-text-in 0.35s ease-out;
+}
+
+.vp-doc .home-picks li > .pick-stage {
+  position: relative;
+  z-index: 0;
   display: flex;
-  flex-direction: column;
-  padding: 18px 18px 16px;
-  border-radius: 14px;
-  transition:
-    border-color 0.2s,
-    box-shadow 0.2s ease,
-    transform 0.2s ease;
+  grid-row: 1 / -1;
+  grid-column: 1;
+  align-items: center;
+  justify-content: center;
+  animation: none;
 }
 
-.vp-doc .home-picks li:hover {
-  border-color: color-mix(
-    in srgb,
-    var(--vp-c-brand-1) 45%,
-    var(--vp-c-divider)
-  );
-  box-shadow: 0 10px 28px -16px rgba(0, 0, 0, 0.55);
-  transform: translateY(-2px);
+.vp-doc .home-picks .pick-stage::before,
+.vp-doc .home-picks .pick-stage::after {
+  position: absolute;
+  top: 50%;
+  left: 19%;
+  width: 62%;
+  aspect-ratio: 1;
+  margin-top: -31%;
+  content: "";
+  border-radius: 50%;
+  opacity: 0.8;
+  filter: blur(60px);
 }
 
-.vp-doc .home-picks li:first-child {
-  background:
-    linear-gradient(
-      155deg,
-      color-mix(in srgb, var(--vp-c-brand-1) 13%, transparent),
-      transparent 55%
-    ),
-    var(--vp-c-bg-soft);
-  border-color: color-mix(
-    in srgb,
-    var(--vp-c-brand-1) 38%,
-    var(--vp-c-divider)
-  );
+.vp-doc .home-picks .pick-stage::before {
+  background: #a5dcea;
+  animation: pick-glow-a 11s ease-in-out infinite alternate;
+}
+
+.vp-doc .home-picks .pick-stage::after {
+  background: #ffb7b0;
+  animation: pick-glow-b 13s ease-in-out infinite alternate;
+}
+
+.dark .vp-doc .home-picks .pick-stage::before {
+  background: #3f8ba0;
+  opacity: 0.55;
+}
+
+.dark .vp-doc .home-picks .pick-stage::after {
+  background: #c9524b;
+  opacity: 0.55;
+}
+
+.vp-doc .home-picks .pick-stage img {
+  z-index: 1;
+  width: auto;
+  height: 210px;
+  margin: 0;
+  filter: drop-shadow(0 10px 14px rgba(70, 50, 70, 0.2));
+  animation: pick-in 0.5s cubic-bezier(0.2, 0.8, 0.3, 1.1);
 }
 
 .vp-doc .home-picks .pick-label {
-  margin-bottom: 6px;
+  grid-row: 1;
+  align-self: end;
+  margin: 0 0 6px;
+  font-size: 12px;
 }
 
 .vp-doc .home-picks li > strong:first-of-type {
-  font-size: 18px;
-  line-height: 1.3;
+  grid-row: 2;
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 .vp-doc .home-picks li > strong a {
@@ -420,93 +531,214 @@ iframe[src*="youtube"] {
 }
 
 .vp-doc .home-picks .pick-price {
-  margin-top: 2px;
-  font-size: 14px;
+  grid-row: 3;
+  margin-top: 6px;
+  font-size: 20px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   color: var(--vp-c-text-1);
 }
 
 .vp-doc .home-picks .pick-blurb {
-  margin-top: 8px;
-  font-size: 14px;
+  grid-row: 4;
+  margin-top: 6px;
+  font-size: 16px;
   line-height: 1.5;
-  color: var(--vp-c-text-2);
 }
 
+/* The "Buy at" words stay in the page for screen readers; the negative margin
+   takes back the flex gap after them. */
 .vp-doc .home-picks .pick-buy {
-  padding-top: 14px;
-  margin-top: auto;
+  grid-row: 5;
+  gap: 10px;
+  margin: 22px 0 0 -10px;
+  font-size: 0;
 }
 
-/* "Explore the guide": one row of chips instead of a dotted line of links. */
+.vp-doc .home-picks .pick-buy a {
+  padding: 9px 20px;
+  font-size: 14px;
+}
+
+.vp-doc .home-picks:not(.is-ready) li + li {
+  margin-top: 12px;
+}
+
+/* "Explore the guide": icon tiles. The icons are masks, so they follow the
+   text color in both themes; the AirPods ones are the sidebar silhouettes. */
 .vp-doc .home-explore ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
   padding: 0;
-  margin: 16px 0 8px;
+  margin: 20px 0 0;
   list-style: none;
 }
 
 .vp-doc .home-explore li {
+  display: flex;
   margin: 0;
 }
 
 .vp-doc .home-explore a {
-  display: inline-flex;
-  gap: 8px;
+  --tile-icon: url("/icons/home/book.svg");
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
   align-items: center;
-  padding: 8px 16px;
-  font-size: 14px;
-  font-weight: 500;
+  min-width: 0;
+  padding: 18px 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
   color: var(--vp-c-text-1);
+  text-align: center;
   text-decoration: none;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   background: var(--vp-c-bg-soft);
   border: 1px solid var(--vp-c-divider);
-  border-radius: 999px;
+  border-radius: 16px;
   transition:
     border-color 0.2s,
     color 0.2s,
     transform 0.2s ease;
 }
 
+.vp-doc .home-explore a::before {
+  flex: none;
+  width: 40px;
+  height: 32px;
+  content: "";
+  background: var(--vp-c-brand-1);
+  -webkit-mask: var(--tile-icon) center / contain no-repeat;
+  mask: var(--tile-icon) center / contain no-repeat;
+}
+
+/* VitePress' external-link arrow would sit on its own line in a tile. */
 .vp-doc .home-explore a::after {
-  color: var(--vp-c-text-3);
-  content: "→";
-  transition:
-    color 0.2s,
-    transform 0.2s ease;
+  display: none;
+}
+
+.vp-doc .home-explore a[href*="studio.airpodsreplicas.com"] {
+  --tile-icon: url("/icons/home/sliders.svg");
+}
+
+.vp-doc .home-explore a[href$="/version-info/pro"] {
+  --tile-icon: url("/icons/airpods/airpods-pro.svg");
+}
+
+.vp-doc .home-explore a[href$="/version-info/airpods"] {
+  --tile-icon: url("/icons/airpods/airpods.svg");
+}
+
+.vp-doc .home-explore a[href$="/version-info/airpods-max"] {
+  --tile-icon: url("/icons/airpods/airpods-max.svg");
+}
+
+.vp-doc .home-explore a[href$="/version-info/general"] {
+  --tile-icon: url("/icons/home/compare.svg");
+}
+
+.vp-doc .home-explore a[href$="/useful-apps"] {
+  --tile-icon: url("/icons/home/apps.svg");
+}
+
+.vp-doc .home-explore a[href$="/ordering/zentbuy"] {
+  --tile-icon: url("/icons/home/bag.svg");
 }
 
 .vp-doc .home-explore a:hover {
   color: var(--vp-c-brand-1);
   border-color: var(--vp-c-brand-1);
-  transform: translateY(-1px);
-}
-
-.vp-doc .home-explore a:hover::after {
-  color: var(--vp-c-brand-1);
-  transform: translateX(2px);
+  transform: translateY(-2px);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .vp-doc .home-picks li:hover,
-  .vp-doc .home-explore a:hover,
-  .vp-doc .home-explore a:hover::after {
+  .vp-doc .home-explore a:hover {
     transform: none;
+  }
+
+  .vp-doc .home-picks li > *,
+  .vp-doc .home-picks .pick-stage img,
+  .vp-doc .home-picks .pick-stage::before,
+  .vp-doc .home-picks .pick-stage::after {
+    animation: none;
+  }
+}
+
+@media (scripting: enabled) and (max-width: 960px) {
+  .vp-doc .home-picks:not(.is-ready) {
+    padding-bottom: 188px;
   }
 }
 
 @media (max-width: 960px) {
-  .vp-doc .home-picks ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .vp-doc .home-explore ul {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .vp-doc .home-explore li:last-child {
+    grid-column: span 2;
   }
 }
 
 @media (max-width: 640px) {
-  .vp-doc .home-picks ul {
-    grid-template-columns: 1fr;
+  .VPHome .vp-doc:has(.home-picks) h2[id] {
+    margin-top: 44px;
+  }
+
+  .vp-doc .home-picks li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 0;
+    padding: 0 18px 20px;
+    text-align: center;
+  }
+
+  .vp-doc .home-picks li > .pick-stage {
+    width: calc(100% + 36px);
+    height: 190px;
+  }
+
+  .vp-doc .home-picks .pick-stage img {
+    height: 130px;
+  }
+
+  .vp-doc .home-picks .pick-label {
+    align-self: center;
+  }
+
+  .vp-doc .home-picks li > strong:first-of-type {
+    font-size: 23px;
+  }
+
+  .vp-doc .home-picks .pick-buy {
+    gap: 8px;
+    justify-content: center;
+    margin: 16px 0 0 -8px;
+  }
+
+  .vp-doc .home-picks .pick-buy a {
+    padding: 9px 16px;
+  }
+
+  .vp-doc .home-explore ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .vp-doc .home-explore a {
+    flex-direction: row;
+    padding: 12px;
+    text-align: left;
+  }
+
+  .vp-doc .home-explore a::before {
+    width: 28px;
+    height: 24px;
   }
 }
 

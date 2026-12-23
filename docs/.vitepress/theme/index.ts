@@ -9,6 +9,8 @@ import CommunityCta from '../components/CommunityCta.vue';
 // @ts-ignore - Vue component import
 import Contributor from '../components/Contributors.vue';
 // @ts-ignore - Vue component import
+import HomePicks from '../components/HomePicks.vue';
+// @ts-ignore - Vue component import
 import InfoTip from '../components/InfoTip.vue';
 // @ts-ignore - Vue component import
 import Quiz from '../components/Quiz.vue';
@@ -21,6 +23,7 @@ export default {
     ...Theme,
     enhanceApp(ctx) {
         ctx.app.component('Contributor', Contributor);
+        ctx.app.component('HomePicks', HomePicks);
         ctx.app.component('InfoTip', InfoTip);
         ctx.app.component('Quiz', Quiz);
         ctx.app.component('Articles', Articles);
