@@ -54,16 +54,16 @@ features:
 
 Von der Community getestet, bei unseren drei vertrauenswürdigen Verkäufern erhältlich. Unsicher, welches Modell passt? [Mach das Quiz](/de/quiz).
 
-<div class="pick-cards home-picks">
+<HomePicks>
 
-- <span class="pick-label">Bester Allrounder</span> **[AirPods Pro 3 V7 TB](/de/version-info/pro#v7-tb)** <span class="pick-price">$67–68</span><span class="pick-blurb">Stärkstes ANC aller Kopien, dazu echtes iCloud Connect über AirReps Studio.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
-- <span class="pick-label">Preistipp unter $50</span> **[AirPods Pro 3 SE](/de/version-info/pro#se-overview)** <span class="pick-price">$48 · nur bei Jenny</span><span class="pick-blurb">Starkes ANC, Head-Tracking und Live Translation für unter $50.</span><span class="pick-buy">Kaufen bei [Jenny](https://airreps.link/jpro3se)</span>
-- <span class="pick-label">Beste Pro 2</span> **[AirPods Pro 2 V5.3 TB](/de/version-info/pro#airpods-pro-2)** <span class="pick-price">$55–57</span><span class="pick-blurb">Bewährte Pro 2 mit bis zu 41 dB ANC, rund $12 günstiger als V7 TB.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
-- <span class="pick-label">iCloud ohne Flashen</span> **[AirPods Pro 3 V7 Huilian](/de/version-info/pro#airpods-pro-3)** <span class="pick-price">$67–68</span><span class="pick-blurb">iCloud Connect direkt ab Werk, ganz ohne Flashen.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
-- <span class="pick-label">Bester Open-Ear</span> **[AirPods 4 V3 TB](/de/version-info/airpods#airpods-4)** <span class="pick-price">$52–53</span><span class="pick-blurb">Open-Ear-ANC, 3D-Audio und Multipoint mit 3 Geräten.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-label">Bester Over-Ear</span> **[AirPods Max V3 TB](/de/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Ohrmuscheln aus Aluminium, ANC mit vier Mikrofonen und Head-Tracking.</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
+- <span class="pick-stage"><img src="/images/home/airpods-pro-3.webp" alt="AirPods Pro 3" width="318" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Bester Allrounder</span> **[AirPods Pro 3 V7 TB](/de/version-info/pro#v7-tb)** <span class="pick-price">$67–68</span><span class="pick-blurb">Stärkstes ANC · iCloud über Studio</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span>
+- <span class="pick-stage"><img src="/images/home/airpods-pro-3.webp" alt="AirPods Pro 3" width="318" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Preistipp unter $50</span> **[AirPods Pro 3 SE](/de/version-info/pro#se-overview)** <span class="pick-price">$48 · nur bei Jenny</span><span class="pick-blurb">Starkes ANC · Live Translation</span><span class="pick-buy">Kaufen bei [Jenny](https://airreps.link/jpro3se)</span>
+- <span class="pick-stage"><img src="/images/home/airpods-pro-2.webp" alt="AirPods Pro 2" width="326" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Beste Pro 2</span> **[AirPods Pro 2 V5.3 TB](/de/version-info/pro#airpods-pro-2)** <span class="pick-price">$55–57</span><span class="pick-blurb">Bewährt · bis zu 41 dB ANC</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-stage"><img src="/images/home/airpods-pro-3.webp" alt="AirPods Pro 3" width="318" height="280" loading="lazy" decoding="async"></span><span class="pick-label">iCloud ohne Flashen</span> **[AirPods Pro 3 V7 Huilian](/de/version-info/pro#airpods-pro-3)** <span class="pick-price">$67–68</span><span class="pick-blurb">iCloud direkt ab Werk</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
+- <span class="pick-stage"><img src="/images/home/airpods-4.webp" alt="AirPods 4" width="263" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Bester Open-Ear</span> **[AirPods 4 V3 TB](/de/version-info/airpods#airpods-4)** <span class="pick-price">$52–53</span><span class="pick-blurb">ANC · 3D-Audio · 3 Geräte</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
+- <span class="pick-stage"><img src="/images/home/airpods-max.webp" alt="AirPods Max" width="795" height="420" loading="lazy" decoding="async"></span><span class="pick-label">Bester Over-Ear</span> **[AirPods Max V3 TB](/de/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Aluminium · ANC mit 4 Mikrofonen</span><span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
-</div>
+</HomePicks>
 
 ## Ratgeber entdecken
 
@@ -73,7 +73,7 @@ Von der Community getestet, bei unseren drei vertrauenswürdigen Verkäufern erh
 - [AirPods-Pro-Versionen](/de/version-info/pro)
 - [AirPods-4- und -2-Versionen](/de/version-info/airpods)
 - [AirPods-Max-Versionen](/de/version-info/airpods-max)
-- [Allgemeine Versionsinformationen](/de/version-info/general)
+- [Allgemeine Versions&shy;informationen](/de/version-info/general)
 - [Nützliche Apps](/de/useful-apps)
 - [ZentBuy-Agent-Leitfaden](/de/ordering/zentbuy)
 
