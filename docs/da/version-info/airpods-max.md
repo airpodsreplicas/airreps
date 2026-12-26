@@ -25,7 +25,7 @@ Priserne er de beløb, sælgerne tog den 26. november 2026; se [købslinkene](/d
 | **Støjreduktion** | Hybrid med fire mikrofoner¹ | Hybrid | Hybrid | Hybrid |
 | **Transparent tilstand** | Naturlig | God | God | Grundlæggende |
 | **Rumlig lyd med hovedsporing** | ✅ | ❌ | ✅² | ❌ |
-| **Batteri** | 20 timer¹ | 20 timer¹ | Ikke verificeret | Ikke verificeret |
+| **Batteri** | ca. 50 timer¹ | ca. 50 timer¹ | Ikke verificeret | Ikke verificeret |
 | **Skift mellem enheder** | 2 enheder | 1 enhed | 2 enheder² | 1 enhed |
 | **App til EQ og opdateringer** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | Afhænger af chipsættet | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 | **Opladningsport** | USB-C | USB-C | USB-C eller Lightning | Lightning eller USB-C |
@@ -34,7 +34,7 @@ Priserne er de beløb, sælgerne tog den 26. november 2026; se [købslinkene](/d
 
 <div class="compare-notes">
 
-¹ Sælgernes specifikationer kontrolleret den 22. september 2026: [Jenny V3](https://jenny.airreps.info/product/max-v3-tb/), [Jenny V3P](https://jenny.airreps.info/product/max-v3p-tb/) og [Earhive V3P](https://earhive.com/product/max-v3p-tb/). Oplysningerne om 45 dB ANC og 20 timers batteritid er sælgerpåstande, ikke sammenlignelige målinger fra fællesskabet. Batteritiden afhænger af lydstyrke, ANC, firmware og produktionsserie; tidligere estimater på 35–50 timer i vejledningen var ikke underbygget af en dokumenteret test.
+¹ Sælgernes annoncer kontrolleret den 26. december 2026: [Jenny V3](https://jenny.airreps.info/product/max-v3-tb/), [Jenny V3P](https://jenny.airreps.info/product/max-v3p-tb/) og [Earhive V3P](https://earhive.com/product/max-v3p-tb/). Tallet på 45 dB ANC er sælgerens påstand. Batteritiden for V3 er et skøn ud fra, hvor hurtigt brugere på r/AirReps så batteriniveauet falde ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)); de fleste erfaringer svarer til omkring 25–60 timer pr. opladning. Tallet for V3P kommer fra sælgerne, som angiver samme specifikationer som V2 TB (50 timer). Ingen af tallene stammer fra en kontrolleret test, og batteritiden afhænger af lydstyrke, ANC, firmware og produktionsserie.
 
 ² På Realtek-versionen af V2.5. [Oplysninger om V2 og V2.5](#v2-v2-5-version-differences)
 
@@ -81,7 +81,7 @@ Sælgerne angiver V3 Metal som **Max V3 TB**. Det er den førende AirPods Max-re
 - **Transparent tilstand:** naturlig
 - **Skift:** mellem 2 enheder
 - **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, desktop — **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til `H25`, sammen med **Chime & Identity Packs** uden kodeændringer med opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"`, 1-kliks officielle FlyCC OTA-opdateringer samt Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger) og FlyCC (Android og iOS); se [FlyCC-vejledningen](/da/articles/flycc-app-guide)
-- **Batteri:** 20 timer ifølge sælgeren
+- **Batteri:** ca. 50 timer, anslået ud fra brugernes erfaringer
 
 <span class="pick-buy">Køb Max V3 TB hos [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
@@ -96,7 +96,7 @@ V3P er den billigere version og sælges af Earhive og Jenny. Den har en skal af 
 - **Transparent tilstand:** god
 - **Skift:** 1 enhed
 - **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, desktop — **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til `H230`, sammen med **Chime & Identity Packs** uden kodeændringer med opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"`, 1-kliks officielle FlyCC OTA-opdateringer samt Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger) og FlyCC (Android og iOS)
-- **Batteri:** 20 timer ifølge sælgeren
+- **Batteri:** ca. 50 timer; sælgerne angiver samme specifikationer som V2 TB
 
 <span class="pick-buy">Køb V3P hos [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
 

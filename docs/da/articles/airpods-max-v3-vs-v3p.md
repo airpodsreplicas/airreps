@@ -29,10 +29,10 @@ In-ear-øretelefoner sidder inde i øregangen, hvor plast er standard. Over-ear-
 | **Rumlig lyd med hovedsporing** | ✅ | ❌ |
 | **Skift mellem flere enheder** | 2 enheder (Bluetooth-multipunkt) | 1 enhed |
 | **Digital krones funktion** | Tungere, jævn rotationsmodstand | Lettere klikfunktion |
-| **Batteritid** | 20 t (ifølge sælger) | 20 t (ifølge sælger) |
+| **Batteritid** | ca. 50 t (brugererfaringer) | ca. 50 t (ifølge sælgerne) |
 | **Parringsmeddelelse** | Understøttet (iOS 26/27) | Understøttet (iOS 26/27) |
 
-Batteritallene og den annoncerede ANC-rating for V3 stammer fra [Jennys V3-annonce](https://jenny.airreps.info/product/max-v3-tb/) og [V3P-annonce](https://jenny.airreps.info/product/max-v3p-tb/), kontrolleret den 22. september 2026. Det er sælgeroplysninger, ikke måleresultater under ensartede forhold. Udled ikke ens batteritid eller lydkvalitet af disse tal.
+Batteritiden for V3 er et skøn ud fra, hvor hurtigt brugere på r/AirReps så batteriniveauet falde ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)). Tallet for V3P kommer fra sælgerne, som angiver samme specifikationer som V2 TB (50 timer). Den annoncerede ANC-rating for V3 stammer fra [Jennys V3-annonce](https://jenny.airreps.info/product/max-v3-tb/). Både den og [V3P-annoncen](https://jenny.airreps.info/product/max-v3p-tb/) er kontrolleret den 26. december 2026. Ingen af tallene er målt under ensartede forhold, så udled ikke ens batteritid eller lydkvalitet af dem.
 
 ## 1. Materialer og følelse: aluminium vs. plast
 

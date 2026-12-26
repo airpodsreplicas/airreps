@@ -25,7 +25,7 @@ description: 'Сравнение реплик AirPods Max V3 TB (металл, $
 | **Шумоподавление** | Гибридное, 4 микрофона¹ | Гибридное | Гибридное | Гибридное |
 | **Режим прозрачности** | Естественный | Неплохой | Неплохой | Базовый |
 | **Пространственное аудио с отслеживанием движений головы** | ✅ | ❌ | ✅² | ❌ |
-| **Батарея** | 20 ч¹ | 20 ч¹ | Не проверено | Не проверено |
+| **Батарея** | ~50 ч¹ | ~50 ч¹ | Не проверено | Не проверено |
 | **Переключение между устройствами** | 2 устройства | 1 устройство | 2 устройства² | 1 устройство |
 | **Приложение для эквалайзера и обновлений** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/ru/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | Зависит от чипа | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 | **Порт зарядки** | USB-C | USB-C | USB-C или Lightning | Lightning или USB-C |
@@ -34,7 +34,7 @@ description: 'Сравнение реплик AirPods Max V3 TB (металл, $
 
 <div class="compare-notes">
 
-¹ Характеристики продавцов проверены 22 сентября 2026 года: [Jenny V3](https://jenny.airreps.info/product/max-v3-tb/), [Jenny V3P](https://jenny.airreps.info/product/max-v3p-tb/) и [Earhive V3P](https://earhive.com/product/max-v3p-tb/). Заявленные продавцами показатели шумоподавления в 45 дБ и автономной работы в 20 часов нельзя напрямую сопоставлять с измерениями сообщества. Время работы зависит от громкости, шумоподавления, прошивки и партии; прежние оценки из руководства в 35–50 часов не подтверждались задокументированными испытаниями.
+¹ Объявления продавцов проверены 26 декабря 2026 года: [Jenny V3](https://jenny.airreps.info/product/max-v3-tb/), [Jenny V3P](https://jenny.airreps.info/product/max-v3p-tb/) и [Earhive V3P](https://earhive.com/product/max-v3p-tb/). Шумоподавление в 45 дБ заявлено продавцом. Время работы V3 — оценка по тому, как быстро у пользователей r/AirReps снижался заряд ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)); по большинству отзывов получается примерно 25–60 часов на одном заряде. Значение для V3P взято у продавцов: они указывают те же характеристики, что и у V2 TB (50 часов). Ни одно из этих значений не получено в контролируемом тесте; время работы зависит от громкости, шумоподавления, прошивки и партии.
 
 ² В версии V2.5 на базе Realtek. [Подробнее о V2 и V2.5](#v2-v2-5-version-differences)
 
@@ -81,7 +81,7 @@ V3 — значительное обновление по сравнению с 
 - **Режим прозрачности:** естественный
 - **Переключение:** между 2 устройствами
 - **Приложение для эквалайзера и обновлений:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, ПК — **экспериментальные бета-сборки** Xtensa-прошивки с Apple iCloud Connect (`MagicPairing`) для `H25`, наряду с **пакетами звуков и идентификации** без правки кода с улучшенными звуками AirPods и исправлением имени по умолчанию `"AirPods Max"`, официальными OTA-обновлениями FlyCC в 1 клик, а также настройками Digital Crown, цикла кнопки ANC и стиля гарнитуры) и FlyCC (Android и iOS); см. [руководство по FlyCC](/ru/articles/flycc-app-guide)
-- **Батарея:** 20 часов, по данным продавца
+- **Батарея:** около 50 часов, оценка по отзывам пользователей
 
 <span class="pick-buy">Купить Max V3 TB у [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
@@ -96,7 +96,7 @@ V3P — более доступная версия, которую продаю�
 - **Режим прозрачности:** неплохой
 - **Переключение:** 1 устройство
 - **Приложение для эквалайзера и обновлений:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, ПК — **экспериментальные бета-сборки** Xtensa-прошивки с Apple iCloud Connect (`MagicPairing`) для `H230`, наряду с **пакетами звуков и идентификации** без правки кода с улучшенными звуками AirPods и исправлением имени по умолчанию `"AirPods Max"`, официальными OTA-обновлениями FlyCC в 1 клик, а также настройками Digital Crown, цикла кнопки ANC и стиля гарнитуры) и FlyCC (Android и iOS)
-- **Батарея:** 20 часов, по данным продавца
+- **Батарея:** около 50 часов; продавцы указывают те же характеристики, что и у V2 TB
 
 <span class="pick-buy">Купить V3P у [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
 

@@ -29,10 +29,10 @@ Kulak içi kulaklıklar, plastiğin standart olduğu kulak kanalınızın içine
 | **Kafa takibi özellikli uzamsal ses** | ✅ | ❌ |
 | **Birden fazla cihaz arasında geçiş** | 2 cihaz (Bluetooth çoklu nokta) | 1 cihaz |
 | **Dijital taç hareketi** | Ağırlıklı, akıcı dönüş direnci | Daha hafif tıklama hissi |
-| **Pil ömrü** | 20 sa. (satıcı tarafından belirtilen) | 20 sa. (satıcı tarafından belirtilen) |
+| **Pil ömrü** | ~50 sa. (kullanıcı deneyimleri) | ~50 sa. (satıcılara göre) |
 | **Eşleştirme penceresi** | Desteklenir (iOS 26/27) | Desteklenir (iOS 26/27) |
 
-Pil değerleri ve ilan edilen V3 ANC derecesi, 22 Eylül 2026'da kontrol edilen [Jenny'nin V3 ilanından](https://jenny.airreps.info/product/max-v3-tb/) ve [V3P ilanından](https://jenny.airreps.info/product/max-v3p-tb/) alınmıştır. Bunlar, aynı koşullarda yapılan ölçümlerin sonuçları değil, satıcı teknik özellikleridir. Bu değerlerden çalışma süresinin veya ses kalitesinin eşit olduğu sonucunu çıkarmayın.
+V3'ün pil süresi, r/AirReps kullanıcılarının şarjın ne kadar hızlı düştüğüne dair paylaşımlarından çıkarılan bir tahmindir ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)). V3P değeri, V2 TB ile aynı teknik özellikleri (50 saat) belirten satıcılardan gelir. İlan edilen V3 ANC derecesi [Jenny'nin V3 ilanından](https://jenny.airreps.info/product/max-v3-tb/) alınmıştır. Bu ilan ve [V3P ilanı](https://jenny.airreps.info/product/max-v3p-tb/) 26 Aralık 2026'da kontrol edildi. Bu değerlerin hiçbiri aynı koşullarda ölçülmemiştir; bunlardan çalışma süresinin veya ses kalitesinin eşit olduğu sonucunu çıkarmayın.
 
 ## 1. Malzemeler ve dokunsal his: alüminyum ve plastik
 

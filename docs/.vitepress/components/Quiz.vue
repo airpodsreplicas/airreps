@@ -1397,7 +1397,7 @@ const product = computed<ProductRec | null>(() => {
             reasons: [
                 'Metal ear cups and headband — premium build quality',
                 'Upgraded hybrid ANC with spatial audio & head tracking',
-                '20-hour battery (seller-listed)',
+                'About 50 hours of battery, going by user reports',
                 needsMac.value
                     ? 'Works with macOS — check the volume slider fix in troubleshooting'
                     : 'Great with all devices',

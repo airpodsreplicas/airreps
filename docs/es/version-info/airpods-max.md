@@ -25,7 +25,7 @@ Estos son los precios que cobraban los vendedores el 26 de noviembre de 2026; co
 | **Cancelación de ruido** | Híbrida de cuatro micrófonos¹ | Híbrida | Híbrida | Híbrida |
 | **Modo de transparencia** | Natural | Aceptable | Aceptable | Básico |
 | **Audio espacial con seguimiento de la cabeza** | ✅ | ❌ | ✅² | ❌ |
-| **Batería** | 20 h¹ | 20 h¹ | Sin verificar | Sin verificar |
+| **Batería** | ~50 h¹ | ~50 h¹ | Sin verificar | Sin verificar |
 | **Cambio entre dispositivos** | 2 dispositivos | 1 dispositivo | 2 dispositivos² | 1 dispositivo |
 | **Aplicación para ecualización y actualizaciones** | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/es/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | Depende del chip | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC |
 | **Puerto de carga** | USB-C | USB-C | USB-C o Lightning | Lightning o USB-C |
@@ -34,7 +34,7 @@ Estos son los precios que cobraban los vendedores el 26 de noviembre de 2026; co
 
 <div class="compare-notes">
 
-¹ Especificaciones de los vendedores comprobadas el 22 de septiembre de 2026: [Jenny V3](https://jenny.airreps.info/product/max-v3-tb/), [Jenny V3P](https://jenny.airreps.info/product/max-v3p-tb/) y [Earhive V3P](https://earhive.com/product/max-v3p-tb/). La cifra de 45 dB de ANC y las 20 horas de batería son afirmaciones de los vendedores, no mediciones comunitarias comparables. La autonomía depende del volumen, la ANC, el firmware y el lote; las estimaciones anteriores de 35–50 horas de la guía no estaban respaldadas por una prueba documentada.
+¹ Anuncios de los vendedores comprobados el 26 de diciembre de 2026: [Jenny V3](https://jenny.airreps.info/product/max-v3-tb/), [Jenny V3P](https://jenny.airreps.info/product/max-v3p-tb/) y [Earhive V3P](https://earhive.com/product/max-v3p-tb/). La cifra de 45 dB de ANC es una afirmación del vendedor. La autonomía de los V3 es una estimación basada en la rapidez con la que usuarios de r/AirReps vieron bajar la batería ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)); la mayoría de los casos equivale a unas 25–60 horas por carga. La cifra de los V3P procede de los vendedores, que indican las mismas especificaciones que en el V2 TB (50 horas). Ninguna es una prueba controlada, y la autonomía depende del volumen, la ANC, el firmware y el lote.
 
 ² En la versión de V2.5 con Realtek. [Detalles de V2 y V2.5](#v2-v2-5-version-differences)
 
@@ -81,7 +81,7 @@ Los vendedores ofrecen la V3 Metal como **Max V3 TB**. Es la réplica insignia d
 - **Modo de transparencia:** natural
 - **Cambio:** entre 2 dispositivos
 - **Aplicación para ecualización y actualizaciones:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, escritorio — compilaciones de firmware Xtensa con Apple iCloud Connect (`MagicPairing`) en **Beta experimental** para `H25`, junto con **paquetes de sonidos e identidad** sin edición de código con sonidos de AirPods mejorados + corrección del nombre predeterminado `"AirPods Max"`, actualizaciones OTA oficiales de FlyCC en 1 clic y controles de Digital Crown, ciclo del botón ANC y Headset Style) y FlyCC (Android e iOS); consulta la [guía de FlyCC](/es/articles/flycc-app-guide)
-- **Batería:** 20 horas, según el vendedor
+- **Batería:** unas 50 horas, estimadas a partir de experiencias de usuarios
 
 <span class="pick-buy">Compra la Max V3 TB en [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
@@ -96,7 +96,7 @@ La V3P es la versión más económica, que venden Earhive y Jenny. Tiene una car
 - **Modo de transparencia:** aceptable
 - **Cambio:** 1 dispositivo
 - **Aplicación para ecualización y actualizaciones:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, escritorio — compilaciones de firmware Xtensa con Apple iCloud Connect (`MagicPairing`) en **Beta experimental** para `H230`, junto con **paquetes de sonidos e identidad** sin edición de código con sonidos de AirPods mejorados + corrección del nombre predeterminado `"AirPods Max"`, actualizaciones OTA oficiales de FlyCC en 1 clic y controles de Digital Crown, ciclo del botón ANC y Headset Style) y FlyCC (Android e iOS)
-- **Batería:** 20 horas, según el vendedor
+- **Batería:** unas 50 horas; los vendedores indican las mismas especificaciones que en el V2 TB
 
 <span class="pick-buy">Compra la V3P en [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
 

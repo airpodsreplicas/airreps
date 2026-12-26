@@ -125,7 +125,7 @@ FAQ:
 
 ## Battery Life
 
-Average Battery Life: Around 5-8 hours per charge on current models depending on volume and whether ANC is enabled. The charging case provides 2-4 full charges. High-end Airoha models like Pro 2 V5.3 TB reach ~8 hours without ANC and ~6 hours with ANC; Huilian Pro 2 models reach ~6 hours without ANC and ~4.5 hours with ANC; Pro 3 V7 Huilian is rated around 7 hours per charge. AirPods Max V3 TB and V3P are seller-listed at 20 hours.
+Average Battery Life: Around 5-8 hours per charge on current models depending on volume and whether ANC is enabled. The charging case provides 2-4 full charges. High-end Airoha models like Pro 2 V5.3 TB reach ~8 hours without ANC and ~6 hours with ANC; Huilian Pro 2 models reach ~6 hours without ANC and ~4.5 hours with ANC; Pro 3 V7 Huilian is rated around 7 hours per charge. AirPods Max V3 TB runs about 50 hours going by user reports, and the sellers list V3P with the same specs as the V2 TB (50 hours); neither is a controlled test.
 
 Battery Life Variations: Actual battery life depends on model version, chipset, manufacturing batch, volume level, ANC usage, and battery age.
 
@@ -377,12 +377,12 @@ Discontinued AirPods 2 models: V3F, V3, V2.5, V2, V1.5
 ## AirPods Max Version Comparison
 
 V3 Metal (sold as Max V3 TB) | Chip: Airoha 1562AE | $126–127 | Sold by Earhive, HiCity, Jenny (Best over-ear replica)
-Has: USB-C, Four-Mic Hybrid ANC (advertised up to 45 dB by sellers), Natural Transparency Mode, CNC Anodized Aluminum Ear Cups (~384g) and Metal Headband, In-Ear/On-Head Detection, Digital Crown, Audio Share, Head-Tracking Spatial Audio, FlyCC EQ & OTA updates (Android & iOS), Bluetooth 5.3, Multi-Device Connect (2 devices), 20h Battery (seller-listed), Smart Case, iOS 27 Support
+Has: USB-C, Four-Mic Hybrid ANC (advertised up to 45 dB by sellers), Natural Transparency Mode, CNC Anodized Aluminum Ear Cups (~384g) and Metal Headband, In-Ear/On-Head Detection, Digital Crown, Audio Share, Head-Tracking Spatial Audio, FlyCC EQ & OTA updates (Android & iOS), Bluetooth 5.3, Multi-Device Connect (2 devices), ~50h Battery (estimated from user reports), Smart Case, iOS 27 Support
 Missing: Find My Network, iCloud Connect, Retail-grade AirPods Max ANC & transparency
 Reviews: https://www.reddit.com/r/AirReps/search?q=max%20v3&restrict_sr=1
 
 V3P | Chip: Airoha 1561M | $85–94 | Sold by Earhive, Jenny (Budget over-ear)
-Has: USB-C, Hybrid ANC (seller-listed), Decent Transparency Mode, Plastic-Steel Ear Cups (~320g), In-Ear/On-Head Detection, Digital Crown, Audio Share, FlyCC app, Bluetooth 5.3, 20h Battery (seller-listed), Smart Case, iOS 27 Support
+Has: USB-C, Hybrid ANC (seller-listed), Decent Transparency Mode, Plastic-Steel Ear Cups (~320g), In-Ear/On-Head Detection, Digital Crown, Audio Share, FlyCC app, Bluetooth 5.3, ~50h Battery (per the sellers, same specs as the V2 TB), Smart Case, iOS 27 Support
 Missing: Metal Ear Cups, Multi-Device Connect (1 device), Head-Tracking Spatial Audio, Find My Network, iCloud Connect
 Reviews: https://www.reddit.com/r/AirReps/search?q=max%20v3p&restrict_sr=1
 
@@ -636,7 +636,7 @@ The AirReps guide publishes 22 canonical consumer guides and troubleshooting ref
 - **How to Reset Fake AirPods** (https://airpodsreplicas.com/articles/how-to-reset-fake-airpods): Soft reset (forget Bluetooth, open lid, hold back button until flash, wait 60s), 15-second amber-to-white controller reset, and 24-hour full battery drain hard reset.
 - **Fake AirPods vs Budget Earbuds** (https://airpodsreplicas.com/articles/fake-airpods-vs-budget-earbuds): Retail brands (Anker Soundcore, EarFun, JLab) offer warranties and official apps; replicas deliver the AirPods design, iOS popup, and Apple-style ergonomics at similar prices.
 - **Do Fake AirPods Work With New iPhones?** (https://airpodsreplicas.com/articles/do-fake-airpods-work-with-new-iphone): Yes — all current recommended versions support iOS 27 with working popup, battery widget, and controls; compatibility depends on version/firmware rather than iPhone model.
-- **AirPods Max Dupe Guide** (https://airpodsreplicas.com/articles/airpods-max-dupe): Max V3 TB ($126–127) reproduces aluminum ear cups, digital crown, hybrid ANC, head-tracking spatial audio, and seller-listed 20h battery, trading off retail computational ANC and Find My.
+- **AirPods Max Dupe Guide** (https://airpodsreplicas.com/articles/airpods-max-dupe): Max V3 TB ($126–127) reproduces aluminum ear cups, digital crown, hybrid ANC, head-tracking spatial audio, and about 50h of battery (user reports), trading off retail computational ANC and Find My.
 - **FlyCC Companion App Guide** (https://airpodsreplicas.com/articles/flycc-app-guide): Companion app (Android APK & iOS App Store) for Airoha/TigerBuilder silicon (1571AM, 1562AE, 1563E, 1562E, 1562F) offering 10-band EQ saved to hardware DSP, touch calibration, ANC balance, and OTA updates.
 - **Turn the iOS AirPods Popup On or Off** (https://airpodsreplicas.com/articles/airpods-popup-toggle): The iPhone pairing popup is a firmware flag (setting id 3) on the Pro 3 V7 TB, not an app setting, so it persists across phones and survives re-pairing. Restore both the popup and serial number in one click with AirReps Studio (https://studio.airpodsreplicas.com — also bundles `V310.1.865.10.ULTRA.v1.5.0` firmware with real Apple iCloud Connect, Live Translation, restored popup & padded 48 kHz AirPods Pro chimes), or toggle with FlyCC (Android) or the free Mac/Windows CLI tool (which also reads/writes NVKEY 0xFB01). Reversible, though a stock FlyCC firmware update resets both. Scoped to YFY/TB firmware only.
 - **AirPods Pro 2 vs AirPods Pro 3 Replicas** (https://airpodsreplicas.com/articles/airpods-pro-2-vs-airpods-pro-3): **Pro 3 V7 TB** ($67–68) is now the **#1 overall recommendation** across both generations (Best ANC, 3-device multipoint, Live Translation & real Apple iCloud Connect via `V310.1.865.10.ULTRA.v1.5.0` in AirReps Studio); Pro 3 V7 Huilian ($67–68) is the no-flash iCloud / Intel Mac alternative; budget picks win only on price — Pro 2 V5.3 TB ($55–57, also with iCloud Connect via `ULTRA v1.5.0`) and Pro 3 SE ($48).
