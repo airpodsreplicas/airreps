@@ -125,7 +125,7 @@ FAQ:
 
 ## Battery Life
 
-Average Battery Life: Around 5-8 hours per charge on current models depending on volume and whether ANC is enabled. The charging case provides 2-4 full charges. High-end Airoha models like Pro 2 V5.3 TB reach ~8 hours without ANC and ~6 hours with ANC; Huilian Pro 2 models reach ~6 hours without ANC and ~4.5 hours with ANC; Pro 3 V7 Huilian is rated around 7 hours per charge. AirPods Max V3 TB and V3P are seller-listed at 20 hours.
+Average Battery Life: Around 5-8 hours per charge on current models depending on volume and whether ANC is enabled. The charging case provides 2-4 full charges. High-end Airoha models like Pro 2 V5.3 TB reach ~8 hours without ANC and ~6 hours with ANC; Huilian Pro 2 models reach ~6 hours without ANC and ~4.5 hours with ANC; Pro 3 V7 Huilian is rated around 7 hours per charge. AirPods Max V3 TB runs about 50 hours going by user reports, and the sellers list V3P with the same specs as the V2 TB (50 hours); neither is a controlled test.
 
 Battery Life Variations: Actual battery life depends on model version, chipset, manufacturing batch, volume level, ANC usage, and battery age.
 
