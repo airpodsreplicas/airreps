@@ -29,10 +29,10 @@ Les écouteurs intra-auriculaires se cachent dans le conduit auditif, où le pla
 | **Audio spatial avec suivi des mouvements de la tête** | ✅ | ❌ |
 | **Basculement entre plusieurs appareils** | 2 appareils (multipoint Bluetooth) | 1 appareil |
 | **Fonctionnement de la couronne numérique** | Résistance à la rotation pondérée et fluide | Clic plus léger |
-| **Autonomie** | 20 h (selon le vendeur) | 20 h (selon le vendeur) |
+| **Autonomie** | ~50 h (retours d’utilisateurs) | ~50 h (selon les vendeurs) |
 | **Fenêtre d’appairage** | Compatible (iOS 26/27) | Compatible (iOS 26/27) |
 
-Les données d’autonomie et la valeur d’ANC annoncée pour les V3 proviennent de [l’annonce des V3 de Jenny](https://jenny.airreps.info/product/max-v3-tb/) et de [l’annonce des V3P](https://jenny.airreps.info/product/max-v3p-tb/), consultées le 22 septembre 2026. Il s’agit de caractéristiques indiquées par les vendeurs, et non de résultats mesurés dans des conditions comparables. Ne déduisez pas de ces chiffres une autonomie ou une qualité sonore identiques.
+L’autonomie des V3 est une estimation fondée sur la vitesse à laquelle des utilisateurs de r/AirReps ont vu la batterie baisser ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)). Le chiffre des V3P vient des vendeurs, qui indiquent les mêmes caractéristiques que pour le V2 TB (50 heures). La valeur d’ANC annoncée pour les V3 provient de [l’annonce des V3 de Jenny](https://jenny.airreps.info/product/max-v3-tb/). Cette annonce et [celle des V3P](https://jenny.airreps.info/product/max-v3p-tb/) ont été consultées le 26 décembre 2026. Aucun de ces chiffres n’a été mesuré dans des conditions comparables : n’en déduisez pas une autonomie ou une qualité sonore identiques.
 
 ## 1. Matériaux et sensations au toucher : aluminium contre plastique
 

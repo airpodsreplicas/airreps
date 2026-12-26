@@ -29,10 +29,10 @@ Słuchawki douszne chowają się w przewodzie słuchowym, gdzie plastik jest sta
 | **Przestrzenny dźwięk ze śledzeniem ruchów głowy** | ✅ | ❌ |
 | **Przełączanie między urządzeniami** | 2 urządzenia (Bluetooth multipoint) | 1 urządzenie |
 | **Działanie Digital Crown** | Wyważony, płynny opór przy obracaniu | Lżejszy opór, wyczuwalne kliknięcia |
-| **Czas pracy na baterii** | 20 godz. (według sprzedawcy) | 20 godz. (według sprzedawcy) |
+| **Czas pracy na baterii** | ok. 50 godz. (relacje użytkowników) | ok. 50 godz. (według sprzedawców) |
 | **Okienko parowania** | Obsługiwane (iOS 26/27) | Obsługiwane (iOS 26/27) |
 
-Dane dotyczące baterii i deklarowanego poziomu ANC w modelu V3 pochodzą z [oferty V3 Jenny](https://jenny.airreps.info/product/max-v3-tb/) oraz [oferty V3P](https://jenny.airreps.info/product/max-v3p-tb/), sprawdzonych 22 września 2026 r. Są to specyfikacje podane przez sprzedawcę, a nie wyniki pomiarów przeprowadzonych w jednakowych warunkach. Nie należy na ich podstawie wnioskować, że czas pracy lub jakość dźwięku są takie same.
+Czas pracy V3 to szacunek oparty na tym, jak szybko użytkownikom r/AirReps spadał poziom baterii ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)). Wartość dla V3P pochodzi od sprzedawców, którzy podają taką samą specyfikację jak dla V2 TB (50 godzin). Deklarowany poziom ANC w modelu V3 pochodzi z [oferty V3 Jenny](https://jenny.airreps.info/product/max-v3-tb/). Tę ofertę oraz [ofertę V3P](https://jenny.airreps.info/product/max-v3p-tb/) sprawdzono 26 grudnia 2026 r. Żadnej z tych wartości nie zmierzono w jednakowych warunkach, więc nie należy na ich podstawie wnioskować, że czas pracy lub jakość dźwięku są takie same.
 
 ## 1. Materiały i wrażenia dotykowe: aluminium kontra plastik
 

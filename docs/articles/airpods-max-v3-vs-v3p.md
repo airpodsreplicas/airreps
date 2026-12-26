@@ -30,10 +30,10 @@ In-ear earbuds hide inside your ear canal where plastic is standard. Over-ear he
 | **Head-Tracking Spatial Audio** | ✅ | ❌ |
 | **Multi-Device Switching** | 2 devices (Bluetooth multipoint) | 1 device |
 | **Digital Crown Action** | Weighted, smooth rotational resistance | Lighter click action |
-| **Battery Life** | 20h (seller-listed) | 20h (seller-listed) |
+| **Battery Life** | ~50h (user reports) | ~50h (per the sellers) |
 | **Pairing Popup** | Supported (iOS 26/27) | Supported (iOS 26/27) |
 
-The battery figures and advertised V3 ANC rating come from [Jenny's V3 listing](https://jenny.airreps.info/product/max-v3-tb/) and [V3P listing](https://jenny.airreps.info/product/max-v3p-tb/), checked September 22, 2026. They are seller specifications, not measured results under matching conditions. Do not infer equal runtime or sound quality from those figures.
+The V3 battery figure is an estimate from how fast r/AirReps users saw the charge drop ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)). The V3P figure comes from its sellers, who list it with the same specs as the V2 TB (50 hours). The advertised V3 ANC rating comes from [Jenny's V3 listing](https://jenny.airreps.info/product/max-v3-tb/). Both that and the [V3P listing](https://jenny.airreps.info/product/max-v3p-tb/) were checked December 26, 2026. None of these figures were measured under matching conditions, so do not infer equal runtime or sound quality from them.
 
 ## 1. Materials & tactile feel: aluminum vs plastic
 

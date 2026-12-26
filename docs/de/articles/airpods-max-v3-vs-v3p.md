@@ -29,10 +29,10 @@ In-Ear-Ohrhörer verschwinden im Gehörgang, wo Kunststoff üblich ist. Over-Ear
 | **Räumliches Audio mit Head-Tracking** | ✅ | ❌ |
 | **Wechsel zwischen mehreren Geräten** | 2 Geräte (Bluetooth-Multipoint) | 1 Gerät |
 | **Bediengefühl der Digital Crown** | Beschwert, gleichmäßiger Drehwiderstand | Leichteres Klickgefühl |
-| **Akkulaufzeit** | 20 h (laut Anbieter) | 20 h (laut Anbieter) |
+| **Akkulaufzeit** | ca. 50 h (Nutzerberichte) | ca. 50 h (laut Anbietern) |
 | **Kopplungsfenster** | Unterstützt (iOS 26/27) | Unterstützt (iOS 26/27) |
 
-Die Angaben zur Akkulaufzeit und die beworbene ANC-Bewertung der V3 stammen aus [Jennys V3-Angebot](https://jenny.airreps.info/product/max-v3-tb/) und [V3P-Angebot](https://jenny.airreps.info/product/max-v3p-tb/), geprüft am 22. September 2026. Es handelt sich um Anbieterangaben, nicht um unter gleichen Bedingungen gemessene Ergebnisse. Aus diesen Angaben lässt sich weder auf eine gleiche Laufzeit noch auf eine gleiche Klangqualität schließen.
+Die Akkulaufzeit der V3 ist eine Schätzung danach, wie schnell der Akkustand bei Nutzern auf r/AirReps sank ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)). Der Wert für die V3P stammt von den Anbietern, die dieselben technischen Daten wie beim V2 TB (50 Stunden) angeben. Die beworbene ANC-Bewertung der V3 stammt aus [Jennys V3-Angebot](https://jenny.airreps.info/product/max-v3-tb/). Dieses und das [V3P-Angebot](https://jenny.airreps.info/product/max-v3p-tb/) wurden am 26. Dezember 2026 geprüft. Keiner dieser Werte wurde unter gleichen Bedingungen gemessen; daraus lässt sich weder auf eine gleiche Laufzeit noch auf eine gleiche Klangqualität schließen.
 
 ## 1. Materialien und Haptik: Aluminium vs. Kunststoff
 
