@@ -1,5 +1,5 @@
 ---
-title: 'AirPods 4 V3 TB, V2 Huilian et AirPods 2 (2026)'
+title: 'Répliques d’AirPods 5, AirPods 4 et AirPods 2 comparées (2027)'
 description: 'Comparer les répliques AirPods 4 (V3 TB, V2 Huilian, V2 TB) et AirPods 2 V3E selon la puce, l’ANC, iCloud Connect et le prix, ainsi que le statut des AirPods 5 5.1 Huilian et des AirPods 3.'
 ---
 <!-- product-family -->

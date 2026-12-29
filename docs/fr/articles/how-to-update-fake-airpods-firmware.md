@@ -40,6 +40,12 @@ Flasher un fichier de micrologiciel destiné à une puce Airoha sur une carte Hu
 - **Chipsets Huilian (247, 277, 377, 377H3)** → utilisez **StarFun** (consultez notre [guide de l’application StarFun](/fr/articles/starfun-app-guide)).
 - **Chipsets Jieli (Jerry)** → les clones Jieli d’entrée de gamme ne prennent pas en charge les mises à jour du micrologiciel OTA.
 
+::: tip Impossible de mettre votre paire à jour ?
+Les clones Jieli gardent le micrologiciel avec lequel ils ont été livrés. Ces versions reçoivent des mises à jour via FlyCC et AirReps Studio :
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) chez [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 ## Étape 2 : procédures de mise à jour détaillées
 
 ### Méthode A : mise à jour avec FlyCC (Airoha)

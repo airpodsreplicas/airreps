@@ -1,5 +1,5 @@
 ---
-title: Répliques AirPods Max V3 TB et V3P comparées (2026)
+title: Répliques AirPods Max V3 TB et V3P comparées (2027)
 description: 'Comparaison des répliques AirPods Max V3 TB (métal, $126–127) et V3P ($85–93) selon la puce, la conception en aluminium usiné CNC ou en plastique, la réduction de bruit active à quatre micros, le suivi de la tête et le prix.'
 ---
 # AirPods Max

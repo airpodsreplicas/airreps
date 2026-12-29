@@ -1,5 +1,5 @@
 ---
-title: "AirPods 5 Replica Versions & Specs"
+title: "AirPods 5 Replica Versions Compared (2027): 5.1 Huilian"
 description: "AirPods 5 replica versions: the first one, 5.1 Huilian (Huilian 247, $42–43 at Earhive, HiCity and Jenny), adds stem volume swipe and IP57. Chip and features."
 ---
 
@@ -69,4 +69,4 @@ It also keeps what the Huilian line is known for: iCloud Connect between your Ap
 From AirPods 5 on, each new model starts its own version numbers: the first AirPods 5 version is **5.1**, the next one will be 5.2, and so on. Older versions keep their names.
 :::
 
-Ready to buy? See the [AirPods 5 purchase links](/links/airpods-5). For other open-ear versions, see the [AirPods 4 guide](/version-info/airpods-4).
+Ready to buy? See the [AirPods 5 purchase links](/links/airpods-5). For other open-ear versions, see the [AirPods 4 guide](/version-info/airpods-4). Not sure which generation to pick? Read [AirPods 5 vs AirPods 4 replicas](/articles/airpods-5-vs-airpods-4).

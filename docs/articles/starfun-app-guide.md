@@ -1,6 +1,6 @@
 ---
 title: "StarFun App Guide: Huilian AirPods Replicas"
-description: "Download StarFun for Android and iOS: supported Huilian AirPods replicas (V7, V6, V5.4, V5.3, AirPods 4 V2), custom EQ, safe firmware updates & fixes."
+description: "Download StarFun for Android and iOS: supported Huilian AirPods replicas (V7, V6, V5.4, V5.3, AirPods 4 V2, AirPods 5.1), custom EQ, safe firmware updates & fixes."
 category: "Using your reps"
 order: 20
 ---
@@ -13,7 +13,7 @@ Configure your **Huilian** replicas straight in **Chrome or Edge** on desktop wi
 
 StarFun is the companion app for AirPods replicas built on **Huilian** chipsets (the 247, 277, 377 and 377H3). It does for Huilian models what [FlyCC](/articles/flycc-app-guide) does for Airoha and TigerBuilder models: you use it to adjust the EQ and to update the firmware. If you own a Huilian replica such as the AirPods Pro 3 V7 Huilian or the Pro 2 V5.4, StarFun is the app to install.
 
-> **Quick Answer:** StarFun is the app for Huilian-based AirPods replicas: the AirPods Pro 3 V7 Huilian and V6 Huilian, the AirPods Pro 2 V5.4 and V5.3 Huilian, and the AirPods 4 V2 Huilian. Get it as an Android APK or from the iOS App Store via [Useful Apps](/useful-apps#huilian). Use it to adjust EQ and, only when something is broken, to update firmware. TigerBuilder models use FlyCC instead. If no app connects to your earbuds, they're probably a low-tier Jieli clone.
+> **Quick Answer:** StarFun is the app for Huilian-based AirPods replicas: the AirPods Pro 3 V7 Huilian and V6 Huilian, the AirPods Pro 2 V5.4 and V5.3 Huilian, the AirPods 4 V2 Huilian and the AirPods 5.1 Huilian. Get it as an Android APK or from the iOS App Store via [Useful Apps](/useful-apps#huilian). Use it to adjust EQ and, only when something is broken, to update firmware. TigerBuilder models use FlyCC instead. If no app connects to your earbuds, they're probably a low-tier Jieli clone.
 
 ## Which replicas use StarFun
 
@@ -26,10 +26,11 @@ These are the versions in the guide whose version tables list StarFun as the app
 | AirPods Pro 2 | V5.4 Huilian | Huilian 377 | ✅ |
 | AirPods Pro 2 | V5.3 Huilian | Huilian 277 Pro Max | ✅ |
 | AirPods 4 | V2 Huilian | Huilian 247 | ✅ |
+| AirPods 5 | 5.1 Huilian | Huilian 247 | ✅ |
 
 The AirPods 3 table also lists StarFun for the V1.2 (Huilian A10), but the trusted sellers don't currently list any AirPods 3.
 
-These five are also the guide's out-of-the-box iCloud Connect models, so if you bought a pair for switching between your Apple devices, StarFun is your app. On TigerBuilder, the Pro 3 V7 TB and Pro 2 V5.3 TB get iCloud Connect through the `ULTRA` firmware in [AirReps Studio](https://studio.airpodsreplicas.com) instead. Compare versions on the [Pro](/version-info/pro) and [AirPods](/version-info/airpods) version pages.
+These six are also the guide's out-of-the-box iCloud Connect models, so if you bought a pair for switching between your Apple devices, StarFun is your app. On TigerBuilder, the Pro 3 V7 TB and Pro 2 V5.3 TB get iCloud Connect through the `ULTRA` firmware in [AirReps Studio](https://studio.airpodsreplicas.com) instead. Compare versions on the [Pro](/version-info/pro) and [AirPods](/version-info/airpods) version pages.
 
 ## Download StarFun for Android or iOS
 
@@ -80,6 +81,12 @@ Work through these in order:
 - **No app connects at all?** Then your pair is probably a very low-tier clone on a Jieli chipset, which none of the community apps support. Genuine Apple AirPods won't respond to these apps either.
 - **Connection keeps dropping?** Clear the pairing cache with a controller reset from the [reset guide](/articles/how-to-reset-fake-airpods). For pairing problems in general, see [Fake AirPods Won't Connect](/articles/fake-airpods-wont-connect).
 
+::: tip Want a pair that works with StarFun?
+These Huilian versions use StarFun and have iCloud Connect out of the box:
+
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) at [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">AirPods 5.1 Huilian ($42–43) at [Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span>
+:::
+
 ## Related reading
 
 - Own a TigerBuilder model? Read the [FlyCC APK Guide](/articles/flycc-app-guide).
@@ -99,7 +106,7 @@ Yes. StarFun is on the iOS App Store as well as an Android APK. Both are linked 
 :::
 
 ::: details Which AirPods replicas work with StarFun?
-Huilian-based replicas: the AirPods Pro 3 V7 Huilian and V6 Huilian, the AirPods Pro 2 V5.4 and V5.3 Huilian, and the AirPods 4 V2 Huilian. The firmware guide lists the Huilian 247, 277, 377 and 377H3 chipsets for StarFun.
+Huilian-based replicas: the AirPods Pro 3 V7 Huilian and V6 Huilian, the AirPods Pro 2 V5.4 and V5.3 Huilian, the AirPods 4 V2 Huilian and the AirPods 5.1 Huilian. The firmware guide lists the Huilian 247, 277, 377 and 377H3 chipsets for StarFun.
 :::
 
 ::: details Which app do TigerBuilder replicas use?

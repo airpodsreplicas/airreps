@@ -1,6 +1,6 @@
 ---
 title: 'So erkennst du gefälschte AirPods: 10 echte Checks'
-description: 'So erkennst du 2026 gefälschte AirPods: Find My-Netzwerk, Übereinstimmung der Seriennummer, Firmware, Verpackung und Chip-Erkennungs-Apps (FlyCC & StarFun).'
+description: 'So erkennst du 2027 gefälschte AirPods: Find My-Netzwerk, Übereinstimmung der Seriennummer, Firmware, Verpackung und Chip-Erkennungs-Apps (AirReps Studio, FlyCC & StarFun).'
 category: Gefälscht vs. echt
 order: 1
 ---

@@ -85,6 +85,12 @@ Si FlyCC ne détecte pas vos écouteurs :
 - **Identifiez votre puce** : si FlyCC ne parvient pas à se connecter à vos écouteurs, essayez de rechercher les appareils avec **[StarFun](/fr/articles/starfun-app-guide)** (pour les puces Huilian) ou **CloudCC** (solution de contournement uniquement pour les anciens problèmes d’autorisation de stockage sur les modèles TB). Si aucune application ne se connecte, consultez [Comment repérer de faux AirPods](/fr/articles/how-to-spot-fake-airpods) pour vérifier s’il s’agit d’une imitation Jieli d’entrée de gamme.
 - **Effacez le cache de jumelage** : si la connexion est instable, réinitialisez le contrôleur à l’aide de notre [guide de réinitialisation](/fr/articles/how-to-reset-fake-airpods).
 
+::: tip Aucune application ne trouve vos écouteurs ?
+Si ni FlyCC, ni StarFun, ni AirReps Studio ne les trouvent, votre paire est très probablement équipée d’une puce Jieli, incompatible avec ces applications et sans mises à jour. Ces versions fonctionnent avec FlyCC et AirReps Studio :
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) chez [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 <CommunityCta variant="stuck" />
 
 ## Guides associés

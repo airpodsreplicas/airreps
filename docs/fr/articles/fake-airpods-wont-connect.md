@@ -64,7 +64,7 @@ Important : **les contrefaçons d’entrée de gamme utilisent une puce Jieli et
 Quelques comportements dépendent du chipset et de la version, plutôt que d’être des défauts généraux :
 
 - **Échecs de vérification iCloud.** Certaines répliques ne prennent pas entièrement en charge iCloud, ce qui peut empêcher l’appairage avec macOS. Pour résoudre le problème, oubliez les écouteurs sur tous les appareils iCloud, oubliez-les sur macOS, maintenez le bouton arrière enfoncé pendant 15 secondes jusqu’à ce que le voyant clignote en orange puis en blanc, et procédez à un nouvel appairage. Ce bogue n’existe pas sur le chipset Huilian — consultez la [solution aux problèmes de compatibilité avec iCloud](/fr/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Basculement automatique entre appareils.** Le basculement iCloud Connect d’Apple fonctionne dès la sortie de la boîte sur les cinq modèles Huilian (Pro 3 V7 Huilian et V6 Huilian, Pro 2 V5.4 Huilian et V5.3 Huilian, et AirPods 4 V2 Huilian), et sur les Pro 3 V7 TB et Pro 2 V5.3 TB après le flashage du firmware `ULTRA` dans [AirReps Studio](https://studio.airpodsreplicas.com). Tous les autres se connectent via le multipoint Bluetooth standard, où le changement d’appareil se fait manuellement. Si votre version n’en fait pas partie, l’absence de basculement iCloud n’est pas un défaut — c’est une fonctionnalité absente.
+- **Basculement automatique entre appareils.** Le basculement iCloud Connect d’Apple fonctionne dès la sortie de la boîte sur les six modèles Huilian (Pro 3 V7 Huilian et V6 Huilian, Pro 2 V5.4 Huilian et V5.3 Huilian, et AirPods 4 V2 Huilian et AirPods 5.1 Huilian), et sur les Pro 3 V7 TB et Pro 2 V5.3 TB après le flashage du firmware `ULTRA` dans [AirReps Studio](https://studio.airpodsreplicas.com). Tous les autres se connectent via le multipoint Bluetooth standard, où le changement d’appareil se fait manuellement. Si votre version n’en fait pas partie, l’absence de basculement iCloud n’est pas un défaut — c’est une fonctionnalité absente.
 
 ## 7. Problèmes propres à macOS
 
@@ -79,6 +79,10 @@ Si les écouteurs se connectent à votre téléphone, mais se comportent mal sur
 Si la charge, une réinitialisation logicielle, une réinitialisation matérielle et la solution au problème iCloud échouent toutes, vous avez probablement reçu un appareil défectueux. Si aucune application de la communauté ne détecte une contrefaçon d’entrée de gamme, il s’agit d’une limitation de la puce — aucun réglage ne peut transformer une paire Jieli en modèle Huilian.
 
 Les vendeurs de confiance remplacent les appareils défectueux, c’est pourquoi la communauté les recommande. Contactez votre vendeur pour demander un remboursement ou un remplacement. Si vous remplacez une paire hors service ou une contrefaçon d’entrée de gamme, répondez à notre [questionnaire d’une minute](/fr/quiz) ou achetez auprès d’un [vendeur vérifié](/fr/links/info) et suivez le [guide de commande](/fr/ordering/how-to-buy) pour faciliter les retours.
+
+Vous remplacez votre paire ? Voici notre premier choix et notre choix à moins de $50 :
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) chez [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 SE ($48) chez [Jenny](https://airreps.link/jpro3se)</span>
 
 <CommunityCta variant="unit" />
 

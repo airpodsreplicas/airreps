@@ -61,6 +61,8 @@ Możliwe, że Twoje AirPods dotarły wadliwe lub są teraz uszkodzone w stopniu 
 
 ::: tip Wymieniasz starszą lub niezweryfikowaną parę?
 Zobacz u naszych [zaufanych sprzedawców](/pl/links/info) aktualne wersje z aktywnym wsparciem oprogramowania albo rozwiąż [minutowy quiz](/pl/quiz), aby wybrać następcę.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) w sklepach [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) w sklepach [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 :::
 
 <CommunityCta variant="unit" />

@@ -1,5 +1,5 @@
 ---
-title: AirPods 5-replikaversioner og specifikationer
+title: 'AirPods 5-kopiversioner sammenlignet (2027): 5.1 Huilian'
 description: 'AirPods 5-replikaversioner: den første, 5.1 Huilian (Huilian 247, $42–43 hos Earhive, HiCity og Jenny), tilføjer lydstyrkestryg på stilken og IP57. Chip og funktioner.'
 ---
 # AirPods 5
@@ -68,4 +68,4 @@ Den har også de funktioner, som Huilian-serien er kendt for: iCloud Connect mel
 Fra og med AirPods 5 får hver ny model sin egen versionsnummerering: Den første AirPods 5-version er **5.1**, den næste bliver 5.2 og så videre. Ældre versioner beholder deres navne.
 :::
 
-Klar til at købe? Se [købslinks til AirPods 5](/da/links/airpods-5). Se [guiden til AirPods 4](/da/version-info/airpods-4) for andre versioner med åbent design.
+Klar til at købe? Se [købslinks til AirPods 5](/da/links/airpods-5). Se [guiden til AirPods 4](/da/version-info/airpods-4) for andre versioner med åbent design. I tvivl om, hvilken generation du skal vælge? Læs [AirPods 5 vs. AirPods 4-kopier](/da/articles/airpods-5-vs-airpods-4).

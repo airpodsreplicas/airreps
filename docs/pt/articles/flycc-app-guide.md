@@ -85,6 +85,12 @@ Se o FlyCC não detectar os fones:
 - **Identifique o chip**: se os fones não se conectarem ao FlyCC, tente buscá-los com o **[StarFun](/pt/articles/starfun-app-guide)** (para chips Huilian) ou o **CloudCC** (apenas como alternativa para problemas antigos de permissão de armazenamento em modelos TB). Se nenhum aplicativo conseguir se conectar, consulte [Como identificar AirPods falsos](/pt/articles/how-to-spot-fake-airpods) para verificar se são uma cópia com chip Jieli de baixo custo.
 - **Limpe o cache de emparelhamento**: se as conexões caírem, redefina o controlador usando nosso [Guia de redefinição](/pt/articles/how-to-reset-fake-airpods).
 
+::: tip Nenhum aplicativo encontra seus fones?
+Se nem o FlyCC, nem o StarFun, nem o AirReps Studio os encontram, é muito provável que tenham um chip Jieli, que não funciona com esses aplicativos nem recebe atualizações. Estas versões funcionam com o FlyCC e o AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) na [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) na [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 <CommunityCta variant="stuck" />
 
 ## Guias relacionados

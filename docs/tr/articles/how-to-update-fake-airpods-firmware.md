@@ -40,6 +40,12 @@ Airoha yongası için hazırlanmış bir ürün yazılımı dosyasını Huilian 
 - **Huilian yonga setleri (247, 277, 377, 377H3)** → **StarFun** kullanın ([StarFun Uygulama Kılavuzumuzu](/tr/articles/starfun-app-guide) okuyun).
 - **Jieli (Jerry) yonga setleri** → Düşük segment Jieli kopyaları OTA ürün yazılımı güncellemelerini desteklemez.
 
+::: tip Kulaklıklarınızı güncelleyemiyor musunuz?
+Jieli klonları fabrikadan çıktıkları yazılımda kalır. Şu sürümler FlyCC ve AirReps Studio üzerinden güncelleme alır:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) satın al: [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) satın al: [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 ## 2. adım: Adım adım güncelleme işlemleri
 
 ### Yöntem A: FlyCC ile güncelleme (Airoha)

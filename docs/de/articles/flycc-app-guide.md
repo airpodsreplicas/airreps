@@ -85,6 +85,12 @@ Wenn FlyCC deine Ohrhörer nicht findet:
 - **Chip identifizieren**: Wenn FlyCC keine Verbindung zu deinen Ohrhörern herstellen kann, suche mit **[StarFun](/de/articles/starfun-app-guide)** nach Huilian-Chips oder mit **CloudCC** (nur als Umgehungslösung bei älteren TB-Modellen mit Speicherberechtigungsproblemen). Wenn keine App eine Verbindung herstellt, lies [Gefälschte AirPods erkennen](/de/articles/how-to-spot-fake-airpods), um zu prüfen, ob du eine günstige Jieli-Kopie hast.
 - **Kopplungscache löschen**: Wenn Verbindungen abbrechen, setze den Controller mithilfe unserer [Reset-Anleitung](/de/articles/how-to-reset-fake-airpods) zurück.
 
+::: tip Keine App findet deine Ohrhörer?
+Wenn weder FlyCC noch StarFun noch AirReps Studio sie findet, hat dein Paar höchstwahrscheinlich einen Jieli-Chip. Er funktioniert mit keiner dieser Apps und bekommt keine Updates. Diese Versionen funktionieren mit FlyCC und AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 <CommunityCta variant="stuck" />
 
 ## Weitere Anleitungen

@@ -41,6 +41,12 @@ Flashing a firmware binary intended for an Airoha chip onto a Huilian board will
 - **Huilian Chipsets (247, 277, 377, 377H3)** → Use **StarFun** (Read our [StarFun App Guide](/articles/starfun-app-guide)).
 - **Jieli (Jerry) Chipsets** → Low-tier Jieli clones do not support OTA firmware updates.
 
+::: tip Can't update your pair?
+Jieli clones stay on the firmware they shipped with. These versions get updates through FlyCC and AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 ## Step 2: Step-by-step update procedures
 
 ### Method A: Updating with FlyCC (Airoha)

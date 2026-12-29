@@ -37,7 +37,7 @@ macOS, Bluetooth AAC üzerinden bir donanım ses düzeyi eşitleme protokolü (`
 
 ### Çözüm
 1. **Yazılım çözümü**: Topluluk, yazılım ses düzeyini donanım kazancı tablolarından ayıran açık kaynaklı bir kaydırıcı düzeltmesi sunuyor. Terminal yamasını çalıştırmak için adım adım [macOS Ses Düzeyi Kaydırıcısı Düzeltme Kılavuzumuzu](/tr/troubleshooting/macOS-volume-slider-fixup) izleyin.
-2. **Donanım çözümü**: Henüz satın almadıysanız beş Huilian modelinden birini seçin: **AirPods Pro 3 V7 Huilian** ($67–68), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56) veya **AirPods 4 V2 Huilian** ($39–42). Huilian modellerinde eşlenmiş ses düzeyi adımları ve üçüncü taraf çözümlere gerek kalmadan iCloud Connect desteği bulunur.
+2. **Donanım çözümü**: Henüz satın almadıysanız altı Huilian modelinden birini seçin: **AirPods Pro 3 V7 Huilian** ($67–68), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56), **AirPods 4 V2 Huilian** ($39–42) veya **AirPods 5.1 Huilian** ($42–43). Huilian modellerinde eşlenmiş ses düzeyi adımları ve üçüncü taraf çözümlere gerek kalmadan iCloud Connect desteği bulunur.
 
 <span class="pick-buy">Earhive'de [Pro 3 V7 Huilian](https://airreps.link/eprov7hl) [HiCity'de](https://airreps.link/hcprov7hl) [Jenny'de](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Earhive'de [Pro 2 V5.4 Huilian](https://airreps.link/eprov54hl) [HiCity'de](https://airreps.link/hcprov54hl) [Jenny'de](https://airreps.link/jprov54hl)</span> <span class="pick-buy">Earhive'de [AirPods 4 V2 Huilian](https://airreps.link/e4v2hl) [HiCity'de](https://airreps.link/hc4v2hl) [Jenny'de](https://airreps.link/j4v2hl)</span>
 

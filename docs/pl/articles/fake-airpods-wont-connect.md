@@ -64,7 +64,7 @@ Ważne zastrzeżenie: **podróbki najniższej klasy używają chipsetu Jieli i n
 Niektóre zachowania zależą od chipsetu i wersji, a nie są ogólnymi usterkami:
 
 - **Problemy z weryfikacją iCloud.** Niektóre podróbki nie obsługują w pełni iCloud, co może uniemożliwiać parowanie z macOS. Rozwiązaniem jest usunięcie słuchawek ze wszystkich urządzeń iCloud, usunięcie ich z macOS, przytrzymanie tylnego przycisku przez 15 sekund, aż kontrolka zacznie migać na bursztynowo, a potem na biało, i ponowne sparowanie. Ten błąd nie występuje w przypadku chipsetu Huilian — zobacz [rozwiązanie problemów ze zgodnością z iCloud](/pl/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Automatyczne przełączanie urządzeń.** Przełączanie Apple przez iCloud Connect działa od razu po wyjęciu z pudełka w pięciu modelach Huilian (Pro 3 V7 Huilian i V6 Huilian, Pro 2 V5.4 Huilian i V5.3 Huilian oraz AirPods 4 V2 Huilian), a w Pro 3 V7 TB i Pro 2 V5.3 TB po wgraniu firmware `ULTRA` w [AirReps Studio](https://studio.airpodsreplicas.com). Wszystkie pozostałe łączą się przez standardowy Bluetooth multipoint, który wymaga ręcznego przełączania. Jeśli Twojej wersji nie ma na tej liście, brak przełączania przez iCloud nie jest usterką — po prostu nie ma tej funkcji.
+- **Automatyczne przełączanie urządzeń.** Przełączanie Apple przez iCloud Connect działa od razu po wyjęciu z pudełka w sześciu modelach Huilian (Pro 3 V7 Huilian i V6 Huilian, Pro 2 V5.4 Huilian i V5.3 Huilian oraz AirPods 4 V2 Huilian i AirPods 5.1 Huilian), a w Pro 3 V7 TB i Pro 2 V5.3 TB po wgraniu firmware `ULTRA` w [AirReps Studio](https://studio.airpodsreplicas.com). Wszystkie pozostałe łączą się przez standardowy Bluetooth multipoint, który wymaga ręcznego przełączania. Jeśli Twojej wersji nie ma na tej liście, brak przełączania przez iCloud nie jest usterką — po prostu nie ma tej funkcji.
 
 ## 7. Problemy specyficzne dla macOS
 
@@ -79,6 +79,10 @@ Jeśli słuchawki łączą się z telefonem, ale nie działają prawidłowo na M
 Jeśli ładowanie, miękki reset, twardy reset i rozwiązanie problemu z iCloud nie pomogą, prawdopodobnie otrzymałeś wadliwe urządzenie. Podróbka najniższej klasy, której nie wykrywa żadna aplikacja społeczności, ma ograniczenia wynikające z chipsetu — żadne ustawienie nie zmieni pary Jieli w parę Huilian.
 
 Zaufani sprzedawcy wymieniają wadliwe urządzenia, dlatego społeczność ich poleca. Skontaktuj się ze sprzedawcą, aby uzyskać zwrot pieniędzy lub wymianę. Jeśli wymieniasz niesprawną parę lub podróbkę najniższej klasy, rozwiąż nasz [1-minutowy quiz](/pl/quiz) albo kup produkt od [zweryfikowanego sprzedawcy](/pl/links/info) i postępuj zgodnie z [poradnikiem składania zamówień](/pl/ordering/how-to-buy), aby łatwo dokonać zwrotu.
+
+Szukasz nowej pary? Oto nasz najlepszy wybór i nasz wybór poniżej $50:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) w sklepach [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 SE ($48) w sklepie [Jenny](https://airreps.link/jpro3se)</span>
 
 <CommunityCta variant="unit" />
 

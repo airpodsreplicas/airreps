@@ -37,7 +37,7 @@ O macOS usa um protocolo de sincronização de volume de hardware (`Absolute Vol
 
 ### A solução
 1. **A solução de software**: A comunidade mantém uma correção de código aberto para o controle deslizante de volume que desvincula o volume do software das tabelas de ganho de hardware. Siga nosso [Guia de correção do controle deslizante de volume do macOS](/pt/troubleshooting/macOS-volume-slider-fixup), passo a passo, para executar o patch no terminal.
-2. **A solução de hardware**: Se ainda não comprou, escolha um dos cinco modelos Huilian: **AirPods Pro 3 V7 Huilian** ($67–68), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56) ou **AirPods 4 V2 Huilian** ($39–42). Os modelos Huilian têm etapas de volume mapeadas e iCloud Connect, sem precisar de soluções alternativas de terceiros.
+2. **A solução de hardware**: Se ainda não comprou, escolha um dos seis modelos Huilian: **AirPods Pro 3 V7 Huilian** ($67–68), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56), **AirPods 4 V2 Huilian** ($39–42) ou **AirPods 5.1 Huilian** ($42–43). Os modelos Huilian têm etapas de volume mapeadas e iCloud Connect, sem precisar de soluções alternativas de terceiros.
 
 <span class="pick-buy">Pro 3 V7 Huilian na [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 2 V5.4 Huilian na [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span> <span class="pick-buy">AirPods 4 V2 Huilian na [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 

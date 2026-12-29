@@ -61,6 +61,8 @@ Para solucionar problemas de conexão com AirPods, tente os seguintes passos:
 
 ::: tip Vai substituir um par antigo ou não verificado?
 Consulte nossos [vendedores confiáveis](/pt/links/info) para ver as versões atuais com suporte ativo de firmware ou faça o [quiz de 1 minuto](/pt/quiz) para escolher um substituto.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) na [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) na [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 :::
 
 <CommunityCta variant="unit" />

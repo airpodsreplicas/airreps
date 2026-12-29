@@ -65,7 +65,7 @@ Tested by the community, sold by our three trusted sellers. Not sure which one f
 - <span class="pick-stage"><img src="/images/home/airpods-pro-2.webp" alt="AirPods Pro 2" width="326" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Best Pro 2</span> **[AirPods Pro 2 V5.3 TB](/version-info/pro#airpods-pro-2)** <span class="pick-price">$55–57</span><span class="pick-blurb">Proven · up to 41 dB ANC</span><span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-stage"><img src="/images/home/airpods-pro-3.webp" alt="AirPods Pro 3" width="318" height="280" loading="lazy" decoding="async"></span><span class="pick-label">No-flash iCloud pick</span> **[AirPods Pro 3 V7 Huilian](/version-info/pro#airpods-pro-3)** <span class="pick-price">$67–68</span><span class="pick-blurb">iCloud straight out of the box</span><span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
 - <span class="pick-stage"><img src="/images/home/airpods-4.webp" alt="AirPods 4" width="263" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Best open-ear</span> **[AirPods 4 V3 TB](/version-info/airpods#airpods-4)** <span class="pick-price">$52–53</span><span class="pick-blurb">ANC · spatial audio · 3 devices</span><span class="pick-buy">Buy at [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-stage"><img src="/images/home/airpods-max.webp" alt="AirPods Max" width="795" height="420" loading="lazy" decoding="async"></span><span class="pick-label">Best over-ear</span> **[AirPods Max V3 TB](/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Aluminum cups · 4-mic ANC</span><span class="pick-buy">Buy at [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
+- <span class="pick-stage"><img src="/images/home/airpods-max.webp" alt="AirPods Max" width="795" height="420" loading="lazy" decoding="async"></span><span class="pick-label">Best over-ear</span> **[AirPods Max V3 TB](/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Aluminum cups · ~50 h battery</span><span class="pick-buy">Buy at [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
 </HomePicks>
 
@@ -75,7 +75,7 @@ Tested by the community, sold by our three trusted sellers. Not sure which one f
 
 - [AirReps Studio](https://studio.airpodsreplicas.com)
 - [AirPods Pro Versions](/version-info/pro)
-- [AirPods 4 &amp; 2 Versions](/version-info/airpods)
+- [AirPods 5, 4 &amp; 2 Versions](/version-info/airpods)
 - [AirPods Max Versions](/version-info/airpods-max)
 - [General Version Info](/version-info/general)
 - [Useful Apps](/useful-apps)

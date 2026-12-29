@@ -47,7 +47,7 @@ Amiral gemisi **Airoha 1571AM** yonga setiyle çalışan **V3 TB**, piyasadaki e
 
 ## 2. AirPods 4 V2 Huilian — Mac ve Apple ekosistemi için en iyisi ($39–42)
 
-**V2 Huilian** (Huilian 247 yonga seti), **iCloud Connect** özelliğine sahip tek AirPods 4 replikasıdır. Bu sayede tüm rehberdeki, Apple Kimliğiniz üzerinden iPhone, iPad ve Mac arasında senkronize olan yalnızca beş Huilian modelinden biridir. Ayrıca Huilian olmayan yonga setlerinde görülen macOS Intel ses seviyesi kaydırıcısı sorununu yaşamaz; hibrit ANC (~35 dB), baş takibiyle uzamsal ses ve uyarlanabilir ses içerir. Özel EQ profillerinin doğrudan iOS ile senkronize olduğu **StarFun** (Android ve iOS) ile çalışır. [StarFun APK Rehberimize](/tr/articles/starfun-app-guide) göz atın.
+**V2 Huilian** (Huilian 247 yonga seti), **iCloud Connect** özelliği kutudan çıktığı gibi çalışan tek AirPods 4 replikasıdır; Apple Kimliğiniz üzerinden iPhone, iPad ve Mac arasında geçiş yapar. Ayrıca Huilian olmayan yonga setlerinde görülen macOS Intel ses seviyesi kaydırıcısı sorununu yaşamaz; hibrit ANC (~35 dB), baş takibiyle uzamsal ses ve uyarlanabilir ses içerir. Özel EQ profillerinin doğrudan iOS ile senkronize olduğu **StarFun** (Android ve iOS) ile çalışır. [StarFun APK Rehberimize](/tr/articles/starfun-app-guide) göz atın. Daha yeni [AirPods 5.1 Huilian](/tr/articles/airpods-5-vs-airpods-4) aynı çipi kullanır ve $1–3 daha pahalıdır.
 
 <span class="pick-buy">AirPods 4 V2 Huilian'ı [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl) üzerinden satın alın</span>
 
@@ -62,11 +62,11 @@ Amiral gemisi **Airoha 1571AM** yonga setiyle çalışan **V3 TB**, piyasadaki e
 - En iyi açık kulaklı ANC'yi, baş takibini, konuşma farkındalığını ve Apple dışı cihazlarda 3 cihazlı çoklu bağlantıyı istiyorsanız **V3 TB'yi ($52–53)** alın.
 - iPhone ve Mac veya iPad kullanıyor, V3 TB'den $10–13 daha ucuza iCloud Connect ile StarFun EQ istiyorsanız **V2 Huilian'ı ($39–42)** alın.
 - Güvenilir, yaklaşık $30'lık bir açık kulaklı çift istiyor ve güçlü ANC ya da baş takibini önemsemiyorsanız **V2 TB'yi ($29–30)** alın.
-- **Çok daha güçlü ANC mi istiyorsunuz?** Silikon uçlu kulak içi modellere geçin: **AirPods Pro 3 V7 TB** ($67–68) genel olarak en iyi ANC replikasıdır; yalnızca Jenny'de bulunan **AirPods Pro 3 SE** ($48) ise AirPods 4 V3 TB'den daha ucuzdur ve $50'ın altında güçlü kulak içi ANC sunar. [En iyi AirPods replikalarına (2026)](/tr/articles/best-airpods-replicas) göz atın.
+- **Çok daha güçlü ANC mi istiyorsunuz?** Silikon uçlu kulak içi modellere geçin: **AirPods Pro 3 V7 TB** ($67–68) genel olarak en iyi ANC replikasıdır; yalnızca Jenny'de bulunan **AirPods Pro 3 SE** ($48) ise AirPods 4 V3 TB'den daha ucuzdur ve $50'ın altında güçlü kulak içi ANC sunar. [En iyi AirPods replikalarına (2027)](/tr/articles/best-airpods-replicas) göz atın.
 
 ## İlgili okumalar
 
-- Her fiyat aralığında açık kulaklı ve kulak içi modelleri mi karşılaştırıyorsunuz? [En iyi AirPods replikalarını (2026)](/tr/articles/best-airpods-replicas) ve [$50'ın altındaki en iyi AirPods replikalarını](/tr/articles/best-airpods-replicas-under-50) okuyun.
+- Her fiyat aralığında açık kulaklı ve kulak içi modelleri mi karşılaştırıyorsunuz? [En iyi AirPods replikalarını (2027)](/tr/articles/best-airpods-replicas) ve [$50'ın altındaki en iyi AirPods replikalarını](/tr/articles/best-airpods-replicas-under-50) okuyun.
 - Kulaklıklarınızı yapılandırmak mı istiyorsunuz? [FlyCC APK Rehberini](/tr/articles/flycc-app-guide) (V3 TB / V2 TB) veya [StarFun APK Rehberini](/tr/articles/starfun-app-guide) (V2 Huilian) okuyun.
 - Size özel bir öneri mi istiyorsunuz? [AirReps testini](/tr/quiz) çözün.
 - Satın almaya hazır mısınız? [AirPods 4 satın alma bağlantılarına](/tr/links/airpods#airpods-4) ve [Güvenli bir şekilde nasıl satın alınır?](/tr/ordering/how-to-buy) sayfasına göz atın.
@@ -82,11 +82,11 @@ ANC, baş takibiyle uzamsal ses, konuşma farkındalığı kullanıyor veya 3 ci
 :::
 
 ::: details AirPods 4 V3 TB'de iCloud Connect var mı?
-Hayır. AirPods 4 V3 TB, iCloud Connect yerine 3 cihazlı Bluetooth çoklu bağlantı sunan Airoha 1571AM yonga setini kullanır. AirPods 4 replikasında iCloud Connect istiyorsanız **AirPods 4 V2 Huilian'ı** ($39–42) alın.
+Kutudan çıktığı gibi değil. AirPods 4 V3 TB, Bluetooth çoklu bağlantı ile 3 cihaz arasında geçiş yapar. [AirReps Studio](https://studio.airpodsreplicas.com)'da iCloud Connect ekleyen deneysel bir sürüm var, ancak şimdiye kadar yalnızca bir emülatörde test edildi. iCloud Connect istiyorsanız **AirPods 4 V2 Huilian** ($39–42) veya **AirPods 5.1 Huilian** ($42–43) alın.
 :::
 
 ::: details AirPods 4 replikalarında sapta kaydırmalı ses seviyesi kontrolleri var mı?
-Hayır. Orijinal AirPods 4'te olduğu gibi AirPods 4 replikalarının sapında kapasitif kaydırmalı ses kontrolleri yerine Force Touch sıkıştırma kontrolleri bulunur. Sapta kaydırmalı ses seviyesi kontrolü AirPods Pro özelliğidir.
+Hayır. Orijinal AirPods 4'te olduğu gibi AirPods 4 replikalarının sapında kapasitif kaydırmalı ses kontrolleri yerine Force Touch sıkıştırma kontrolleri bulunur. Açık tasarımlı bir modelde kaydırarak ses ayarı istiyorsanız [AirPods 5.1 Huilian](/tr/articles/airpods-5-vs-airpods-4) modeline bakın.
 :::
 
 ::: details AirPods 4 replikalarının ANC'si AirPods Pro replikalarınınkiyle nasıl karşılaştırılır?

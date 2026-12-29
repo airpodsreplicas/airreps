@@ -1,6 +1,6 @@
 ---
 title: AirPods-replikaudgaver sammenlignet
-description: 'Sammenlign alle AirPods-replikaudgaver i 2026: de bedste valg efter model, aktuelle priser, fælles funktioner, manglende funktioner, og hvordan du identificerer dit chipset.'
+description: 'Sammenlign alle AirPods-replikaudgaver i 2027: de bedste valg efter model, aktuelle priser, fælles funktioner, manglende funktioner, og hvordan du identificerer dit chipset.'
 ---
 # Generelt
 
@@ -20,7 +20,7 @@ Producenter som TigerBuilder og Huilian bruger deres egne produktnavne (f.eks. "
 Tag vores [hurtige quiz](/da/quiz) — besvar et par spørgsmål, og få en personlig anbefaling.
 :::
 
-## Bedste valg efter model (dec. 2026)
+## Bedste valg efter model (2027)
 
 | Kategori | Anbefalet version | Typisk pris | Køb hos betroede sælgere |
 | :--- | :--- | :---: | :--- |
@@ -29,6 +29,7 @@ Tag vores [hurtige quiz](/da/quiz) — besvar et par spørgsmål, og få en pers
 | **Bedste køb under $50** | [Pro 3 SE](/da/version-info/airpods-pro-3#se-overview) | $48 | <span class="pick-buy">[Jenny](https://airreps.link/jpro3se)</span> |
 | **Bedste AirPods Pro 2** | [Pro 2 V5.3 TB](/da/version-info/airpods-pro-2) | $55–57 | <span class="pick-buy">[Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> |
 | **Bedste åbne pasform (AirPods 4)** | [AirPods 4 V3 TB](/da/version-info/airpods-4) | $52–53 | <span class="pick-buy">[Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span> |
+| **Nyeste åbne pasform (AirPods 5)** | [AirPods 5.1 Huilian](/da/version-info/airpods-5) | $42–43 | <span class="pick-buy">[Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span> |
 | **Bedste over-ear (AirPods Max)** | [Max V3 TB](/da/version-info/airpods-max) | $126–127 | <span class="pick-buy">[Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span> |
 | **Billigste indgangsmodel** | [AirPods 2 V3E](/da/version-info/airpods-2) | $26 | <span class="pick-buy">[Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span> |
 

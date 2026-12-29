@@ -1,5 +1,5 @@
 ---
-title: Работают ли реплики AirPods с новыми iPhone?
+title: 'Работают ли реплики AirPods с новыми iPhone и iOS 27? (2027)'
 description: 'Да — реплики AirPods работают с новыми iPhone и iOS 27. Узнайте, что зависит от версии, чем отличаются iCloud Connect и multipoint, какие есть приложения для прошивки и какие модели выбрать.'
 category: Использование ваших реплик
 order: 11
@@ -28,7 +28,7 @@ order: 11
 
 Вот где кроются реальные вопросы совместимости. Между версиями действительно различаются три вещи, и ни одна из них не зависит от того, насколько новый у вас iPhone.
 
-- **iCloud Connect зависит от версии.** Автоматическое переключение между устройствами Apple работает сразу из коробки на моделях Huilian: AirPods Pro 3 V7 Huilian и V6 Huilian, AirPods Pro 2 V5.4 Huilian и V5.3 Huilian, а также AirPods 4 V2 Huilian. На Pro 3 V7 TB и Pro 2 V5.3 TB оно появляется после установки прошивки `ULTRA` в [AirReps Studio](https://studio.airpodsreplicas.com). Другие чипсеты подключаются к нескольким устройствам одновременно через Bluetooth Multipoint, но переключаться между ними нужно вручную. Подробности приведены на нашей [странице о подключении](/ru/introduction/connectivity).
+- **iCloud Connect зависит от версии.** Автоматическое переключение между устройствами Apple работает сразу из коробки на моделях Huilian: AirPods Pro 3 V7 Huilian и V6 Huilian, AirPods Pro 2 V5.4 Huilian и V5.3 Huilian, AirPods 4 V2 Huilian и AirPods 5.1 Huilian. На Pro 3 V7 TB и Pro 2 V5.3 TB оно появляется после установки прошивки `ULTRA` в [AirReps Studio](https://studio.airpodsreplicas.com). Другие чипсеты подключаются к нескольким устройствам одновременно через Bluetooth Multipoint, но переключаться между ними нужно вручную. Подробности приведены на нашей [странице о подключении](/ru/introduction/connectivity).
 - **Live Translation и более новый набор функций есть в актуальных версиях Pro 3.** На [странице AirPods Pro 3](/ru/version-info/airpods-pro-3) указана поддержка Live Translation в версиях **V7 Huilian, V7 TB (на прошивке `865.10` / `ULTRA` с iPhone, поддерживающим Apple Intelligence), V6 Huilian и SE**, а также поддержка iOS 27, раздел «Об устройстве», оптическое измерение пульса и управление жестами головы в обеих сборках V7. В старых моделях этих функций просто нет, независимо от телефона.
 - **Старые бюджетные копии с чипсетами Jieli могут вообще не подключаться к приложениям сообщества.** В [общем разделе часто задаваемых вопросов](/ru/version-info/general) и на странице [полезных приложений](/ru/useful-apps) об этом сказано прямо: если ни одно приложение для прошивки не обнаруживает вашу пару, значит, это бюджетная копия. Ограничение связано с чипсетом, а не с iPhone.
 
@@ -53,7 +53,7 @@ order: 11
 
 Ничто из этого не гарантирует поддержку будущих версий iOS — проверяйте актуальные сообщения о совместимости именно вашей версии. Ищете модель, готовую к iOS 27? Начните с наших лучших актуальных вариантов:
 
-<span class="pick-buy">Pro 3 V7 Huilian ($67–68) в [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) в [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) в [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 TB ($67–68) у [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 V7 Huilian ($67–68) в [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) в [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) в [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 Полезные руководства и проверки совместимости:
 - Не удаётся подключить наушники к iPhone? Следуйте руководству [Реплики AirPods не подключаются](/ru/articles/fake-airpods-wont-connect).

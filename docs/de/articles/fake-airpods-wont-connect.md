@@ -64,7 +64,7 @@ Wichtiger Hinweis: **Sehr einfache Klone verwenden einen Jieli-Chipsatz und lass
 Einige Verhaltensweisen hängen speziell vom Chipsatz und der Version ab und sind keine allgemeinen Fehler:
 
 - **Fehler bei der iCloud-Verifizierung.** Manche Replicas unterstützen iCloud nicht vollständig, was das Koppeln mit macOS verhindern kann. Die Lösung: Entferne die Ohrhörer auf allen iCloud-Geräten und auf macOS, halte die Taste auf der Rückseite 15 Sekunden lang gedrückt, bis das Licht erst gelb und dann weiß blinkt, und kopple sie erneut. Dieser Fehler tritt beim Huilian-Chipsatz nicht auf – siehe die [Lösung für iCloud-Kompatibilitätsprobleme](/de/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Automatischer Gerätewechsel.** Apples Gerätewechsel über iCloud Connect funktioniert ab Werk bei den fünf Huilian-Modellen (Pro 3 V7 Huilian und V6 Huilian, Pro 2 V5.4 Huilian und V5.3 Huilian sowie AirPods 4 V2 Huilian) und bei Pro 3 V7 TB und Pro 2 V5.3 TB, nachdem du die `ULTRA`-Firmware in [AirReps Studio](https://studio.airpodsreplicas.com) geflasht hast. Alle anderen Modelle verbinden sich über standardmäßiges Bluetooth-Multipoint, bei dem du manuell wechselst. Gehört deine Version nicht dazu, ist der fehlende iCloud-Wechsel kein Defekt – die Funktion fehlt einfach.
+- **Automatischer Gerätewechsel.** Apples Gerätewechsel über iCloud Connect funktioniert ab Werk bei den sechs Huilian-Modellen (Pro 3 V7 Huilian und V6 Huilian, Pro 2 V5.4 Huilian und V5.3 Huilian sowie AirPods 4 V2 Huilian und AirPods 5.1 Huilian) und bei Pro 3 V7 TB und Pro 2 V5.3 TB, nachdem du die `ULTRA`-Firmware in [AirReps Studio](https://studio.airpodsreplicas.com) geflasht hast. Alle anderen Modelle verbinden sich über standardmäßiges Bluetooth-Multipoint, bei dem du manuell wechselst. Gehört deine Version nicht dazu, ist der fehlende iCloud-Wechsel kein Defekt – die Funktion fehlt einfach.
 
 ## 7. Spezifische Probleme mit macOS
 
@@ -79,6 +79,10 @@ Wenn sich die Ohrhörer mit deinem Smartphone verbinden, auf einem Mac aber Prob
 Wenn Aufladen, ein Soft-Reset, ein Hard-Reset und die iCloud-Lösung nichts helfen, hast du wahrscheinlich ein defektes Gerät erhalten. Wenn keine Community-App einen einfachen Klon erkennt, liegt das an einer Einschränkung des Chips – keine Einstellung macht aus einem Jieli-Paar ein Huilian-Paar.
 
 Vertrauenswürdige Händler ersetzen defekte Geräte. Deshalb empfiehlt die Community sie. Wende dich für eine Rückerstattung oder einen Ersatz an deinen Händler. Wenn du einen defekten oder einfachen Klon ersetzen möchtest, mach unser [1-Minuten-Quiz](/de/quiz) oder kaufe bei einem [verifizierten Händler](/de/links/info) und befolge die [Bestellanleitung](/de/ordering/how-to-buy), damit Rückgaben problemlos möglich sind.
+
+Du brauchst ein neues Paar? Das sind unsere Top-Empfehlung und unsere Empfehlung unter $50:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 SE ($48) bei [Jenny](https://airreps.link/jpro3se)</span>
 
 <CommunityCta variant="unit" />
 

@@ -1,5 +1,5 @@
 ---
-title: AirPods Max V3 TB ve V3P Replikaları Karşılaştırıldı (2026)
+title: AirPods Max V3 TB ve V3P Replikaları Karşılaştırıldı (2027)
 description: 'AirPods Max V3 TB (Metal, $126–127) ve V3P ($85–93) replikaları çip, CNC alüminyum ve plastik yapı, dört mikrofonlu ANC, kafa takibi ve fiyat açısından karşılaştırıldı.'
 ---
 # AirPods Max

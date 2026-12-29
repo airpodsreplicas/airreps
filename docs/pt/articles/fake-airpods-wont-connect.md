@@ -64,7 +64,7 @@ Aviso importante: **clones de nível muito baixo usam chipset Jieli e não se co
 Alguns comportamentos são específicos de determinados chipsets e versões, e não falhas gerais:
 
 - **Falhas na verificação do iCloud.** Algumas réplicas não são totalmente compatíveis com o iCloud, o que pode impedir o emparelhamento com o macOS. A solução é esquecer os fones em todos os dispositivos com iCloud, esquecê-los no macOS, manter o botão traseiro pressionado por 15 segundos até a luz piscar em âmbar e depois em branco e emparelhar novamente. Esse erro não ocorre no chipset Huilian — consulte a [solução para compatibilidade com o iCloud](/pt/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Alternância automática entre dispositivos.** A alternância da Apple via iCloud Connect funciona de fábrica nos cinco modelos Huilian (Pro 3 V7 Huilian e V6 Huilian, Pro 2 V5.4 Huilian e V5.3 Huilian, e AirPods 4 V2 Huilian), e no Pro 3 V7 TB e no Pro 2 V5.3 TB depois de instalar o firmware `ULTRA` no [AirReps Studio](https://studio.airpodsreplicas.com). Todos os outros se conectam por Bluetooth multiponto padrão, em que a troca é manual. Se a sua versão não é uma dessas, a falta de alternância via iCloud não é um defeito — é um recurso que não está disponível.
+- **Alternância automática entre dispositivos.** A alternância da Apple via iCloud Connect funciona de fábrica nos seis modelos Huilian (Pro 3 V7 Huilian e V6 Huilian, Pro 2 V5.4 Huilian e V5.3 Huilian, e AirPods 4 V2 Huilian e AirPods 5.1 Huilian), e no Pro 3 V7 TB e no Pro 2 V5.3 TB depois de instalar o firmware `ULTRA` no [AirReps Studio](https://studio.airpodsreplicas.com). Todos os outros se conectam por Bluetooth multiponto padrão, em que a troca é manual. Se a sua versão não é uma dessas, a falta de alternância via iCloud não é um defeito — é um recurso que não está disponível.
 
 ## 7. Problemas específicos do macOS
 
@@ -79,6 +79,10 @@ Se os fones conectarem ao celular, mas apresentarem problemas em um Mac:
 Se o carregamento, a reinicialização simples, a reinicialização completa e a solução para o iCloud não resolverem o problema, provavelmente você recebeu um aparelho com defeito. Um clone de nível baixo que nenhum aplicativo da comunidade consegue detectar tem uma limitação do chip — nenhuma configuração transforma um par Jieli em um Huilian.
 
 Vendedores confiáveis substituem aparelhos com defeito, por isso a comunidade os recomenda. Entre em contato com o vendedor para pedir reembolso ou substituição. Se estiver substituindo um aparelho sem funcionar ou um clone de nível baixo, faça nosso [questionário de 1 minuto](/pt/quiz) ou compre de um [vendedor verificado](/pt/links/info) e siga o [guia de pedidos](/pt/ordering/how-to-buy) para facilitar as devoluções.
+
+Vai trocar seus fones? Esta é a nossa principal escolha e a nossa escolha abaixo de $50:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) na [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 SE ($48) na [Jenny](https://airreps.link/jpro3se)</span>
 
 <CommunityCta variant="unit" />
 

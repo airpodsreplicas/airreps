@@ -1,5 +1,5 @@
 ---
-title: AirPods Falsos Funcionam Com Novos iPhones?
+title: 'AirPods falsos funcionam com novos iPhones e iOS 27? (2027)'
 description: 'Sim — réplicas de AirPods funcionam com novos iPhones e iOS 27. Saiba o que varia conforme a versão, iCloud Connect vs. multiponto, aplicativos de firmware e as melhores opções.'
 category: Usando suas réplicas
 order: 11
@@ -28,7 +28,7 @@ Na prática, o importante é que essas configurações ficam gravadas nos fones 
 
 É aqui que surgem as verdadeiras dúvidas sobre compatibilidade. Há três coisas que realmente diferem entre as versões, e nenhuma delas tem a ver com o quão novo é o seu iPhone.
 
-- **O iCloud Connect depende da versão.** A troca automática entre dispositivos Apple funciona de fábrica nos modelos Huilian: AirPods Pro 3 V7 Huilian e V6 Huilian, AirPods Pro 2 V5.4 Huilian e V5.3 Huilian, e AirPods 4 V2 Huilian. O Pro 3 V7 TB e o Pro 2 V5.3 TB passam a ter esse recurso depois que você instala o firmware `ULTRA` no [AirReps Studio](https://studio.airpodsreplicas.com). Outros chipsets se conectam a vários dispositivos ao mesmo tempo via Bluetooth Multipoint, mas a troca é manual. Nossa [página sobre conectividade](/pt/introduction/connectivity) explica isso em detalhes.
+- **O iCloud Connect depende da versão.** A troca automática entre dispositivos Apple funciona de fábrica nos modelos Huilian: AirPods Pro 3 V7 Huilian e V6 Huilian, AirPods Pro 2 V5.4 Huilian e V5.3 Huilian, AirPods 4 V2 Huilian e AirPods 5.1 Huilian. O Pro 3 V7 TB e o Pro 2 V5.3 TB passam a ter esse recurso depois que você instala o firmware `ULTRA` no [AirReps Studio](https://studio.airpodsreplicas.com). Outros chipsets se conectam a vários dispositivos ao mesmo tempo via Bluetooth Multipoint, mas a troca é manual. Nossa [página sobre conectividade](/pt/introduction/connectivity) explica isso em detalhes.
 - **O Live Translation e os recursos mais recentes estão nas versões atuais dos Pro 3.** A [página dos AirPods Pro 3](/pt/version-info/airpods-pro-3) lista o Live Translation na **V7 Huilian, V7 TB (no firmware `865.10` / `ULTRA` com um iPhone compatível com Apple Intelligence), V6 Huilian e SE**, além do suporte ao iOS 27, da página Sobre, da detecção óptica da frequência cardíaca e dos controles por gestos com a cabeça nas duas versões V7. Os modelos mais antigos simplesmente não têm esses recursos, independentemente do telefone.
 - **Clones mais antigos e de categoria inferior com chipsets Jieli talvez nem se conectem aos aplicativos da comunidade.** Tanto a [FAQ geral](/pt/version-info/general) quanto a página de [aplicativos úteis](/pt/useful-apps) deixam isso claro: se nenhum dos aplicativos de firmware detectar o seu par, ele é um clone de categoria inferior. Isso é uma limitação do chipset, não do iPhone.
 
@@ -53,7 +53,7 @@ Duas observações práticas antes de tocar em "Atualizar" para instalar uma ver
 
 Nada disso garante suporte em futuras versões do iOS — confira os relatos atuais para a sua versão específica. Procurando um modelo compatível com o iOS 27? Comece pelas nossas principais escolhas atuais:
 
-<span class="pick-buy">Pro 3 V7 Huilian ($67–68) na [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) na [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) na [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 TB ($67–68) na [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 V7 Huilian ($67–68) na [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) na [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) na [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 Guias relacionados e verificações de compatibilidade:
 - Está com problemas para emparelhar com o iPhone? Siga o passo a passo em [AirPods falsos não conectam](/pt/articles/fake-airpods-wont-connect).

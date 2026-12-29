@@ -1,5 +1,5 @@
 ---
-title: AirPods Max V3 TB & V3P-kopier sammenlignet (2026)
+title: AirPods Max V3 TB & V3P-kopier sammenlignet (2027)
 description: 'AirPods Max V3 TB (metal, $126–127) vs. V3P ($85–93): kopier sammenlignet efter chip, CNC-fræset aluminium vs. plastkonstruktion, ANC med fire mikrofoner, hovedsporing og pris.'
 ---
 # AirPods Max

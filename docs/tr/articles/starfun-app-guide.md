@@ -1,6 +1,6 @@
 ---
 title: 'StarFun Uygulama Rehberi: Huilian AirPods Kopyaları'
-description: 'Android ve iOS için StarFun''ı indirin: desteklenen Huilian AirPods kopyaları (V7, V6, V5.4, V5.3, AirPods 4 V2), özel EQ, güvenli ürün yazılımı güncellemeleri ve düzeltmeler.'
+description: 'Android ve iOS için StarFun''ı indirin: desteklenen Huilian AirPods kopyaları (V7, V6, V5.4, V5.3, AirPods 4 V2, AirPods 5.1), özel EQ, güvenli ürün yazılımı güncellemeleri ve düzeltmeler.'
 category: Replikalarınızı kullanma
 order: 20
 ---
@@ -12,7 +12,7 @@ order: 20
 
 StarFun, **Huilian** yonga setlerini (247, 277, 377 ve 377H3) kullanan AirPods replikalarının yardımcı uygulamasıdır. Huilian modellerinde, [FlyCC](/tr/articles/flycc-app-guide) uygulamasının Airoha ve TigerBuilder modellerinde yaptığı işi yapar: EQ ayarlarını değiştirmenizi ve aygıt yazılımını güncellemenizi sağlar. AirPods Pro 3 V7 Huilian veya Pro 2 V5.4 gibi bir Huilian replikasına sahipseniz yüklemeniz gereken uygulama StarFun’dır.
 
-> **Kısa yanıt:** StarFun, Huilian tabanlı AirPods replikaları için kullanılan uygulamadır: AirPods Pro 3 V7 Huilian ve V6 Huilian, AirPods Pro 2 V5.4 ve V5.3 Huilian ve AirPods 4 V2 Huilian. Uygulamayı Android APK olarak veya [Useful Apps](/tr/useful-apps#huilian) üzerinden iOS App Store’dan edinebilirsiniz. EQ ayarlarını değiştirmek ve yalnızca bir şey bozulduğunda aygıt yazılımını güncellemek için kullanın. TigerBuilder modellerinde bunun yerine FlyCC kullanılır. Kulaklıklarınıza hiçbir uygulama bağlanmıyorsa muhtemelen düşük kaliteli bir Jieli klonudur.
+> **Kısa yanıt:** StarFun, Huilian tabanlı AirPods replikaları için kullanılan uygulamadır: AirPods Pro 3 V7 Huilian ve V6 Huilian, AirPods Pro 2 V5.4 ve V5.3 Huilian ve AirPods 4 V2 Huilian ve AirPods 5.1 Huilian. Uygulamayı Android APK olarak veya [Useful Apps](/tr/useful-apps#huilian) üzerinden iOS App Store’dan edinebilirsiniz. EQ ayarlarını değiştirmek ve yalnızca bir şey bozulduğunda aygıt yazılımını güncellemek için kullanın. TigerBuilder modellerinde bunun yerine FlyCC kullanılır. Kulaklıklarınıza hiçbir uygulama bağlanmıyorsa muhtemelen düşük kaliteli bir Jieli klonudur.
 
 ## Hangi replikalarda StarFun kullanılır
 
@@ -25,10 +25,11 @@ Bunlar, sürüm tablolarında EQ ve ayarlar için StarFun’ın uygulama olarak 
 | AirPods Pro 2 | V5.4 Huilian | Huilian 377 | ✅ |
 | AirPods Pro 2 | V5.3 Huilian | Huilian 277 Pro Max | ✅ |
 | AirPods 4 | V2 Huilian | Huilian 247 | ✅ |
+| AirPods 5 | 5.1 Huilian | Huilian 247 | ✅ |
 
 AirPods 3 tablosunda V1.2 (Huilian A10) için de StarFun listeleniyor ancak güvenilir satıcılar şu anda AirPods 3 listelemiyor.
 
-Bu beş model aynı zamanda rehberde kutudan çıktığı gibi iCloud Connect sunan modellerdir. Dolayısıyla Apple aygıtlarınız arasında geçiş yapmak için bir çift aldıysanız kullanmanız gereken uygulama StarFun’dır. TigerBuilder tarafında Pro 3 V7 TB ve Pro 2 V5.3 TB, iCloud Connect'i [AirReps Studio](https://studio.airpodsreplicas.com) içindeki `ULTRA` yazılımıyla kazanır. Sürümleri [Pro](/tr/version-info/pro) ve [AirPods](/tr/version-info/airpods) sürüm sayfalarında karşılaştırın.
+Bu altı model aynı zamanda rehberde kutudan çıktığı gibi iCloud Connect sunan modellerdir. Dolayısıyla Apple aygıtlarınız arasında geçiş yapmak için bir çift aldıysanız kullanmanız gereken uygulama StarFun’dır. TigerBuilder tarafında Pro 3 V7 TB ve Pro 2 V5.3 TB, iCloud Connect'i [AirReps Studio](https://studio.airpodsreplicas.com) içindeki `ULTRA` yazılımıyla kazanır. Sürümleri [Pro](/tr/version-info/pro) ve [AirPods](/tr/version-info/airpods) sürüm sayfalarında karşılaştırın.
 
 ## Android veya iOS için StarFun’ı indirin
 
@@ -79,6 +80,12 @@ Güncelleme % değerinde 5 dakikadan uzun süre takılırsa kapağı kapatmayın
 - **Hiçbir uygulama bağlanmıyor mu?** O hâlde çiftiniz muhtemelen topluluk uygulamalarından hiçbirinin desteklemediği Jieli yonga setine sahip, çok düşük kaliteli bir klondur. Orijinal Apple AirPods da bu uygulamalara yanıt vermez.
 - **Bağlantı sürekli kesiliyor mu?** [Sıfırlama rehberindeki](/tr/articles/how-to-reset-fake-airpods) kontrolcü sıfırlama işlemiyle eşleştirme önbelleğini temizleyin. Genel eşleştirme sorunları için [Sahte AirPods bağlanmıyor](/tr/articles/fake-airpods-wont-connect) sayfasına bakın.
 
+::: tip StarFun ile çalışan bir çift mi istiyorsunuz?
+Bu Huilian sürümleri StarFun kullanır ve iCloud Connect kutudan çıktığı gibi çalışır:
+
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) satın al: [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">AirPods 5.1 Huilian ($42–43) satın al: [Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span>
+:::
+
 ## İlgili okumalar
 
 - TigerBuilder modeliniz mi var? [FlyCC APK rehberi](/tr/articles/flycc-app-guide) sayfasını okuyun.
@@ -98,7 +105,7 @@ Evet. StarFun, Android APK’sının yanı sıra iOS App Store’da da bulunur. 
 :::
 
 ::: details Hangi AirPods replikaları StarFun ile çalışır?
-Huilian tabanlı replikalar: AirPods Pro 3 V7 Huilian ve V6 Huilian, AirPods Pro 2 V5.4 ve V5.3 Huilian ve AirPods 4 V2 Huilian. Aygıt yazılımı rehberinde StarFun için Huilian 247, 277, 377 ve 377H3 yonga setleri listeleniyor.
+Huilian tabanlı replikalar: AirPods Pro 3 V7 Huilian ve V6 Huilian, AirPods Pro 2 V5.4 ve V5.3 Huilian ve AirPods 4 V2 Huilian ve AirPods 5.1 Huilian. Aygıt yazılımı rehberinde StarFun için Huilian 247, 277, 377 ve 377H3 yonga setleri listeleniyor.
 :::
 
 ::: details TigerBuilder replikaları hangi uygulamayı kullanır?

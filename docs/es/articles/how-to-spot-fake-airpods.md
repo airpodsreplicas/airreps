@@ -1,6 +1,6 @@
 ---
 title: 'Cómo saber si los AirPods son falsos: 10 comprobaciones reales'
-description: 'Cómo saber si los AirPods son falsos en 2026: red Find My, coincidencia del número de serie, firmware, embalaje y aplicaciones de detección de chips (FlyCC y StarFun).'
+description: 'Cómo saber si los AirPods son falsos en 2027: red Find My, coincidencia del número de serie, firmware, embalaje y aplicaciones de detección de chips (AirReps Studio, FlyCC y StarFun).'
 category: Réplica vs. original
 order: 1
 ---

@@ -39,6 +39,7 @@ export const RELATED_GUIDES: Record<string, string[]> = {
         'airpods-replicas-vs-real',
     ],
     'links/airpods': [
+        'airpods-5-vs-airpods-4',
         'airpods-4-v3-vs-v2',
         'best-airpods-replicas-under-50',
         'airpods-replicas-on-android',
@@ -85,6 +86,7 @@ export const RELATED_GUIDES: Record<string, string[]> = {
         'airpods-replicas-on-android',
     ],
     'version-info/airpods': [
+        'airpods-5-vs-airpods-4',
         'airpods-4-v3-vs-v2',
         'best-airpods-replicas-under-50',
         'starfun-app-guide',

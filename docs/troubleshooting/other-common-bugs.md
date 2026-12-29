@@ -62,6 +62,8 @@ It is possible that your AirPods arrived faulty or are now damaged beyond repair
 
 ::: tip Replacing an older or unverified pair?
 Browse our [trusted sellers](/links/info) for current versions with active firmware support, or take the [1-minute quiz](/quiz) to pick a replacement.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 :::
 
 <CommunityCta variant="unit" />

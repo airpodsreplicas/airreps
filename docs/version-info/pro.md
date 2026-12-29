@@ -1,5 +1,5 @@
 ---
-title: "AirPods Pro 3 V7 & Pro 2 V5.3 TB Compared (2026)"
+title: "AirPods Pro 3 V7 & Pro 2 V5.3 TB Compared (2027)"
 description: "Compare AirPods Pro 3 (V7 Huilian, V7 TB, SE, V6, V5.5) and Pro 2 (V5.3 TB, V5.4 Huilian, V5.2) replicas by chip, ANC, iCloud Connect and price."
 ---
 

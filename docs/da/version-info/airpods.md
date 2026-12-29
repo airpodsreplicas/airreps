@@ -1,5 +1,5 @@
 ---
-title: 'AirPods 4 V3 TB, V2 Huilian & AirPods 2 (2026)'
+title: 'AirPods 5-, AirPods 4- og AirPods 2-kopier sammenlignet (2027)'
 description: 'Sammenlign kopier af AirPods 4 (V3 TB, V2 Huilian, V2 TB) og AirPods 2 V3E efter chip, ANC, iCloud Connect og pris, samt status for AirPods 5 5.1 Huilian og AirPods 3.'
 ---
 <!-- product-family -->

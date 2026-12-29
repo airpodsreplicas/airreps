@@ -1,6 +1,6 @@
 ---
 title: 'Comment reconnaître de faux AirPods : 10 vérifications fiables'
-description: 'Comment savoir si des AirPods sont faux en 2026 : réseau Localiser, cohérence du numéro de série, micrologiciel, emballage et applications de détection de puce (FlyCC et StarFun).'
+description: 'Comment savoir si des AirPods sont faux en 2027 : réseau Localiser, cohérence du numéro de série, micrologiciel, emballage et applications de détection de puce (AirReps Studio, FlyCC et StarFun).'
 category: Réplique ou original
 order: 1
 ---

@@ -40,6 +40,12 @@ Hvis du flasher en firmwarefil, der er beregnet til en Airoha-chip, på et Huili
 - **Huilian-chipsets (247, 277, 377, 377H3)** → Brug **StarFun** (Læs vores [StarFun-appvejledning](/da/articles/starfun-app-guide)).
 - **Jieli-chipsets (Jerry)** → Jieli-kopier i den lave ende understøtter ikke OTA-firmwareopdateringer.
 
+::: tip Kan dit par ikke opdateres?
+Jieli-kopier bliver på den firmware, de blev leveret med. Disse versioner får opdateringer via FlyCC og AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) hos [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 ## Trin 2: Trinvise opdateringsprocedurer
 
 ### Metode A: Opdatering med FlyCC (Airoha)

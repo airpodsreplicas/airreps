@@ -64,7 +64,7 @@ Vigtigt forbehold: **Kloner i den helt billige ende bruger et Jieli-chipset og k
 Enkelte funktioner afhænger af chipset og version og er ikke generelle fejl:
 
 - **Fejl ved iCloud-verifikation.** Nogle replikaer understøtter ikke iCloud fuldt ud, hvilket kan forhindre parring med macOS. Løsningen er at glemme øretelefonerne på alle iCloud-enheder, glemme dem på macOS, holde knappen på bagsiden nede i 15 sekunder, indtil lyset blinker ravgult og derefter hvidt, og parre igen. Denne fejl findes ikke på Huilian-chipsættet — se [løsningen på iCloud-kompatibilitet](/da/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Automatisk skift mellem enheder.** Apples iCloud Connect-skift virker direkte ud af æsken på de fem Huilian-modeller (Pro 3 V7 Huilian og V6 Huilian, Pro 2 V5.4 Huilian og V5.3 Huilian samt AirPods 4 V2 Huilian) og på Pro 3 V7 TB og Pro 2 V5.3 TB, når du har flashet `ULTRA`-firmwaren i [AirReps Studio](https://studio.airpodsreplicas.com). Alle andre opretter forbindelse via almindelig Bluetooth-multipoint, hvor du skifter manuelt. Er din version ikke en af disse, er manglende iCloud-skift ikke en fejl — funktionen er der bare ikke.
+- **Automatisk skift mellem enheder.** Apples iCloud Connect-skift virker direkte ud af æsken på de seks Huilian-modeller (Pro 3 V7 Huilian og V6 Huilian, Pro 2 V5.4 Huilian og V5.3 Huilian samt AirPods 4 V2 Huilian og AirPods 5.1 Huilian) og på Pro 3 V7 TB og Pro 2 V5.3 TB, når du har flashet `ULTRA`-firmwaren i [AirReps Studio](https://studio.airpodsreplicas.com). Alle andre opretter forbindelse via almindelig Bluetooth-multipoint, hvor du skifter manuelt. Er din version ikke en af disse, er manglende iCloud-skift ikke en fejl — funktionen er der bare ikke.
 
 ## 7. Problemer, der er specifikke for macOS
 
@@ -79,6 +79,10 @@ Hvis øretelefonerne opretter forbindelse til din telefon, men opfører sig mær
 Hvis opladning, en blød nulstilling, en hård nulstilling og løsningen på iCloud-problemet ikke hjælper, har du sandsynligvis fået en defekt enhed. Hvis ingen apps i fællesskabet kan finde en billig klon, skyldes det en begrænsning ved chippen — ingen indstilling kan forvandle et Jieli-par til et Huilian-par.
 
 Pålidelige sælgere erstatter defekte enheder, og derfor henviser fællesskabet folk til dem. Kontakt sælgeren for at få pengene tilbage eller en erstatning. Hvis du udskifter et par, der ikke virker, eller en billig klon, kan du tage vores [1-minuts quiz](/da/quiz) eller købe fra en [verificeret sælger](/da/links/info) og følge [bestillingsvejledningen](/da/ordering/how-to-buy), så det er nemt at returnere varen.
+
+Skal du have et nyt par? Her er vores topvalg og vores valg under $50:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 SE ($48) hos [Jenny](https://airreps.link/jpro3se)</span>
 
 <CommunityCta variant="unit" />
 

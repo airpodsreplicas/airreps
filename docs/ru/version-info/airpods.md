@@ -1,5 +1,5 @@
 ---
-title: 'AirPods 4 V3 TB, V2 Huilian и AirPods 2 (2026)'
+title: 'Сравнение реплик AirPods 5, AirPods 4 и AirPods 2 (2027)'
 description: 'Сравните реплики AirPods 4 (V3 TB, V2 Huilian, V2 TB) и AirPods 2 V3E по чипу, ANC, iCloud Connect и цене, а также статус AirPods 5 5.1 Huilian и AirPods 3.'
 ---
 <!-- product-family -->

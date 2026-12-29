@@ -85,6 +85,12 @@ FlyCC может устанавливать обновлённые файлы п
 - **Определите тип чипа**: если наушники не подключаются к FlyCC, попробуйте выполнить сканирование с помощью **[StarFun](/ru/articles/starfun-app-guide)** (для чипов Huilian) или **CloudCC** (только как обходное решение для старых моделей TB с проблемами разрешений на доступ к хранилищу). Если не подключается ни одно приложение, ознакомьтесь с руководством [Как отличить реплику AirPods от оригинала](/ru/articles/how-to-spot-fake-airpods), чтобы проверить, не используется ли бюджетный клон на чипе Jieli.
 - **Очистите кэш сопряжения**: если соединение обрывается, сбросьте контроллер, следуя нашему [руководству по сбросу](/ru/articles/how-to-reset-fake-airpods).
 
+::: tip Ни одно приложение не находит наушники?
+Если их не видят ни FlyCC, ни StarFun, ни AirReps Studio, скорее всего, в них стоит чип Jieli: он не работает с этими приложениями и не получает обновлений. Эти версии работают с FlyCC и AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) у [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) у [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 <CommunityCta variant="stuck" />
 
 ## Связанные руководства

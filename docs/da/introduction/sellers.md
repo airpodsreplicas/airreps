@@ -8,19 +8,21 @@ description: At købe fra verificerede kontra ikke-verificerede sælgere. Hvorfo
 
 Når du køber replikaer af Apple AirPods, handler du med tredjepartssælgere, der har specialiseret sig i replikaer af høj kvalitet. Vores community-verificerede, betroede sælgere giver en rigtig god købsoplevelse med pålidelige produkter, hurtig kundeservice og kvalitetskontrol. Selvom oplevelsen måske ikke er identisk med at købe direkte fra Apple, arbejder betroede sælgere på at sikre kundetilfredshed og har opbygget et godt omdømme i AirReps-communityet.
 
+## De tre betroede sælgere
+
+| Sælger | Kendt for | Betaling | Populære valg |
+| :--- | :--- | :--- | :--- |
+| **[Earhive](https://earhive.com)** | Bedste priser på de fleste versioner | Kort (via kryptoløsning), Alipay, Revolut, Wise, bankoverførsel | <span class="pick-buy">[Pro 3 V7 TB](https://airreps.link/eprov7tb) [Pro 2 V5.3 TB](https://airreps.link/eprov53tb) [AirPods 5.1](https://airreps.link/e51hl)</span> |
+| **[HiCity](https://hicitypods.com)** | Størst udvalg af betalingsmetoder | Kort (via kryptoløsning), Alipay, Revolut, Wise, Trustly, PayU, Bancontact | <span class="pick-buy">[Pro 3 V7 TB](https://airreps.link/hcprov7tb) [Pro 2 V5.3 TB](https://airreps.link/hcprov53tb) [AirPods 5.1](https://airreps.link/hc51hl)</span> |
+| **[Jenny](https://jenny.airreps.info)** | Hurtigst forsendelse og den eneste, der sælger Pro 3 SE | Almindelig kortside med Apple Pay og Google Pay, Alipay, Revolut, Wise, bankoverførsel | <span class="pick-buy">[Pro 3 SE](https://airreps.link/jpro3se) [Pro 3 V7 TB](https://airreps.link/jprov7tb) [AirPods 5.1](https://airreps.link/j51hl)</span> |
+
+Alle tre sælger også på Weidian, så du kan bestille via [ZentBuy](/da/ordering/zentbuy) og betale med PayPal eller et almindeligt kort. Se alle versioner og priser under [købslinks](/da/links/info) og detaljer om betaling under [betalingsmetoder pr. sælger](/da/links/info#payment-methods). Nogle links til sælgere og indkøbsagenter kan give AirReps provision.
+
 ## Verificerede og ikke-verificerede sælgere
 
 Der findes mange sælgere af AirPods-replikaer, men den bedste oplevelse får du hos vores betroede sælgere, der er blevet gennemgået af communityet. Disse sælgere er blevet grundigt afprøvet af vores community og har udvist fremragende forretningspraksis. Vi har afprøvet mange sælgere, og disse er de bedste. De har verificerede anmeldelser på platforme som [r/AirReps](https://airreps.link/reddit)-subreddit og vores [Discord](https://airreps.link/discord), og de leverer konsekvent kvalitetsprodukter og fremragende kundeservice.
 
 Du kan finde sælgere på kinesiske e-handelswebsteder som AliExpress eller DHgate, men anmeldelser på disse platforme er ikke altid upartiske eller ægte. Køb fra ikke-verificerede sælgere indebærer større risiko, da produktkvalitet og kundeservice kan variere betydeligt. Hvis du køber fra en ikke-verificeret sælger og oplever problemer, må du gerne dele din oplevelse med vores team.
-
-::: tip Liste over verificerede sælgere
-Find en [liste over community-verificerede og velrenommerede sælgere her](/da/links/info). Nogle links til sælgere og indkøbsagenter kan give AirReps provision.
-:::
-
-::: tip Køb hos betroede sælgere
-For at få den bedste oplevelse anbefaler vi på det kraftigste, at du køber hos vores [community-verificerede, betroede sælgere](/da/links/info). De har dokumenteret erfaring og tilbyder pålidelige produkter samt god kundeservice.
-:::
 
 ## Videresælgere og deres praksis
 

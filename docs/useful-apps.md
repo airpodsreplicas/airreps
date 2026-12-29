@@ -34,11 +34,17 @@ Match your app to your chipset using the table below. On Android, non-Play Store
 | :--- | :--- | :--- | :--- | :--- |
 | **TigerBuilder, Huilian & HR** (Web) | All major TB, Huilian & HR replicas | [AirReps Studio (Chrome; TigerBuilder, Huilian untested, HR needs a computer)](https://studio.airpodsreplicas.com) | [AirReps Studio (Bluefy; TigerBuilder, Huilian untested, HR needs a computer)](/articles/airreps-studio#on-iphone-or-ipad) | **Recommended (zero install)** |
 | **TigerBuilder / Airoha** (1562AE, 1562E, 1563E, 1571AM) | Pro 3 V7 TB, V6 TB, Pro 2 V5.3 TB, V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods 2 V3E, Max V3 TB / V3P | [FlyCC APK](https://airreps.link/flycc) | [FlyCC (App Store)](https://airreps.link/iflycc) | Active (primary) |
-| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Active (primary) |
+| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Active (primary) |
 | **HR** (Airoha 1562AE/E HR builds) | Older Pro 2 V5.3 HR / V5.2 HR | [BullSuper APK](https://airreps.link/bullsuperhr) | [G&Link (App Store)](https://airreps.link/gnlink) | Active (legacy models) |
 | **TigerBuilder (workaround)** | Older TB units hitting FlyCC storage permission bug | [CloudCC APK](https://airreps.link/cloudcc) | — | Deprecated (workaround only) |
 | **BES** | Discontinued BES models (e.g. V4.8 / V1.3 / Max V2 BES) | — | [HBluetooth (App Store)](https://airreps.link/hbluetooth) | Legacy |
 | **V2.5 / KKX** (Realtek 8763ESE) | AirPods Max V2.5 | [KKX APK](https://airreps.link/kkx) | — | Active (Max V2.5 only) |
+
+::: tip App won't connect or looking to upgrade?
+If none of these apps detect your earbuds, you likely have a low-tier Jieli clone (or genuine Apple AirPods). Looking to upgrade to a verified Airoha or Huilian model? Browse our [AirPods Pro seller links](/links/pro) or take the [1-minute quiz](/quiz) to find the right pick.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">AirPods 5.1 Huilian ($42–43) at [Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span>
+:::
 
 ## **TigerBuilder**
 
@@ -77,10 +83,6 @@ Airoha156x should only be used to modify the equalizer settings on AirPods Max V
 
 | [![KKX (Android)](/app_icon/kkx.png)](https://airreps.link/kkx) KKX (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/kkx" aria-label="Download APK for KKX (Android)" target="_blank" rel="noreferrer">Download APK</a></span> |
 |---|
-
-::: tip App won't connect or looking to upgrade?
-If none of these apps detect your earbuds, you likely have a low-tier Jieli clone (or genuine Apple AirPods). Looking to upgrade to a verified Airoha or Huilian model? Browse our [AirPods Pro seller links](/links/pro) or take the [1-minute quiz](/quiz) to find the right pick.
-:::
 
 ## FAQ
 

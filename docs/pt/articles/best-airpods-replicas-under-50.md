@@ -1,6 +1,6 @@
 ---
-title: Melhores réplicas de AirPods por menos de $50 (2026)
-description: 'Melhores réplicas de AirPods por menos de $50 em 2026: Pro 3 SE ($48) para o melhor ANC, Pro 3 V5.5 ($27–28), AirPods 4 V2 TB ($29–30), AirPods 2 V3E ($26) e opções para esticar o orçamento.'
+title: 'Melhores réplicas de AirPods por menos de $50 (2027): Pro 3 SE, AirPods 5.1 e mais'
+description: 'Melhores réplicas de AirPods por menos de $50 em 2027: Pro 3 SE ($48) com o melhor ANC, AirPods 5.1 Huilian ($42–43), Pro 3 V5.5 ($27–28), AirPods 4 V2 TB ($29–30), AirPods 2 V3E ($26) e opções um pouco acima do orçamento.'
 category: Compra
 order: 2
 ---
@@ -8,7 +8,7 @@ order: 2
 
 Por menos de $50, você escolhe entre modelos econômicos genuínos de AirPods e réplicas dos *melhores* modelos da Apple. As réplicas vencem essa disputa com facilidade — uma [réplica dos AirPods Pro 3 por $27](/pt/version-info/airpods-pro-3) oferece mais do que um par genuíno de AirPods econômicos jamais oferecerá. Veja o que realmente vale a pena comprar em cada faixa de preço, com base nas versões atualmente recomendadas pela comunidade.
 
-> **Resposta rápida:** os melhores AirPods falsos baratos por menos de $50 em 2026 são os **AirPods Pro 3 SE** ($48, exclusivos da Jenny), que oferecem um bom cancelamento de ruído pelo preço e rastreamento de cabeça funcional. Os **AirPods Pro 3 V5.5** ($27–28) são o clone dos Pro 3 mais barato com ANC funcional e pontas de silicone, e os **AirPods 4 V2 TB** ($29–30) são a escolha para conforto de ouvido aberto. Se puder passar dos $50, os **AirPods Pro 2 V5.3 TB** ($55–57) são o melhor clone dos Pro 2 (média de 34,5 dB / pico de 41 dB de ANC), e os **Pro 3 V7 TB** ($67–68) ocupam o primeiro lugar em melhor ANC geral. Use o [questionário de 1 minuto](/pt/quiz) para encontrar a opção ideal para seu celular e orçamento, e compre somente pelo [diretório de links de compra](/pt/links/info) verificados.
+> **Resposta rápida:** os melhores AirPods falsos baratos por menos de $50 em 2027 são os **AirPods Pro 3 SE** ($48, exclusivos da Jenny), que oferecem um bom cancelamento de ruído pelo preço e rastreamento de cabeça funcional. Os **AirPods Pro 3 V5.5** ($27–28) são o clone dos Pro 3 mais barato com ANC funcional e pontas de silicone, e os **AirPods 4 V2 TB** ($29–30) são a escolha para conforto de ouvido aberto. Os novos **AirPods 5.1 Huilian** ($42–43) acrescentam ao design aberto o ajuste de volume ao deslizar pela haste e o iCloud Connect. Se puder passar dos $50, os **AirPods Pro 2 V5.3 TB** ($55–57) são o melhor clone dos Pro 2 (média de 34,5 dB / pico de 41 dB de ANC), e os **Pro 3 V7 TB** ($67–68) ocupam o primeiro lugar em melhor ANC geral. Use o [questionário de 1 minuto](/pt/quiz) para encontrar a opção ideal para seu celular e orçamento, e compre somente pelo [diretório de links de compra](/pt/links/info) verificados.
 
 ::: tip Os preços variam
 Os preços das réplicas oscilam conforme os lotes e as promoções. Os valores abaixo são preços típicos de [vendedores confiáveis](/pt/links/info) — confira as páginas de links para saber o que está em estoque no momento.
@@ -20,6 +20,7 @@ Os preços das réplicas oscilam conforme os lotes e as promoções. Os valores 
 |--------|------|---------------|-----|
 | Menos de $30 | [AirPods 2 V3E](/pt/version-info/airpods-2) | $26 | A opção mais barata que ainda é realmente boa |
 | $30–40 | [AirPods 4 V2 TB](/pt/version-info/airpods-4) | $29–30 | Som e ajuste melhores que os dos 2, ainda muito baratos |
+| $40–50 | [AirPods 5.1 Huilian](/pt/version-info/airpods#airpods-5) | $42–43 | A primeira réplica dos AirPods 5: design aberto, volume ao deslizar e iCloud Connect |
 | $40–50 | [AirPods Pro 3 SE](/pt/version-info/airpods-pro-3) | $48 | Melhor custo-benefício por menos de $50: ANC forte pelo preço, rastreamento de cabeça funcional e design dos Pro 3 |
 | Dá para chegar a $60? | [AirPods Pro 2 V5.3 TB](/pt/version-info/airpods-pro-2) | $55–57 | Os melhores Pro 2, com o cancelamento de ruído mais forte da linha Pro 2 — vale pagar a diferença |
 
@@ -43,6 +44,12 @@ A linha de réplicas dos AirPods 4 traz o design de ouvido aberto e custa cerca 
 
 <span class="pick-buy">Compre o V3 na [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
 
+### AirPods 5.1 Huilian — a novidade com design aberto
+
+Por $42–43, a **5.1 Huilian** é a primeira réplica dos AirPods 5. Ela se parece com os AirPods 4, mas acrescenta o ajuste de volume ao deslizar pela haste e resistência à água IP57, e traz iCloud Connect pronto de fábrica. Esses recursos vêm da ficha técnica dos vendedores, e a comunidade ainda não os testou. Compare em [réplicas dos AirPods 5 vs AirPods 4](/pt/articles/airpods-5-vs-airpods-4).
+
+<span class="pick-buy">AirPods 5.1 Huilian ($42–43) na [Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span>
+
 ### AirPods Pro 3 SE — destaque em custo-benefício por menos de $50
 
 Por $48, os **AirPods Pro 3 SE**, exclusivos da Jenny, são o destaque em custo-benefício do mercado abaixo de $50. Oferecem cancelamento ativo de ruído muito forte pelo preço, áudio espacial com rastreamento de cabeça impecável e som potente com transparência nítida. (Se a prioridade número 1 for o cancelamento de ruído e você puder gastar $67–68, os **Pro 3 V7 TB** são agora nossa escolha geral de melhor ANC.) As concessões para chegar ao preço de $48 dos SE são o Bluetooth de dispositivo único (sem iCloud Connect) e um sensor de frequência cardíaca impreciso. Se quiser o design dos Pro 3 por um preço mais baixo, os **V5.5** ($27–28) oferecem ANC razoável por ainda menos.
@@ -51,13 +58,13 @@ Por $48, os **AirPods Pro 3 SE**, exclusivos da Jenny, são o destaque em custo-
 
 ### A opção que passa do orçamento: AirPods Pro 2 V5.3 TB
 
-Normalmente custa alguns dólares a mais que $50, mas os Pro 2 V5.3 TB são os melhores Pro 2: têm o cancelamento de ruído mais forte da linha Pro 2 (média de 34,5 dB, pico de 41 dB), rastreamento de cabeça, áudio adaptativo e alternância entre 3 dispositivos. As limitações conhecidas são a alternância pelo iCloud e a rede Buscar; se quiser alternância pelo iCloud, os V5.4 Huilian (cerca de $58) oferecem esse recurso. Se puder desembolsar mais $8, esta é a escolha em que a maioria das pessoas deveria parar de procurar.
+Normalmente custa alguns dólares a mais que $50, mas os Pro 2 V5.3 TB são os melhores Pro 2: têm o cancelamento de ruído mais forte da linha Pro 2 (média de 34,5 dB, pico de 41 dB), rastreamento de cabeça, áudio adaptativo e alternância entre 3 dispositivos. Eles ganham iCloud Connect depois que você instala o firmware `ULTRA` no [AirReps Studio](https://studio.airpodsreplicas.com); se preferir não instalar nada, os V5.4 Huilian (cerca de $58) já vêm com o recurso de fábrica. Se puder desembolsar mais $8, esta é a escolha em que a maioria das pessoas deveria parar de procurar.
 
 <span class="pick-buy">Compre na [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 ## O que falta em todas as réplicas por menos de $50
 
-Nenhuma réplica, seja qual for o preço, tem a **rede Buscar** da Apple, então não espere conseguir rastrear fones perdidos. Nesta faixa de preço, o iCloud Connect (alternância automática entre dispositivos Apple) se limita aos modelos Huilian, como o Pro 3 V6 Huilian e o AirPods 4 V2 Huilian. Todo o resto que as pessoas associam aos AirPods — ANC, transparência, a janela pop-up de emparelhamento, alteração do nome — funciona, mas a qualidade varia conforme a versão.
+Nenhuma réplica, seja qual for o preço, tem a **rede Buscar** da Apple, então não espere conseguir rastrear fones perdidos. Nesta faixa de preço, o iCloud Connect (alternância automática entre dispositivos Apple) se limita aos modelos Huilian, como o Pro 3 V6 Huilian, o AirPods 5.1 Huilian e o AirPods 4 V2 Huilian. Todo o resto que as pessoas associam aos AirPods — ANC, transparência, a janela pop-up de emparelhamento, alteração do nome — funciona, mas a qualidade varia conforme a versão.
 
 ## Como comprar sem cair em golpes
 

@@ -47,7 +47,7 @@ Gardez des attentes réalistes en matière de réduction du bruit : comme les é
 
 ## 2. AirPods 4 V2 Huilian — les meilleurs pour Mac et l’écosystème Apple ($39–42)
 
-Les **V2 Huilian** (chipset Huilian 247) sont les seules répliques des AirPods 4 dotées d’**iCloud Connect**. Elles font partie des cinq seuls modèles Huilian de ce guide à se synchroniser entre votre iPhone, votre iPad et votre Mac via votre identifiant Apple. Elles évitent aussi le problème du curseur de volume de macOS sur les Mac Intel, présent avec les puces non-Huilian. Elles comprennent la réduction du bruit hybride (~35 dB), l’audio spatial avec suivi des mouvements de la tête et l’audio adaptatif. Elles sont également compatibles avec **StarFun** (Android et iOS), où les profils d’égalisation personnalisés se synchronisent directement avec iOS. Consultez notre [guide de l’APK StarFun](/fr/articles/starfun-app-guide).
+Les **V2 Huilian** (chipset Huilian 247) sont les seules répliques des AirPods 4 dotées d’**iCloud Connect** dès la sortie de la boîte : elles basculent entre votre iPhone, votre iPad et votre Mac via votre identifiant Apple. Elles évitent aussi le problème du curseur de volume de macOS sur les Mac Intel, présent avec les puces non-Huilian. Elles comprennent la réduction du bruit hybride (~35 dB), l’audio spatial avec suivi des mouvements de la tête et l’audio adaptatif. Elles sont également compatibles avec **StarFun** (Android et iOS), où les profils d’égalisation personnalisés se synchronisent directement avec iOS. Consultez notre [guide de l’APK StarFun](/fr/articles/starfun-app-guide). Les nouveaux [AirPods 5.1 Huilian](/fr/articles/airpods-5-vs-airpods-4) utilisent la même puce et coûtent $1–3 de plus.
 
 <span class="pick-buy">Acheter les AirPods 4 V2 Huilian chez [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 
@@ -62,11 +62,11 @@ Basés sur le chipset **Airoha 1563E**, les **V2 TB** ramènent le prix à envir
 - **Choisissez les V3 TB ($52–53)** si vous recherchez la meilleure réduction du bruit en écoute ouverte, le suivi de la tête, la détection des conversations et le multipoint à 3 appareils avec des appareils non Apple.
 - **Choisissez les V2 Huilian ($39–42)** si vous utilisez un iPhone et un Mac ou un iPad et souhaitez iCloud Connect ainsi que l’égaliseur StarFun, pour $10 à $13 de moins que les V3 TB.
 - **Choisissez les V2 TB ($29–30)** si vous recherchez une paire fiable à oreilles ouvertes pour environ $30 et que vous n’avez pas besoin d’une réduction du bruit puissante ni du suivi de la tête.
-- **Vous voulez une réduction du bruit bien plus puissante ?** Optez pour des embouts intra-auriculaires en silicone : les **AirPods Pro 3 V7 TB** ($67–68) sont les meilleures répliques en matière de réduction du bruit, et les **AirPods Pro 3 SE**, disponibles uniquement chez Jenny ($48), coûtent moins cher que les AirPods 4 V3 TB tout en offrant une réduction du bruit intra-auriculaire efficace pour moins de $50. Voir [Les meilleures répliques d’AirPods (2026)](/fr/articles/best-airpods-replicas).
+- **Vous voulez une réduction du bruit bien plus puissante ?** Optez pour des embouts intra-auriculaires en silicone : les **AirPods Pro 3 V7 TB** ($67–68) sont les meilleures répliques en matière de réduction du bruit, et les **AirPods Pro 3 SE**, disponibles uniquement chez Jenny ($48), coûtent moins cher que les AirPods 4 V3 TB tout en offrant une réduction du bruit intra-auriculaire efficace pour moins de $50. Voir [Les meilleures répliques d’AirPods (2027)](/fr/articles/best-airpods-replicas).
 
 ## Articles connexes
 
-- Vous comparez les modèles à oreilles ouvertes et intra-auriculaires dans toutes les gammes de prix ? Consultez [Les meilleures répliques d’AirPods (2026)](/fr/articles/best-airpods-replicas) et [Les meilleures répliques d’AirPods à moins de $50](/fr/articles/best-airpods-replicas-under-50).
+- Vous comparez les modèles à oreilles ouvertes et intra-auriculaires dans toutes les gammes de prix ? Consultez [Les meilleures répliques d’AirPods (2027)](/fr/articles/best-airpods-replicas) et [Les meilleures répliques d’AirPods à moins de $50](/fr/articles/best-airpods-replicas-under-50).
 - Vous configurez vos écouteurs ? Consultez le [guide de l’APK FlyCC](/fr/articles/flycc-app-guide) (V3 TB / V2 TB) ou le [guide de l’APK StarFun](/fr/articles/starfun-app-guide) (V2 Huilian).
 - Vous souhaitez une recommandation personnalisée ? Faites le [quiz AirReps](/fr/quiz).
 - Prêt à acheter ? Consultez les [liens d’achat des AirPods 4](/fr/links/airpods#airpods-4) et [comment acheter en toute sécurité](/fr/ordering/how-to-buy).
@@ -82,11 +82,11 @@ Oui, si vous utilisez la réduction du bruit, l’audio spatial avec suivi des m
 :::
 
 ::: details Les AirPods 4 V3 TB ont-ils iCloud Connect ?
-Non. Les AirPods 4 V3 TB utilisent le chipset Airoha 1571AM avec le multipoint Bluetooth à 3 appareils, et non iCloud Connect. Si vous souhaitez iCloud Connect sur une réplique des AirPods 4, choisissez les **AirPods 4 V2 Huilian** ($39–42).
+Pas d’origine. Les AirPods 4 V3 TB basculent entre 3 appareils via le multipoint Bluetooth. [AirReps Studio](https://studio.airpodsreplicas.com) propose une version expérimentale qui ajoute iCloud Connect, mais elle n’a pour l’instant été testée que dans un émulateur. Si vous voulez iCloud Connect, achetez les **AirPods 4 V2 Huilian** ($39–42) ou les **AirPods 5.1 Huilian** ($42–43).
 :::
 
 ::: details Les répliques des AirPods 4 ont-elles des commandes de réglage du volume par glissement sur la tige ?
-Non. Tout comme les AirPods 4 d’origine, les répliques des AirPods 4 utilisent des commandes par pincement Force Touch sur la tige plutôt qu’un réglage capacitif du volume par glissement. Le réglage du volume en faisant glisser le doigt sur la tige est une fonctionnalité des AirPods Pro.
+Non. Tout comme les AirPods 4 d’origine, les répliques des AirPods 4 utilisent des commandes par pincement Force Touch sur la tige plutôt qu’un réglage capacitif du volume par glissement. Pour régler le volume par balayage sur une paire ouverte, regardez les [AirPods 5.1 Huilian](/fr/articles/airpods-5-vs-airpods-4).
 :::
 
 ::: details Comment la réduction du bruit des répliques des AirPods 4 se compare-t-elle à celle des répliques des AirPods Pro ?
