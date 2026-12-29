@@ -1,7 +1,7 @@
 ---
 title: İnsanlar AirPods'unuzun sahte olduğunu anlayabilir mi?
 description: 'Taklit AirPods''unuzun fark edilmesinden mi endişeleniyorsunuz? Yakından hangi ayrıntıların taklitleri ele verdiğini, günlük hayatta kimsenin fark etmediği şeyleri ve en iyi sürümleri görün.'
-category: Sahte ve gerçek
+category: Replika mı orijinal mi
 order: 6
 ---
 # İnsanlar AirPods'larının Sahte Olduğunu Anlayabilir mi?
@@ -56,7 +56,7 @@ Dürüst olmak gerekirse: Bir arkadaşınız kulaklıklarınızı gerçekten inc
 
 Fark edilmenin önem taşıdığı gerçek bir durum var: ürünleri orijinalmiş gibi yeniden satmak. Bu, sonuçları farklı olan ayrı bir sorundur ve ikinci el alıcıları korumak için [ürün tanıma rehberimizi](/tr/articles/how-to-spot-fake-airpods) hazırlamamızın nedeni de tam olarak budur. Replika kullanmak dolandırıcılık değildir. Klonları orijinalmiş gibi satmak ise öyledir. Bu ikisini birbirinden ayrı tutun.
 
-İncelemeye en iyi dayanan çifti istiyorsanız daha üst sürümleri tercih etmelisiniz. Şu anki en iyi seçenek **AirPods Pro 3 V7 Huilian** — en yeni model; kalp atış hızı sensörü, baş hareketi kontrolleri ve Yapay Zekâ Destekli Hibrit ANC'ye sahip. Daha düşük fiyatlı Pro 3 seçeneği V6, **AirPods Pro 2 V5.3 TB** ise Pro 2 modellerinin en iyisidir ve Pro 2 serisindeki en güçlü gürültü engelleme özelliğine sahiptir. Menteşeleri daha iyi, yapı ayrıntıları orijinale daha yakın ve özellik setleri daha kapsamlı olan modeller bunlardır.
+İncelemeye en iyi dayanan çifti istiyorsanız daha üst sürümleri tercih etmelisiniz. Şu anki en iyi seçenek **AirPods Pro 3 V7 TB** — en yeni model; kalp atış hızı sensörü, baş hareketi kontrolleri ve replikalar arasındaki en iyi ANC'ye sahip. Daha düşük fiyatlı Pro 3 seçeneği V6, **AirPods Pro 2 V5.3 TB** ise Pro 2 modellerinin en iyisidir ve Pro 2 serisindeki en güçlü gürültü engelleme özelliğine sahiptir. Menteşeleri daha iyi, yapı ayrıntıları orijinale daha yakın ve özellik setleri daha kapsamlı olan modeller bunlardır.
 
 Daha düşük sürümler daha ucuzdur, çünkü ayrıntılardaki farklar daha görünür, uyum ve işçilikleri ise daha kabadır. Günlük hayatta yine fark edilmezler, ancak inceleme karşısında en çabuk açığa çıkan modeller bunlardır.
 
@@ -67,7 +67,7 @@ Kimse kulaklıklarınızı incelemiyor. Replikaları ele veren kontrollerin — 
 Daha fazla okuma:
 - Bir çifti kendiniz nasıl doğrulayacağınızı mı öğrenmek istiyorsunuz? [AirPods'un Sahte Olduğu Nasıl Anlaşılır](/tr/articles/how-to-spot-fake-airpods) ve [Sahte AirPods Find My ile Çalışır mı?](/tr/articles/do-fake-airpods-work-with-find-my) yazılarına göz atın.
 - Apple ürünlerine kıyasla nelerden vazgeçtiğinizi mi merak ediyorsunuz? [Replika AirPods ve Orijinal AirPods](/tr/articles/airpods-replicas-vs-real) yazısını okuyun.
-- En iyi bütçe dostu modelleri mi arıyorsunuz? [50 Doların Altındaki En İyi AirPods Replikaları](/tr/articles/best-airpods-replicas-under-50) yazısına göz atın veya [1 dakikalık testimizi](/tr/quiz) çözün.
+- En iyi bütçe dostu modelleri mi arıyorsunuz? [$50'ın Altındaki En İyi AirPods Replikaları](/tr/articles/best-airpods-replicas-under-50) yazısına göz atın veya [1 dakikalık testimizi](/tr/quiz) çözün.
 
 ## SSS
 
@@ -84,5 +84,5 @@ Find My ağının bulunmaması. Her replikada bu özellik yoktur ve topluluğun 
 :::
 
 ::: details Hangi replika sürümünü orijinalinden ayırt etmek en zordur?
-Üst sürümleri. Şu anki en iyi seçenek AirPods Pro 3 V7 Huilian'dır; AirPods Pro 2 V5.3 TB en iyi Pro 2 modelidir ve güncel AirPods Pro 3 ailesi (V6 ve V7) en yeni özelliklere ve orijinale en yakın yapı ayrıntılarına sahiptir. Bir uzman tarafından yapılan ayrıntılı incelemeden sağ çıkamazlar, ancak günlük kullanımda ve gelişigüzel bakışlarda en iyi dayanan modeller bunlardır. Ayrıntılı karşılaştırma için [sürüm karşılaştırmasına](/tr/version-info/general) göz atın.
+Üst sürümleri. Şu anki en iyi seçenek AirPods Pro 3 V7 TB'dir; AirPods Pro 2 V5.3 TB en iyi Pro 2 modelidir ve güncel AirPods Pro 3 ailesi (V6 ve V7) en yeni özelliklere ve orijinale en yakın yapı ayrıntılarına sahiptir. Bir uzman tarafından yapılan ayrıntılı incelemeden sağ çıkamazlar, ancak günlük kullanımda ve gelişigüzel bakışlarda en iyi dayanan modeller bunlardır. Ayrıntılı karşılaştırma için [sürüm karşılaştırmasına](/tr/version-info/general) göz atın.
 :::

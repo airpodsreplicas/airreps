@@ -8,7 +8,7 @@ order: 18
 # Włącz lub wyłącz wyskakujące okienko AirPods na iOS (lub zmień numer seryjny)
 
 ::: tip Najprostsza opcja: użyj AirReps Studio w Chrome lub Edge
-Bez telefonu z Androidem i komend w terminalu: **[AirReps Studio](https://studio.airpodsreplicas.com)** przywraca zarówno wyskakujące okienko iOS, jak i numer seryjny jednym kliknięciem bezpośrednio w Chrome lub Edge na komputerze — oraz zawiera społecznościowe oprogramowanie **`V310.1.865.10.ULTRA`** (tłumaczenie na żywo, dźwięki AirPods Pro 48 kHz i przywrócone okienko) oraz pełną zgodność `v1.1.0` z FlyCC, StarFun i BullSuper. **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
+Bez telefonu z Androidem i komend w terminalu: **[AirReps Studio](https://studio.airpodsreplicas.com)** przywraca zarówno wyskakujące okienko iOS, jak i numer seryjny jednym kliknięciem bezpośrednio w Chrome lub Edge na komputerze — oraz zawiera społecznościowe oprogramowanie **`V310.1.865.10.ULTRA`** (tłumaczenie na żywo, dźwięki AirPods Pro 48 kHz i przywrócone okienko) oraz pełną zgodność z FlyCC, StarFun i BullSuper. **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 Animowane okienko „AirPods połączone” na iPhonie działa w większości replik — ale nie każdemu ono odpowiada. Niektórzy chcą je wyłączyć (zwraca uwagę lub pojawia się na urządzeniu, na którym tego nie chcą). Inni stracili je po aktualizacji oprogramowania układowego w FlyCC, kupili parę bez niego albo utknęli, bo poprzedni właściciel je wyłączył. Dobra wiadomość: **to tylko ustawienie w oprogramowaniu układowym, które można przełączyć**, i działa w obie strony.

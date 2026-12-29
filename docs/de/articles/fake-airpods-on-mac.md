@@ -1,7 +1,7 @@
 ---
 title: Funktionieren gefälschte AirPods am Mac? Einrichtung & Lautstärke beheben
 description: 'So verbindest du AirPods-Replikate mit macOS – Behebung des Fehlers mit dem binären Lautstärkeregler, Verhalten beim Wechseln über iCloud und welcher Chipsatz am besten mit MacBooks funktioniert.'
-category: Deine Replikate verwenden
+category: Deine Repliken verwenden
 order: 17
 ---
 # Funktionieren gefälschte AirPods mit dem Mac? Einrichtung, Lautstärkeregler und Lösungen
@@ -10,7 +10,7 @@ AirPods-Nachbauten mit einem iPhone zu verbinden, ist in der Regel ganz einfach.
 
 Moderne Chipsätze (insbesondere Huilian und neuere Airoha-Chips) kommen inzwischen deutlich besser mit macOS zurecht. Hier findest du die aktuelle, umfassende Anleitung zur Einrichtung und Fehlerbehebung bei gefälschten AirPods am Mac.
 
-> **Kurzantwort:** Ja, gefälschte AirPods funktionieren am Mac zuverlässig für die Audiowiedergabe, Videoanrufe und Mediensteuerung. Bei Chipsätzen, die nicht von Huilian stammen (etwa TigerBuilder/Airoha oder Bluetrum), kann es jedoch zu einem macOS-„Lautstärke-Fehler“ kommen, bei dem der Lautstärkeregler abrupt zwischen 0 % und 100 % springt. Wenn du täglich einen Mac nutzt, bietet dir ein **Nachbau mit Huilian-Chipsatz – etwa Pro 3 V7 Huilian (67–68 $), Pro 2 V5.4 Huilian (58 $) oder AirPods 4 V2 Huilian (39–42 $)** eine gleichmäßige native Lautstärkeregelung und einen funktionierenden Wechsel über iCloud Connect.
+> **Kurzantwort:** Ja, gefälschte AirPods funktionieren am Mac zuverlässig für die Audiowiedergabe, Videoanrufe und Mediensteuerung. Bei Chipsätzen, die nicht von Huilian stammen (etwa TigerBuilder/Airoha oder Bluetrum), kann es jedoch zu einem macOS-„Lautstärke-Fehler“ kommen, bei dem der Lautstärkeregler abrupt zwischen 0 % und 100 % springt. Wenn du täglich einen Mac nutzt, bietet dir ein **Nachbau mit Huilian-Chipsatz – etwa Pro 3 V7 Huilian ($67–68), Pro 2 V5.4 Huilian ($58) oder AirPods 4 V2 Huilian ($39–42)** eine gleichmäßige native Lautstärkeregelung und einen funktionierenden Wechsel über iCloud Connect.
 
 ::: tip Nutzt du einen Mac? Wähle deinen Chipsatz sorgfältig aus
 Wenn ein MacBook oder iMac dein Hauptcomputer ist, solltest du keinen beliebigen Nachbau von einem Marktplatz kaufen. Die Community empfiehlt macOS-Nutzern ausdrücklich **Huilian-Chipsätze**, da sie eine native Integration der Lautstärketabelle und eine stabile Übergabe über iCloud bieten.
@@ -37,7 +37,7 @@ macOS verwendet über Bluetooth AAC ein Hardware-Protokoll zur Lautstärkesynchr
 
 ### Die Lösung
 1. **Die Softwarelösung**: Die Community pflegt eine Open-Source-Lösung für den Lautstärkeregler, die die Softwarelautstärke von den Hardware-Lautstärketabellen entkoppelt. Folge unserer Schritt-für-Schritt-Anleitung zur [Reparatur des macOS-Lautstärkereglers](/de/troubleshooting/macOS-volume-slider-fixup), um den Terminal-Patch auszuführen.
-2. **Die Hardwarelösung**: Wenn du noch nichts gekauft hast, wähle eines der fünf Huilian-Modelle: **AirPods Pro 3 V7 Huilian** (67–68 $, unsere erste Wahl), **Pro 3 V6 Huilian** (43–45 $), **AirPods Pro 2 V5.4 Huilian** (58 $), **Pro 2 V5.3 Huilian** (56 $) oder **AirPods 4 V2 Huilian** (39–42 $). Huilian-Modelle bieten abgestufte Lautstärkeregelung und iCloud Connect, ohne dass Workarounds von Drittanbietern nötig sind.
+2. **Die Hardwarelösung**: Wenn du noch nichts gekauft hast, wähle eines der fünf Huilian-Modelle: **AirPods Pro 3 V7 Huilian** ($67–68), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56) oder **AirPods 4 V2 Huilian** ($39–42). Huilian-Modelle bieten abgestufte Lautstärkeregelung und iCloud Connect, ohne dass Workarounds von Drittanbietern nötig sind.
 
 <span class="pick-buy">Pro 3 V7 Huilian bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 2 V5.4 Huilian bei [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span> <span class="pick-buy">AirPods 4 V2 Huilian bei [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 

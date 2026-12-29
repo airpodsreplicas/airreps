@@ -8,7 +8,7 @@ order: 13
 # FlyCC APK Guide: How to Configure & Tune Airoha AirPods Replicas
 
 ::: tip Try AirReps Studio — Zero Installs in Your Browser
-Skip sideloading APKs on desktop: **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) works directly in **Chrome or Edge** with full FlyCC, StarFun & BullSuper parity — auto-commit dual-bud FOTA & **`V310.1.865.10.ULTRA`** firmware (Live Translation, 48 kHz AirPods Pro chimes & one-click popup/serial restore), 10-band live PEQ (4 flash slots), FlyCC ANC scenes (`Traffic / Indoor / Meditation`), In-Ear Sensitivity L/R sliders, AirPods Max controls, Sound Check Lab & NVKEY Lab. **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
+Skip sideloading APKs on desktop: **[AirReps Studio](https://studio.airpodsreplicas.com)** works directly in **Chrome or Edge** with full FlyCC, StarFun & BullSuper parity — auto-commit dual-bud FOTA & **`V310.1.865.10.ULTRA`** firmware (Live Translation, 48 kHz AirPods Pro chimes & one-click popup/serial restore), 10-band live PEQ (4 flash slots), FlyCC ANC scenes (`Traffic / Indoor / Meditation`), In-Ear Sensitivity L/R sliders, AirPods Max controls, Sound Check Lab & NVKEY Lab. **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 FlyCC is the essential companion app for AirPods replicas running **Airoha chipsets** (including the Airoha 1562AE, 1562E, 1562F, and 1571AM). Because Apple's native iOS settings only expose surface-level controls, FlyCC provides low-level access to the silicon: custom parametric EQ tuning, touch sensor calibration, Active Noise Cancelling (ANC) balancing, and OTA firmware flashing.

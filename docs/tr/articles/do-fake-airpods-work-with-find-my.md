@@ -6,7 +6,7 @@ order: 19
 ---
 # Sahte AirPods'lar Bul ile Çalışır mı?
 
-Kısa cevap: hayır. Apple'ın Bul ağı, hiçbir AirPods replikasında bulunmayan tek özelliktir. Bu, en ucuz AirPods 2 replikasından metal AirPods Max V3'e kadar, her model ve sürüm için, her fiyat aralığında geçerlidir. Rehberin “hiçbirinde yok” listesinde yer alan tek özellik budur ve topluluğun henüz aşamadığı bir eksikliktir.
+Kısa cevap: hayır. Apple'ın Bul ağı, hiçbir AirPods replikasında bulunmayan tek özelliktir. Bu, en ucuz AirPods 2 replikasından metal AirPods Max V3'e kadar, her model ve sürüm için, her fiyat aralığında geçerlidir. Rehberin “hiçbirinde yok” listesinde yer alan tek özellik budur ve henüz kimsenin kapatamadığı bir eksikliktir.
 
 > **Kısa yanıt:** Hayır. Model, sürüm veya fiyat ne olursa olsun hiçbir AirPods replikası Apple'ın Bul ağıyla çalışmaz; Bul, özel Apple kriptografik sertifikalarına dayandığından bir ürün yazılımı güncellemesi de bu özelliği ekleyemez. Birisi replikayı eşleştirip Bul uygulamasını açarsa hassas konum bulma özelliğini göremez. Bu da Bul'u sahte ürünü tespit etmenin en kesin yollarından biri hâline getirir. Kaybolan kulaklıklarınızı Apple ağı üzerinden takip etmek sizin için önemliyse orijinal AirPods alın.
 
@@ -66,7 +66,7 @@ Bul özelliğini vaat eden bir ilana mı rastladınız? Ödeme yapmadan önce id
 ## SSS
 
 ::: details Herhangi bir AirPods replikası Bul ile çalışıyor mu?
-Hayır. Model, sürüm veya fiyat ne olursa olsun hiçbir AirPods replikasında Apple'ın Bul ağı yoktur. Topluluğun henüz aşamadığı tek özellik budur.
+Hayır. Model, sürüm veya fiyat ne olursa olsun hiçbir AirPods replikasında Apple'ın Bul ağı yoktur. Henüz hiçbir klon üreticisinin kopyalayamadığı tek özellik budur.
 :::
 
 ::: details Bir ürün yazılımı güncellemesi sahte AirPods'lara Bul'u ekleyebilir mi?

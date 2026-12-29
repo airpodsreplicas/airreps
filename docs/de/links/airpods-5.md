@@ -22,6 +22,7 @@ Der erste AirPods-5-Nachbau, der **5.1 Huilian**, wird von Earhive ($42), HiCity
     <td>
       <div class="link-column">
         <a href="https://airreps.link/e51hl">Website</a>
+        <a href="https://airreps.link/earhivew">Weidian</a>
       </div>
     </td>
     <td>
@@ -32,11 +33,12 @@ Der erste AirPods-5-Nachbau, der **5.1 Huilian**, wird von Earhive ($42), HiCity
     <td>
       <div class="link-column">
         <a href="https://airreps.link/j51hl">Website</a>
+        <a href="https://airreps.link/jennyw">Weidian</a>
       </div>
     </td>
   </tr>
 </table>
 
-::: tip Vorerst nur auf der Website
-Die Weidian-Einträge der Verkäufer haben die 5.1 Huilian noch nicht, bestelle sie daher auf ihren Websites. HiCitys Weidian-Eintrag sollte sie bald hinzufügen, sodass du sie auch über ZentBuy bestellen kannst. Weitere Open-Ear-Versionen findest du unter [AirPods-4-Links](/de/links/airpods-4).
+::: tip Weidian und ZentBuy
+Earhive und Jenny führen die 5.1 Huilian auch auf Weidian, sodass du sie über [ZentBuy](/de/ordering/zentbuy) bestellen kannst. HiCitys Weidian-Eintrag hat sie noch nicht; bestelle sie bei HiCity daher auf der Website. Weitere Open-Ear-Versionen findest du unter [AirPods-4-Links](/de/links/airpods-4).
 :::

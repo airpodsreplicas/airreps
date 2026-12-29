@@ -33,7 +33,7 @@ Niektóre udogodnienia są funkcjami oprogramowania Apple i działają inaczej p
 
 - **Zmiana nazwy i konfiguracja sterowania dotykowego** odbywają się przez iOS. Sposób opisany w naszym [przewodniku po funkcjach](/pl/introduction/features): pożycz iPhone'a, zmień ustawienia, a zostaną one zapisane w samych słuchawkach — zazwyczaj pozostają bez zmian.
 - **Wyświetlanie lokalizacji GPS** w usługach Apple jest dostępne wyłącznie w iOS.
-- **Przełączanie między urządzeniami przez iCloud Connect** (automatyczne przełączanie między urządzeniami Apple) działa tylko na sprzęcie Apple i tylko w modelach Huilian — na Androidzie urządzenia przełącza się ręcznie, tak jak w przypadku innych słuchawek.
+- **Przełączanie między urządzeniami przez iCloud Connect** (automatyczne przełączanie między urządzeniami Apple) działa tylko na sprzęcie Apple — na Androidzie urządzenia przełącza się ręcznie, tak jak w przypadku innych słuchawek.
 
 Żadna z tych rzeczy nie wpływa na codzienne korzystanie z Androida; to tylko ułatwienia konfiguracji i dodatki dla ekosystemu Apple.
 
@@ -52,7 +52,7 @@ Najważniejsze z nich — [FlyCC](/pl/articles/flycc-app-guide), [StarFun](/pl/a
 
 Wszystkie wskazówki z przewodników zakupowych pozostają aktualne: wybierz wersję na stronie [porównania wersji](/pl/version-info/general) (lub rozwiąż [quiz](/pl/quiz)), kup u [zaufanego sprzedawcy](/pl/links/info) i skorzystaj z [przewodnika po zamawianiu](/pl/ordering/how-to-buy), aby sprawdzić metody płatności i wysyłki. Warto zwrócić uwagę na jedną rzecz dotyczącą Androida: ponieważ iCloud Connect działa tylko z urządzeniami Apple, modele TigerBuilder z **Bluetooth multipoint dla 3 urządzeń** (takie jak **Pro 3 V7 TB** lub **Pro 2 V5.3 TB**) są szczególnie wygodne dla użytkowników Androida i Windowsa, a **Pro 3 V7 Huilian** pozostaje wszechstronnym wyborem z obsługą StarFun.
 
-<span class="pick-buy">Pro 3 V7 TB (67–68 USD) w [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB (55–57 USD) w [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">Pro 3 V7 Huilian (67–68 USD) w [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
+<span class="pick-buy">Pro 3 V7 TB ($67–68) w [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) w [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">Pro 3 V7 Huilian ($67–68) w [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
 
 Jeśli korzystasz z różnych ekosystemów (telefon z Androidem, Mac lub iPad), zajrzyj do naszych [wskazówek dotyczących łączności](/pl/introduction/connectivity): jeśli używasz MacBooka, polecamy modele Huilian.
 
@@ -60,7 +60,7 @@ Powiązane poradniki dla użytkowników Androida:
 - Problemy z parowaniem lub rozłączanie? Skorzystaj z poradnika [Podróbki AirPods nie chcą się połączyć](/pl/articles/fake-airpods-wont-connect).
 - Chcesz usunąć zapisane parowanie lub ponownie uruchomić oporną słuchawkę? Zajrzyj do poradnika [Jak zresetować podróbki AirPods](/pl/articles/how-to-reset-fake-airpods).
 - Porównujesz podróbki ze sklepowymi słuchawkami Bluetooth do Androida? Przeczytaj [Podróbki AirPods a budżetowe słuchawki](/pl/articles/fake-airpods-vs-budget-earbuds).
-- Szukasz sprawdzonych niedrogich modeli? Zobacz [Najlepsze podróbki AirPods poniżej 50 USD](/pl/articles/best-airpods-replicas-under-50).
+- Szukasz sprawdzonych niedrogich modeli? Zobacz [Najlepsze podróbki AirPods poniżej $50](/pl/articles/best-airpods-replicas-under-50).
 
 ## FAQ
 

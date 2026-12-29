@@ -62,7 +62,7 @@ Letztlich läuft alles auf einen einfachen Punkt hinaus: **Sie entscheiden, welc
 
 Einen Karton mit Apple-Logo anzufordern, ist das eine Risiko, das sich ganz leicht vermeiden lässt – und dadurch entgeht Ihnen nichts außer einem bedruckten Karton. Wenn Sie ihn trotzdem möchten, können Sie diesen Kompromiss eingehen – tun Sie es nur in Kenntnis der Risiken. Möchten Sie bei einem Verkäufer bestellen, der die Mehrwertsteuer für die EU im Voraus abführt? Machen Sie unser [1-Minuten-Quiz](/de/quiz) oder sehen Sie sich direkt die Top-Empfehlungen an:
 
-<span class="pick-buy">Pro 3 V7 Huilian (67–68 $) bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE (48 $) bei [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB (55–57 $) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) bei [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 Weitere Ratgeber zu Kauf und Risiken:
 - Sie möchten wissen, ob die Hardware sicher ist? Lesen Sie [Sind AirPods-Replikate sicher?](/de/articles/are-airpods-replicas-safe).

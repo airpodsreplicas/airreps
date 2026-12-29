@@ -56,7 +56,7 @@ Det ærlige forbehold: Hvis en ven rent faktisk undersøger dine øretelefoner, 
 
 Der er en situation i virkeligheden, hvor det betyder noget at blive opdaget: hvis man sælger dem videre som ægte. Det er et andet problem med andre konsekvenser, og det er netop derfor, vores [guide til at afsløre kopier](/da/articles/how-to-spot-fake-airpods) findes — for at beskytte købere af brugte varer. At gå med kopier selv er ikke svindel. At sælge kopier som ægte er. Hold de to ting adskilt.
 
-Hvis du vil have det par, der bedst tåler nærmere eftersyn, skal du vælge de højere versioner. Det bedste valg lige nu er **AirPods Pro 3 V7 Huilian** — den nyeste med pulsmåler, hovedbevægelser og AI Hybrid ANC — mens V6 er den billigere Pro 3, og **AirPods Pro 2 V5.3 TB** er den bedste Pro 2 med den stærkeste støjreduktion i Pro 2-serien. Det er dem med bedre hængsler, mere præcise detaljer i byggekvaliteten og de mest komplette funktionssæt.
+Hvis du vil have det par, der bedst tåler nærmere eftersyn, skal du vælge de højere versioner. Det bedste valg lige nu er **AirPods Pro 3 V7 TB** — den nyeste med pulsmåler, hovedbevægelser og den bedste ANC på nogen kopi — mens V6 er den billigere Pro 3, og **AirPods Pro 2 V5.3 TB** er den bedste Pro 2 med den stærkeste støjreduktion i Pro 2-serien. Det er dem med bedre hængsler, mere præcise detaljer i byggekvaliteten og de mest komplette funktionssæt.
 
 Lavere versioner er billigere af en grund: flere synlige forskelle i detaljerne og en grovere pasform og finish. De bliver stadig ikke opdaget i hverdagen, men det er dem, der hurtigst falder igennem ved nærmere eftersyn.
 
@@ -67,7 +67,7 @@ Ingen undersøger dine øretelefoner. De tjek, der afslører kopier — hængsle
 Læs også:
 - Vil du vide, hvordan du selv kan kontrollere et par? Se [Sådan finder du ud af, om AirPods er falske](/da/articles/how-to-spot-fake-airpods) og [Virker falske AirPods med Find?](/da/articles/do-fake-airpods-work-with-find-my).
 - Vil du vide, hvad du giver afkald på i forhold til Apple? Læs [Kopier af AirPods sammenlignet med ægte AirPods](/da/articles/airpods-replicas-vs-real).
-- Leder du efter de bedste budgetvalg? Se [De bedste AirPods-kopier til under 50 dollars](/da/articles/best-airpods-replicas-under-50), eller tag vores [quiz på 1 minut](/da/quiz).
+- Leder du efter de bedste budgetvalg? Se [De bedste AirPods-kopier til under $50](/da/articles/best-airpods-replicas-under-50), eller tag vores [quiz på 1 minut](/da/quiz).
 
 ## Ofte stillede spørgsmål
 
@@ -80,9 +80,9 @@ De fleste kopier i de højere versioner gør, nogle gange hurtigere end ægte Ai
 :::
 
 ::: details Hvad er det tydeligste tegn på falske AirPods?
-At Find-netværket mangler. Alle kopier mangler det, og det er den ene funktion, som fællesskabet endnu ikke har knækket. Det er definitivt, hvis nogen parrer dine AirPods med sin telefon og tjekker Find-appen — men så skal dine AirPods være forbundet til vedkommendes enhed, og det sker næsten aldrig.
+At Find-netværket mangler. Alle kopier mangler det, og det er den ene funktion, som det endnu ikke er lykkedes nogen at kopiere. Det er definitivt, hvis nogen parrer dine AirPods med sin telefon og tjekker Find-appen — men så skal dine AirPods være forbundet til vedkommendes enhed, og det sker næsten aldrig.
 :::
 
 ::: details Hvilken kopi af AirPods er sværest at skelne fra den ægte vare?
-De højere versioner. Det bedste valg lige nu er AirPods Pro 3 V7 Huilian, AirPods Pro 2 V5.3 TB er den bedste Pro 2, og den aktuelle AirPods Pro 3-serie (V6 og V7) har de nyeste funktioner og de mest præcise detaljer i byggekvaliteten. De vil ikke klare en grundig undersøgelse på nært hold af en ekspert, men de holder bedst til daglig brug og flygtige blikke. Se [versionssammenligningen](/da/version-info/general) for hele gennemgangen.
+De højere versioner. Det bedste valg lige nu er AirPods Pro 3 V7 TB, AirPods Pro 2 V5.3 TB er den bedste Pro 2, og den aktuelle AirPods Pro 3-serie (V6 og V7) har de nyeste funktioner og de mest præcise detaljer i byggekvaliteten. De vil ikke klare en grundig undersøgelse på nært hold af en ekspert, men de holder bedst til daglig brug og flygtige blikke. Se [versionssammenligningen](/da/version-info/general) for hele gennemgangen.
 :::

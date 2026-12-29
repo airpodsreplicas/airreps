@@ -22,6 +22,7 @@ La première réplique des AirPods 5, la **5.1 Huilian**, est vendue par Earhive
     <td>
       <div class="link-column">
         <a href="https://airreps.link/e51hl">Site web</a>
+        <a href="https://airreps.link/earhivew">Weidian</a>
       </div>
     </td>
     <td>
@@ -32,11 +33,12 @@ La première réplique des AirPods 5, la **5.1 Huilian**, est vendue par Earhive
     <td>
       <div class="link-column">
         <a href="https://airreps.link/j51hl">Site web</a>
+        <a href="https://airreps.link/jennyw">Weidian</a>
       </div>
     </td>
   </tr>
 </table>
 
-::: tip Site web uniquement pour le moment
-Les annonces Weidian des vendeurs ne proposent pas encore la 5.1 Huilian : commandez-la donc sur leurs sites web. L’annonce de HiCity sur Weidian devrait bientôt la proposer, afin que vous puissiez aussi la commander via ZentBuy. Pour d’autres versions à oreilles libres, consultez les [liens vers les AirPods 4](/fr/links/airpods-4).
+::: tip Weidian et ZentBuy
+Earhive et Jenny proposent aussi la 5.1 Huilian sur Weidian : vous pouvez donc la commander via [ZentBuy](/fr/ordering/zentbuy). L’annonce Weidian de HiCity ne la propose pas encore ; chez HiCity, commandez-la sur le site web. Pour d’autres versions à oreilles libres, consultez les [liens vers les AirPods 4](/fr/links/airpods-4).
 :::

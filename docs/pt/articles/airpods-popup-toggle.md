@@ -8,7 +8,7 @@ order: 18
 # Ativar ou desativar o pop-up dos AirPods no iOS (ou alterar o número de série)
 
 ::: tip Opção mais fácil: use o AirReps Studio no Chrome ou Edge
-Sem precisar de celular Android nem comandos no terminal: o **[AirReps Studio](https://studio.airpodsreplicas.com)** restaura tanto o pop-up do iOS quanto o número de série em um clique direto no Chrome ou Edge no computador — e inclui o firmware comunitário **`V310.1.865.10.ULTRA`** (Tradução ao Vivo, sons dos AirPods Pro de 48 kHz e pop-up restaurado), além de paridade completa `v1.1.0` com FlyCC, StarFun e BullSuper. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+Sem precisar de celular Android nem comandos no terminal: o **[AirReps Studio](https://studio.airpodsreplicas.com)** restaura tanto o pop-up do iOS quanto o número de série em um clique direto no Chrome ou Edge no computador — e inclui o firmware comunitário **`V310.1.865.10.ULTRA`** (Tradução ao Vivo, sons dos AirPods Pro de 48 kHz e pop-up restaurado), além de paridade completa com FlyCC, StarFun e BullSuper. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 O pop-up animado "AirPods conectados" no iPhone funciona na maioria das réplicas — mas não agrada a todo mundo. Algumas pessoas querem removê-lo (chama atenção ou fica aparecendo em um dispositivo em que não desejam). Outras o perderam após uma atualização de firmware pelo FlyCC, receberam um par sem ele ou ficaram presas porque um dono anterior o desativou. Boa notícia: **é apenas uma configuração de firmware que você pode alternar**, e funciona nos dois sentidos.

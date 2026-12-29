@@ -1,13 +1,13 @@
 ---
 title: 'FlyCC Uygulama Rehberi: Airoha AirPods Kopyalarını Ayarlama'
 description: 'FlyCC''yi güvenli bir şekilde nasıl indirip yükleyeceğinizi ve kullanacağınızı öğrenin — özel EQ ayarı, dokunmatik kontrol eşlemesi, ürün yazılımı güncellemeleri ve bağlantı hatalarını giderme.'
-category: Kopyalarınızı kullanma
+category: Replikalarınızı kullanma
 order: 13
 ---
 # FlyCC APK Rehberi: Airoha AirPods Kopyaları Nasıl Yapılandırılır ve Ayarlanır
 
 ::: tip AirReps Studio'yu Deneyin — Tarayıcınızda Kurulumsuz
-Bilgisayarda APK yüklemenize gerek yok: **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`), tam FlyCC, StarFun ve BullSuper denkliğiyle doğrudan **Chrome veya Edge** üzerinde çalışır — otomatik onaylı çift kulaklık FOTA ve **`V310.1.865.10.ULTRA`** yazılımı (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve tek tıkla açılır pencere / seri numarası kurtarma), 10 bantlı canlı PEQ (4 flash yuvası), FlyCC ANC sahneleri (`Traffic / Indoor / Meditation`), Kulak İçi Hassasiyet Sol/Sağ kaydırıcıları, AirPods Max kontrolleri, Sound Check Lab ve NVKEY Lab. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
+Bilgisayarda APK yüklemenize gerek yok: **[AirReps Studio](https://studio.airpodsreplicas.com)**, tam FlyCC, StarFun ve BullSuper denkliğiyle doğrudan **Chrome veya Edge** üzerinde çalışır — otomatik onaylı çift kulaklık FOTA ve **`V310.1.865.10.ULTRA`** yazılımı (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve tek tıkla açılır pencere / seri numarası kurtarma), 10 bantlı canlı PEQ (4 flash yuvası), FlyCC ANC sahneleri (`Traffic / Indoor / Meditation`), Kulak İçi Hassasiyet Sol/Sağ kaydırıcıları, AirPods Max kontrolleri, Sound Check Lab ve NVKEY Lab. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
 :::
 
 FlyCC, **Airoha yonga setleri** (Airoha 1562AE, 1562E, 1562F ve 1571AM dahil) kullanan AirPods kopyaları için vazgeçilmez yardımcı uygulamadır. Apple'ın yerel iOS ayarları yalnızca temel kontroller sunduğundan FlyCC; özel parametrik EQ ayarı, dokunmatik sensör kalibrasyonu, Aktif Gürültü Engelleme (ANC) dengesi ve OTA ürün yazılımı yükleme gibi yonga düzeyindeki özelliklere erişim sağlar.
@@ -37,7 +37,7 @@ FlyCC sürekli tarama yapıyor ve kulaklıklarınızı hiç algılamıyorsa, cih
 
 FlyCC, MFi sertifikalı olmayan Bluetooth donanımıyla iletişim kurduğundan Google Play yerine doğrudan APK olarak dağıtılır.
 
-1. En güncel ve doğrulanmış APK'yı [Yararlı Uygulamalar dizininden](/tr/useful-apps) indirin.
+1. En güncel ve doğrulanmış APK'yı [Yararlı Uygulamalar dizininden](/tr/useful-apps#tigerbuilder) indirin.
 2. Android cihazınızda **Ayarlar → Güvenlik** bölümüne gidin ve tarayıcınız veya dosya yöneticiniz için **"Bilinmeyen uygulamaları yükle"** seçeneğini etkinleştirin.
 3. İndirdiğiniz `.apk` dosyasını açın ve **Yükle**'ye dokunun.
 4. İstenen **Bluetooth / Yakındaki cihazlar** ve **Konum** izinlerini verin. (Android, Düşük Enerjili Bluetooth çevre birimlerini taramak için konum izni ister; FlyCC GPS verilerini izlemez).

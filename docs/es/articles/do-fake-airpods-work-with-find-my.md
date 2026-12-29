@@ -1,7 +1,7 @@
 ---
 title: ¿Funcionan los AirPods falsos con Find My?
 description: 'Ninguna réplica de AirPods funciona con la red Find My de Apple, a ningún precio, y las actualizaciones de firmware no pueden añadir esa función. Descubre qué alternativas funcionan y cómo detectar falsificaciones.'
-category: Cómo usar tus réplicas
+category: Usar tus réplicas
 order: 19
 ---
 # ¿Funcionan los AirPods falsos con Buscar?

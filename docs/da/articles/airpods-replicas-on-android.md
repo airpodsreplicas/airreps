@@ -33,7 +33,7 @@ Nogle få bekvemmelighedsfunktioner afhænger af Apples software og fungerer and
 
 - **Ændring af navn og konfiguration af trykstyring** foregår via iOS. Tricket fra vores [funktionsguide](/da/introduction/features): lån en iPhone én gang, foretag ændringerne dér, og så gemmes de på selve øretelefonerne — det holder som regel.
 - **GPS-positionsvisning** i Apples tjenester findes kun på iOS.
-- **iCloud Connect-tilslutning til flere enheder** (automatisk skift mellem Apple-enheder) gælder kun Apple-hardware og kun Huilian-modeller — på Android skifter du enheder manuelt, som med alle andre øretelefoner.
+- **iCloud Connect-skift mellem flere enheder** (automatisk skift mellem Apple-enheder) gælder kun Apple-hardware — på Android skifter du enheder manuelt, som med alle andre øretelefoner.
 
 Ingen af disse ting påvirker den daglige brug med Android; det er ekstra bekvemmeligheder ved opsætning og funktioner i Apples økosystem.
 

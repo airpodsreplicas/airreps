@@ -6,7 +6,7 @@ order: 19
 ---
 # Les faux AirPods fonctionnent-ils avec Localiser ?
 
-Réponse courte : non. Le réseau Localiser d’Apple est la seule fonctionnalité qu’aucune réplique d’AirPods ne possède. Cela vaut pour tous les modèles et toutes les versions, quel que soit leur prix, de la réplique d’AirPods 2 la moins chère aux AirPods Max V3 en métal. C’est la seule fonctionnalité de la liste « absente de toutes les répliques » du guide, et la communauté n’a pas encore trouvé de solution.
+Réponse courte : non. Le réseau Localiser d’Apple est la seule fonctionnalité qu’aucune réplique d’AirPods ne possède. Cela vaut pour tous les modèles et toutes les versions, quel que soit leur prix, de la réplique d’AirPods 2 la moins chère aux AirPods Max V3 en métal. C’est la seule fonctionnalité de la liste « absente de toutes les répliques » du guide, et personne n’a encore réussi à combler cette lacune.
 
 > **Réponse rapide :** Non. Aucune réplique d’AirPods ne fonctionne avec le réseau Localiser d’Apple, quel que soit le modèle, la version ou le prix, et une mise à jour du micrologiciel ne peut pas ajouter cette fonctionnalité : Localiser repose sur des certificats cryptographiques propriétaires d’Apple. Si quelqu’un associe une réplique et ouvre l’app Localiser, la localisation précise n’est pas disponible, ce qui fait de Localiser l’un des moyens les plus concluants de repérer une contrefaçon. Si vous souhaitez pouvoir retrouver des écouteurs perdus grâce au réseau d’Apple, achetez de vrais AirPods.
 
@@ -66,7 +66,7 @@ Vous avez trouvé une annonce qui promet la compatibilité avec Localiser ? Avan
 ## FAQ
 
 ::: details Des répliques d’AirPods fonctionnent-elles avec Localiser ?
-Non. Aucune réplique d’AirPods ne prend en charge le réseau Localiser d’Apple, quel que soit le modèle, la version ou le prix. C’est la seule fonctionnalité que la communauté n’a pas encore réussi à reproduire.
+Non. Aucune réplique d’AirPods ne prend en charge le réseau Localiser d’Apple, quel que soit le modèle, la version ou le prix. C’est la seule fonctionnalité qu’aucun fabricant de copies n’a encore réussi à reproduire.
 :::
 
 ::: details Une mise à jour du micrologiciel peut-elle ajouter Localiser à de faux AirPods ?

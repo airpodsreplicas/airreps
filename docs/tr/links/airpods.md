@@ -1,6 +1,6 @@
 ---
-title: AirPods 4 ve AirPods 2 Replikalarını Satın Al
-description: 'Web sitesi, Weidian ve Alibaba''daki AirPods 4 (V3 TB, V2 Huilian, V2 TB) ve AirPods 2 (V3E) replikaları için güvenilir satıcı bağlantıları ve canlı fiyatlar.'
+title: 'AirPods 5, 4 ve 2 Replikaları: Satıcı Bağlantıları'
+description: 'AirPods 5 (5.1 Huilian), AirPods 4 (V3 TB, V2 Huilian, V2 TB) ve AirPods 2 (V3E) replikaları için güvenilir satıcı bağlantıları ve güncel fiyatlar: web sitesi, Weidian ve Alibaba.'
 ---
 <!-- product-family -->
 

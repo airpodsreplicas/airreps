@@ -1,6 +1,6 @@
 ---
 title: 'Réplicas de AirPods Pro 2 vs Pro 3: qual comprar?'
-description: 'AirPods Pro 2 (V5.3 TB, V5.4 Huilian) vs Pro 3 (V7 Huilian, V7 TB, SE) comparados por ANC, conexão ao iCloud, frequência cardíaca, tradução ao vivo e preços de 2026.'
+description: 'AirPods Pro 2 (V5.3 TB, V5.4 Huilian) vs Pro 3 (V7 Huilian, V7 TB, SE) comparados por ANC, iCloud Connect, frequência cardíaca, tradução ao vivo e preços de 2026.'
 category: Comparação
 order: 14
 ---
@@ -8,9 +8,9 @@ order: 14
 
 Com o lançamento das réplicas dos AirPods Pro 3 (especificamente **V7 Huilian**, **V7 TB**, **SE** e **V6**), os compradores precisam tomar uma decisão importante: comprar o clone Pro 3 mais recente ou ficar com a já comprovada e muito refinada **réplica dos AirPods Pro 2** (V5.3 TB ou V5.4 Huilian)?
 
-As duas famílias são ótimas opções. A linha Pro 2 passou por anos de revisões de lotes, enquanto a linha Pro 3 traz o formato e os recursos mais recentes. Confira a comparação direta e honesta, baseada em testes da comunidade (preços verificados em novembro de 2026).
+As duas famílias são ótimas opções. A linha Pro 2 passou por anos de revisões de lotes, enquanto a linha Pro 3 traz o formato e os recursos mais recentes. Confira a comparação direta e honesta, baseada em testes da comunidade (preços verificados em dezembro de 2026).
 
-> **Resposta rápida:** Se você está escolhendo entre uma réplica dos AirPods Pro 2 e dos Pro 3 em 2026, nossa principal recomendação geral é o **AirPods Pro 3 V7 Huilian** ($67–68): formato Pro 3, ANC híbrido com IA (~38–42 dB), iCloud Connect, sensor óptico de frequência cardíaca, gestos com a cabeça, Tradução ao Vivo e compatibilidade com o app StarFun. Escolha o **Pro 3 V7 TB** ($67–68) para ter o **melhor ANC** no geral, além de multiponto para 3 dispositivos e FlyCC; o **Pro 3 SE** exclusivo da Jenny ($48), como melhor opção abaixo de $50 com ANC potente pelo preço; ou o **AirPods Pro 2 V5.3 TB** ($55–57), como o clone dos AirPods Pro 2 mais maduro e com ANC real (média de 34,5 dB / pico de 41 dB; escolha o V5.4 Huilian por $58 para ter iCloud Connect). Faça o [questionário de 1 minuto](/pt/quiz) para encontrar a opção ideal para seu celular ou Mac e compre pelo [diretório de links de compra](/pt/links/info) verificados.
+> **Resposta rápida:** Se você está escolhendo entre uma réplica dos AirPods Pro 2 e dos Pro 3 em 2026, nossa **recomendação nº 1 no geral** é o **AirPods Pro 3 V7 TB** ($67–68): o **melhor ANC** entre todas as réplicas, multiponto para 3 dispositivos, sensor óptico de frequência cardíaca, gestos com a cabeça, além de Tradução ao Vivo e Apple iCloud Connect real com o firmware `ULTRA` no [AirReps Studio](https://studio.airpodsreplicas.com), e compatibilidade com o app [FlyCC](/pt/useful-apps#tigerbuilder). Escolha o **Pro 3 V7 Huilian** ($67–68) se quiser iCloud Connect pronto de fábrica sem fazer flash ou usar um Mac Intel; o **Pro 3 SE** exclusivo da Jenny ($48), como melhor opção abaixo de $50 com ANC potente pelo preço; ou o **AirPods Pro 2 V5.3 TB** ($55–57), como o clone dos AirPods Pro 2 mais maduro e com ANC real (média de 34,5 dB / pico de 41 dB; escolha o V5.4 Huilian por $58 para ter iCloud Connect). Faça o [questionário de 1 minuto](/pt/quiz) para encontrar a opção ideal para seu celular ou Mac e compre pelo [diretório de links de compra](/pt/links/info) verificados.
 
 ::: tip Maduro vs. mais recente
 O ecossistema de réplicas dos AirPods Pro 2 está no auge da maturidade. A família AirPods Pro 3, liderada pelo carro-chefe V7 (versões Huilian e TigerBuilder), traz o hardware mais recente: monitoramento da frequência cardíaca, gestos com a cabeça e Tradução ao Vivo (no V7 Huilian, V7 TB no firmware `865.10` / `ULTRA`, V6 Huilian e SE). A comparação abaixo mostra qual é a opção ideal para você.
@@ -20,7 +20,7 @@ O ecossistema de réplicas dos AirPods Pro 2 está no auge da maturidade. A fam�
 
 | Categoria | AirPods Pro 2 (V5.3 TB / V5.4 Huilian) | AirPods Pro 3 (V7 Huilian / V7 TB / SE) |
 | :--- | :--- | :--- |
-| **Preço típico (nov. 2026)** | $49–$58 (V5.3 TB $55–57; V5.4 $58) | $37–$45 (V6) / $48 (SE) / $67–$68 (V7 HL e TB) |
+| **Preço típico (dez. 2026)** | $49–58 (V5.3 TB $55–57; V5.4 $58) | $37–45 (V6) / $48 (SE) / $67–68 (V7 HL e TB) |
 | **Chipset principal** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Cancelamento ativo de ruído** | Média de 34,5 dB, pico de 41 dB (V5.3 TB); ~35–38 dB (V5.4) | Melhor ANC no geral (V7 TB); muito potente, ~38–42 dB (V7 HL e SE) |
 | **Alternância entre dispositivos** | 3 dispositivos (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL); 3 dispositivos (V7 TB); 1 dispositivo (SE) |

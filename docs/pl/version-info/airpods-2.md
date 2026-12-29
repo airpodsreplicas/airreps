@@ -8,7 +8,7 @@ description: 'Porównaj wersje replik AirPods 2 pod względem układu, funkcji i
 Producenci nie rozwijają już aktywnie tej linii produktów, ponieważ skupili się na nowszych modelach. Repliki AirPods 2 nadal są świetnymi produktami i cieszą się popularnością. Jeśli szukasz najnowszych funkcji i ulepszeń, sprawdź [AirPods 3](/pl/version-info/airpods-3) lub [AirPods 4](/pl/version-info/airpods-4).
 :::
 
-**Szybki werdykt:** **V3E (Airoha 1562E)** to jedyna nadal produkowana replika AirPods Gen 2 — oferuje łączność z dwoma urządzeniami, dostosowanie korektora w [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pl/useful-apps#tigerbuilder), niezawodny czas pracy na baterii wynoszący 5–6 godzin i solidną obsługę iOS 27 w bezkonkurencyjnej cenie. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) oferuje teraz kompilacje **Eksperymentalna Beta Apple iCloud Connect (`MagicPairing`) + dźwięki AirPods 48 kHz i nazwa** (poprawka domyślnej nazwy `"AirPods"`), obok oficjalnych aktualizacji OTA FlyCC jednym kliknięciem (bez potrzeby posiadania Androida), dla Classic Gen 2 V3E (`S235`). Zobacz [linki do zakupu AirPods 2](/pl/links/airpods-2).
+**Szybki werdykt:** **V3E (Airoha 1562E)** to jedyna nadal produkowana replika AirPods Gen 2 — oferuje łączność z dwoma urządzeniami, dostosowanie korektora w [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pl/useful-apps#tigerbuilder), niezawodny czas pracy na baterii wynoszący 5–6 godzin i solidną obsługę iOS 27 w bezkonkurencyjnej cenie. **[AirReps Studio](https://studio.airpodsreplicas.com)** oferuje teraz kompilacje **Eksperymentalna Beta Apple iCloud Connect (`MagicPairing`) + dźwięki AirPods 48 kHz i nazwa** (poprawka domyślnej nazwy `"AirPods"`), obok oficjalnych aktualizacji OTA FlyCC jednym kliknięciem (bez potrzeby posiadania Androida), dla Classic Gen 2 V3E (`S235`). Zobacz [linki do zakupu AirPods 2](/pl/links/airpods-2).
 
 <span class="pick-buy">Kup V3E w [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -16,7 +16,7 @@ Producenci nie rozwijają już aktywnie tej linii produktów, ponieważ skupili 
 Wszystkie modele Gen 2 mają: klasyczne słuchawki douszne z długim trzonkiem, sterowanie stuknięciami (dwukrotne stuknięcie, aby odtworzyć/wstrzymać odtwarzanie lub pominąć utwór), optyczne wykrywanie umieszczenia w uchu, ładowanie przez Lightning oraz obsługę iOS 27 z wyskakującym oknem na stronie „To urządzenie”. Pamiętaj, że słuchawki Gen 2 nie obsługują ANC ani dźwięku przestrzennego.
 :::
 
-Ceny u sprzedawców z 26 listopada 2026 r.; aktualne ceny znajdziesz na [stronie z linkami do zakupu](/pl/links/airpods-2). Kliknij nazwę wersji, aby przeczytać opinie społeczności.
+Ceny u sprzedawców z 29 grudnia 2026 r.; aktualne ceny znajdziesz na [stronie z linkami do zakupu](/pl/links/airpods-2). Kliknij nazwę wersji, aby przeczytać opinie społeczności.
 
 <div class="compare-table">
 

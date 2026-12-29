@@ -10,7 +10,7 @@ Większość nowszych modeli sprzedawanych przez [zaufanych sprzedawców](/pl/li
 
 ## **Miękki reset replik AirPods**
 Wykonaj następujące kroki, aby przeprowadzić miękki reset replik AirPods:
-![How to soft reset your AirPods](/airpodssoftreset.webp)
+![Jak wykonać miękki reset AirPods](/airpodssoftreset.webp)
 - Usuń urządzenie z ustawień Bluetooth, a następnie wyłącz Bluetooth.
 - Otwórz pokrywę etui i przytrzymaj przycisk z tyłu przez kilka sekund, aż dioda zacznie migać, po czym zamknij pokrywę. Nie przejmuj się, jeśli dioda nie miga dokładnie tak jak na zdjęciu.
 - Odczekaj pełną minutę, następnie włącz Bluetooth, otwórz pokrywę i spróbuj ponownie połączyć.
@@ -58,5 +58,9 @@ Aby rozwiązać problemy z łącznością AirPods, spróbuj następujących krok
 
 ## **Żadne z powyższych nie pomogło?**
 Możliwe, że Twoje AirPods dotarły wadliwe lub są teraz uszkodzone w stopniu nie nadającym się do naprawy. Możesz spróbować wykonać miękki i twardy reset, na przykład pozostawiając urządzenie bez ładowania przez pewien czas lub odtwarzając muzykę zamiast usuwać je z urządzeń, aby spróbować naprawić problem. Jeśli żadne z tych metod nie zadziała, najlepszym rozwiązaniem jest skontaktować się ze [sprzedawcą](/pl/introduction/sellers) i poprosić o zwrot pieniędzy lub wymianę. Sprawdź także naszą [poprawkę kompatybilności z iCloud](/pl/troubleshooting/AirReps-Incompatibility-with-iCloud) oraz [poprawkę głośności macOS](/pl/troubleshooting/macOS-volume-slider-fixup), jeśli mają zastosowanie do Twojej sytuacji.
+
+::: tip Wymieniasz starszą lub niezweryfikowaną parę?
+Zobacz u naszych [zaufanych sprzedawców](/pl/links/info) aktualne wersje z aktywnym wsparciem oprogramowania albo rozwiąż [minutowy quiz](/pl/quiz), aby wybrać następcę.
+:::
 
 <CommunityCta variant="unit" />

@@ -18,7 +18,7 @@ O estojo e os fones geralmente têm um bom peso. A maioria dos modelos correspon
 ## Dobradiça
 
 Alguns modelos usam uma dobradiça de plástico com pintura metálica, enquanto outros empregam uma dobradiça de metal real. Algumas dobradiças de plástico podem parecer baratas, chiar, mover-se e faltar solidez. Embora utilizáveis, elas são perceptíveis em comparação com os AirPods originais. Dobradicas de metal parecem significativamente superiores.
-É importante saber que todas as réplicas vendidas na AirReps têm dobradiças de metal. Algumas unidades (como Huilian e HR+) usam uma cópia quase perfeita da dobradiça da Apple. No momento, o HR+ apresenta alguns problemas de alinhamento, então a diferença de preço pode não ser justificada. Veja a [Comparação de versões do AirPods Pro 2](/pt/version-info/airpods-pro-2) para diferenças detalhadas entre as construções TB, HR e Huilian.
+É importante saber que todas as réplicas dos vendedores confiáveis da AirReps têm dobradiças de metal. Os modelos Huilian usam uma cópia quase perfeita da dobradiça da Apple, e os modelos TigerBuilder usam uma dobradiça de metal resistente e um estojo branco mais robusto e à prova de suor. Veja a [comparação de versões dos AirPods Pro 2](/pt/version-info/airpods-pro-2) e a [comparação de versões dos AirPods Pro 3](/pt/version-info/airpods-pro-3) para conferir as diferenças de construção entre os fabricantes.
 
 ## Texto
 

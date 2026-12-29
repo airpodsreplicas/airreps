@@ -8,9 +8,9 @@ order: 14
 
 Med lanceringen af AirPods Pro 3-kopier (mere specifikt **V7 Huilian**, **V7 TB**, **SE** og **V6**) står købere over for et vigtigt valg: Skal du købe den nyeste Pro 3-kopi eller holde dig til den gennemprøvede og stærkt forfinede **AirPods Pro 2-kopi** (V5.3 TB eller V5.4 Huilian)?
 
-Begge familier er gode køb. Pro 2-serien har gennemgået batchrevisioner i årevis, mens Pro 3-serien byder på den nyeste formfaktor og de nyeste funktioner. Her er den ærlige direkte sammenligning baseret på fællesskabets tests (priser verificeret i november 2026).
+Begge familier er gode køb. Pro 2-serien har gennemgået batchrevisioner i årevis, mens Pro 3-serien byder på den nyeste formfaktor og de nyeste funktioner. Her er den ærlige direkte sammenligning baseret på fællesskabets tests (priser verificeret i december 2026).
 
-> **Kort svar:** Hvis du i 2026 skal vælge mellem falske AirPods Pro 2 og Pro 3, er vores primære anbefaling til de fleste **AirPods Pro 3 V7 Huilian** ($67–68): Pro 3-formfaktoren, AI Hybrid ANC (~38–42 dB), iCloud Connect, en optisk pulssensor, hovedbevægelser, Live Translation og understøttelse af StarFun-appen. Vælg **Pro 3 V7 TB** ($67–68) for den **bedste ANC** samlet set samt multipoint til 3 enheder og FlyCC, den Jenny-eksklusive **Pro 3 SE** ($48) som det bedste køb under $50 med stærk ANC til prisen, eller **AirPods Pro 2 V5.3 TB** ($55–57) som den mest gennemmodne AirPods Pro 2-kopi med ægte ANC (34.5 dB i gennemsnit / 41 dB i spidsbelastning; vælg V5.4 Huilian til $58 for iCloud Connect). Tag [quizzen på 1 minut](/da/quiz) for at finde det bedste match til din telefon eller Mac, og køb via den verificerede [oversigt over købsmuligheder](/da/links/info).
+> **Kort svar:** Hvis du i 2026 skal vælge mellem falske AirPods Pro 2 og Pro 3, er **AirPods Pro 3 V7 TB** ($67–68) vores **#1-anbefaling samlet set**: den **bedste ANC** på nogen kopi, multipoint til 3 enheder, en optisk pulssensor, hovedbevægelser samt Live Translation og ægte Apple iCloud Connect via `ULTRA`-firmwaren i [AirReps Studio](https://studio.airpodsreplicas.com) og understøttelse af [FlyCC](/da/useful-apps#tigerbuilder)-appen. Vælg **Pro 3 V7 Huilian** ($67–68), hvis du vil have iCloud Connect direkte ud af æsken uden at flashe eller bruger en Intel-Mac, den Jenny-eksklusive **Pro 3 SE** ($48) som det bedste køb under $50 med stærk ANC til prisen, eller **AirPods Pro 2 V5.3 TB** ($55–57) som den mest gennemmodne AirPods Pro 2-kopi med ægte ANC (34.5 dB i gennemsnit / 41 dB i spidsbelastning; vælg V5.4 Huilian til $58 for iCloud Connect). Tag [quizzen på 1 minut](/da/quiz) for at finde det bedste match til din telefon eller Mac, og køb via den verificerede [oversigt over købsmuligheder](/da/links/info).
 
 ::: tip Gennemmoden kontra nyeste
 AirPods Pro 2-kopiøkosystemet er på sit højeste modenhedsniveau. AirPods Pro 3-familien, anført af flagskibet V7 (bygget af Huilian og TigerBuilder), byder på den nyeste hardware: pulsmåling, hovedbevægelser og Live Translation (på tværs af V7 Huilian, V7 TB på `865.10` / `ULTRA`-firmware, V6 Huilian og SE). Gennemgangen nedenfor viser, hvilken der passer til dig.
@@ -20,7 +20,7 @@ AirPods Pro 2-kopiøkosystemet er på sit højeste modenhedsniveau. AirPods Pro 
 
 | Kategori | AirPods Pro 2 (V5.3 TB / V5.4 Huilian) | AirPods Pro 3 (V7 Huilian / V7 TB / SE) |
 | :--- | :--- | :--- |
-| **Typisk pris (nov. 2026)** | $49–$58 (V5.3 TB $55–57; V5.4 $58) | $37–$45 (V6) / $48 (SE) / $67–$68 (V7 HL & TB) |
+| **Typisk pris (dec. 2026)** | $49–$58 (V5.3 TB $55–57; V5.4 $58) | $37–$45 (V6) / $48 (SE) / $67–$68 (V7 HL & TB) |
 | **Primært chipsæt** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Aktiv støjreduktion** | 34.5 dB i gennemsnit, 41 dB i spidsbelastning (V5.3 TB); ~35–38 dB (V5.4) | Bedste ANC samlet set (V7 TB); meget stærk ~38–42 dB (V7 HL & SE) |
 | **Skift mellem flere enheder** | 3 enheder (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL); 3 enheder (V7 TB); 1 enhed (SE) |

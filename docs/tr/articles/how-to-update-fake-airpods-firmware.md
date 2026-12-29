@@ -1,16 +1,16 @@
 ---
 title: Sahte AirPods Firmware’ini Güvenle Güncelleme
 description: 'FlyCC (Airoha/TB) ve StarFun (Huilian) ile AirPods kopyalarının firmware’ini güvenle güncelleyin: %80 pil kuralı, cihazın kullanılamaz hâle gelmesini önleme ve güncelleme yapmamanız gereken durumlar.'
-category: Sorun Giderme
+category: Sorun giderme
 order: 16
 ---
 # Sahte AirPods Ürün Yazılımı Nasıl Güncellenir: Adım Adım Kılavuz
 
 ::: tip AirReps Studio ile Doğrudan Chrome veya Edge'den Yükleyin
-**[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) masaüstünde doğrudan Chrome veya Edge içinde **uygulama yüklemeden** çalışır — **TigerBuilder** üzerinde otomatik onaylı çift kulaklık FOTA ve **`V310.1.865.10.ULTRA`** yazılımı yükleyin (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve tek tıkla iOS açılır pencere / seri numarası kurtarma), **Huilian deneysel `.up` OTA yüklemesini** deneyin ve tam FlyCC, StarFun ve BullSuper denkliğinden yararlanın (10 bant EQ + Huilian SLEQ v2 flash kayıt, Sound Check Lab, ANC sahneleri ve şiddet kaydırıcıları, 3×3 işitme desteği, sap hareketi atayıcıları ve AirPods Max kontrolleri). **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
+**[AirReps Studio](https://studio.airpodsreplicas.com)** masaüstünde doğrudan Chrome veya Edge içinde **uygulama yüklemeden** çalışır — **TigerBuilder** üzerinde otomatik onaylı çift kulaklık FOTA ve **`V310.1.865.10.ULTRA`** yazılımı yükleyin (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve tek tıkla iOS açılır pencere / seri numarası kurtarma), **Huilian deneysel `.up` OTA yüklemesini** deneyin ve tam FlyCC, StarFun ve BullSuper denkliğinden yararlanın (10 bant EQ + Huilian SLEQ v2 flash kayıt, Sound Check Lab, ANC sahneleri ve şiddet kaydırıcıları, 3×3 işitme desteği, sap hareketi atayıcıları ve AirPods Max kontrolleri). **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
 :::
 
-Arka planda iOS üzerinden sessizce güncellenen orijinal Apple AirPods'ların aksine, AirPods kopyaları topluluk tarafından geliştirilen yardımcı uygulamalarla güncellenir. Hem **FlyCC** hem de **StarFun**, Android'de ve iOS App Store'da kullanılabilir; ancak tüm yonga setlerinde tam OTA yüklemesi için Android APK'ları en güvenilir seçenek olmaya devam ediyor. Ürün yazılımını güncellemek, iOS el sıkışma hatalarını giderebilir, Aktif Gürültü Engelleme (ANC) kararlılığını artırabilir veya bağlantı kopmalarını düzeltebilir.
+Arka planda iOS üzerinden sessizce güncellenen orijinal Apple AirPods'ların aksine, AirPods kopyaları topluluk tarafından geliştirilen yardımcı uygulamalarla güncellenir. Hem **[FlyCC](/tr/useful-apps#tigerbuilder)** hem de **StarFun**, Android'de ve iOS App Store'da kullanılabilir; ancak tüm yonga setlerinde tam OTA yüklemesi için Android APK'ları en güvenilir seçenek olmaya devam ediyor. Ürün yazılımını güncellemek, iOS el sıkışma hatalarını giderebilir, Aktif Gürültü Engelleme (ANC) kararlılığını artırabilir veya bağlantı kopmalarını düzeltebilir.
 
 Ancak ürün yazılımı yüklemek, doğrudan kulaklığın dahili flash belleğine yazma işlemi yapar. Yarım kalan bir güncelleme, denetleyiciyi kalıcı olarak kullanılamaz hâle getirebilir. Bu kılavuzda, tüm büyük kopya yonga setleri için güvenli ve topluluk tarafından test edilmiş yükleme adımları anlatılıyor.
 

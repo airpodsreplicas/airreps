@@ -1,6 +1,6 @@
 ---
 title: 'Acheter des répliques d’AirPods Max : liens des vendeurs'
-description: Versions vérifiées des répliques d’AirPods Max et liens vers des vendeurs de confiance.
+description: 'Liens vérifiés et prix actuels des répliques d’AirPods Max : V3 Metal ($126–127), V3P ($85–93), V2.5 et V2 Metal chez Earhive, HiCity et Jenny.'
 ---
 # Acheter des répliques d’AirPods Max
 
@@ -41,7 +41,7 @@ Les répliques d’AirPods Max sont le modèle circum-auriculaire, des versions 
   </tr>
   <tr>
     <td><span class="version-badge">V3P</span></td>
-    <td style="white-space: nowrap;">$85–94</td>
+    <td style="white-space: nowrap;">$85–93</td>
     <td>
       <div class="link-column">
         <a href="https://airreps.link/emaxv3p">Site web</a>

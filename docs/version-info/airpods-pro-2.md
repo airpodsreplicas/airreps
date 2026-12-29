@@ -11,13 +11,13 @@ Manufacturers are slowly transitioning development focus to newer models. AirPod
 
 <div class="pick-cards">
 
-- <span class="pick-label">Best overall</span> **V5.3 TB** · $55–57<br>The strongest ANC in the Pro 2 line, head tracking, 3-device multipoint, and real Apple iCloud Connect (via AirReps Studio `ULTRA v1.5.0`). [V5.3 details](#v5-3-version-differences)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-label">Best overall</span> **V5.3 TB** · $55–57<br>The strongest ANC in the Pro 2 line, head tracking, 3-device multipoint, and real Apple iCloud Connect (via AirReps Studio `ULTRA`). [V5.3 details](#v5-3-version-differences)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-label">Out-of-the-box iCloud</span> **V5.4 Huilian** · $58<br>iCloud Connect out of the box without flashing, adaptive audio and close-to-retail noise cancelling, with strong all-round performance. [V5.4 details](#v5-4-version-differences)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span>
 - <span class="pick-label">Lowest price</span> **V5.2 TB** · $49–52<br>Strong noise cancelling and head tracking for less, on one device at a time. [V5.2 details](#v5-2-version-differences)<span class="pick-buy">Buy at [Earhive](https://airreps.link/eprov52tb) [HiCity](https://airreps.link/hcprov52tb) [Jenny](https://airreps.link/jprov52tb)</span>
 
 </div>
 
-Prices are what the sellers charged on 26 November 2026; see the [purchase links](/links/airpods-pro-2) for current prices. Click a version name in the table to read community reviews.
+Prices are what the sellers charged on 29 December 2026; see the [purchase links](/links/airpods-pro-2) for current prices. Click a version name in the table to read community reviews.
 
 <div class="compare-table">
 
@@ -30,7 +30,7 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 | **Adaptive audio** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Conversation awareness** | ✅ | ✅ | ✅ | ✅ | Huilian build² |
 | **Head gestures (nod / shake)** | ✅ | ❌ | Listed¹ | ❌ | ❌ |
-| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Requires flashing ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) via AirReps Studio for real Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Open AirReps Studio" /> | ✅ | Beta <InfoTip text="Experimental Beta Apple iCloud Connect (Xtensa MagicPairing) is available via AirReps Studio v1.8.0." href="https://studio.airpodsreplicas.com" linkLabel="Open AirReps Studio" /> | ❌ |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Requires flashing ULTRA (V310.1.705.59.ULTRA) via AirReps Studio for real Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Open AirReps Studio" /> | ✅ | Beta <InfoTip text="Experimental Beta Apple iCloud Connect (Xtensa MagicPairing) is available via AirReps Studio." href="https://studio.airpodsreplicas.com" linkLabel="Open AirReps Studio" /> | ❌ |
 | **Switch between devices** | iCloud Connect | 3 devices + iCloud³ | iCloud Connect | 1 device | 1 device |
 | **App for EQ & settings** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / depends on chip |
 
@@ -42,7 +42,7 @@ Prices are what the sellers charged on 26 November 2026; see the [purchase links
 
 ² Only the Huilian build of the V5.3 Lite has this.
 
-³ Real Apple **iCloud Connect** (`MagicPairing`) works on the V5.3 TB after flashing **`V310.1.705.59.ULTRA.v1.5.0`** via **[AirReps Studio](https://studio.airpodsreplicas.com)** (Huilian models include iCloud Connect out of the box without flashing).
+³ Real Apple **iCloud Connect** (`MagicPairing`) works on the V5.3 TB after flashing **`V310.1.705.59.ULTRA`** via **[AirReps Studio](https://studio.airpodsreplicas.com)** (Huilian models include iCloud Connect out of the box without flashing).
 
 The V5.3 and V5.2 also come in an HR build, covered in the details below. The trusted sellers currently list the TB builds.
 
@@ -85,7 +85,7 @@ This version is only an upgrade for Huilian models; it has a few improvements. [
 
 ## V5.3 Version Differences: {#v5-3-version-differences}
 
-**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has the best ANC among the 5.3 (average 34.5 dB, peak 41 dB), and with **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`** (`V310.1.705.59.ULTRA.v1.5.0`) it now also supports real Apple **iCloud Connect** (`MagicPairing`) alongside 3-device multipoint and padded 48 kHz AirPods Pro chimes.
+**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has the best ANC among the 5.3 (average 34.5 dB, peak 41 dB), and with **[AirReps Studio](https://studio.airpodsreplicas.com)** (`V310.1.705.59.ULTRA`) it now also supports real Apple **iCloud Connect** (`MagicPairing`) alongside 3-device multipoint and padded 48 kHz AirPods Pro chimes.
 
 **HR** - The HR earbuds have a yellowish, softer case that is less sweatproof than the TB model. The battery life of the HR model is 7.5 hours without ANC and 5.5 hours with ANC turned on. Tuned to be balanced with a slight emphasis on bass. HR also has the best transparency. ANC is second to TB due to the older 1562AE chipset (34.4 dB, peak 39 dB).
 
@@ -97,7 +97,7 @@ Ready to buy a V5.3? See the [AirPods Pro 2 purchase links](/links/airpods-pro-2
 
 ## V5.2 Version Differences: {#v5-2-version-differences}
 
-**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has significantly better ANC than Huilian (average 33.6 dB, peak 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) now offers **Experimental Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods Chime & Name** builds (`"AirPods Pro"` default name fix), alongside 1-click official FlyCC OTA updates (no Android required), for Pro 2 V5.2 TB (`S505`).
+**TB** - The TB earbuds are known for their white, tougher case that is more sweatproof than the HR model. They also feature an ST gyroscope, similar to the V4.7 and retail versions, which provides excellent spatial audio. The battery life of the TB model is 8 hours without ANC and 6 hours with ANC turned on. Tuned to be bass heavy. TB has significantly better ANC than Huilian (average 33.6 dB, peak 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** now offers **Experimental Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods Chime & Name** builds (`"AirPods Pro"` default name fix), alongside 1-click official FlyCC OTA updates (no Android required), for Pro 2 V5.2 TB (`S505`).
 
 **HR** - The HR earbuds have a yellowish, softer case that is less sweatproof than the TB model. The battery life of the HR model is 7 hours without ANC and 5 hours with ANC turned on. Tuned to be bass heavy. HR also has the best transparency and ANC performance (average 34.2 dB, peak 39 dB), although it is similar to TB in most situations.
 

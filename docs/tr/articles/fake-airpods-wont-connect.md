@@ -1,7 +1,7 @@
 ---
 title: Sahte AirPods Bağlanmıyor mu? Eşleştirme ve Sorun Giderme Rehberi
 description: 'Sahte AirPods eşleşmiyor veya görünmüyor mu? Kutu düğmesini kullanarak nasıl eşleştireceğinizi, yumuşak ve tam sıfırlama yapmayı, çipinizi tanımayı ve iPhone, Android veya Mac sorunlarını gidermeyi öğrenin.'
-category: Sorun Giderme
+category: Sorun giderme
 order: 8
 ---
 # Sahte AirPods Bağlanmıyor mu? Şu Adımları Sırayla Deneyin
@@ -64,7 +64,7 @@ Eşleştirme tutarsızsa elinizde ne olduğunu bilmek faydalı olabilir. Toplulu
 Bazı davranışlar genel arızalardan ziyade kullanılan yonga setine ve sürüme özgüdür:
 
 - **iCloud doğrulama hataları.** Bazı replikalar iCloud'u tam olarak destekleyemez ve bu durum macOS ile eşleşmeyi engelleyebilir. Çözüm: Kulaklıkları tüm iCloud cihazlarınızda unutun, macOS'ta da unutun, ışık sarı ardından beyaz yanıp sönene kadar arka düğmeyi 15 saniye basılı tutun ve yeniden eşleştirin. Bu hata Huilian yonga setinde görülmez — [iCloud uyumluluğu çözümüne](/tr/troubleshooting/AirReps-Incompatibility-with-iCloud) bakın.
-- **Cihazlar arasında otomatik geçiş.** Apple'ın iCloud Connect geçişi yalnızca beş Huilian modelinde çalışır (Pro 3 V7 Huilian ve V6 Huilian, Pro 2 V5.4 Huilian ve V5.3 Huilian, ayrıca AirPods 4 V2 Huilian). Diğer tüm modeller standart Bluetooth çoklu nokta bağlantısı kullanır; bu modellerde cihazları elle değiştirmeniz gerekir. Huilian olmayan bir modelden iCloud geçişi beklemek arıza değildir — bu özellik modelde yoktur.
+- **Cihazlar arasında otomatik geçiş.** Apple'ın iCloud Connect geçişi beş Huilian modelinde kutudan çıktığı gibi çalışır (Pro 3 V7 Huilian ve V6 Huilian, Pro 2 V5.4 Huilian ve V5.3 Huilian, ayrıca AirPods 4 V2 Huilian); Pro 3 V7 TB ve Pro 2 V5.3 TB'de ise [AirReps Studio](https://studio.airpodsreplicas.com) üzerinden `ULTRA` yazılımını yükledikten sonra çalışır. Diğer tüm modeller standart Bluetooth çoklu nokta bağlantısı kullanır; bu modellerde cihazları elle değiştirmeniz gerekir. Sürümünüz bunlardan biri değilse iCloud geçişinin olmaması arıza değildir — bu özellik modelde yoktur.
 
 ## 7. macOS'a özgü sorunlar
 

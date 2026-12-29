@@ -1,16 +1,16 @@
 ---
-title: 'AirPods Max V3 TB ile V3P: Metal İçin 30 Dolar Fazla Ödemeye Değer mi?'
-description: 'AirPods Max V3 TB ($126–127) ile V3P ($85–94) karşılaştırması: CNC alüminyum ve plastik kulaklık kapları, Airoha 1562AE ile 1561M, dört mikrofonlu ANC, kafa takibi ve değerlendirme.'
-category: Satın Alma
+title: 'AirPods Max V3 TB ile V3P: Metal İçin $30 Fazla Ödemeye Değer mi?'
+description: 'AirPods Max V3 TB ($126–127) ile V3P ($85–93) karşılaştırması: CNC alüminyum ve plastik kulaklık kapları, Airoha 1562AE ile 1561M, dört mikrofonlu ANC, kafa takibi ve değerlendirme.'
+category: Satın alma
 order: 15
 ---
-# AirPods Max V3 vs V3P: Metal gövde için 30 $ daha fazla ödemeye değer mi?
+# AirPods Max V3 vs V3P: Metal gövde için $30 daha fazla ödemeye değer mi?
 
-Güvenilir topluluk satıcılarından kulak üstü AirPods Max replikaları alırken hemen iki farklı sınıfla karşılaşırsınız: amiral gemisi **AirPods Max V3 Metal (Max V3 TB)** (126–127 $) ve uygun fiyatlı **AirPods Max V3P** (renge ve satıcıya bağlı olarak 85–94 $).
+Güvenilir topluluk satıcılarından kulak üstü AirPods Max replikaları alırken hemen iki farklı sınıfla karşılaşırsınız: amiral gemisi **AirPods Max V3 Metal (Max V3 TB)** ($126–127) ve uygun fiyatlı **AirPods Max V3P** (renge ve satıcıya bağlı olarak $85–93).
 
 Her iki modelin kozmetik boyutları aynıdır, ikisinde de çalışan dijital taç bulunur ve her ikisi de animasyonlu iOS eşleştirme penceresini tetikler. Ancak tamamen farklı malzemeler ve yonga setleriyle üretilmişlerdir. İşte aradaki fiyat farkının size gerçekte ne kazandırdığı ve amiral gemisi modele geçmenin haklı olup olmadığı.
 
-> **Kısa yanıt:** Evet, otantik görünüm, kafa takibi ve premium his için kulaklık alan herkes **AirPods Max V3 TB'nin (126–127 $)** yükseltme fiyatına değer olduğunu görecektir. Soğuk dokunuşlu anodizasyona sahip gerçek CNC işlenmiş alüminyum kulak kapakları, ağırlıklı metal kafa bandı tertibatı, daha yeni Airoha 1562AE yonga seti ve dört mikrofonlu hibrit ANC sunar. **V3P (85–94 $)** plastik-çelik gövde ve daha eski Airoha 1561M yonga seti kullanır; kafada daha hafif olsa da kafa takibi özelliği yoktur ve elinize aldığınız anda klon olduğu hissedilir.
+> **Kısa yanıt:** Evet, otantik görünüm, kafa takibi ve premium his için kulaklık alan herkes **AirPods Max V3 TB'nin ($126–127)** yükseltme fiyatına değer olduğunu görecektir. Soğuk dokunuşlu anodizasyona sahip gerçek CNC işlenmiş alüminyum kulak kapakları, ağırlıklı metal kafa bandı tertibatı, daha yeni Airoha 1562AE yonga seti ve dört mikrofonlu hibrit ANC sunar. **V3P ($85–93)** plastik-çelik gövde ve daha eski Airoha 1561M yonga seti kullanır; kafada daha hafif olsa da kafa takibi özelliği yoktur ve elinize aldığınız anda klon olduğu hissedilir.
 
 ::: tip Kulak üstü kulaklıklarda malzeme her şeyden önemlidir
 Kulak içi kulaklıklar, plastiğin standart olduğu kulak kanalınızın içine gizlenir. Kulak üstü kulaklıklar ise dışarıdan görünen bir moda aksesuarı olarak takılır ve sürekli elde tutulur. Max'in fiziksel malzemeleri, ürünün otantik görünüp hissettirmesini belirler.
@@ -20,7 +20,7 @@ Kulak içi kulaklıklar, plastiğin standart olduğu kulak kanalınızın içine
 
 | Özellik | AirPods Max V3 TB (Amiral gemisi) | AirPods Max V3P (Uygun fiyatlı) |
 | :--- | :--- | :--- |
-| **Tipik fiyat** | 126–127 $ | 85–94 $ |
+| **Tipik fiyat** | $126–127 | $85–93 |
 | **Yonga seti** | Airoha 1562AE | Airoha 1561M |
 | **Kulak kapağı malzemesi** | Gerçek CNC anodize alüminyum | Plastik-çelik / Boyalı ABS |
 | **Kafa bandı tertibatı** | Örgü fileli paslanmaz çelik çekirdek | Kompozit plastik ve alaşım |
@@ -57,7 +57,7 @@ Mekanik kontroller de aynı sınıf farkını yansıtır:
 - **Dijital taç**: V3'te taç, Apple'ın döner kodlayıcısına benzer biçimde akıcı ve viskoz bir mekanik dirençle döner. V3P'de dönüş daha gevşek hissedilir ve daha yüksek sesle tıklar.
 - **Kafa bandı kanopisi**: Her iki modelde de nefes alabilen örgü fileli kanopi bulunur. V3'te sıkmadan sağlamca kavrayan güçlendirilmiş yaylı çelik bir çerçeve vardır; V3P'nin kafa bandı ise biraz daha esner.
 
-## 4. Her iki modelin de Apple'a (549 $) kıyasla vazgeçtikleri
+## 4. Her iki modelin de Apple'a ($549) kıyasla vazgeçtikleri
 
 V3'ü de V3P'yi de seçseniz, yine de bir replika satın alıyorsunuz ve şu genel ödünleri kabul etmeniz gerekiyor:
 
@@ -75,7 +75,7 @@ V3'ü de V3P'yi de seçseniz, yine de bir replika satın alıyorsunuz ve şu gen
 <span class="pick-buy">V3'ü [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb) üzerinden satın alın</span>
 
 ### Şu durumlarda AirPods Max V3P'yi seçin:
-- 100 doların altında kalmanız gerekiyorsa.
+- $100'ın altında kalmanız gerekiyorsa.
 - Uzun çalışma seanslarında başınızda daha hafif kulaklıkları tercih ediyorsanız.
 - Kulaklığı zaten silikon koruyucu kılıflarda kullanmayı planlıyorsanız (bu kılıflar metal kaplamayı gizler).
 
@@ -84,7 +84,7 @@ V3'ü de V3P'yi de seçseniz, yine de bir replika satın alıyorsunuz ve şu gen
 ## İlgili okumalar
 
 - Kulak üstü klonlar hakkında genel bir bakış mı arıyorsunuz? [AirPods Max Dupe Rehberimizi](/tr/articles/airpods-max-dupe) okuyun.
-- Kulak içi taşınabilirliği mi tercih ediyorsunuz? [50 doların altındaki en iyi AirPods replikaları](/tr/articles/best-airpods-replicas-under-50) ile karşılaştırın veya [1 dakikalık testi](/tr/quiz) çözün.
+- Kulak içi taşınabilirliği mi tercih ediyorsunuz? [$50'ın altındaki en iyi AirPods replikaları](/tr/articles/best-airpods-replicas-under-50) ile karşılaştırın veya [1 dakikalık testi](/tr/quiz) çözün.
 - Gümrük veya AB KDV'siyle ilgili endişeleriniz mi var? [AirPods replikalarında gümrük ve KDV](/tr/articles/airpods-replica-customs-and-vat) yazısını okuyun.
 - Satıcıların güncel fiyatlarını [AirPods Max satın alma bağlantıları dizininde](/tr/links/airpods-max) kontrol edin.
 

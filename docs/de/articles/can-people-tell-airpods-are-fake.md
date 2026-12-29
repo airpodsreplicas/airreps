@@ -56,7 +56,7 @@ Die ehrliche Einschränkung: Wenn ein Freund deine Ohrhörer wirklich untersucht
 
 Es gibt eine Situation im echten Leben, in der es darauf ankommt, ob jemand es bemerkt: wenn du sie als Originale weiterverkaufst. Das ist ein anderes Problem mit anderen Folgen und genau der Grund, warum es unseren [Leitfaden zum Erkennen](/de/articles/how-to-spot-fake-airpods) gibt – zum Schutz von Käufern aus zweiter Hand. Selbst Nachbildungen zu tragen, ist kein Betrug. Fälschungen als Originale zu verkaufen, schon. Das sind zwei verschiedene Dinge.
 
-Wenn du ein Paar suchst, das einer genaueren Prüfung am besten standhält, solltest du die höherwertigen Versionen nehmen. Die aktuelle Top-Empfehlung ist der **AirPods Pro 3 V7 Huilian** – das neueste Modell mit Herzfrequenzsensor, Kopfgesten und AI Hybrid ANC. Der V6 ist der günstigere Pro 3, und der **AirPods Pro 2 V5.3 TB** ist der beste Pro 2 mit der stärksten Geräuschunterdrückung der Pro-2-Reihe. Diese Modelle haben bessere Scharniere, ähnlichere Verarbeitungsdetails und die vollständigsten Funktionsumfänge.
+Wenn du ein Paar suchst, das einer genaueren Prüfung am besten standhält, solltest du die höherwertigen Versionen nehmen. Die aktuelle Top-Empfehlung ist der **AirPods Pro 3 V7 TB** – das neueste Modell mit Herzfrequenzsensor, Kopfgesten und dem besten ANC aller Nachbildungen. Der V6 ist der günstigere Pro 3, und der **AirPods Pro 2 V5.3 TB** ist der beste Pro 2 mit der stärksten Geräuschunterdrückung der Pro-2-Reihe. Diese Modelle haben bessere Scharniere, ähnlichere Verarbeitungsdetails und die vollständigsten Funktionsumfänge.
 
 Niedrigere Versionen sind nicht ohne Grund günstiger: Sie haben mehr sichtbare Detailunterschiede und eine gröbere Passform und Verarbeitung. Im Alltag fallen sie trotzdem nicht auf, aber sie halten einer genaueren Prüfung am wenigsten stand.
 
@@ -67,7 +67,7 @@ Niemand untersucht deine Ohrhörer. Die Merkmale, an denen man Nachbildungen erk
 Weiterführende Artikel:
 - Möchtest du wissen, wie du ein Paar selbst überprüfen kannst? Siehe [So erkennst du gefälschte AirPods](/de/articles/how-to-spot-fake-airpods) und [Funktionieren gefälschte AirPods mit „Wo ist?“?](/de/articles/do-fake-airpods-work-with-find-my).
 - Möchtest du wissen, worauf du im Vergleich zu Apple verzichtest? Lies [AirPods-Nachbildungen vs. echte AirPods](/de/articles/airpods-replicas-vs-real).
-- Suchst du die besten günstigen Modelle? Siehe [Die besten AirPods-Nachbildungen unter 50 $](/de/articles/best-airpods-replicas-under-50) oder mach unser [1-Minuten-Quiz](/de/quiz).
+- Suchst du die besten günstigen Modelle? Siehe [Die besten AirPods-Nachbildungen unter $50](/de/articles/best-airpods-replicas-under-50) oder mach unser [1-Minuten-Quiz](/de/quiz).
 
 ## FAQ
 
@@ -84,5 +84,5 @@ Das fehlende „Wo ist?“-Netzwerk. Es fehlt bei jeder Nachbildung und ist die 
 :::
 
 ::: details Welche Nachbildung ist am schwersten vom Original zu unterscheiden?
-Die höherwertigen Versionen. Die aktuelle Top-Empfehlung ist der AirPods Pro 3 V7 Huilian, der AirPods Pro 2 V5.3 TB ist der beste Pro 2, und die aktuelle AirPods-Pro-3-Familie (V6 und V7) bietet die neuesten Funktionen und die ähnlichste Verarbeitung. Einer gründlichen Untersuchung durch einen Experten halten sie nicht stand, aber sie bewähren sich am besten im Alltag und bei flüchtigen Blicken. Die vollständige Übersicht findest du im [Versionsvergleich](/de/version-info/general).
+Die höherwertigen Versionen. Die aktuelle Top-Empfehlung ist der AirPods Pro 3 V7 TB, der AirPods Pro 2 V5.3 TB ist der beste Pro 2, und die aktuelle AirPods-Pro-3-Familie (V6 und V7) bietet die neuesten Funktionen und die ähnlichste Verarbeitung. Einer gründlichen Untersuchung durch einen Experten halten sie nicht stand, aber sie bewähren sich am besten im Alltag und bei flüchtigen Blicken. Die vollständige Übersicht findest du im [Versionsvergleich](/de/version-info/general).
 :::

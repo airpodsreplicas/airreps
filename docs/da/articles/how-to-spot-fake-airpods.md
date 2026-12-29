@@ -34,11 +34,11 @@ Nogle nyere kopier har en fungerende »Om«-side, hvilket gør tjek 1–3 ubruge
 
 ### 5. Prøv Find My
 
-Alle AirPods-kopier på markedet mangler Apples **Find My-netværk** — det er den ene funktion, som fællesskabet ikke har knækket. Hvis »Find My« viser øretelefonerne i Apples netværk, er de ægte. Hvis sælgeren påstår noget andet, tager vedkommende fejl eller lyver. Læs [Fungerer falske AirPods med Find My?](/da/articles/do-fake-airpods-work-with-find-my) for at få hele forklaringen.
+Alle AirPods-kopier på markedet mangler Apples **Find My-netværk** — det er den ene funktion, som det endnu ikke er lykkedes nogen at kopiere. Hvis »Find My« viser øretelefonerne i Apples netværk, er de ægte. Hvis sælgeren påstår noget andet, tager vedkommende fejl eller lyver. Læs [Fungerer falske AirPods med Find My?](/da/articles/do-fake-airpods-work-with-find-my) for at få hele forklaringen.
 
 ### 6. Hold prisen op mod virkeligheden
 
-Ægte AirPods Pro koster mindst $150 (ofte $249 ved lanceringen). Kopier fra pålidelige sælgere koster cirka $26 for et basispar og op til $127 for en over-ear-[AirPods Max-kopi](/da/version-info/airpods-max). Et »helt nyt, forseglet par AirPods Pro« til $60 fra en fremmed på nettet er ikke et godt tilbud — det er en kopi eller et svindelnummer. Tjek 10 nedenfor forklarer, hvorfor selv en æske, der ser perfekt ud, ikke beviser noget.
+Ægte AirPods Pro koster mindst $150 (ofte $249 ved lanceringen). Kopier fra pålidelige sælgere koster cirka $26 for et basispar og op til $127 for en over-ear-[AirPods Max-kopi](/da/version-info/airpods-max). Et »helt nyt, forseglet par AirPods Pro« til $60 fra en fremmed på nettet er ikke et godt tilbud — det er en kopi eller et svindelnummer. Tjek 7 nedenfor forklarer, hvorfor selv en æske, der ser perfekt ud, ikke beviser noget.
 
 ### 7. Undersøg æsken — men kend dens begrænsninger
 

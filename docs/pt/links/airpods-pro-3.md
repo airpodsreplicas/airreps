@@ -17,7 +17,7 @@ As réplicas dos AirPods Pro 3 são o modelo intra-auricular mais recente, com o
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (TB)</span><br>Melhor ANC / TB mais recente</td>
+    <td><span class="version-badge">V7 (TB)</span><br>Melhor no geral (escolha nº 1)</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">
@@ -39,7 +39,7 @@ As réplicas dos AirPods Pro 3 são o modelo intra-auricular mais recente, com o
     </td>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (Huilian)</span><br>Melhor escolha</td>
+    <td><span class="version-badge">V7 (Huilian)</span><br>Alternativa iCloud sem flash</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">

@@ -1,13 +1,13 @@
 ---
 title: 'StarFun Uygulama Rehberi: Huilian AirPods Kopyaları'
 description: 'Android ve iOS için StarFun''ı indirin: desteklenen Huilian AirPods kopyaları (V7, V6, V5.4, V5.3, AirPods 4 V2), özel EQ, güvenli ürün yazılımı güncellemeleri ve düzeltmeler.'
-category: Kulaklıklarınızı kullanma
+category: Replikalarınızı kullanma
 order: 20
 ---
 # StarFun APK rehberi: Huilian AirPods replikaları için EQ ve aygıt yazılımı
 
 ::: tip AirReps Studio'yu Deneyin — Tarayıcınızda Kurulumsuz
-**Huilian** replikalarınızı masaüstünde doğrudan **Chrome veya Edge** üzerinden **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) ile yapılandırın — LFSR el sıkışma üzerinden tam StarFun denkliği: 10 bantlı canlı EQ + **SLEQ v2 Flash Kayıt/Okuma** (yeniden başlatmalarda kalıcı), 3×3 İşitme Desteği + Ayrı Sol/Sağ kaydırıcılar, Kişiselleştirilmiş Ses Yüksekliği, Yüksek Sesleri Azaltma, bağlam duyarlı sap hareketi atayıcı, canlı şarj halkaları, Sound Check Lab ve **Huilian deneysel `.up` OTA yüklemesi** (artı tam TigerBuilder ve HR denkliği), uygulama yüklemeden. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
+**Huilian** replikalarınızı masaüstünde doğrudan **Chrome veya Edge** üzerinden **[AirReps Studio](https://studio.airpodsreplicas.com)** ile yapılandırın — LFSR el sıkışma üzerinden tam StarFun denkliği: 10 bantlı canlı EQ + **SLEQ v2 Flash Kayıt/Okuma** (yeniden başlatmalarda kalıcı), 3×3 İşitme Desteği + Ayrı Sol/Sağ kaydırıcılar, Kişiselleştirilmiş Ses Yüksekliği, Yüksek Sesleri Azaltma, bağlam duyarlı sap hareketi atayıcı, canlı şarj halkaları, Sound Check Lab ve **Huilian deneysel `.up` OTA yüklemesi** (artı tam TigerBuilder ve HR denkliği), uygulama yüklemeden. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
 :::
 
 StarFun, **Huilian** yonga setlerini (247, 277, 377 ve 377H3) kullanan AirPods replikalarının yardımcı uygulamasıdır. Huilian modellerinde, [FlyCC](/tr/articles/flycc-app-guide) uygulamasının Airoha ve TigerBuilder modellerinde yaptığı işi yapar: EQ ayarlarını değiştirmenizi ve aygıt yazılımını güncellemenizi sağlar. AirPods Pro 3 V7 Huilian veya Pro 2 V5.4 gibi bir Huilian replikasına sahipseniz yüklemeniz gereken uygulama StarFun’dır.
@@ -28,7 +28,7 @@ Bunlar, sürüm tablolarında EQ ve ayarlar için StarFun’ın uygulama olarak 
 
 AirPods 3 tablosunda V1.2 (Huilian A10) için de StarFun listeleniyor ancak güvenilir satıcılar şu anda AirPods 3 listelemiyor.
 
-Bu beş model aynı zamanda rehberdeki iCloud Connect modelleridir. iCloud Connect yalnızca Huilian tabanlı replikalarda bulunur. Dolayısıyla Apple aygıtlarınız arasında geçiş yapmak için bir çift aldıysanız kullanmanız gereken uygulama StarFun’dır. Sürümleri [Pro](/tr/version-info/pro) ve [AirPods](/tr/version-info/airpods) sürüm sayfalarında karşılaştırın.
+Bu beş model aynı zamanda rehberde kutudan çıktığı gibi iCloud Connect sunan modellerdir. Dolayısıyla Apple aygıtlarınız arasında geçiş yapmak için bir çift aldıysanız kullanmanız gereken uygulama StarFun’dır. TigerBuilder tarafında Pro 3 V7 TB ve Pro 2 V5.3 TB, iCloud Connect'i [AirReps Studio](https://studio.airpodsreplicas.com) içindeki `ULTRA` yazılımıyla kazanır. Sürümleri [Pro](/tr/version-info/pro) ve [AirPods](/tr/version-info/airpods) sürüm sayfalarında karşılaştırın.
 
 ## Android veya iOS için StarFun’ı indirin
 

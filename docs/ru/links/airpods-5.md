@@ -22,6 +22,7 @@ description: 'Надёжные ссылки на продавцов реплик
     <td>
       <div class="link-column">
         <a href="https://airreps.link/e51hl">Сайт</a>
+        <a href="https://airreps.link/earhivew">Weidian</a>
       </div>
     </td>
     <td>
@@ -32,11 +33,12 @@ description: 'Надёжные ссылки на продавцов реплик
     <td>
       <div class="link-column">
         <a href="https://airreps.link/j51hl">Сайт</a>
+        <a href="https://airreps.link/jennyw">Weidian</a>
       </div>
     </td>
   </tr>
 </table>
 
-::: tip Пока доступны только на сайте
-В объявлениях продавцов на Weidian пока нет 5.1 Huilian, поэтому заказывайте её на их сайтах. Скоро она должна появиться в магазине HiCity на Weidian, и тогда её можно будет заказать и через ZentBuy. Другие версии с открытой конструкцией ищите в [ссылках на AirPods 4](/ru/links/airpods-4).
+::: tip Weidian и ZentBuy
+У Earhive и Jenny версия 5.1 Huilian есть и на Weidian, поэтому её можно заказать через [ZentBuy](/ru/ordering/zentbuy). В магазине HiCity на Weidian её пока нет, поэтому у HiCity заказывайте её на сайте. Другие версии с открытой конструкцией ищите в [ссылках на AirPods 4](/ru/links/airpods-4).
 :::

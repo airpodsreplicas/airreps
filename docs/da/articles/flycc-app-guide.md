@@ -7,7 +7,7 @@ order: 13
 # FlyCC APK-guide: Sådan konfigurerer og finjusterer du AirPods-replikaer med Airoha
 
 ::: tip Prøv AirReps Studio — direkte i browseren uden installation
-Slip for at sideload'e APK'er på computeren: **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) kører direkte i **Chrome eller Edge** med fuld FlyCC-, StarFun- og BullSuper-paritet — auto-commit dual-bud FOTA og **`V310.1.865.10.ULTRA`**-firmware (Live Translation, 48 kHz AirPods Pro-lyde og ét-kliks gendannelse af pop op/serienummer), 10-bånds live PEQ (4 flash-pladser), FlyCC ANC-scener (`Traffic / Indoor / Meditation`), L/R-skydere til in-ear-følsomhed, AirPods Max-kontroller, Sound Check Lab og NVKEY Lab. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
+Slip for at sideload'e APK'er på computeren: **[AirReps Studio](https://studio.airpodsreplicas.com)** kører direkte i **Chrome eller Edge** med fuld FlyCC-, StarFun- og BullSuper-paritet — auto-commit dual-bud FOTA og **`V310.1.865.10.ULTRA`**-firmware (Live Translation, 48 kHz AirPods Pro-lyde og ét-kliks gendannelse af pop op/serienummer), 10-bånds live PEQ (4 flash-pladser), FlyCC ANC-scener (`Traffic / Indoor / Meditation`), L/R-skydere til in-ear-følsomhed, AirPods Max-kontroller, Sound Check Lab og NVKEY Lab. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 FlyCC er den uundværlige ledsagerapp til AirPods-replikaer med **Airoha-chipsets** (herunder Airoha 1562AE, 1562E, 1562F og 1571AM). Da Apples indbyggede iOS-indstillinger kun giver adgang til grundlæggende funktioner, giver FlyCC adgang til chippen på lavt niveau: brugerdefineret parametrisk EQ, kalibrering af berøringssensorer, justering af aktiv støjreduktion (ANC) og OTA-opdatering af firmware.
@@ -37,7 +37,7 @@ Hvis FlyCC scanner uendeligt uden nogensinde at finde dine øretelefoner, bruger
 
 Da FlyCC kommunikerer med Bluetooth-hardware, der ikke er MFi-certificeret, distribueres appen direkte som en APK i stedet for via Google Play.
 
-1. Download den seneste verificerede APK direkte fra [mappen Nyttige apps](/da/useful-apps).
+1. Download den seneste verificerede APK direkte fra [mappen Nyttige apps](/da/useful-apps#tigerbuilder).
 2. Gå til **Indstillinger → Sikkerhed** på din Android-enhed, og slå **"Installer ukendte apps"** til for din browser eller filhåndtering.
 3. Åbn den downloadede `.apk`-fil, og tryk på **Installer**.
 4. Giv de anmodede tilladelser til **Bluetooth / Enheder i nærheden** og **Placering**. (Android kræver placeringstilladelser for at scanne efter Bluetooth LE-enheder; FlyCC sporer ikke GPS-data).

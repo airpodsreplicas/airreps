@@ -37,7 +37,7 @@ macOS bruger en protokol til synkronisering af hardwarelydstyrken (`Absolute Vol
 
 ### Løsningen
 1. **Softwareløsningen**: Fællesskabet vedligeholder en open source-løsning på problemet med lydstyrkeskyderen, som adskiller softwarelydstyrken fra hardwarelydstyrketabellerne. Følg vores trinvise vejledning [Sådan reparerer du lydstyrkeskyderen i macOS](/da/troubleshooting/macOS-volume-slider-fixup) for at køre rettelsen i terminalen.
-2. **Hardwareløsningen**: Hvis du endnu ikke har købt, så vælg en af de fem Huilian-modeller: **AirPods Pro 3 V7 Huilian** ($67–68, vores bedste valg), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56) eller **AirPods 4 V2 Huilian** ($39–42). Huilian-modellerne har tilpassede lydstyrketrin og iCloud Connect uden behov for løsninger fra tredjeparter.
+2. **Hardwareløsningen**: Hvis du endnu ikke har købt, så vælg en af de fem Huilian-modeller: **AirPods Pro 3 V7 Huilian** ($67–68), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56) eller **AirPods 4 V2 Huilian** ($39–42). Huilian-modellerne har tilpassede lydstyrketrin og iCloud Connect uden behov for løsninger fra tredjeparter.
 
 <span class="pick-buy">Pro 3 V7 Huilian hos [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 2 V5.4 Huilian hos [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span> <span class="pick-buy">AirPods 4 V2 Huilian hos [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 

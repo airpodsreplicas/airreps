@@ -18,7 +18,7 @@ La caja y los auriculares generalmente tienen un buen peso. La mayoría de los m
 ## Bisagra
 
 Algunos modelos usan una bisagra de plástico con pintura metálica, mientras que otros emplean una bisagra de metal real. Algunas bisagras de plástico pueden sentirse baratas, chillar, moverse y carecer de solidez. Aunque son utilizables, se notan en comparación con los AirPods originales. Las bisagras metálicas se sienten significativamente superiores.
-Es importante saber que todas las réplicas vendidas en AirReps tienen bisagras metálicas. Algunas unidades (como Huilian and HR+) usan una copia casi perfecta de la bisagra de Apple. Por ahora, HR+ sí tiene algunos problemas de alineación, por lo que la diferencia de precio podría no estar justificada. Consulta la [Comparación de versiones de AirPods Pro 2](/es/version-info/airpods-pro-2) para ver las diferencias detalladas entre las construcciones TB, HR y Huilian.
+Es importante saber que todas las réplicas de los vendedores de confianza de AirReps tienen bisagras metálicas. Las unidades Huilian usan una copia casi perfecta de la bisagra de Apple, y los modelos TigerBuilder usan una bisagra metálica resistente y un estuche blanco más robusto y resistente al sudor. Consulta la [comparación de versiones de AirPods Pro 2](/es/version-info/airpods-pro-2) y la [comparación de versiones de AirPods Pro 3](/es/version-info/airpods-pro-3) para ver las diferencias de fabricación entre fabricantes.
 
 ## Texto
 

@@ -9,7 +9,7 @@ order: 12
 
 An AirPods Max dupe is a replica of Apple's over-ear headphone: it copies the aluminium look, the mesh headband, the digital crown, and the iOS behavior. And yes — it triggers the same pairing popup and connects like a genuine pair on iPhone. What it can't do is match retail sound, ANC, and ecosystem polish. This article is the buying decision; for the current versions and specs, read the [AirPods Max version page](/version-info/airpods-max).
 
-> **Quick Answer:** The best AirPods Max dupe in 2026 is the flagship **V3 Metal / Max V3 TB** ($126–127, Airoha 1562AE), which delivers genuine CNC anodized aluminum ear cups (~384g), a working digital crown, four-mic hybrid ANC, head tracking, and the iOS pairing animation for less than a quarter of Apple's $549 retail price (budget pick: **V3P** at $85–94 in plastic-steel). What you surrender is Apple's class-leading computational ANC, seamless iCloud Connect handoff, and Find My network tracking. Grab verified links on the [AirPods Max links page](/links/airpods-max) or compare against in-ear models in the [1-minute quiz](/quiz).
+> **Quick Answer:** The best AirPods Max dupe in 2026 is the flagship **V3 Metal / Max V3 TB** ($126–127, Airoha 1562AE), which delivers genuine CNC anodized aluminum ear cups (~384g), a working digital crown, four-mic hybrid ANC, head tracking, and the iOS pairing animation for less than a quarter of Apple's $549 retail price (budget pick: **V3P** at $85–93 in plastic-steel). What you surrender is Apple's class-leading computational ANC, seamless iCloud Connect handoff, and Find My network tracking. Grab verified links on the [AirPods Max links page](/links/airpods-max) or compare against in-ear models in the [1-minute quiz](/quiz).
 
 ::: tip Prices move around
 Replica prices fluctuate with batches and promotions. Treat every figure here as typical, not fixed, and check the [links page](/links/airpods-max) for what's in stock right now.
@@ -36,7 +36,7 @@ The honest framing: an AirPods Max dupe is a **fashion-forward product more than
 
 ## Price band vs retail
 
-From the guide's [trusted sellers](/links/info), AirPods Max replicas typically land around **$85–127** depending on version and build (V3P at $85–94, V3 Metal / Max V3 TB at $126–127). For context, that's in the same territory as genuine standard AirPods, while Apple's real Max sits far above it. So the value is real — but only if you value what the replica actually delivers.
+From the guide's [trusted sellers](/links/info), AirPods Max replicas typically land around **$85–127** depending on version and build (V3P at $85–93, V3 Metal / Max V3 TB at $126–127). For context, that's in the same territory as genuine standard AirPods, while Apple's real Max sits far above it. So the value is real — but only if you value what the replica actually delivers.
 
 ## The uncomfortable part: over-ear is a weaker value bet
 
@@ -80,5 +80,5 @@ Yes. The pairing animation, name changing, GPS display, and controls work, and c
 :::
 
 ::: details How much should an AirPods Max dupe cost?
-Typically around $85–127 from a trusted seller ($85–94 for V3P, $126–127 for V3 Metal), varying by version and build. Compare them on the [version page](/version-info/airpods-max) before buying.
+Typically around $85–127 from a trusted seller ($85–93 for V3P, $126–127 for V3 Metal), varying by version and build. Compare them on the [version page](/version-info/airpods-max) before buying.
 :::

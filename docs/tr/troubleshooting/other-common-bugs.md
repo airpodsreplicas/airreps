@@ -1,5 +1,5 @@
 ---
-title: AirPods Replika Yaygın Sorunlar & Çözümler
+title: 'AirPods Replikaları: Yaygın Sorunlar ve Çözümler'
 description: 'Yaygın AirPods replika sorunları için sorun giderme kılavuzu: bağlantı, sesin duraklaması, sıfırlama prosedürleri ve donanım kontrolleri.'
 ---
 # **Yaygın Sorunlar**
@@ -58,5 +58,9 @@ AirPods ile bağlantı sorunlarını gidermek için şu adımları deneyin:
 
 ## **Hiçbiri düzelmedi mi?**
 AirPods'unuz arızalı olarak gelmiş veya artık onarılamayacak şekilde hasar görmüş olabilir. Sorunu çözmek için cihazı şarzsız bırakmak ya da cihazı unutmak yerine müzik çalmak gibi yumuşak ve sert sıfırlamalar denemeyi deneyebilirsiniz. Bu yöntemlerin hiçbiri işe yaramazsa, en iyi seçeneğiniz [satıcı](/tr/introduction/sellers) ile iletişime geçip iade veya değişim talep etmektir. Durumunuz için geçerliyse ayrıca [iCloud uyumluluk düzeltmesi](/tr/troubleshooting/AirReps-Incompatibility-with-iCloud) ve [macOS ses düzeltmesi](/tr/troubleshooting/macOS-volume-slider-fixup) sayfalarımıza bakın.
+
+::: tip Eski veya doğrulanmamış bir çifti mi değiştiriyorsunuz?
+Aktif yazılım desteği olan güncel sürümler için [güvenilir satıcılarımıza](/tr/links/info) göz atın veya yeni bir çift seçmek için [1 dakikalık testi](/tr/quiz) çözün.
+:::
 
 <CommunityCta variant="unit" />

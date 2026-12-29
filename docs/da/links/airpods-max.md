@@ -1,6 +1,6 @@
 ---
 title: 'Køb AirPods Max-kopier: sælgerlinks'
-description: Verificerede AirPods Max-kopiversioner og betroede sælgerlinks.
+description: 'Verificerede links og aktuelle priser på AirPods Max-kopier: V3 Metal ($126–127), V3P ($85–93), V2.5 og V2 Metal fra Earhive, HiCity og Jenny.'
 ---
 # Køb AirPods Max-replikaer
 
@@ -41,7 +41,7 @@ AirPods Max-replikaer er modellen med over-ear-design og fås i alt fra budgetve
   </tr>
   <tr>
     <td><span class="version-badge">V3P</span></td>
-    <td style="white-space: nowrap;">$85–94</td>
+    <td style="white-space: nowrap;">$85–93</td>
     <td>
       <div class="link-column">
         <a href="https://airreps.link/emaxv3p">Hjemmeside</a>

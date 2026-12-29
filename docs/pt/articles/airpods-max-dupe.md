@@ -1,83 +1,83 @@
 ---
-title: 'Imitação do AirPods Max: o que você ganha e abre mão'
-description: 'Guia honesto sobre réplicas do AirPods Max: estruturas de alumínio CNC versus plástico, preços de US$ 85 a US$ 127, ANC híbrido com quatro microfones e se as imitações intra-auriculares têm melhor custo-benefício.'
-category: Compras
+title: 'Imitação do AirPods Max: o que você ganha e do que abre mão'
+description: 'Guia honesto sobre réplicas do AirPods Max: conchas de alumínio CNC ou plástico, preços de $85 a $127, ANC híbrido com quatro microfones e se os clones intra-auriculares têm melhor custo-benefício.'
+category: Compra
 order: 12
 ---
-# Réplique des AirPods Max : ce que vous obtenez et ce à quoi vous renoncez
+# Imitação do AirPods Max: o que você ganha e do que abre mão
 
-Une réplique des AirPods Max est une copie du casque circum-auriculaire d’Apple : elle reprend l’aspect en aluminium, l’arceau en mesh, la Digital Crown et le comportement sous iOS. Et oui — elle déclenche la même fenêtre d’appairage et se connecte comme une véritable paire sur iPhone. En revanche, elle ne peut pas égaler le son, la réduction active du bruit (ANC) et la finition de l’écosystème du modèle vendu au détail. Cet article vous aide à décider si l’achat en vaut la peine ; pour connaître les versions et caractéristiques actuelles, consultez la [page des versions des AirPods Max](/pt/version-info/airpods-max).
+Uma imitação do AirPods Max é uma réplica do fone over-ear da Apple: ela copia o visual em alumínio, o arco de malha, a Digital Crown e o comportamento no iOS. E sim — ela abre o mesmo pop-up de emparelhamento e se conecta ao iPhone como um par genuíno. O que ela não consegue é igualar o som, o ANC e o refinamento do ecossistema do original. Este artigo ajuda na decisão de compra; para as versões e especificações atuais, leia a [página de versões do AirPods Max](/pt/version-info/airpods-max).
 
-> **Réponse rapide :** la meilleure réplique des AirPods Max en 2026 est le modèle haut de gamme **V3 Metal / Max V3 TB** (126–127 $, Airoha 1562AE), avec des coques d’oreille en aluminium anodisé usinées par CNC (~384 g), une Digital Crown fonctionnelle, une ANC hybride à quatre micros, le suivi de la tête et l’animation d’appairage iOS, pour moins du quart du prix de vente Apple (549 $). Le modèle à petit budget est le **V3P**, à 85–94 $, en plastique et acier. Ce à quoi vous renoncez : l’ANC computationnelle de premier plan d’Apple, le basculement fluide via iCloud Connect et le suivi sur le réseau Localiser. Consulte os links verificados na [página de links dos AirPods Max](/pt/links/airpods-max) ou compare com modelos intra-auriculares no [questionário de 1 minuto](/pt/quiz).
+> **Resposta rápida:** A melhor imitação do AirPods Max em 2026 é o modelo topo de linha **V3 Metal / Max V3 TB** ($126–127, Airoha 1562AE), que oferece conchas de alumínio anodizado genuíno usinadas em CNC (~384 g), Digital Crown funcional, ANC híbrido com quatro microfones, rastreamento da cabeça e a animação de emparelhamento do iOS por menos de um quarto do preço de varejo da Apple, de $549 (opção econômica: **V3P** por $85–93, em plástico e aço). Você abre mão do ANC computacional da Apple, líder da categoria, da transferência contínua via iCloud Connect e do rastreamento pela rede Buscar. Veja os links verificados na [página de links do AirPods Max](/pt/links/airpods-max) ou compare com os modelos intra-auriculares no [questionário de 1 minuto](/pt/quiz).
 
-::: tip Les prix varient
-Les prix des répliques fluctuent selon les lots et les promotions. Considérez chaque prix indiqué ici comme une valeur habituelle, et non fixe, et consultez la [page des liens](/pt/links/airpods-max) pour voir ce qui est en stock actuellement.
+::: tip Os preços mudam
+Os preços das réplicas oscilam conforme os lotes e as promoções. Considere todos os valores aqui como típicos, não fixos, e confira a [página de links](/pt/links/airpods-max) para ver o que está em estoque agora.
 :::
 
-## Ce qu’est réellement une réplique des Max
+## O que é, na prática, uma imitação do Max
 
-Les répliques circum-auriculaires se déclinent en deux grandes catégories. Les modèles en plastique reproduisent la forme et les commandes, mais pas les finitions. Les modèles en métal vont plus loin : le V3 haut de gamme possède des coques d’oreille en métal moelleux et un arceau en métal, ce qui lui permet de passer pour le vrai à distance. Pour beaucoup d’acheteurs, c’est précisément l’aspect aluminium qui fait tout l’intérêt de cette catégorie.
+As réplicas over-ear vêm em dois tipos de construção. As versões de plástico reproduzem o formato e os controles, mas não o acabamento. As versões de metal vão além — o V3 topo de linha usa conchas e arco de metal, e é isso que o faz passar pelo original a um braço de distância. Para muitos compradores, esse visual de alumínio é toda a razão de ser desta categoria.
 
-La partie logicielle iOS est également bien imitée. L’animation d’appairage s’affiche, le changement de nom fonctionne, et l’[analyse de la qualité de fabrication](/pt/introduction/build-quality) de la communauté compare les charnières, les inscriptions et le poids aux modèles originaux (en bref : toutes les répliques présentées dans le guide ont des charnières en métal, et la fidélité des inscriptions varie selon le vendeur). Les versions actuelles disposent aussi de la Digital Crown et de la détection sur la tête.
+Além da construção, a experiência no iOS é bem imitada. A animação de emparelhamento aparece, a mudança de nome funciona, e a [análise de qualidade de construção](/pt/introduction/build-quality) da comunidade mostra como dobradiças, textos e peso se comparam aos originais (em resumo: todas as réplicas vendidas pelo guia usam dobradiças de metal, e a precisão dos textos varia conforme o vendedor). As versões atuais também têm Digital Crown e detecção de uso.
 
-## Ce à quoi vous renoncez réellement par rapport au modèle vendu au détail
+## Do que você realmente abre mão em relação ao original
 
-Le guide ne mâche pas ses mots sur les lacunes, et nous non plus. Par rapport à de véritables AirPods Max, la réplique fait l’impasse sur :
+O guia é direto sobre as limitações, e nós também. Em comparação com um AirPods Max de verdade, a réplica não oferece:
 
-- **Le basculement iCloud Connect** — le V3 Metal prend en charge le multipoint Bluetooth standard sur 2 appareils, mais ne propose pas le basculement automatique entre appareils via l’identifiant Apple et iCloud, contrairement aux modèles vendus au détail ou aux écouteurs à base de Huilian (le V3P, moins cher, ne se connecte qu’à 1 appareil à la fois).
-- **Une ANC de niveau équivalent au modèle vendu au détail** — la réduction du bruit fonctionne et est hybride (voir l’[explication de l’ANC](/pt/introduction/anc-explained)), mais elle n’atteint pas le niveau d’Apple.
-- **Un mode Transparence supérieur** — il fonctionne, mais semble moins naturel que celui du modèle vendu au détail.
-- **Les détails plus subtils** — les petites différences de finition, de confort et de comportement qu’on ne remarque qu’en les comparant côte à côte.
+- **Transferência via iCloud Connect** — o V3 Metal tem multiponto Bluetooth comum para 2 dispositivos, mas não faz a troca automática pelo iCloud e pelo ID Apple como o original ou os fones baseados em Huilian (e o V3P, mais barato, conecta-se a 1 dispositivo por vez).
+- **ANC no nível do original** — o cancelamento de ruído funciona e é híbrido (veja a [explicação do ANC](/pt/introduction/anc-explained)), mas não chega ao nível da Apple.
+- **Um modo Transparência melhor** — ele funciona, só não é tão natural quanto o original.
+- **Os detalhes mais sutis** — pequenos toques de acabamento, ajuste e comportamento que você só nota com os dois lado a lado.
 
-Et, comme toutes les répliques présentées dans le guide, elle n’a **pas accès au réseau Localiser**. Si le suivi d’un casque perdu est important pour vous, c’est un vrai achat. La [comparaison entre réplique et modèle original](/pt/articles/airpods-replicas-vs-real) détaille cette fonctionnalité point par point.
+E, como todas as réplicas do guia, **não tem a rede Buscar**. Se rastrear um fone perdido é importante para você, compre o original. A [comparação entre réplicas e originais](/pt/articles/airpods-replicas-vs-real) analisa isso recurso por recurso.
 
-Pour être honnête : une réplique des AirPods Max est **davantage un produit axé sur le style qu’un produit pour audiophiles**. Vous achetez l’apparence, la silhouette et le comportement sous iOS. Vous n’achetez pas un son de référence.
+A forma honesta de ver a questão: uma imitação do AirPods Max é **mais um produto de moda do que de audiófilo**. Você está comprando o visual, a silhueta e o comportamento no iOS. Não está comprando som de referência.
 
-## Fourchette de prix par rapport au modèle vendu au détail
+## Faixa de preço em relação ao original
 
-Chez les [vendeurs de confiance](/pt/links/info) du guide, les répliques des AirPods Max coûtent généralement **entre 85 et 127 $**, selon la version et la fabrication (85–94 $ pour le V3P, 126–127 $ pour le V3 Metal / Max V3 TB). À titre de comparaison, c’est dans la même gamme de prix que les AirPods standard authentiques, tandis que les vrais Max d’Apple coûtent beaucoup plus cher. L’avantage est donc réel — mais uniquement si vous accordez de l’importance à ce que la réplique offre vraiment.
+Nos [vendedores confiáveis](/pt/links/info) do guia, as réplicas do AirPods Max custam normalmente cerca de **$85–127**, dependendo da versão e da construção (V3P por $85–93, V3 Metal / Max V3 TB por $126–127). Para comparar, é a mesma faixa dos AirPods comuns genuínos, enquanto o Max de verdade da Apple fica muito acima. Portanto, o custo-benefício é real — mas só se você valoriza aquilo que a réplica realmente entrega.
 
-## Le point délicat : les circum-auriculaires sont moins avantageux
+## A parte incômoda: over-ear é uma aposta mais fraca em custo-benefício
 
-Voici ce que les pages de vente passent sous silence. Si vous recherchez avant tout la qualité sonore et la réduction du bruit, **les répliques intra-auriculaires sont un meilleur achat**. Les répliques actuelles des AirPods Pro et des modèles sans Pro obtiennent environ 8 à 9/10 face à leurs équivalents vendus au détail, et les gammes Pro s’approchent réellement de leur ANC. La réplique des Max vise une cible plus difficile — un transducteur plus grand, une chambre acoustique plus vaste et le réglage audio circum-auriculaire d’Apple — et s’éloigne davantage de son équivalent vendu au détail que les répliques intra-auriculaires des leurs.
+Esta é a parte que as páginas de venda omitem. Só pelo som e pelo cancelamento de ruído, **as réplicas intra-auriculares são a melhor compra**. As réplicas atuais dos AirPods Pro e dos modelos comuns recebem notas de cerca de 8–9/10 em relação aos originais, e a linha Pro chega realmente perto no ANC. A réplica do Max persegue um alvo mais difícil — um driver maior, uma câmara acústica maior e o ajuste over-ear da Apple — e fica mais distante do seu original do que as réplicas intra-auriculares ficam dos delas.
 
-En clair, une réplique des Pro 2 ou Pro 3 vous offre davantage de l’expérience authentique pour chaque dollar dépensé. La réplique des Max l’emporte par son format et son apparence, pas par son rendu audio. Si vous privilégiez un son de référence, choisissez les modèles intra-auriculaires. Si vous voulez le look circum-auriculaire et le comportement sous iOS, les Max font l’affaire — à condition de savoir à quoi vous attendre.
+Em termos simples: uma réplica do Pro 2 ou do Pro 3 entrega mais da experiência real por dólar. A imitação do Max vence no formato e no visual, não no áudio. Se som de referência é a sua prioridade, compre os intra-auriculares. Se você quer o visual over-ear e o comportamento no iOS, o Max é uma boa escolha — basta comprar com essa expectativa.
 
-## À qui s’adresse ce produit
+## Para quem é indicado
 
-- À quelqu’un qui veut afficher le look des Max sur son bureau, sur des photos ou pendant ses trajets sans payer le prix Apple.
-- À quelqu’un qui accorde plus d’importance à la fenêtre d’appairage iOS et aux commandes de la Digital Crown qu’à un rendu sonore de référence.
-- À quelqu’un qui accepte les compromis sur l’ANC et le mode Transparence.
+- Quem quer o visual do Max na mesa, em fotos ou no trajeto diário e não quer pagar o preço da Apple por isso.
+- Quem valoriza mais o pop-up de emparelhamento do iOS e os controles da coroa do que um ajuste sonoro de referência.
+- Quem aceita as limitações de ANC e transparência como parte do acordo.
 
-Il ne convient **pas** à ceux qui recherchent un son haut de gamme, ont besoin du basculement iCloud Connect ou comptent sur le réseau Localiser.
+**Não** é indicado para quem busca som de topo de linha, precisa da transferência via iCloud Connect ou depende do Buscar.
 
-## Où acheter
+## Onde comprar
 
-Les répliques des AirPods Max sont vendues par les vendeurs de confiance vérifiés par le guide. Earhive, HiCity et Jenny proposent tous le V3 Metal (Max V3 TB), tandis qu’Earhive et Jenny proposent aussi le V3P. Les liens d’achat pour chaque version se trouvent sur la [page des liens des AirPods Max](/pt/links/airpods-max), ou répondez au [quiz](/pt/quiz) si vous hésitez entre un modèle circum-auriculaire et un modèle intra-auriculaire. Le conseil habituel de la communauté s’applique ici aussi : achetez auprès d’un [vendeur de confiance](/pt/links/info), et non dans une annonce quelconque sur une place de marché, car la version reçue compte davantage que le prix payé. La même annonce chez trois vendeurs correspond au même produit — les différences portent surtout sur l’assistance, l’expédition et les moyens de paiement.
+As réplicas do AirPods Max são vendidas pelos vendedores confiáveis que o guia verifica — Earhive, HiCity e Jenny oferecem o V3 Metal (Max V3 TB), e Earhive e Jenny também têm o V3P. Os links de compra de cada versão estão na [página de links do AirPods Max](/pt/links/airpods-max), ou faça o [questionário](/pt/quiz) se estiver em dúvida entre modelos over-ear e intra-auriculares. O conselho de sempre da comunidade também vale aqui: compre de um [vendedor confiável](/pt/links/info), não de um anúncio qualquer de marketplace, porque a versão que você realmente recebe importa mais do que o preço que você paga. O mesmo anúncio em três vendedores é o mesmo produto — o que muda é principalmente o suporte, o envio e as formas de pagamento.
 
-<span class="pick-buy">Acheter le V3 Metal chez [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span> <span class="pick-buy">V3P chez [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
+<span class="pick-buy">Compre o V3 Metal na [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span> <span class="pick-buy">V3P na [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
 
-Articles et comparaisons associés :
-- Vous hésitez entre les modèles en métal et en plastique ? Consultez [AirPods Max V3 vs V3P](/pt/articles/airpods-max-v3-vs-v3p).
-- Répliques intra-auriculaires ou répliques circum-auriculaires ? Découvrez les [meilleures répliques d’AirPods à moins de 50 $](/pt/articles/best-airpods-replicas-under-50).
-- AirPods authentiques et répliques, fonctionnalité par fonctionnalité : consultez [AirPods répliques vs AirPods authentiques](/pt/articles/airpods-replicas-vs-real).
-- Vous craignez que votre colis soit bloqué ? Consultez [Douane et TVA sur les répliques d’AirPods](/pt/articles/airpods-replica-customs-and-vat).
-- Vous voulez vérifier une paire d’occasion ? Suivez le guide [Comment savoir si des AirPods sont des contrefaçons](/pt/articles/how-to-spot-fake-airpods).
+Leituras e comparações relacionadas:
+- Em dúvida entre a construção de metal e a de plástico? Leia [AirPods Max V3 vs V3P](/pt/articles/airpods-max-v3-vs-v3p).
+- Réplicas intra-auriculares ou imitações over-ear? Veja [Melhores réplicas de AirPods por menos de $50](/pt/articles/best-airpods-replicas-under-50).
+- AirPods genuínos e réplicas, recurso por recurso: leia [Réplicas de AirPods vs AirPods originais](/pt/articles/airpods-replicas-vs-real).
+- Preocupação com pacotes retidos? Veja [Alfândega e IVA nas réplicas de AirPods](/pt/articles/airpods-replica-customs-and-vat).
+- Vai verificar um par usado? Siga [Como saber se os AirPods são falsos](/pt/articles/how-to-spot-fake-airpods).
 
-## FAQ
+## Perguntas frequentes
 
-::: details Les répliques des AirPods Max en valent-elles la peine ?
-Pour l’apparence et le comportement sous iOS, oui — si c’est ce que vous recherchez. Pour le son et l’ANC, les répliques intra-auriculaires offrent un meilleur rapport qualité-prix. Décidez lequel de ces deux aspects vous recherchez avant de commander.
+::: details As réplicas do AirPods Max valem a pena?
+Pelo visual e pelo comportamento no iOS, sim — se é isso que você quer. Pelo som e pelo ANC, as réplicas intra-auriculares têm melhor custo-benefício. Decida qual das duas coisas você está comprando antes de fazer o pedido.
 :::
 
-::: details Peut-on voir qu’une réplique des AirPods Max est fausse ?
-Visuellement, le V3 en métal s’en approche, ce qui explique précisément pourquoi les arnaques d’occasion fonctionnent. Les signes révélateurs nécessitent d’avoir l’appareil en main : l’absence de Localiser, une ANC qui n’atteint pas le niveau du modèle vendu au détail et les détails de finition plus subtils. Consultez le guide [Comment savoir si des AirPods sont des contrefaçons](/pt/articles/how-to-spot-fake-airpods) pour effectuer les vérifications.
+::: details Dá para perceber que uma imitação do AirPods Max é falsa?
+Visualmente, o V3 de metal chega perto, e é exatamente por isso que os golpes com usados funcionam. Os sinais que denunciam exigem o aparelho em mãos: ausência do Buscar, ANC abaixo do nível do original e detalhes mais sutis de acabamento. Veja [como saber se os AirPods são falsos](/pt/articles/how-to-spot-fake-airpods) para conhecer as verificações.
 :::
 
-::: details Les répliques des Max affichent-elles la fenêtre iOS ?
-Oui. L’animation d’appairage, le changement de nom, l’affichage du GPS et les commandes fonctionnent, et les versions actuelles ajoutent la Digital Crown et la détection sur la tête. Le V3 Metal prend en charge le multipoint Bluetooth sur 2 appareils, mais ne propose ni iCloud Connect, ni une ANC et un mode Transparence de qualité équivalente au modèle vendu au détail.
+::: details As réplicas do Max têm o pop-up do iOS?
+Sim. A animação de emparelhamento, a mudança de nome, a exibição de GPS e os controles funcionam, e as versões atuais acrescentam a Digital Crown e a detecção na cabeça. O V3 Metal tem multiponto Bluetooth para 2 dispositivos, mas não tem iCloud Connect nem ANC e transparência no nível do original.
 :::
 
-::: details Combien coûte une réplique des AirPods Max ?
-En général, entre 85 et 127 $ auprès d’un vendeur de confiance (85–94 $ pour le V3P, 126–127 $ pour le V3 Metal), selon la version et la fabrication. Comparez-les sur la [page des versions](/pt/version-info/airpods-max) avant d’acheter.
+::: details Quanto deve custar uma imitação do AirPods Max?
+Normalmente cerca de $85–127 em um vendedor confiável ($85–93 pelo V3P, $126–127 pelo V3 Metal), variando conforme a versão e a construção. Compare-as na [página de versões](/pt/version-info/airpods-max) antes de comprar.
 :::

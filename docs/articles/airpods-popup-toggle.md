@@ -8,7 +8,7 @@ order: 18
 # Turn the iOS AirPods Popup On or Off (or Change the Serial)
 
 ::: tip Easiest Option: Use AirReps Studio in Chrome or Edge
-No Android phone or terminal commands needed: **[AirReps Studio](https://studio.airpodsreplicas.com)** restores both the iOS popup and serial number in one click straight in Chrome or Edge on desktop — and includes the community **`V310.1.865.10.ULTRA`** firmware (Live Translation, 48 kHz AirPods Pro chimes & restored popup) plus full `v1.1.0` FlyCC, StarFun & BullSuper parity. **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
+No Android phone or terminal commands needed: **[AirReps Studio](https://studio.airpodsreplicas.com)** restores both the iOS popup and serial number in one click straight in Chrome or Edge on desktop — and includes the community **`V310.1.865.10.ULTRA`** firmware (Live Translation, 48 kHz AirPods Pro chimes & restored popup) plus full FlyCC, StarFun & BullSuper parity. **[Open AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 The animated "AirPods connected" popup on iPhone is real on most replicas — but it's not to everyone's taste. Some people want it gone (it draws attention, or it keeps firing on a device they don't want it on). Others lost it after a FlyCC firmware update, got a pair without it, or are stuck because a previous owner turned it off and they can't get it back. Good news: **it's just a firmware setting you can flip**, and it works in both directions.

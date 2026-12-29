@@ -18,7 +18,7 @@ Le boîtier et les écouteurs ont généralement un bon poids. La plupart des mo
 ## Charnière
 
 Certains modèles utilisent une charnière en plastique avec une peinture métallique, tandis que d'autres emploient une vraie charnière métallique. Certaines charnières en plastique peuvent sembler bon marché, grincer, bouger et manquer de solidité. Bien qu'utilisables, elles sont remarquables comparées aux AirPods originaux. Les charnières métalliques donnent une impression nettement supérieure.
-Il est important de savoir que toutes les répliques vendues chez AirReps ont des charnières métalliques. Certaines unités (telles que Huilian et HR+) utilisent une copie quasi‑parfaite de la charnière Apple. À l'heure actuelle, HR+ présente quelques problèmes d'alignement, donc la différence de prix peut ne pas être justifiée. Voir la [AirPods Pro 2 version comparison](/fr/version-info/airpods-pro-2) pour des différences détaillées entre les builds TB, HR et Huilian.
+Il est important de savoir que toutes les répliques des vendeurs de confiance d’AirReps ont des charnières métalliques. Les modèles Huilian utilisent une copie quasi parfaite de la charnière Apple, et les modèles TigerBuilder une charnière métallique solide avec un boîtier blanc plus robuste et plus résistant à la transpiration. Consultez la [comparaison des versions des AirPods Pro 2](/fr/version-info/airpods-pro-2) et la [comparaison des versions des AirPods Pro 3](/fr/version-info/airpods-pro-3) pour connaître les différences de fabrication entre les fabricants.
 
 ## Texte
 

@@ -26,7 +26,7 @@ AirPods 4-replikaer er alternativet med åbent design til AirPods Pro-kloner —
 | **Højttaler i etuiet og USB-C** | ✅ | ✅ | ✅ |
 | **Ledsagerapp (EQ og OTA)** | [FlyCC](/da/useful-apps#tigerbuilder) (Android og iOS) | StarFun (Android og iOS) | FlyCC (Android og iOS) |
 
-Priserne er baseret på annoncer hos pålidelige sælgere pr. november 2026. Se [købslinks til AirPods 4](/da/links/airpods#airpods-4) for aktuelle priser og [versionsoplysninger om AirPods 4](/da/version-info/airpods#airpods-4) for alle specifikationer.
+Priserne er baseret på annoncer hos pålidelige sælgere pr. december 2026. Se [købslinks til AirPods 4](/da/links/airpods#airpods-4) for aktuelle priser og [versionsoplysninger om AirPods 4](/da/version-info/airpods#airpods-4) for alle specifikationer.
 
 ## Hvad alle tre AirPods 4-versioner har til fælles
 

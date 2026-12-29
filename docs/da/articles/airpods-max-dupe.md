@@ -8,7 +8,7 @@ order: 12
 
 En AirPods Max-dupe er en kopi af Apples over-ear-hovedtelefon: Den efterligner aluminiumslooket, mesh-hovedbøjlen, Digital Crown og iOS-funktionerne. Og ja — den udløser den samme parrings-pop op og forbindes som et ægte par på iPhone. Det, den ikke kan, er at matche lyden, ANC og den gennemførte økosystemintegration fra den ægte vare. Denne artikel hjælper dig med at beslutte, om du skal købe; læs [AirPods Max-versionssiden](/da/version-info/airpods-max) for aktuelle versioner og specifikationer.
 
-> **Kort svar:** Den bedste AirPods Max-dupe i 2026 er flagskibet **V3 Metal / Max V3 TB** ($126–127, Airoha 1562AE), som byder på ægte CNC-fræsede, anodiserede ørekopper i aluminium (~384 g), en fungerende Digital Crown, hybrid-ANC med fire mikrofoner, sporing af hovedbevægelser og iOS-parringsanimation til mindre end en fjerdedel af Apples udsalgspris på $549 (budgetvalget: **V3P** til $85–94 i plast og stål). Det, du giver afkald på, er Apples førende beregningsbaserede ANC, problemfri iCloud Connect-overførsel og Find My-netværkssporing. Du kan finde verificerede links på [AirPods Max-linksiden](/da/links/airpods-max) eller sammenligne med in-ear-modeller i [1-minutsquizzen](/da/quiz).
+> **Kort svar:** Den bedste AirPods Max-dupe i 2026 er flagskibet **V3 Metal / Max V3 TB** ($126–127, Airoha 1562AE), som byder på ægte CNC-fræsede, anodiserede ørekopper i aluminium (~384 g), en fungerende Digital Crown, hybrid-ANC med fire mikrofoner, sporing af hovedbevægelser og iOS-parringsanimation til mindre end en fjerdedel af Apples udsalgspris på $549 (budgetvalget: **V3P** til $85–93 i plast og stål). Det, du giver afkald på, er Apples førende beregningsbaserede ANC, problemfri iCloud Connect-overførsel og Find My-netværkssporing. Du kan finde verificerede links på [AirPods Max-linksiden](/da/links/airpods-max) eller sammenligne med in-ear-modeller i [1-minutsquizzen](/da/quiz).
 
 ::: tip Priserne kan ændre sig
 Kopiprodukternes priser svinger afhængigt af partier og kampagner. Betragt alle beløb her som vejledende, ikke faste, og tjek [linksiden](/da/links/airpods-max) for at se, hvad der er på lager lige nu.
@@ -35,7 +35,7 @@ Den ærlige konklusion: En AirPods Max-dupe er **mere et modebevidst produkt end
 
 ## Prisniveau sammenlignet med den ægte vare
 
-AirPods Max-kopier fra guidens [betroede sælgere](/da/links/info) koster typisk omkring **$85–127**, afhængigt af version og udgave (V3P til $85–94, V3 Metal / Max V3 TB til $126–127). Til sammenligning ligger det på niveau med almindelige ægte AirPods, mens Apples ægte Max koster langt mere. Værdien er altså reel — men kun hvis du sætter pris på det, kopien faktisk leverer.
+AirPods Max-kopier fra guidens [betroede sælgere](/da/links/info) koster typisk omkring **$85–127**, afhængigt af version og udgave (V3P til $85–93, V3 Metal / Max V3 TB til $126–127). Til sammenligning ligger det på niveau med almindelige ægte AirPods, mens Apples ægte Max koster langt mere. Værdien er altså reel — men kun hvis du sætter pris på det, kopien faktisk leverer.
 
 ## Den ubehagelige sandhed: over-ear er et dårligere køb
 
@@ -79,5 +79,5 @@ Ja. Parringsanimationen, navneændring, GPS-visning og betjening virker, og de a
 :::
 
 ::: details Hvad bør en AirPods Max-dupe koste?
-Typisk omkring $85–127 hos en betroet sælger ($85–94 for V3P, $126–127 for V3 Metal), afhængigt af version og udgave. Sammenlign modellerne på [versionssiden](/da/version-info/airpods-max), før du køber.
+Typisk omkring $85–127 hos en betroet sælger ($85–93 for V3P, $126–127 for V3 Metal), afhængigt af version og udgave. Sammenlign modellerne på [versionssiden](/da/version-info/airpods-max), før du køber.
 :::

@@ -33,7 +33,7 @@ Algunas funciones prácticas pertenecen al software de Apple y se comportan de o
 
 - **Cambiar el nombre y configurar los controles táctiles** se hace desde iOS. El truco de nuestra [guía de funciones](/es/introduction/features): pide prestado un iPhone una vez, cambia allí los ajustes y estos se guardarán en los propios auriculares; la mayoría de las veces, se mantienen.
 - **Mostrar la ubicación por GPS** en los servicios de Apple es exclusivo de iOS.
-- **Cambio de dispositivo multipunto con iCloud Connect** (cambio automático entre dispositivos Apple) solo funciona con dispositivos Apple y únicamente en modelos Huilian. En Android, tendrás que cambiar de dispositivo manualmente, como con cualquier otro auricular.
+- **Cambio de dispositivo con iCloud Connect** (cambio automático entre dispositivos Apple): solo funciona con dispositivos Apple. En Android, tendrás que cambiar de dispositivo manualmente, como con cualquier otro auricular.
 
 Nada de esto afecta al uso diario en Android; son comodidades de configuración y extras del ecosistema Apple.
 

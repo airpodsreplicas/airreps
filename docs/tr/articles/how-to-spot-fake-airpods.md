@@ -1,7 +1,7 @@
 ---
 title: 'AirPods''ların Sahte Olduğu Nasıl Anlaşılır: 10 Gerçek Kontrol'
 description: '2026''da AirPods''ların sahte olduğu nasıl anlaşılır: Find My ağı, seri numarası tutarlılığı, aygıt yazılımı, ambalaj ve çip algılama uygulamaları (FlyCC & StarFun).'
-category: Sahte mi gerçek mi
+category: Replika mı orijinal mi
 order: 1
 ---
 # AirPods’ların Sahte Olup Olmadığı Nasıl Anlaşılır
@@ -38,7 +38,7 @@ Piyasadaki tüm AirPods replikalarında Apple’ın **Find My ağı** bulunmaz �
 
 ### 6. Fiyatı gerçeklerle karşılaştırın
 
-Gerçek AirPods Pro’nun fiyatı 150 $ ve üzeridir (piyasaya çıktığında genellikle 249 $). Güvenilir satıcılardaki replikalar, temel bir çift için yaklaşık 26 $’dan kulak üstü [AirPods Max replikası](/tr/version-info/airpods-max) için 127 $’a kadar çıkar. İnternette bir yabancının sattığı “sıfır, ambalajı açılmamış AirPods Pro” 60 $ ise bu fırsat değil — klon ya da dolandırıcılıktır. 10. kontrol, kusursuz görünen bir kutunun bile neden hiçbir şeyi kanıtlamadığını açıklıyor.
+Gerçek AirPods Pro’nun fiyatı $150 ve üzeridir (piyasaya çıktığında genellikle $249). Güvenilir satıcılardaki replikalar, temel bir çift için yaklaşık $26'dan kulak üstü [AirPods Max replikası](/tr/version-info/airpods-max) için $127'a kadar çıkar. İnternette bir yabancının sattığı “sıfır, ambalajı açılmamış AirPods Pro” $60 ise bu fırsat değil — klon ya da dolandırıcılıktır. 7. kontrol, kusursuz görünen bir kutunun bile neden hiçbir şeyi kanıtlamadığını açıklıyor.
 
 ### 7. Kutuyu inceleyin — ama sınırlarını bilin
 
@@ -87,7 +87,7 @@ Birçok kişi bu kontrolleri tersine çevirip klonu *bilerek* almak, yalnızca r
 - Bütçenize uygun bir öneri almak için [anketi](/tr/quiz) doldurun
 - Ödeme yöntemleri ve gönderim hakkında bilgi için [nasıl satın alınır](/tr/ordering/how-to-buy) yazısını okuyun
 - Özellikleri dürüstçe karşılaştırmak için [Replika AirPods ile Gerçek AirPods](/tr/articles/airpods-replicas-vs-real) yazısına göz atın
-- Bütçe dostu öneriler için [50 $’ın Altındaki En İyi AirPods Replikaları](/tr/articles/best-airpods-replicas-under-50) yazısını inceleyin
+- Bütçe dostu öneriler için [$50'ın Altındaki En İyi AirPods Replikaları](/tr/articles/best-airpods-replicas-under-50) yazısını inceleyin
 - Günlük kullanımda nasıl anlaşılacağını öğrenmek için [İnsanlar AirPods’larınızın Sahte Olduğunu Anlayabilir mi?](/tr/articles/can-people-tell-airpods-are-fake) yazısını okuyun
 - Sorun çıkaran bir çifti test ediyorsanız kayıtlı durumu temizlemek için [Sahte AirPods’lar Nasıl Sıfırlanır](/tr/articles/how-to-reset-fake-airpods) adımlarını izleyin
 

@@ -28,7 +28,7 @@ Warto pamiętać, że po skonfigurowaniu ustawienia są zapisywane w słuchawkac
 
 Właśnie tu pojawiają się istotne pytania o zgodność. Trzy rzeczy rzeczywiście różnią się w zależności od wersji i żadna z nich nie zależy od tego, jak nowy jest Twój iPhone.
 
-- **iCloud Connect jest dostępny wyłącznie w modelach Huilian.** Automatyczne przełączanie między urządzeniami Apple działa tylko w modelach z układem Huilian — na przykład AirPods Pro 2 V5.4, AirPods Pro 3 V6/V7 Huilian i AirPods 4 V2 Huilian. Inne chipsety łączą się z kilkoma urządzeniami jednocześnie za pomocą Bluetooth Multipoint, ale trzeba przełączać się ręcznie. Opisujemy to szczegółowo na [stronie poświęconej łączności](/pl/introduction/connectivity).
+- **iCloud Connect zależy od wersji.** Automatyczne przełączanie między urządzeniami Apple działa od razu po wyjęciu z pudełka w modelach Huilian: AirPods Pro 3 V7 Huilian i V6 Huilian, AirPods Pro 2 V5.4 Huilian i V5.3 Huilian oraz AirPods 4 V2 Huilian. Pro 3 V7 TB i Pro 2 V5.3 TB zyskują je po wgraniu firmware `ULTRA` w [AirReps Studio](https://studio.airpodsreplicas.com). Inne chipsety łączą się z kilkoma urządzeniami jednocześnie za pomocą Bluetooth Multipoint, ale trzeba przełączać się ręcznie. Opisujemy to szczegółowo na [stronie poświęconej łączności](/pl/introduction/connectivity).
 - **Tłumaczenie na żywo i nowszy zestaw funkcji są dostępne w obecnych wersjach Pro 3.** Na [stronie AirPods Pro 3](/pl/version-info/airpods-pro-3) wymieniono Tłumaczenie na żywo w **V7 Huilian, V7 TB (na oprogramowaniu `865.10` / `ULTRA` z iPhonem zgodnym z Apple Intelligence), V6 Huilian i SE**, a także obsługę iOS 27, stronę Informacje, optyczny pomiar tętna i sterowanie gestami głowy w obu wersjach V7. Starsze modele po prostu ich nie mają — niezależnie od telefonu.
 - **Starsze, tańsze klony z chipsetami Jieli mogą w ogóle nie łączyć się z aplikacjami społeczności.** Zarówno [ogólne FAQ](/pl/version-info/general), jak i strona [przydatne aplikacje](/pl/useful-apps) jasno o tym informują: jeśli żadna z aplikacji do obsługi oprogramowania sprzętowego nie wykrywa Twoich słuchawek, to klon z niższej półki. To ograniczenie chipsetu, a nie iPhone’a.
 
@@ -44,14 +44,16 @@ Jeśli korzystasz ze starszej wersji iOS, nie potrzebujesz najnowszej repliki �
 
 Zazwyczaj nie — ale zdarza się to i warto znać ten schemat. Zdecydowana większość wersji, które działały przed aktualizacją iOS, działa również po niej. Jeśli coś przestaje działać, niemal zawsze dzieje się to po **dużej** aktualizacji iOS i dotyczy **starszych** wersji, których oprogramowanie sprzętowe powstało przed wprowadzeniem zmian. Najnowszym przykładem, na który natrafiła społeczność, była premiera iOS 27.
 
-Dobra wiadomość: problem zwykle szybko znika. Gdy duża aktualizacja iOS powoduje, że dana wersja przestaje działać, producent zazwyczaj dość szybko udostępnia aktualizację oprogramowania sprzętowego, a jej instalacja przywraca funkcjonalność repliki — to tymczasowy problem ze zgodnością, a nie produkt, który przestał działać na dobre. Aktualizacje wykonuje się za pomocą społecznościowych [aplikacji do obsługi oprogramowania sprzętowego](/pl/useful-apps), które w większości działają tylko na Androidzie. Warto o tym wiedzieć przed zakupem, jeśli nie masz urządzenia z Androidem. W najgorszym przypadku wersja, do której nigdy nie pojawi się poprawka, będzie zwykle starszym lub tańszym modelem.
+Dobra wiadomość: problem zwykle szybko znika. Gdy duża aktualizacja iOS powoduje, że dana wersja przestaje działać, producent zazwyczaj dość szybko udostępnia aktualizację oprogramowania sprzętowego, a jej instalacja przywraca funkcjonalność repliki — to tymczasowy problem ze zgodnością, a nie produkt, który przestał działać na dobre. Aktualizacje wykonuje się za pomocą społecznościowych [aplikacji do obsługi oprogramowania sprzętowego](/pl/useful-apps): zarówno **[FlyCC](/pl/useful-apps#tigerbuilder)** (TigerBuilder/Airoha), jak i **StarFun** (Huilian) mają wersje w App Store na iOS i na Androida, choć urządzenie z Androidem nadal przydaje się do pełnego wgrywania OTA i starszych narzędzi. W najgorszym przypadku wersja, do której nigdy nie pojawi się poprawka, będzie zwykle starszym lub tańszym modelem.
 
 Dwie praktyczne wskazówki, zanim stukniesz „Uaktualnij” przy dużej aktualizacji:
 
 - Najpierw sprawdź [Discord AirReps](https://airreps.link/discord) — to tam już pierwszego dnia pojawiają się zgłoszenia problemów od osób korzystających jednocześnie z nowego oprogramowania sprzętowego i nowego iOS.
 - Takie przypadki są rzadkie. To dobry argument za wyborem aktualnej wersji zamiast modelu sprzed dwóch lat, który może już nie otrzymywać aktualizacji oprogramowania sprzętowego.
 
-Nic z powyższego nie gwarantuje obsługi przyszłych wersji iOS — sprawdź aktualne zgłoszenia dotyczące konkretnej wersji.
+Nic z powyższego nie gwarantuje obsługi przyszłych wersji iOS — sprawdź aktualne zgłoszenia dotyczące konkretnej wersji. Szukasz modelu gotowego na iOS 27? Zacznij od naszych najlepszych aktualnych propozycji:
+
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) w [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) w [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) w [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 Powiązane poradniki i testy zgodności:
 - Masz problem z parowaniem z iPhonem? Skorzystaj z poradnika [Podróbki AirPods nie chcą się połączyć](/pl/articles/fake-airpods-wont-connect).
@@ -59,7 +61,7 @@ Powiązane poradniki i testy zgodności:
 - Korzystasz też z urządzenia z Androidem? Przeczytaj [Repliki AirPods na Androidzie](/pl/articles/airpods-replicas-on-android).
 - Zastanawiasz się, czy ktoś w pobliżu może rozpoznać, że masz podróbki AirPods? Zobacz [Czy inni poznają, że Twoje AirPods są podróbką?](/pl/articles/can-people-tell-airpods-are-fake).
 
-::: details Czy podróbki AirPods będą działać z iPhone’em 16?
+::: details Czy podróbki AirPods będą działać z najnowszym iPhone’em (iPhone 17 / 18)?
 
 Tak. Model telefonu nie blokuje sprawnej repliki. Okno parowania nadal się pojawia, a zmiana nazwy i sterowanie stuknięciami nadal działają przez iOS. Jeśli zestaw sprawia problemy na nowym iPhonie, ich przyczyną jest niemal zawsze wersja lub oprogramowanie sprzętowe, a nie telefon.
 

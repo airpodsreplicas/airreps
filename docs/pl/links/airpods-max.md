@@ -1,6 +1,6 @@
 ---
 title: 'Kup repliki AirPods Max: linki do sprzedawców'
-description: Zweryfikowane wersje replik AirPods Max i zaufane linki do sprzedawców.
+description: 'Sprawdzone linki i aktualne ceny replik AirPods Max: V3 Metal ($126–127), V3P ($85–93), V2.5 i V2 Metal od Earhive, HiCity i Jenny.'
 ---
 # Zakup replik AirPods Max
 
@@ -41,7 +41,7 @@ Repliki AirPods Max to opcja nauszna — od budżetowych modeli z plastikową ko
   </tr>
   <tr>
     <td><span class="version-badge">V3P</span></td>
-    <td style="white-space: nowrap;">$85–94</td>
+    <td style="white-space: nowrap;">$85–93</td>
     <td>
       <div class="link-column">
         <a href="https://airreps.link/emaxv3p">Strona internetowa</a>

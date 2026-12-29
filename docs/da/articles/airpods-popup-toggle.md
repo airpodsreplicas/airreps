@@ -1,14 +1,14 @@
 ---
 title: "Slå iOS AirPods pop op-vinduet til eller fra, eller skift serienummeret"
 description: "iOS-parringspop op'en er et firmwareflag på Pro 3 V7 TB. Gendan både pop op og serienummer med ét klik i AirReps Studio (eller flash ULTRA-firmware), eller brug FlyCC / CLI-værktøjet."
-category: "Brug af dine kopier"
+category: Brug af dine kopier
 order: 18
 ---
 
 # Slå iOS AirPods pop op-vinduet til eller fra (eller skift serienummeret)
 
 ::: tip Nemmeste løsning: Brug AirReps Studio i Chrome eller Edge
-Ingen Android-telefon eller terminalkommandoer nødvendige: **[AirReps Studio](https://studio.airpodsreplicas.com)** gendanner både iOS-pop op-vinduet og serienummeret med ét klik direkte i Chrome eller Edge på computeren — og inkluderer fællesskabets **`V310.1.865.10.ULTRA`**-firmware (Live Translation, 48 kHz AirPods Pro-lyde og gendannet pop op) samt fuld `v1.1.0`-paritet for FlyCC, StarFun og BullSuper. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
+Ingen Android-telefon eller terminalkommandoer nødvendige: **[AirReps Studio](https://studio.airpodsreplicas.com)** gendanner både iOS-pop op-vinduet og serienummeret med ét klik direkte i Chrome eller Edge på computeren — og inkluderer fællesskabets **`V310.1.865.10.ULTRA`**-firmware (Live Translation, 48 kHz AirPods Pro-lyde og gendannet pop op) samt fuld paritet for FlyCC, StarFun og BullSuper. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 Det animerede »AirPods tilsluttet«-pop op-vindue på iPhone findes på de fleste kopier — men det er ikke alle, der vil have det. Nogle vil gerne af med det (det tiltrækker opmærksomhed, eller det bliver ved med at dukke op på en enhed, de ikke vil have det på). Andre mistede det efter en FlyCC-firmwareopdatering, fik et par uden det, eller sidder fast, fordi en tidligere ejer slog det fra, og de ikke kan få det tilbage. Den gode nyhed: **det er bare en firmwareindstilling, du kan slå til eller fra**, og det virker begge veje.

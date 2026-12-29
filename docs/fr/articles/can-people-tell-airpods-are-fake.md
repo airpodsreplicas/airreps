@@ -1,7 +1,7 @@
 ---
 title: Les gens peuvent-ils voir que vos AirPods sont faux ?
 description: 'Vous craignez que quelqu’un remarque que vos AirPods sont des répliques ? Découvrez ce qui trahit les contrefaçons de près, ce que personne ne remarque au quotidien et les meilleures versions.'
-category: Faux ou authentiques
+category: Réplique ou original
 order: 6
 ---
 # Les gens peuvent-ils voir que vos AirPods sont des contrefaçons ?
@@ -56,7 +56,7 @@ La nuance honnête : si un ami examine vraiment vos écouteurs, les prend en mai
 
 Il existe une situation concrète où le fait d’être démasqué a de l’importance : les revendre en les faisant passer pour des produits authentiques. C’est un tout autre problème, avec des conséquences différentes, et c’est précisément pourquoi notre [guide pour les repérer](/fr/articles/how-to-spot-fake-airpods) existe : pour protéger les acheteurs d’occasion. Porter soi-même des répliques n’est pas une fraude. Vendre des copies en les faisant passer pour des produits authentiques en est une. Ne confondez pas les deux.
 
-Si vous voulez une paire qui résiste le mieux à l’examen, optez pour les versions supérieures. Le meilleur choix actuel est l’**AirPods Pro 3 V7 Huilian**, le modèle le plus récent, doté d’un capteur de fréquence cardiaque, de gestes de la tête et de l’ANC hybride à IA ; la V6 est la version Pro 3 moins chère, et l’**AirPods Pro 2 V5.3 TB** est le meilleur Pro 2, avec la réduction du bruit la plus efficace de la gamme Pro 2. Ce sont les modèles qui ont les charnières les plus soignées, les détails de fabrication les plus proches des originaux et les ensembles de fonctionnalités les plus complets.
+Si vous voulez une paire qui résiste le mieux à l’examen, optez pour les versions supérieures. Le meilleur choix actuel est l’**AirPods Pro 3 V7 TB**, le modèle le plus récent, doté d’un capteur de fréquence cardiaque, de gestes de la tête et du meilleur ANC de toutes les répliques ; la V6 est la version Pro 3 moins chère, et l’**AirPods Pro 2 V5.3 TB** est le meilleur Pro 2, avec la réduction du bruit la plus efficace de la gamme Pro 2. Ce sont les modèles qui ont les charnières les plus soignées, les détails de fabrication les plus proches des originaux et les ensembles de fonctionnalités les plus complets.
 
 Les versions inférieures coûtent moins cher pour une raison : les différences de détails sont plus visibles et l’ajustement ainsi que les finitions sont plus rudimentaires. Elles ne se feront toujours pas remarquer au quotidien, mais ce sont celles qui cèdent le plus vite à une inspection.
 
@@ -67,7 +67,7 @@ Personne n’inspecte vos écouteurs. Les vérifications qui permettent de repé
 Pour aller plus loin :
 - Vous voulez savoir comment vérifier vous-même une paire ? Consultez [Comment savoir si des AirPods sont faux](/fr/articles/how-to-spot-fake-airpods) et [Les faux AirPods fonctionnent-ils avec Localiser ?](/fr/articles/do-fake-airpods-work-with-find-my).
 - Vous voulez savoir ce que vous perdez par rapport à Apple ? Lisez [AirPods répliques et AirPods authentiques](/fr/articles/airpods-replicas-vs-real).
-- Vous cherchez les meilleurs choix à petit prix ? Consultez [Les meilleures répliques d’AirPods à moins de 50 $](/fr/articles/best-airpods-replicas-under-50) ou répondez à notre [questionnaire d’une minute](/fr/quiz).
+- Vous cherchez les meilleurs choix à petit prix ? Consultez [Les meilleures répliques d’AirPods à moins de $50](/fr/articles/best-airpods-replicas-under-50) ou répondez à notre [questionnaire d’une minute](/fr/quiz).
 
 ## FAQ
 
@@ -84,5 +84,5 @@ L’absence du réseau Localiser. Toutes les répliques en sont dépourvues, et 
 :::
 
 ::: details Quelle version de réplique est la plus difficile à distinguer des vrais AirPods ?
-Les versions supérieures. Le meilleur choix actuel est l’AirPods Pro 3 V7 Huilian ; l’AirPods Pro 2 V5.3 TB est le meilleur Pro 2, et la gamme AirPods Pro 3 actuelle (V6 et V7) offre les fonctionnalités les plus récentes et les détails de fabrication les plus proches des originaux. Elles ne résisteront pas à une inspection complète et minutieuse par un expert, mais ce sont celles qui tiennent le mieux au quotidien et lors d’un coup d’œil rapide. Consultez le [comparatif des versions](/fr/version-info/general) pour en savoir plus.
+Les versions supérieures. Le meilleur choix actuel est l’AirPods Pro 3 V7 TB ; l’AirPods Pro 2 V5.3 TB est le meilleur Pro 2, et la gamme AirPods Pro 3 actuelle (V6 et V7) offre les fonctionnalités les plus récentes et les détails de fabrication les plus proches des originaux. Elles ne résisteront pas à une inspection complète et minutieuse par un expert, mais ce sont celles qui tiennent le mieux au quotidien et lors d’un coup d’œil rapide. Consultez le [comparatif des versions](/fr/version-info/general) pour en savoir plus.
 :::

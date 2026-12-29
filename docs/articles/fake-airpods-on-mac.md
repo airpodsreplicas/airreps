@@ -38,7 +38,7 @@ macOS uses a hardware volume synchronization protocol (`Absolute Volume`) over B
 
 ### The solution
 1. **The Software Fix**: The community maintains an open-source volume slider fix that decouples software volume from hardware gain tables. Follow our step-by-step [macOS Volume Slider Fixup Guide](/troubleshooting/macOS-volume-slider-fixup) to run the terminal patch.
-2. **The Hardware Solution**: If you haven't purchased yet, choose one of the five Huilian models: **AirPods Pro 3 V7 Huilian** ($67–68, our main pick), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56), or **AirPods 4 V2 Huilian** ($39–42). Huilian models feature mapped volume steps and iCloud Connect without needing third-party workarounds.
+2. **The Hardware Solution**: If you haven't purchased yet, choose one of the five Huilian models: **AirPods Pro 3 V7 Huilian** ($67–68), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56), or **AirPods 4 V2 Huilian** ($39–42). Huilian models feature mapped volume steps and iCloud Connect without needing third-party workarounds.
 
 <span class="pick-buy">Pro 3 V7 Huilian at [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 2 V5.4 Huilian at [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span> <span class="pick-buy">AirPods 4 V2 Huilian at [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 

@@ -1,6 +1,6 @@
 ---
-title: "Buy AirPods 4 & AirPods 2 Replicas"
-description: "Trusted seller links and live prices for AirPods 4 (V3 TB, V2 Huilian, V2 TB) and AirPods 2 (V3E) replicas across website, Weidian, and Alibaba."
+title: "Buy AirPods 5, 4 & 2 Replicas: Seller Links"
+description: "Trusted seller links and live prices for AirPods 5 (5.1 Huilian), AirPods 4 (V3 TB, V2 Huilian, V2 TB) and AirPods 2 (V3E) replicas across website, Weidian, and Alibaba."
 ---
 
 <!-- product-family -->

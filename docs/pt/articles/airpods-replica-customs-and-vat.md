@@ -1,87 +1,87 @@
 ---
-title: 'Aduana e IVA das réplicas de AirPods: entrega segura?'
-description: 'O que acontece com réplicas de AirPods na alfândega: risco real de apreensão, sem logotipo vs. caixa dupla, IVA da UE tratado antecipadamente por vendedores confiáveis e rastreamento discreto.'
+title: 'Alfândega e IVA das réplicas de AirPods: entrega segura?'
+description: 'O que acontece com réplicas de AirPods na alfândega: risco real de apreensão, caixa sem logo vs. caixa dupla, IVA da UE pago antecipadamente por vendedores confiáveis e rastreamento parado.'
 category: Compra
 order: 7
 ---
-# Répliques d’AirPods et douanes : votre colis passera-t-il ?
+# Alfândega e IVA nas réplicas de AirPods: seu pacote vai passar?
 
-Les douanes sont l’aspect de l’achat de répliques dont personne ne vous explique vraiment le fonctionnement. Les vendeurs éludent le sujet, les places de marché le relèguent au second plan, et les acheteurs se retrouvent à actualiser une page de suivi qui n’a pas bougé depuis neuf jours, persuadés que leur colis a disparu. Voici la version honnête : ce qui peut entraîner le blocage d’un colis, qui prend en charge les taxes et quels risques vous pouvez éviter.
+A alfândega é a parte da compra de réplicas que ninguém explica direito. Os vendedores passam por cima do assunto, os marketplaces o escondem, e os compradores ficam atualizando uma página de rastreamento que não muda há nove dias, certos de que o pacote sumiu. Esta é a versão honesta: o que faz um pacote ser retido, quem cuida dos impostos e onde você corre um risco que dá para evitar.
 
-> **Réponse rapide :** La grande majorité (>95 %) des commandes de répliques d’AirPods passent la douane sans problème. Pour éviter les complications, deux points sont essentiels : (1) choisir une **boîte neutre ou une double boîte / boîte de leurre** afin que les inspecteurs ne repèrent pas de logos de marque déposée, et (2) acheter auprès de **vendeurs approuvés par la communauté** (Earhive, HiCity, Jenny) qui prépayent la TVA/IOSS européenne, ce qui évite les mauvaises surprises sous forme de frais d’importation.
+> **Resposta rápida:** A grande maioria (>95%) dos pedidos de réplicas de AirPods passa pela alfândega sem problemas. As duas chaves para uma entrega tranquila são: (1) escolher uma **caixa neutra ou dupla/de disfarce**, para que os fiscais não identifiquem logos de marca registrada, e (2) comprar de **vendedores verificados pela comunidade** (Earhive, HiCity, Jenny), que pagam o IOSS/IVA europeu antecipadamente e evitam cobranças inesperadas de importação.
 
-## La boîte représente l’essentiel du risque
+## A caixa é a maior parte do risco
 
-Les répliques sont expédiées depuis la Chine, et le courrier international est scanné et contrôlé par échantillonnage. Ce qui attire généralement un deuxième regard, c’est l’emballage — plus précisément, une boîte portant des logos et des marques Apple.
+As réplicas são enviadas da China, e as encomendas internacionais passam por escaneamento e inspeções por amostragem. O que normalmente leva a uma segunda olhada é a embalagem — mais especificamente, uma caixa com logos e marcas registradas da Apple.
 
-Le [guide d’emballage](/pt/introduction/packaging) d’AirReps présente trois options :
+O [guia de embalagens](/pt/introduction/packaging) da AirReps divide isso em três opções:
 
-- **Boîte sans logo** — blanche, en forme de boîte d’AirPods, mais sans texte ni logo Apple. Elle ressemble à une boîte générique pour écouteurs.
-- **Boîte avec logo Apple** — une copie presque exacte de l’emballage des vrais AirPods, logos compris.
-- **Double boîte / boîte de leurre** — une boîte extérieure générique qui cache à l’intérieur la boîte avec le logo Apple.
+- **Caixa sem logo** — branca, no formato da caixa dos AirPods, mas sem texto nem logos da Apple. Parece a caixa de qualquer fone genérico.
+- **Caixa com o logo da Apple** — uma cópia quase exata da embalagem real dos AirPods, com logos e tudo.
+- **Caixa dupla / de disfarce** — uma caixa externa genérica com a caixa com o logo da Apple escondida dentro.
 
-Les boîtes sans logo et les doubles boîtes sont conçues pour passer inaperçues pendant le transport. Une boîte avec le logo Apple qui suit le même trajet, c’est une autre histoire : le [guide d’achat](/pt/ordering/how-to-buy) indique clairement que l’option « avec boîte Apple » « présente un risque plus élevé de saisie du colis par les douanes » et que vous pourriez ne pas être remboursé si cela arrive. Le guide d’emballage est tout aussi direct : demander une boîte Apple « peut entraîner la saisie du produit par les douanes, puis une amende ou la destruction du produit ».
+A caixa sem logo e a dupla foram feitas para passar despercebidas no transporte. Uma caixa com o logo da Apple no mesmo trajeto é outra história: o [guia de compra](/pt/ordering/how-to-buy) diz claramente que a opção "com caixa da Apple" aumenta o risco de o pacote ser apreendido na alfândega e que, nesse caso, talvez você não receba reembolso. O guia de embalagens é igualmente direto: pedir uma caixa da Apple pode levar à apreensão do produto na alfândega, com multa ou destruição do produto.
 
-C’est le principal risque évitable lié à ce loisir, et vous pouvez tout à fait vous en passer. **Les AirPods à l’intérieur sont identiques, quelle que soit la boîte choisie.** Vous risquez toute votre commande pour du carton.
+Esse é o maior risco evitável deste hobby, e é totalmente opcional. **Os AirPods dentro são idênticos, seja qual for a caixa que você escolher.** Você está arriscando o pedido inteiro por papelão.
 
-## La double boîte est une mesure d’atténuation, pas une faille
+## A caixa dupla reduz o risco; não é uma brecha
 
-La double boîte existe parce que les vendeurs connaissent le problème. Quand vous choisissez la boîte avec le logo Apple au moment de payer, la boîte extérieure de leurre est automatiquement incluse — les vendeurs cachent toujours la boîte de marque à l’intérieur d’une boîte générique. Cette option est présélectionnée avec la plupart des moyens de paiement, même si certains vendeurs facturent un petit supplément. Vérifiez avant de finaliser votre commande.
+A caixa dupla existe porque os vendedores conhecem o problema. Quando você escolhe a caixa com o logo da Apple no checkout, a caixa externa de disfarce é incluída automaticamente — os vendedores sempre escondem a caixa de marca dentro de uma genérica. Na maioria das formas de pagamento, essa opção já vem selecionada, embora alguns vendedores cobrem uma pequena taxa extra. Confira antes de concluir o pedido.
 
-Si vous voulez profiter d’un déballage dans le style Apple, la double boîte permet de le faire en limitant au maximum le risque supplémentaire. Sinon, la boîte sans logo est l’option la plus discrète.
+Se você quer a experiência completa de abrir uma caixa no estilo Apple, a caixa dupla é a maneira de tê-la com o menor risco adicional. Caso contrário, a caixa sem logo é a escolha mais discreta.
 
-## Les commandes Alibaba sont toujours neutres
+## Pedidos pelo Alibaba são sempre neutros
 
-Il y a une exception à connaître : **les commandes passées via Alibaba sont toujours expédiées dans une boîte neutre, sans logo.** Les emballages de marque Apple n’y sont tout simplement pas disponibles, et le [guide d’achat](/pt/ordering/how-to-buy) en explique la raison : Alibaba et AliExpress subissent de fortes pressions d’Apple concernant les annonces de répliques. L’emballage neutre permet donc aux vendeurs d’éviter les problèmes de douane et de droits d’auteur sur ces plateformes. Si vous commandez via Alibaba, vous n’avez pas à faire ce choix.
+Vale conhecer uma exceção: **pedidos feitos pelo Alibaba sempre são enviados em uma caixa neutra, sem logo.** Lá, a embalagem com a marca Apple simplesmente não está disponível, e o [guia de compra](/pt/ordering/how-to-buy) explica o motivo — o Alibaba e o AliExpress sofrem forte pressão da Apple por causa de anúncios de réplicas, então a embalagem neutra é a forma de os vendedores evitarem problemas com alfândega e direitos autorais nessas plataformas. Se você compra pelo Alibaba, essa decisão já foi tomada por você.
 
-## Acheteurs de l’UE : les vendeurs de confiance prennent en charge la TVA à l’avance
+## Compradores da UE: vendedores confiáveis cuidam do IVA antecipadamente
 
-L’autre grande inquiétude liée aux douanes, c’est la facture surprise — une demande de paiement avant la libération de votre colis. Si vous commandez auprès d’un [vendeur de confiance](/pt/links/info), cela n’arrive généralement pas.
+A outra grande preocupação é a conta surpresa — uma cobrança antes de o pacote ser liberado. Se você compra de um [vendedor confiável](/pt/links/info), isso normalmente não acontece.
 
-Le [guide d’achat](/pt/ordering/how-to-buy) recommande de s’adresser uniquement à des vendeurs de confiance qui « prennent en charge la TVA et les taxes à l’avance pour les acheteurs européens, afin que vous n’ayez pas à payer la TVA à l’arrivée du colis dans l’UE ». Vous payez au moment de la commande ; il n’y a pas de deuxième frais à l’arrivée. Le [guide des modèles à moins de 50 $](/pt/articles/best-airpods-replicas-under-50) rappelle le même point pour les petits budgets.
+O [guia de compra](/pt/ordering/how-to-buy) recomenda somente vendedores confiáveis que cuidam do IVA e dos impostos com antecedência para compradores europeus, para que você não precise pagar IVA quando o pacote chegar à UE. Você paga no checkout; não há uma segunda cobrança na chegada. A [seleção por menos de $50](/pt/articles/best-airpods-replicas-under-50) repete o mesmo ponto para quem tem orçamento limitado.
 
-Si vous commandez directement sur les sites de HiCity ou de Jenny, vous n’avez presque rien à faire : le guide d’achat précise que, sur ces sites, les déclarations en douane et le type de boîte sont gérés automatiquement. Vous n’avez donc aucun réglage à effectuer. Chez les autres vendeurs, ces choix vous reviennent. C’est le compromis, et c’est pourquoi commander sur le site du vendeur ou sa boutique Weidian est généralement la solution la plus sûre.
+Se você compra diretamente nos sites da HiCity ou da Jenny, é ainda mais simples — o guia de compra informa que, nesses sites, a declaração alfandegária e o tipo de caixa são resolvidos automaticamente, então não há nada para configurar. Com outros vendedores, você mesmo cuida dessas escolhas. Essa é a diferença, e é por isso que comprar no site do próprio vendedor ou na loja dele no Weidian costuma ser a opção mais segura.
 
-## Le suivi va s’interrompre. C’est normal
+## O rastreamento vai parar. Isso é normal
 
-Voici ce qui fait paniquer la plupart des acheteurs : le suivi cesse de se mettre à jour.
+É isto que deixa a maioria dos compradores em pânico: o rastreamento para de atualizar.
 
-C’est normal, et non le signe d’un problème. D’après la [référence des vendeurs et des liens](/pt/links/info), « les informations de suivi peuvent disparaître une fois le colis parti de Chine et ne seront mises à jour que lorsqu’il arrivera aux douanes de votre pays ». Vous verrez donc le colis avancer, puis plus rien pendant un moment, avant qu’une nouvelle mise à jour apparaisse lorsqu’il passe le contrôle à l’importation. Une page de suivi qui ne bouge pas ne prouve pas que le colis a été saisi.
+Isso é esperado, não um desastre. Segundo a [página de vendedores e links](/pt/links/info), as informações de rastreamento podem desaparecer depois que o pacote sai da China e só são atualizadas quando ele chega à alfândega do seu país. Ou seja, você verá movimentação, depois nada por um tempo e, então, uma nova atualização quando o pacote entrar no processo de importação. Uma página de rastreamento parada não é prova de apreensão.
 
-Si le suivi reste muet beaucoup plus longtemps que prévu, demandez des nouvelles à votre vendeur au lieu de supposer le pire. Si le texte du suivi est en chinois, saisissez le numéro dans 17Track pour obtenir les mêmes informations en anglais.
+Se ela ficar parada por muito mais tempo do que o esperado, peça uma atualização ao vendedor em vez de presumir o pior. Se o texto do rastreamento estiver em chinês, cole o número no 17Track para ver as mesmas atualizações em inglês.
 
-## Les règles varient d’un pays à l’autre — et ceci n’est pas un avis juridique
+## As regras variam de país para país — e isto não é aconselhamento jurídico
 
-Les pratiques ne sont pas uniformes. Certains pays contrôlent à peine les petits envois à usage personnel ; d’autres procèdent à des vérifications plus strictes. La [FAQ du guide d’achat](/pt/ordering/how-to-buy) résume la situation juridique : les autorités ne poursuivent généralement pas les acheteurs de répliques pour leur usage personnel — les mesures d’application visent les fabricants et les vendeurs à grande échelle —, mais les répliques se situent dans une zone grise en matière de marques, et leur importation peut parfois entraîner des retards ou une saisie.
+A fiscalização não é uniforme. Alguns países mal olham para pequenas remessas pessoais; outros são rigorosos. As [perguntas frequentes do guia de compra](/pt/ordering/how-to-buy) resumem o quadro jurídico: comprar réplicas para uso pessoal geralmente não é o que as autoridades perseguem — o alvo são fabricantes e vendedores em larga escala —, mas as réplicas ficam em uma área cinzenta do direito de marcas, e importá-las pode, de vez em quando, significar atraso ou apreensão.
 
-La situation varie selon les pays et évolue au fil du temps ; ce texte ne constitue donc pas un avis juridique. Vérifiez les règles locales et considérez ces informations comme des pratiques observées par la communauté, pas comme une garantie.
+Esse quadro muda conforme o país e com o tempo, então nada aqui é aconselhamento jurídico. Consulte as regras locais e trate isto como prática da comunidade, não como garantia.
 
-## C’est à vous de choisir le niveau de risque que vous acceptez
+## Sua tolerância ao risco, sua decisão
 
-Tout ce qui précède se résume à un point essentiel : **c’est vous qui choisissez votre niveau de risque.** La recommandation de base de la communauté est simple : achetez auprès d’un vendeur de confiance, gardez la boîte neutre ou la double boîte, et laissez le vendeur prendre en charge la TVA. C’est l’option la moins risquée, et c’est celle que supposent les [sélections à moins de 50 $](/pt/articles/best-airpods-replicas-under-50).
+Tudo o que foi dito se resume a um ponto honesto: **você escolhe o seu risco.** A recomendação básica da comunidade é simples — compre de um vendedor confiável, fique com a caixa neutra ou dupla e deixe o vendedor cuidar do IVA. Esse é o caminho de baixo risco, e é o que as [opções por menos de $50](/pt/articles/best-airpods-replicas-under-50) pressupõem que você faça.
 
-Demander une boîte avec le logo Apple est le risque le plus facile à éviter, et y renoncer ne vous coûte rien, si ce n’est le carton de marque. Si vous la voulez quand même, libre à vous de faire ce choix — mais en connaissance de cause. Prêt à commander auprès d’un vendeur qui prend en charge la TVA de l’UE à l’avance ? Répondez à notre [quiz d’une minute](/pt/quiz) ou accédez directement aux meilleurs choix :
+Pedir uma caixa com o logo da Apple é o único risco fácil de eliminar por completo, e eliminá-lo só custa um papelão de marca. Se você a quer mesmo assim, a escolha é sua — só faça isso sabendo do risco. Tudo pronto para comprar de um vendedor que cuida do IVA da UE antecipadamente? Faça nosso [questionário de 1 minuto](/pt/quiz) ou vá direto às melhores opções:
 
-<span class="pick-buy">Pro 3 V7 Huilian (67–68 $) chez [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE (48 $) chez [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB (55–57 $) chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) na [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) na [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) na [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
-Guides associés sur les achats et les risques :
-- Besoin d’informations sur la sécurité du matériel ? Lisez [Les répliques d’AirPods sont-elles sûres ?](/pt/articles/are-airpods-replicas-safe).
-- Vous évaluez des options à moins de 50 $ ? Consultez [Les meilleures répliques d’AirPods à moins de 50 $](/pt/articles/best-airpods-replicas-under-50).
-- Vous cherchez un casque circum-auriculaire ? Lisez notre [guide des alternatives aux AirPods Max](/pt/articles/airpods-max-dupe).
-- Vous comparez des clones aux produits vendus en magasin ? Consultez [Répliques d’AirPods vs vrais AirPods](/pt/articles/airpods-replicas-vs-real).
+Guias relacionados sobre compra e risco:
+- Precisa de informações sobre a segurança do hardware? Leia [As réplicas de AirPods são seguras?](/pt/articles/are-airpods-replicas-safe).
+- Avaliando opções por menos de $50? Veja [Melhores réplicas de AirPods por menos de $50](/pt/articles/best-airpods-replicas-under-50).
+- Procura fones over-ear? Leia nosso [guia de imitações do AirPods Max](/pt/articles/airpods-max-dupe).
+- Comparando clones com originais? Veja [Réplicas de AirPods vs AirPods originais](/pt/articles/airpods-replicas-vs-real).
 
-::: details Ma réplique d’AirPods risque-t-elle d’être saisie par les douanes ?
-La plupart des colis arrivent à destination. Le principal facteur qui augmente les risques de blocage est l’expédition dans une boîte avec le logo Apple — c’est pourquoi les vendeurs privilégient une boîte neutre ou une double boîte / boîte de leurre. Commander auprès d’un [vendeur de confiance](/pt/links/info) avec un emballage standard réduit considérablement le risque. Il n’est jamais nul, et les pratiques varient selon les pays.
+::: details Minha réplica de AirPods vai ser apreendida na alfândega?
+A maioria dos pacotes chega. O que mais aumenta a chance de retenção é o envio em uma caixa com o logo da Apple — por isso os vendedores usam por padrão uma caixa neutra ou dupla/de disfarce. Compre de um [vendedor confiável](/pt/links/info) com a embalagem padrão, e o risco cai bastante. Ele nunca é zero, e a fiscalização varia de país para país.
 :::
 
-::: details Dois-je payer la TVA ou des taxes d’importation sur des répliques d’AirPods ?
-Si vous achetez auprès d’un vendeur de confiance en tant qu’acheteur européen, la TVA et les taxes sont prises en charge à l’avance. Vous ne devriez donc pas recevoir de facture à l’arrivée du colis dans l’UE. Les commandes passées sur des places de marché comme AliExpress sont différentes : vous gérez vous-même les déclarations et les frais. Consultez le [guide d’achat](/pt/ordering/how-to-buy).
+::: details Preciso pagar IVA ou imposto de importação sobre réplicas de AirPods?
+Se você compra de um vendedor confiável como comprador europeu, o IVA e os impostos são resolvidos antecipadamente, então você não deve receber nenhuma cobrança quando o pacote chegar à UE. Em marketplaces como o AliExpress é diferente: você mesmo cuida das declarações e das taxas. Veja [como comprar](/pt/ordering/how-to-buy).
 :::
 
-::: details Pourquoi le suivi n’a-t-il pas été mis à jour depuis plusieurs jours ?
-C’est normal. Le suivi s’interrompt souvent une fois le colis parti de Chine et ne reprend que lorsqu’il arrive aux douanes de votre pays. Consultez le numéro sur 17Track pour obtenir les mises à jour en anglais.
+::: details Por que meu rastreamento não é atualizado há dias?
+Isso é normal. O rastreamento muitas vezes para depois que o pacote sai da China e só volta a ser atualizado quando ele chega à alfândega do seu país. Confira o número no 17Track para ver as atualizações em inglês.
 :::
 
-::: details Dois-je demander une boîte avec le logo Apple ?
-Uniquement si vous acceptez le risque supplémentaire de saisie. Les écouteurs sont identiques dans les deux cas, et l’option « avec boîte Apple » peut augmenter les risques de saisie par les douanes sans garantie de remboursement. Si vous voulez un emballage de marque, choisissez la double boîte / boîte de leurre — consultez le [guide d’emballage](/pt/introduction/packaging).
+::: details Devo pedir uma caixa com o logo da Apple?
+Só se você aceitar o risco adicional de apreensão. Os fones são idênticos de qualquer forma, e a opção "com caixa da Apple" pode aumentar a chance de apreensão na alfândega, sem reembolso. Se você quer a embalagem de marca, escolha a caixa dupla/de disfarce — veja o [guia de embalagens](/pt/introduction/packaging).
 :::

@@ -1,6 +1,6 @@
 ---
-title: Køb AirPods 4- og AirPods 2-replikaer
-description: 'Betroede sælgerlinks og aktuelle priser på replikaer af AirPods 4 (V3 TB, V2 Huilian, V2 TB) og AirPods 2 (V3E) på hjemmesider, Weidian og Alibaba.'
+title: 'Køb AirPods 5-, 4- og 2-kopier: sælgerlinks'
+description: 'Betroede sælgerlinks og aktuelle priser på kopier af AirPods 5 (5.1 Huilian), AirPods 4 (V3 TB, V2 Huilian, V2 TB) og AirPods 2 (V3E) på hjemmesider, Weidian og Alibaba.'
 ---
 <!-- product-family -->
 

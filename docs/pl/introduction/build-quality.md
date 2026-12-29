@@ -18,7 +18,7 @@ Etui i słuchawki generalnie mają odpowiednią wagę. Większość modeli odpow
 ## Zawias
 
 Niektóre modele używają plastikowego zawiasu z metaliczną farbą, podczas gdy inne stosują prawdziwy metalowy zawias. Niektóre plastikowe zawiasy mogą sprawiać wrażenie tanich, skrzypieć, poruszać się i brakować solidności. Choć używalne, są zauważalne w porównaniu do oryginalnych AirPods. Metalowe zawiasy wydają się znacznie lepsze.
-Ważne jest, aby wiedzieć, że wszystkie repliki sprzedawane w AirReps mają metalowe zawiasy. Niektóre jednostki (takie jak Huilian i HR+) używają prawie doskonałej kopii zawiasu Apple. Na chwilę obecną HR+ ma jednak pewne problemy z wyrównaniem, więc różnica w cenie może nie być uzasadniona. Zobacz [porównanie wersji AirPods Pro 2](/pl/version-info/airpods-pro-2) po szczegółowe różnice między konstrukcjami TB, HR i Huilian.
+Warto wiedzieć, że wszystkie repliki od zaufanych sprzedawców AirReps mają metalowe zawiasy. Modele Huilian mają niemal idealną kopię zawiasu Apple, a modele TigerBuilder — solidny metalowy zawias i wytrzymalsze, bardziej odporne na pot białe etui. Różnice w wykonaniu między producentami opisują [porównanie wersji AirPods Pro 2](/pl/version-info/airpods-pro-2) i [porównanie wersji AirPods Pro 3](/pl/version-info/airpods-pro-3).
 
 ## Napis
 

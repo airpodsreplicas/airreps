@@ -8,7 +8,7 @@ description: 'Sammenlign kopiversioner af AirPods 2 efter chip, funktioner og ma
 Producenterne opdaterer ikke længere aktivt denne produktserie, da udviklingen er flyttet videre til nyere modeller. AirPods 2-kopier er stadig fremragende produkter og fortsat populære valg. Hvis du leder efter de nyeste funktioner og forbedringer, kan du overveje at se nærmere på [AirPods 3](/da/version-info/airpods-3) eller [AirPods 4](/da/version-info/airpods-4).
 :::
 
-**Kort dom:** **V3E (Airoha 1562E)** er den eneste AirPods Gen 2-kopi, der stadig produceres aktivt — med tilslutning til to enheder, tilpasning af EQ i [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder), pålidelig batteritid på 5–6 timer og solid understøttelse af iOS 27 til en uovertruffen budgetpris. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) tilbyder nu **Eksperimentel Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods-lyde & navn**-builds (rettelse af standardnavnet `"AirPods"`), sammen med 1-kliks officielle FlyCC OTA-opdateringer (ingen Android påkrævet), til Classic Gen 2 V3E (`S235`). Se [købslinks til AirPods 2](/da/links/airpods-2).
+**Kort dom:** **V3E (Airoha 1562E)** er den eneste AirPods Gen 2-kopi, der stadig produceres aktivt — med tilslutning til to enheder, tilpasning af EQ i [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/da/useful-apps#tigerbuilder), pålidelig batteritid på 5–6 timer og solid understøttelse af iOS 27 til en uovertruffen budgetpris. **[AirReps Studio](https://studio.airpodsreplicas.com)** tilbyder nu **Eksperimentel Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods-lyde & navn**-builds (rettelse af standardnavnet `"AirPods"`), sammen med 1-kliks officielle FlyCC OTA-opdateringer (ingen Android påkrævet), til Classic Gen 2 V3E (`S235`). Se [købslinks til AirPods 2](/da/links/airpods-2).
 
 <span class="pick-buy">Køb V3E hos [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -16,7 +16,7 @@ Producenterne opdaterer ikke længere aktivt denne produktserie, da udviklingen 
 Alle Gen 2-modeller har: klassisk pasform med den lange stilk, trykstyring (dobbelttryk for at afspille/sætte på pause/skifte nummer), optisk registrering i øret, Lightning-opladning og understøttelse af iOS 27 med pop op-vindue på siden Om. Bemærk, at Gen 2-øretelefoner ikke har ANC eller Spatial Audio.
 :::
 
-Priser fra sælgerne den 26. november 2026; se [købslinksene](/da/links/airpods-2) for aktuelle priser. Klik på et versionsnavn for at læse anmeldelser fra fællesskabet.
+Priser fra sælgerne den 29. december 2026; se [købslinksene](/da/links/airpods-2) for aktuelle priser. Klik på et versionsnavn for at læse anmeldelser fra fællesskabet.
 
 <div class="compare-table">
 

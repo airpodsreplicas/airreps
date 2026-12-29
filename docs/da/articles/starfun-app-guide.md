@@ -1,13 +1,13 @@
 ---
 title: 'StarFun-appguide: Huilian AirPods-replikaer'
 description: 'Download StarFun til Android og iOS: understøttede Huilian AirPods-replikaer (V7, V6, V5.4, V5.3, AirPods 4 V2), tilpasset EQ, sikre firmwareopdateringer og rettelser.'
-category: Brug af dine replikaer
+category: Brug af dine kopier
 order: 20
 ---
 # StarFun APK-guide: EQ og firmware til Huilian-replikaer af AirPods
 
 ::: tip Prøv AirReps Studio — direkte i browseren uden installation
-Konfigurer dine **Huilian**-replikaer direkte i **Chrome eller Edge** på computeren med **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) — fuld StarFun-paritet over LFSR-håndtryk inkl. 10-bånds live-EQ + **SLEQ v2 flashlagring/læsning** (bevares efter genstart), 3×3 hørehjælp + opdelte L/R-skydere, Tilpasset lydstyrke, Reduktion af høje lyde, kontekstafhængig stang-remapper, live opladningsringe, Sound Check Lab og **eksperimentel `.up` OTA-flashing til Huilian** (samt fuld TigerBuilder- og HR-paritet) uden at installere apps. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
+Konfigurer dine **Huilian**-replikaer direkte i **Chrome eller Edge** på computeren med **[AirReps Studio](https://studio.airpodsreplicas.com)** — fuld StarFun-paritet over LFSR-håndtryk inkl. 10-bånds live-EQ + **SLEQ v2 flashlagring/læsning** (bevares efter genstart), 3×3 hørehjælp + opdelte L/R-skydere, Tilpasset lydstyrke, Reduktion af høje lyde, kontekstafhængig stang-remapper, live opladningsringe, Sound Check Lab og **eksperimentel `.up` OTA-flashing til Huilian** (samt fuld TigerBuilder- og HR-paritet) uden at installere apps. **[Åbn AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 StarFun er ledsagerappen til AirPods-replikaer med **Huilian**-chipsæt (247, 277, 377 og 377H3). Den gør for Huilian-modeller, hvad [FlyCC](/da/articles/flycc-app-guide) gør for Airoha- og TigerBuilder-modeller: Du kan bruge den til at justere EQ og opdatere firmwaren. Hvis du ejer en Huilian-replika som AirPods Pro 3 V7 Huilian eller Pro 2 V5.4, er StarFun appen, du skal installere.
@@ -28,7 +28,7 @@ Dette er de versioner i guiden, hvis versionsoversigter angiver StarFun som appe
 
 Tabellen for AirPods 3 angiver også StarFun til V1.2 (Huilian A10), men de betroede sælgere har i øjeblikket ingen AirPods 3 på listen.
 
-Disse fem er også guidens iCloud Connect-modeller. iCloud Connect findes kun på replikaer med Huilian, så hvis du købte et par for at skifte mellem dine Apple-enheder, er StarFun appen for dig. Sammenlign versionerne på versionssiderne for [Pro](/da/version-info/pro) og [AirPods](/da/version-info/airpods).
+Disse fem er også guidens modeller med iCloud Connect direkte ud af æsken, så hvis du købte et par for at skifte mellem dine Apple-enheder, er StarFun appen for dig. På TigerBuilder får Pro 3 V7 TB og Pro 2 V5.3 TB i stedet iCloud Connect gennem `ULTRA`-firmwaren i [AirReps Studio](https://studio.airpodsreplicas.com). Sammenlign versionerne på versionssiderne for [Pro](/da/version-info/pro) og [AirPods](/da/version-info/airpods).
 
 ## Hent StarFun til Android eller iOS
 

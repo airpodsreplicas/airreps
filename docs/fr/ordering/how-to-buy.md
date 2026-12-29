@@ -5,7 +5,7 @@ faq:
   - q: Quelles méthodes de paiement les vendeurs fiables acceptent-ils ?
     a: 'Les vendeurs fiables acceptent les cartes de crédit, Alipay, Revolut, Wise et Bitcoin. Tous les vendeurs ont des boutiques Weidian accessibles via des agents comme ZentBuy. PayPal est parfois disponible chez Earhive et HiCity, et l''agent ZentBuy l''accepte également.'
   - q: Pourquoi suis-je redirigé vers un site crypto lorsque je paie par carte de crédit ?
-    a: 'Les vendeurs fiables utilisent une passerelle de paiement crypto sécurisée pour traiter les paiements par carte de crédit. Votre carte achète des crypto-monnaies, ce qui complète la commande. Vous préférez un paiement classique ? Commandez via ZentBuy — un agent qui accepte PayPal et les cartes de crédit/débit internationales. HiCity accepte aussi Visa et Mastercard directement, sur une page de carte classique, sans étape crypto.'
+    a: 'Les vendeurs fiables utilisent une passerelle de paiement crypto sécurisée pour traiter les paiements par carte de crédit. Votre carte achète des crypto-monnaies, ce qui complète la commande. Vous préférez un paiement classique ? Commandez via ZentBuy — un agent qui accepte PayPal et les cartes de crédit/débit internationales. Jenny accepte aussi Visa, Mastercard, Apple Pay et Google Pay directement, sur une page de carte classique, sans étape crypto.'
   - q: Remarque sur les liens Alibaba et l'emballage
     a: Apple réprime les liens vers des répliques sur AliExpress et Alibaba. Les commandes via Alibaba sont toujours livrées dans un emballage neutre (pas de boîte avec le logo Apple). Les sites directs des vendeurs et les boutiques Weidian offrent plus d'options d'emballage.
 ---
@@ -26,6 +26,13 @@ Commander est simple : choisissez le produit que vous voulez et passez à la cai
 ::: tip Délai de validation Wise
 Les paiements via Wise nécessitent une vérification manuelle par le vendeur, ce qui peut prendre jusqu'à 24 heures avant que votre commande ne soit traitée.
 :::
+
+## Avant de payer : boîte, sans KYC et TVA dans l’UE
+
+- **Choix de la boîte et risque douanier :** choisissez une boîte **sans logo** ou une **double boîte/boîte de camouflage** plutôt qu’une simple boîte Apple avec logo. L’option « avec boîte Apple » augmente le risque de saisie du colis à la douane et, dans ce cas, vous ne serez peut-être pas remboursé. Si vous choisissez la boîte Apple sur le site d’un vendeur de confiance, il l’expédie dans un carton extérieur neutre ; les commandes passées sur Alibaba sont toujours expédiées dans une boîte neutre sans logo. Consultez les photos dans le [guide de l’emballage](/fr/introduction/packaging).
+- **Paiement sans KYC :** les passerelles de carte bancaire directes demandent parfois une vérification d’identité (KYC). Pour éviter le KYC, payez avec [Alipay](#paying-with-alipay).
+- **Paiement classique par PayPal ou carte :** si vous préférez ne pas passer par la passerelle crypto des vendeurs, commandez via [ZentBuy](/fr/ordering/zentbuy), qui accepte PayPal et les cartes de crédit/débit internationales. Jenny accepte aussi Visa, Mastercard, Apple Pay et Google Pay directement, sur une page de carte classique, sans étape crypto.
+- **TVA de l’UE et déclarations en douane :** nos vendeurs de confiance prennent en charge à l’avance la TVA et les taxes pour les acheteurs européens ; vous n’aurez donc pas de TVA à payer à l’arrivée du colis dans l’UE. Sur les sites des vendeurs comme HiCity et Jenny, la déclaration en douane et l’emballage de camouflage sont gérés automatiquement. Pour tout savoir, lisez [Douane et TVA sur les répliques d’AirPods](/fr/articles/airpods-replica-customs-and-vat).
 
 <span id="paying-with-alipay"></span>
 
@@ -48,7 +55,7 @@ Les vendeurs de confiance acceptent plusieurs moyens de paiement, notamment les 
 ::: details Pourquoi suis-je redirigé vers un site crypto lorsque je paie par carte de crédit ?
 Les vendeurs de confiance utilisent une passerelle de paiement crypto sécurisée pour traiter les paiements par carte bancaire. Votre carte est utilisée pour acheter des cryptos, qui servent ensuite à finaliser votre commande de manière sûre et efficace.
 
-**HiCity** accepte aussi **Visa et Mastercard** directement : son option **Visa / Mastercard** au paiement ouvre une page de carte classique, sans étape crypto.
+**Jenny** accepte aussi les cartes directement : son option **Card, Apple & Google Pay** au paiement ouvre une page de carte classique (Visa, Mastercard, Apple Pay ou Google Pay), sans étape crypto.
 
 **Remarque : certains processeurs de paiement peuvent occasionnellement demander une vérification d'identité (KYC) pour se conformer aux régulations locales, bien que cela ne soit pas toujours requis.**
 

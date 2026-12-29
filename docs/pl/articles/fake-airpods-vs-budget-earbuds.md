@@ -8,7 +8,7 @@ order: 10
 
 Większość pytań „czy kupić podróbki AirPods?” rozpatruje je w porównaniu z oryginalnymi AirPods, ale w rzeczywistości ludzie nie stają przed takim wyborem. Jeśli szukasz czegoś w niższej cenie, naprawdę wybierasz między repliką a legalnym produktem budżetowej marki — Anker Soundcore, EarFun, JLab i wieloma markami własnymi z tego segmentu. Oba rozwiązania kosztują podobnie, a to właśnie o takie porównanie społeczność pyta częściej niż o jakiekolwiek inne.
 
-> **Krótka odpowiedź:** Wybierz legalne budżetowe słuchawki (np. Anker Soundcore lub EarFun), jeśli priorytetem są dla Ciebie oficjalna gwarancja, natywne aplikacje producenta i brak ryzyka celnego. Wybierz repliki AirPods z najwyższej półki (np. Pro 3 V7 Huilian za 67–68 USD, Pro 3 SE za 48 USD lub Pro 2 V5.3 TB za 55–57 USD), jeśli zależy Ci przede wszystkim na obsłudze znanej z iOS — błyskawicznych wyskakujących okienkach parowania, ergonomii pałąków Apple, regulacji głośności przesunięciem palca i skutecznej redukcji szumów ANC na poziomie ok. 35–42 dB.
+> **Krótka odpowiedź:** Wybierz legalne budżetowe słuchawki (np. Anker Soundcore lub EarFun), jeśli priorytetem są dla Ciebie oficjalna gwarancja, natywne aplikacje producenta i brak ryzyka celnego. Wybierz repliki AirPods z najwyższej półki (np. Pro 3 V7 Huilian za $67–68, Pro 3 SE za $48 lub Pro 2 V5.3 TB za $55–57), jeśli zależy Ci przede wszystkim na obsłudze znanej z iOS — błyskawicznych wyskakujących okienkach parowania, ergonomii pałąków Apple, regulacji głośności przesunięciem palca i skutecznej redukcji szumów ANC na poziomie ok. 35–42 dB.
 
 Oto więc uczciwe zestawienie.
 
@@ -22,7 +22,7 @@ Repliki istnieją po to, by odtwarzać wrażenia znane z AirPods, a nie tylko od
 - **Dźwięk przestrzenny** w wielu modelach, a w nowszych wersjach Pro 2 także dźwięk adaptacyjny i wykrywanie rozmów. Warto zauważyć, że w obecnym flagowym modelu Pro 2 brakuje konkretnie *idealnego* dźwięku przestrzennego.
 - **Brzmienie**, które społeczność ocenia na około 8–9/10 w porównaniu z oryginałem w przypadku najlepszych wersji; chipset i partia mają większe znaczenie niż sama etykieta.
 
-Typowe ceny u [zaufanych sprzedawców](/pl/links/info) wahają się od około 26 do 127 USD w całej ofercie, a flagowe wersje Pro kosztują około 48–68 USD. Więcej informacji o tym, co zawiera każda wersja, znajdziesz na stronie [informacje o wersjach](/pl/version-info/general), a strona [jakość dźwięku](/pl/introduction/sound-quality) szerzej omawia kwestie audio.
+Typowe ceny u [zaufanych sprzedawców](/pl/links/info) wahają się od około $26 do $127 w całej ofercie, a flagowe wersje Pro kosztują około $48–68. Więcej informacji o tym, co zawiera każda wersja, znajdziesz na stronie [informacje o wersjach](/pl/version-info/general), a strona [jakość dźwięku](/pl/introduction/sound-quality) szerzej omawia kwestie audio.
 
 ## Co zamiast tego oferuje budżetowa marka
 
@@ -37,7 +37,7 @@ To nic ekscytującego, ale właśnie tego zaczyna brakować po sześciu miesiąc
 
 ## Pod jakim względem oba rozwiązania są naprawdę takie same
 
-W najniższym segmencie cenowym kosztują tyle samo. Najtańsza replika, którą społeczność poleca, czyli [AirPods 2 V3E](/pl/version-info/airpods-2) za około 26 USD, mieści się w tym samym przedziale cenowym co budżetowe słuchawki. W obu przypadkach są to małe, produkowane masowo urządzenia elektroniczne o podobnej przewidywanej żywotności, które w końcu trzeba będzie wymienić, gdy zużyją się baterie.
+W najniższym segmencie cenowym kosztują tyle samo. Najtańsza replika, którą społeczność poleca, czyli [AirPods 2 V3E](/pl/version-info/airpods-2) za około $26, mieści się w tym samym przedziale cenowym co budżetowe słuchawki. W obu przypadkach są to małe, produkowane masowo urządzenia elektroniczne o podobnej przewidywanej żywotności, które w końcu trzeba będzie wymienić, gdy zużyją się baterie.
 
 Różnica nie dotyczy ceny, lecz tego, *co za nią kupujesz*: wrażenia znane z AirPods albo zabezpieczenie na wypadek problemów.
 
@@ -59,7 +59,7 @@ Warto też jasno wspomnieć o praktycznej kwestii: importowanie produktów łudz
 Jeśli skłaniasz się ku replice, rozwiąż [quiz](/pl/quiz), aby otrzymać spersonalizowaną rekomendację, a następnie sprawdź stronę [informacje o wersjach](/pl/version-info/general), by dowiedzieć się, co rzeczywiście zawiera każda z nich. Jeśli porównujesz je również z oryginalnymi AirPods, nasze [porównanie replik z oryginałami](/pl/articles/airpods-replicas-vs-real) omawia tę kwestię osobno.
 
 Powiązane poradniki zakupowe:
-- Szukasz replik w cenie poniżej 50 USD? Zobacz [Najlepsze repliki AirPods poniżej 50 USD](/pl/articles/best-airpods-replicas-under-50).
+- Szukasz replik w cenie poniżej $50? Zobacz [Najlepsze repliki AirPods poniżej $50](/pl/articles/best-airpods-replicas-under-50).
 - Zastanawiasz się nad ryzykiem celnym i VAT w UE? Przeczytaj [Repliki AirPods a cło i VAT](/pl/articles/airpods-replica-customs-and-vat).
 - Martwisz się o bezpieczeństwo i żywotność baterii? Sprawdź [Czy repliki AirPods są bezpieczne?](/pl/articles/are-airpods-replicas-safe).
 - Obawiasz się, że ktoś rozpozna podróbki? Zobacz [Czy ludzie zauważą, że Twoje AirPods są podróbkami?](/pl/articles/can-people-tell-airpods-are-fake).

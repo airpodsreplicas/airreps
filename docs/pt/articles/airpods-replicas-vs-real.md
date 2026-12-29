@@ -1,67 +1,67 @@
 ---
-title: 'AirPods Replica vs AirPods Originais: Guia Honesto'
-description: 'AirPods replica vs originais comparados com honestidade: ANC, som, janela pop-up do iOS, conexão ao iCloud, ausência da rede Buscar, preços de 2026 (US$ 26–US$ 127) e quem compra cada um.'
+title: 'Réplicas de AirPods vs AirPods originais: guia honesto'
+description: 'Réplicas e AirPods originais comparados com honestidade: ANC, som, pop-up do iOS, iCloud Connect, ausência da rede Buscar, preços de 2026 ($26–127) e quem deve comprar cada um.'
 category: Comparação
 order: 3
 ---
-# Réplicas de AirPods vs AirPods originales: una comparación sincera
+# Réplicas de AirPods vs AirPods originais: uma comparação honesta
 
-Las réplicas han llegado a un punto en el que la pregunta sincera ya no es «¿funcionan?», sino «¿qué partes de la experiencia copian y cuáles no?». Esta es la respuesta directa, función por función, de una comunidad que compra y prueba ambos a diario.
+As réplicas chegaram a um ponto em que a pergunta honesta não é mais "elas funcionam?", e sim "quais partes da experiência elas copiam e quais não conseguem copiar?". Esta é a resposta direta, recurso por recurso, de uma comunidade que compra e testa os dois todos os dias.
 
-> **Respuesta rápida:** Las réplicas de AirPods de gama alta (como los Pro 3 V7 Huilian por $67–68, los Pro 3 SE por $48 o los Pro 2 V5.3 TB por $55–57) ofrecen aproximadamente el 85–90 % de la experiencia de unos AirPods originales por una fracción del precio de venta al público ($249). Igualan a Apple en dimensiones exteriores, ventanas emergentes de emparejamiento instantáneo en iOS, gestos táctiles y deslizamientos, y una potente cancelación activa de ruido (ANC) de aproximadamente 35–42 dB, con iCloud Connect en los modelos Huilian. Los sacrificios permanentes son la ausencia de la red Buscar de Apple y del servicio de garantía oficial de Apple Store.
+> **Resposta rápida:** As melhores réplicas de AirPods (como o Pro 3 V7 Huilian por $67–68, o Pro 3 SE por $48 ou o Pro 2 V5.3 TB por $55–57) entregam ~85–90% da experiência dos AirPods autênticos por uma fração do preço de varejo ($249). Elas igualam a Apple nas dimensões externas, no pop-up instantâneo de emparelhamento do iOS, nos gestos de toque e deslize e em um ANC forte de ~35–42 dB, com iCloud Connect nos modelos Huilian. As limitações permanentes são a ausência da rede Buscar da Apple e da garantia oficial da Apple Store.
 
-## La diferencia de precio
+## A diferença de preço
 
-Los AirPods originales cuestan a partir de unos $150 y los modelos Pro cuestan bastante más. Las réplicas de [vendedores de confianza](/pt/links/info) cubren la misma gama desde unos $26 (AirPods 2) hasta $127 (AirPods Max V3 TB), y las versiones Pro insignia rondan los $48–68. En una sola frase, esa es toda la propuesta: una vida útil de 3–4 años por una fracción del precio, siempre que aceptes las diferencias que se indican a continuación.
+Os AirPods genuínos custam a partir de cerca de $150, e os modelos Pro ficam bem acima disso. As réplicas de [vendedores confiáveis](/pt/links/info) cobrem a mesma linha por cerca de $26 (AirPods 2) até $127 (AirPods Max V3 TB), com as versões Pro topo de linha em torno de $48–68. A proposta cabe em uma frase: 3–4 anos de vida útil por uma fração do preço, desde que você aceite as limitações listadas abaixo.
 
-## Lo que las réplicas hacen bien
+## O que as réplicas fazem bem
 
-- **ANC y modo de sonido ambiente.** En las versiones actuales, la cancelación de ruido se acerca a la de los originales; se dice que la réplica de los Pro de primera generación ya es «bastante parecida» a una copia 1:1, y los chips más recientes siguen mejorando. Nuestro [artículo explicativo sobre ANC](/pt/introduction/anc-explained) explica cómo funciona.
-- **La experiencia con iOS.** La ventana emergente de emparejamiento aparece casi al instante; en ocasiones, más rápido que con unos AirPods originales. Cambiar el nombre, ver la ubicación GPS y configurar los controles táctiles funciona todo en el iPhone.
-- **Sonido.** La calidad del chipset influye más que la etiqueta de «réplica». Las versiones superiores son realmente parecidas; nuestra página sobre [calidad de sonido](/pt/introduction/sound-quality) lo explica en detalle, y las [apps de firmware](/pt/useful-apps) de la comunidad permiten ajustar el ecualizador.
-- **El uso diario.** El alcance (unos 10 metros), la latencia (a veces *mejor* que la de los originales), la calidad de construcción y la [duración de la batería](/pt/introduction/battery-life) se sitúan al nivel de los originales o muy cerca en las versiones actuales.
+- **ANC e transparência.** Nas versões atuais, o cancelamento de ruído chega perto do original — a réplica do Pro de primeira geração já é descrita como "bem próxima" de 1:1, e os chips mais novos continuam melhorando. Nossa [explicação do ANC](/pt/introduction/anc-explained) mostra como funciona.
+- **A experiência no iOS.** O pop-up de emparelhamento aparece quase na hora — às vezes, mais rápido do que nos AirPods genuínos. A mudança de nome, a exibição de GPS e os controles por toque configuráveis funcionam no iPhone.
+- **Som.** A qualidade do chipset pesa mais do que o rótulo de "réplica". As versões mais altas chegam realmente perto; nossa página de [qualidade de som](/pt/introduction/sound-quality) explica em detalhes, e os [aplicativos de firmware](/pt/useful-apps) da comunidade ainda permitem ajustar o EQ.
+- **Uso no dia a dia.** O alcance (~10 metros), a latência (às vezes *melhor* que a do original), a qualidade de construção e a [duração da bateria](/pt/introduction/battery-life) estão no nível do original ou perto dele nas versões atuais.
 
-## Lo que las réplicas realmente no pueden hacer
+## O que as réplicas realmente não conseguem fazer
 
-- **La red Buscar.** Ninguna réplica ofrece esta función, sea cual sea su precio. Si para ti es importante rastrear unos auriculares perdidos mediante la red de Apple, compra unos AirPods originales; consulta [¿Funcionan los AirPods falsos con Buscar?](/pt/articles/do-fake-airpods-work-with-find-my).
-- **Audio espacial perfecto.** Al actual modelo Pro 2 insignia le falta específicamente el Audio espacial *perfecto*: funciona, pero no es idéntico al de los productos de venta al público.
-- **Integración completa con el ecosistema.** Solo los modelos basados en Huilian permiten cambiar entre varios dispositivos mediante iCloud Connect, y únicamente entre dispositivos Apple. La réplica de los AirPods Max también prescinde de la conexión multidispositivo y de algunos refinamientos en ANC y modo de sonido ambiente que sí tiene el modelo de venta al público.
-- **Garantía y firmware de Apple.** Las réplicas no reciben actualizaciones de firmware ni asistencia técnica de Apple. Las actualizaciones llegan mediante [apps](/pt/useful-apps) de la comunidad; la asistencia, a través del vendedor y de la comunidad.
+- **Rede Buscar.** É o único recurso que nenhuma réplica tem, a preço nenhum. Se localizar fones perdidos pela rede da Apple é importante para você, compre AirPods genuínos — veja [AirPods falsos funcionam com o Buscar?](/pt/articles/do-fake-airpods-work-with-find-my).
+- **Áudio Espacial perfeito.** O que falta ao atual Pro 2 topo de linha é especificamente o Áudio Espacial *perfeito* — ele funciona, só não é idêntico ao do original.
+- **Alternância completa no ecossistema.** A alternância entre aparelhos da Apple via iCloud Connect funciona de fábrica apenas nos modelos baseados em Huilian; o Pro 3 V7 TB e o Pro 2 V5.3 TB precisam antes do firmware `ULTRA` do [AirReps Studio](https://studio.airpodsreplicas.com). As réplicas do AirPods Max não têm esse recurso, conectam-se a um dispositivo (V3P) ou a dois (V3 TB) e ficam um pouco abaixo do original no ANC e na transparência.
+- **Garantia e firmware da Apple.** As réplicas não recebem atualizações de firmware nem assistência da Apple. As atualizações vêm dos [aplicativos](/pt/useful-apps) da comunidade; o suporte vem do vendedor e da comunidade.
 
-## El detalle que nadie menciona: la calidad de cada versión
+## O detalhe que ninguém menciona: a qualidade da versão
 
-«Réplicas vs. originales» no es el criterio adecuado para entender la mayor diferencia en el mundo de las réplicas: la diferencia está entre *versiones*. Unos [Pro 3](/pt/version-info/airpods-pro-3) V7 y una copia genérica sin marca de un sitio de compraventa son ambos «AirPods falsos», pero no se parecen en absoluto como productos. La comunidad creó los números de versión precisamente porque las descripciones de los vendedores no son fiables: las fotos de los chips y palabras de moda como «Superpods» no te dicen nada. Antes de comprar, compara las versiones en la página de [información sobre versiones](/pt/version-info/general).
+"Réplica vs original" é o ângulo errado para a maior diferença no mundo das réplicas — o que conta é *versão vs versão*. Um [Pro 3](/pt/version-info/airpods-pro-3) V7 e um clone sem marca de marketplace são ambos "AirPods falsos", mas não são nem de longe o mesmo produto. A comunidade criou os números de versão justamente porque os anúncios dos vendedores não são confiáveis: fotos de chips e palavras da moda como "Superpods" não dizem nada. Compare as versões na página de [informações de versão](/pt/version-info/general) antes de comprar qualquer coisa.
 
-## Entonces, ¿cuáles deberías comprar?
+## Então, qual comprar?
 
-**Compra unos originales si:** dependes de Buscar, quieres la garantía de Apple y un buen valor de reventa, o estás tan integrado en el ecosistema de Apple que cambiar de dispositivo de forma imperfecta te molestaría a diario.
+**Compre os originais se:** você depende do Buscar, quer a garantia da Apple e valor de revenda, ou está tão imerso no ecossistema da Apple que uma alternância imperfeita entre dispositivos incomodaria todos os dias.
 
-**Compra una réplica si:** el precio es el principal obstáculo, sueles maltratar los auriculares (gimnasio, viajes, desplazamientos), quieres un segundo par para lugares a los que nunca llevarías unos auriculares de $250, o tienes curiosidad y quieres probar antes de gastar el precio de venta al público.
+**Compre uma réplica se:** o preço é o principal obstáculo, você não poupa seus fones (academia, viagens, transporte), quer um segundo par para lugares aonde nunca levaria fones de $250, ou está curioso e quer experimentar antes de gastar o valor de varejo.
 
-Si te decides por una réplica: responde el [cuestionario](/pt/quiz) para encontrar una recomendación personalizada, lee [cómo comprar](/pt/ordering/how-to-buy) para evitar estafas y compra a un [vendedor verificado](/pt/links/info): importa más la versión que recibes que el precio que pagas. Y si estás evaluando un par que ya tienes (o vas a comprar de segunda mano), nuestra guía sobre [cómo saber si unos AirPods son falsos](/pt/articles/how-to-spot-fake-airpods) explica las comprobaciones que permiten detectar las copias.
+Se você decidir pela réplica: faça o [questionário](/pt/quiz) para receber uma recomendação personalizada, leia [como comprar](/pt/ordering/how-to-buy) para evitar as armadilhas dos golpes e compre de um [vendedor verificado](/pt/links/info) — a versão que você realmente recebe importa mais do que o preço que você paga. E, se você está avaliando um par que já tem (ou comprando usado), nosso guia sobre [como saber se os AirPods são falsos](/pt/articles/how-to-spot-fake-airpods) mostra as verificações que identificam clones.
 
-<span class="pick-buy">Pro 3 V7 Huilian ($67–68) en [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) en [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) en [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) na [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) na [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) na [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
-Guías comparativas relacionadas:
-- ¿Tienes un presupuesto ajustado? Consulta [Las mejores réplicas de AirPods por menos de $50](/pt/articles/best-airpods-replicas-under-50).
-- ¿Estás considerando alternativas originales más económicas? Lee [AirPods falsos vs. auriculares económicos](/pt/articles/fake-airpods-vs-budget-earbuds).
-- ¿Te preguntas si las copias son seguras? Consulta [¿Son seguras las réplicas de AirPods?](/pt/articles/are-airpods-replicas-safe).
-- ¿Te interesan los auriculares circumaurales? Lee nuestra [guía de réplicas de AirPods Max](/pt/articles/airpods-max-dupe).
+Guias comparativos relacionados:
+- Orçamento apertado? Veja [Melhores réplicas de AirPods por menos de $50](/pt/articles/best-airpods-replicas-under-50).
+- Pensando em alternativas legítimas do varejo? Leia [AirPods falsos vs fones econômicos](/pt/articles/fake-airpods-vs-budget-earbuds).
+- Quer saber se os clones são seguros? Veja [As réplicas de AirPods são seguras?](/pt/articles/are-airpods-replicas-safe).
+- Interesse em fones over-ear? Leia nosso [guia de imitações do AirPods Max](/pt/articles/airpods-max-dupe).
 
-## Preguntas frecuentes
+## Perguntas frequentes
 
-::: details ¿Valen la pena las réplicas de AirPods?
-Para la mayoría de las personas, sí. Cuestan una fracción del precio de venta al público y ofrecen ANC, audio espacial y la ventana emergente de iOS. La principal diferencia permanente es la ausencia de la red Buscar. Con buenos cuidados, una réplica de calidad dura entre 3 y 4 años, lo que hace que las cuentas cuadren.
+::: details Vale a pena comprar réplicas de AirPods?
+Para a maioria das pessoas, sim. Elas custam uma fração do preço de varejo e oferecem ANC, áudio espacial e o pop-up do iOS. A principal limitação permanente é a rede Buscar. Com bons cuidados, uma réplica de qualidade dura 3–4 anos, e é isso que faz a conta fechar.
 :::
 
-::: details ¿La gente puede darse cuenta de que mis AirPods son falsos?
-Por lo general, no por su aspecto o tacto si son de las versiones superiores; precisamente por eso funcionan las estafas de segunda mano. Las señales que delatan las copias (números de serie que no coinciden, ausencia de Buscar y apps de detección de chips) solo se pueden comprobar cuando tienes el dispositivo en la mano.
+::: details Dá para perceber que meus AirPods são falsos?
+Nas versões mais altas, normalmente não pelo visual nem pelo toque — é exatamente por isso que os golpes com usados funcionam. Os sinais que denunciam um clone (número de série que não bate, ausência do Buscar, aplicativos de detecção de chip) só podem ser verificados com o aparelho em mãos.
 :::
 
-::: details ¿Las réplicas de AirPods duran tanto como los originales?
-Su duración es similar —unos 3–4 años con buenos cuidados— porque la degradación de la batería funciona de la misma manera. La diferencia es que no hay un Apple Store donde cambiar una batería agotada al final.
+::: details As réplicas de AirPods duram tanto quanto os originais?
+A durabilidade é parecida — cerca de 3–4 anos com bons cuidados — porque as baterias se desgastam da mesma forma. A diferença é que, no fim, não há uma Apple Store para trocar a bateria.
 :::
 
-::: details ¿Es ilegal comprar réplicas de AirPods?
-Comprar réplicas para uso personal se encuentra en una zona gris que varía según el país; venderlas como originales es un fraude en todas partes. El riesgo práctico para los compradores está en la aduana: los paquetes con cajas de marca Apple se incautan con más frecuencia, por lo que los vendedores suelen usar embalajes sin marca; consulta nuestra [guía de embalaje](/pt/introduction/packaging).
+::: details É ilegal comprar réplicas de AirPods?
+Comprar réplicas para uso pessoal é uma área cinzenta que varia de país para país; vendê-las como originais é fraude em qualquer lugar. O risco prático para quem compra é a alfândega: pacotes com caixas da marca Apple são apreendidos com mais frequência, por isso os vendedores usam embalagens sem marca por padrão — veja nosso [guia de embalagens](/pt/introduction/packaging).
 :::

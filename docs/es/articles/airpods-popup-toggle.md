@@ -1,14 +1,14 @@
 ---
 title: "Activar o desactivar la ventana emergente de iOS o cambiar el número de serie"
 description: "La ventana emergente de emparejamiento de iOS es un indicador de firmware en los Pro 3 V7 TB. Restaura ambos en un clic con AirReps Studio (o flashea firmware ULTRA), o usa FlyCC / la herramienta CLI."
-category: "Usar tus réplicas"
+category: Usar tus réplicas
 order: 18
 ---
 
 # Activar o desactivar la ventana emergente de iOS (o cambiar el número de serie)
 
 ::: tip La opción más sencilla: usa AirReps Studio en Chrome o Edge
-No necesitas un teléfono Android ni comandos de terminal: **[AirReps Studio](https://studio.airpodsreplicas.com)** restaura tanto la ventana emergente de iOS como el número de serie en un solo clic directamente desde Chrome o Edge en tu ordenador — e incluye el firmware comunitario **`V310.1.865.10.ULTRA`** (traducción en directo, sonidos de AirPods Pro de 48 kHz y ventana emergente restaurada) además de paridad completa `v1.1.0` con FlyCC, StarFun y BullSuper. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+No necesitas un teléfono Android ni comandos de terminal: **[AirReps Studio](https://studio.airpodsreplicas.com)** restaura tanto la ventana emergente de iOS como el número de serie en un solo clic directamente desde Chrome o Edge en tu ordenador — e incluye el firmware comunitario **`V310.1.865.10.ULTRA`** (traducción en directo, sonidos de AirPods Pro de 48 kHz y ventana emergente restaurada) además de paridad completa con FlyCC, StarFun y BullSuper. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 La animación emergente «AirPods conectados» en iPhone es real en la mayoría de las réplicas, pero no es del gusto de todo el mundo. Algunas personas prefieren quitarla (llama la atención o aparece constantemente en un dispositivo donde no la quieren). Otras la perdieron tras una actualización de firmware con FlyCC, recibieron un par sin ella o se quedaron sin ella porque el dueño anterior la desactivó y no saben cómo recuperarla. La buena noticia: **es solo un ajuste de firmware que puedes cambiar**, y funciona en ambos sentidos.

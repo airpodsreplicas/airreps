@@ -4,7 +4,7 @@ description: 'Beherrsche AirPods-Qualitätskontrolle & Echtheitsprüfung. Erkenn
 ---
 # QC & LC
 
-Welcome! Wenn du hier bist, willst du wahrscheinlich deine Replica AirPods überprüfen oder erwägst, echte zu kaufen. Dieser Abschnitt zeigt dir, wie du zwischen originalen und Replica AirPods unterscheiden kannst — von einfachen bis zu fortgeschrittenen Methoden. Wenn ein Angebot zu gut erscheint, um wahr zu sein, ist es das wahrscheinlich. Für mehr darüber, was du von der Verarbeitungsqualität von Repliken erwarten kannst, siehe den [Verarbeitungsqualität](/de/introduction/build-quality)-Leitfaden.
+Willkommen! Wenn du hier bist, willst du wahrscheinlich deine Replica AirPods überprüfen oder erwägst, echte zu kaufen. Dieser Abschnitt zeigt dir, wie du zwischen originalen und Replica AirPods unterscheiden kannst — von einfachen bis zu fortgeschrittenen Methoden. Wenn ein Angebot zu gut erscheint, um wahr zu sein, ist es das wahrscheinlich. Für mehr darüber, was du von der Verarbeitungsqualität von Repliken erwarten kannst, siehe den [Verarbeitungsqualität](/de/introduction/build-quality)-Leitfaden.
 
 ::: tip Die beste Echtheitsgarantie
 Dieser Abschnitt war früher ausführlicher, aber da Repliken immer ausgefeilter werden, ist es zunehmend schwieriger, echte von gefälschten AirPods zu unterscheiden. Unser bester Rat zur Sicherstellung der Echtheit ist, deine AirPods bei einem seriösen Verkäufer zu kaufen.
@@ -46,6 +46,6 @@ Dieser Abschnitt war früher ausführlicher, aber da Repliken immer ausgefeilter
 |                    | VAE                    | ESMA (Emirates Authority for Standardization and Metrology) |
 | **Latin America**  | Brasilien              | Anatel (National Telecommunications Agency)                 |
 |                    | Mexiko                 | IFT (Instituto Federal de Telecomunicaciones)               |
-| **Russia and CIS** | Russland, GUS-Länder   | EAC (Eurasian Conformity)                                   |
+| **Russland und GUS** | Russland, GUS-Länder   | EAC (Eurasian Conformity)                                   |
 
 Für zusätzliche Hilfe tritt dem [AirReps Discord](https://airreps.link/discord) bei, um Rat und Unterstützung von der AirReps-Community zu bekommen.

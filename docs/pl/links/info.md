@@ -13,7 +13,7 @@ faq:
   - q: Moja karta nie działa. Co zrobić?
     a: 'Skontaktuj się ze sprzedawcą i zapytaj o alternatywne metody płatności. Niektóre metody, takie jak Wise, nie zapewniają ochrony kupującego. Możesz też spróbować użyć innej karty lub kupić produkt u innego sprzedawcy.'
   - q: Dlaczego podczas płatności kartą kredytową przekierowuje mnie na stronę z kryptowalutami?
-    a: 'Zaufani sprzedawcy korzystają z bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Twoja karta kupuje kryptowalutę, która służy do sfinalizowania zamówienia. Wolisz standardową płatność? Złóż zamówienie przez ZentBuy, pośrednika akceptującego PayPal oraz międzynarodowe karty kredytowe i debetowe. HiCity przyjmuje też Visa i Mastercard bezpośrednio, na zwykłej stronie płatności kartą, bez kroku z kryptowalutami.'
+    a: 'Zaufani sprzedawcy korzystają z bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Twoja karta kupuje kryptowalutę, która służy do sfinalizowania zamówienia. Wolisz standardową płatność? Złóż zamówienie przez ZentBuy, pośrednika akceptującego PayPal oraz międzynarodowe karty kredytowe i debetowe. Jenny przyjmuje też Visa, Mastercard, Apple Pay i Google Pay bezpośrednio, na zwykłej stronie płatności kartą, bez kroku z kryptowalutami.'
 ---
 # Gdzie kupić repliki AirPods
 
@@ -40,11 +40,12 @@ Ceny różnią się w zależności od modelu i wersji oraz zmieniają się z cza
 | AirPods 2 | ~$26 |
 | AirPods 3 | Obecnie brak ofert u zaufanych sprzedawców |
 | AirPods 4 | ~$29–53 |
+| AirPods 5 | ~$42–43 |
 | AirPods Pro 2 | ~$22–58 (V5.2+ $49–58) |
 | AirPods Pro 3 | ~$27–68 |
 | AirPods Max | ~$85–127 |
 
-W obrębie danego modelu wyższy numer wersji zwykle oznacza wyższą cenę i więcej funkcji. Rozwiąż [quiz](/pl/quiz), aby otrzymać dopasowaną rekomendację, albo otwórz stronę z linkami do wybranego modelu powyżej, by sprawdzić dokładne opcje dla poszczególnych wersji. Masz ograniczony budżet? Nasze zestawienie [najlepszych replik AirPods poniżej 50 USD](/pl/articles/best-airpods-replicas-under-50) porównuje tańsze propozycje.
+W obrębie danego modelu wyższy numer wersji zwykle oznacza wyższą cenę i więcej funkcji. Rozwiąż [quiz](/pl/quiz), aby otrzymać dopasowaną rekomendację, albo otwórz stronę z linkami do wybranego modelu powyżej, by sprawdzić dokładne opcje dla poszczególnych wersji. Masz ograniczony budżet? Nasze zestawienie [najlepszych replik AirPods poniżej $50](/pl/articles/best-airpods-replicas-under-50) porównuje tańsze propozycje.
 
 ## Zaufani sprzedawcy (oficjalne strony)
 
@@ -67,7 +68,7 @@ Wszyscy zaufani sprzedawcy akceptują różne metody płatności, aby ułatwić 
 | [**Wise**](https://airreps.link/wise) | ✅ | ✅ | ✅ |
 | [**Cash App (Lightning)**](https://cash.app/bitcoin) | ✅ | ✅ | ✅ |
 | **Bitcoin / kryptowaluty** | ✅ | ✅ | ✅ |
-| **Przelew bankowy** | ✅ | ❌ | ⚠️ Tylko UK |
+| **Przelew bankowy** | ✅ | ❌ | ✅ |
 | **Weidian (przez pośrednika)** | ✅ | ✅ | ✅ |
 | **Trustly** | ❌ | ✅ | ❌ |
 | **Swish** | ❌ | ✅ | ❌ |
@@ -77,13 +78,13 @@ Wszyscy zaufani sprzedawcy akceptują różne metody płatności, aby ułatwić 
 | **Bancontact** | ❌ | ✅ | ❌ |
 | **EPS** | ❌ | ✅ | ❌ |
 
-Dostępność bramek płatniczych u każdego sprzedawcy sprawdzono ostatnio 26 listopada 2026 r. Decydujące informacje znajdziesz w kasie sprzedawcy; aktualna dostępność może zależeć od kraju lub zamówienia. Revolut jest dostępny dla adresów rozliczeniowych w UE/EOG i UK, a przelew bankowy u Jenny jest dostępny wyłącznie w UK.
+Dostępność bramek płatniczych u każdego sprzedawcy sprawdzono ostatnio 29 grudnia 2026 r. Decydujące informacje znajdziesz w kasie sprzedawcy; aktualna dostępność może zależeć od kraju lub zamówienia. Revolut jest dostępny w Wielkiej Brytanii i większości krajów UE/EOG.
 
-Od 14 grudnia 2026 r. HiCity przyjmuje też Visa i Mastercard bezpośrednio: opcja **Visa / Mastercard** to zwykła strona płatności kartą, bez kroku z kryptowalutami. Płatności kartą w Earhive i Jenny przechodzą przez bramkę płatności kryptowalutowych ([dlaczego](#credit-card)).
+Jenny przyjmuje też karty bezpośrednio: opcja **Card, Apple & Google Pay** to zwykła strona płatności kartą (Visa, Mastercard, Apple Pay lub Google Pay), bez kroku z kryptowalutami. Płatności kartą w Earhive i HiCity przechodzą przez bramkę płatności kryptowalutowych ([dlaczego](#credit-card)), podobnie jak osobna opcja **Credit or Debit Card** u Jenny.
 
 Płatności Alipay w HiCity trafiają bezpośrednio do sprzedawcy i są potwierdzane ręcznie, więc zamówienie pozostaje wstrzymane do czasu sprawdzenia płatności przez sprzedawcę. Płatności Alipay w Earhive i Jenny są potwierdzane automatycznie.
 
-Metody płatności OnlyPay w HiCity zależą od kraju rozliczeniowego: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX i Boleto (BR). Te opcje krajowe pochodzą z kasy HiCity i ostatnio zostały zweryfikowane na podstawie zrealizowanych płatności 29 października 2026 r. OnlyPay potwierdza ostateczną dostępność dla każdego zamówienia. Kupujący z UK widzą Trustly w kasie, ale płatności z UK nie są realizowane, więc należy wybrać inną metodę. OnlyPay nie jest dostępny w USA, Kanadzie, Australii ani Francji.
+Metody płatności OnlyPay w HiCity zależą od kraju rozliczeniowego: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX i Boleto (BR). Te opcje krajowe pochodzą z kasy HiCity i ostatnio zostały zweryfikowane na podstawie zrealizowanych płatności 29 października 2026 r. OnlyPay potwierdza ostateczną dostępność dla każdego zamówienia. OnlyPay nie jest dostępny w USA, Kanadzie, Wielkiej Brytanii, Australii ani Francji.
 
 ::: tip Problemy z płatnością?
 Jeśli masz problem z płatnością lub finalizacją zamówienia na stronie sprzedawcy, polecamy [ZentBuy](https://airreps.link/zentbuy). Obsługuje standardowe metody płatności, takie jak PayPal i międzynarodowe karty kredytowe/debetowe, nie dolicza marży do cen produktów i oferuje bezpłatne zdjęcia QC. Przy każdym linku Weidian sprzedawcy znajduje się przycisk ZentBuy, który przenosi do oferty sprzedawcy w ZentBuy. Zobacz nasz [przewodnik po ZentBuy](/pl/ordering/zentbuy).
@@ -126,7 +127,7 @@ Jeśli Twoja karta nie działa, skontaktuj się ze sprzedawcą i zapytaj, czy za
 ::: details Dlaczego podczas płatności kartą kredytową przekierowuje mnie do strony z kryptowalutami?
 Zaufani sprzedawcy korzystają z bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Karta służy do zakupu kryptowaluty, która następnie jest wykorzystywana do bezpiecznej i sprawnej realizacji zamówienia.
 
-**HiCity** przyjmuje też **Visa i Mastercard** bezpośrednio: opcja **Visa / Mastercard** przy płatności to zwykła strona płatności kartą, bez kroku z kryptowalutami.
+**Jenny** przyjmuje też karty bezpośrednio: opcja **Card, Apple & Google Pay** przy płatności to zwykła strona płatności kartą (Visa, Mastercard, Apple Pay lub Google Pay), bez kroku z kryptowalutami.
 
 **Uwaga: Niektóre podmioty przetwarzające płatności mogą czasami poprosić o weryfikację tożsamości (KYC) w celu spełnienia lokalnych wymogów prawnych, choć nie zawsze jest to wymagane.**
 

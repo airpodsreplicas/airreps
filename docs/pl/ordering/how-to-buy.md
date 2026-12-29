@@ -5,7 +5,7 @@ faq:
   - q: Jakie metody płatności akceptują zaufani sprzedawcy?
     a: 'Zaufani sprzedawcy akceptują karty kredytowe, Alipay, Revolut, Wise i Bitcoin. Wszyscy sprzedawcy mają sklepy Weidian dostępne przez agentów takich jak ZentBuy. PayPal jest czasami dostępny w Earhive i HiCity, a agent ZentBuy również go akceptuje.'
   - q: Dlaczego jestem przekierowywany na stronę kryptowalutową przy płatności kartą kredytową?
-    a: 'Zaufani sprzedawcy używają bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Twoja karta kupuje kryptowaluty, które finalizują zamówienie. Wolisz zwykłą płatność? Zamów przez ZentBuy — agenta, który przyjmuje PayPal oraz międzynarodowe karty kredytowe i debetowe. HiCity przyjmuje też Visa i Mastercard bezpośrednio, na zwykłej stronie płatności kartą, bez kroku z kryptowalutami.'
+    a: 'Zaufani sprzedawcy używają bezpiecznej bramki płatności kryptowalutowych do obsługi płatności kartą kredytową. Twoja karta kupuje kryptowaluty, które finalizują zamówienie. Wolisz zwykłą płatność? Zamów przez ZentBuy — agenta, który przyjmuje PayPal oraz międzynarodowe karty kredytowe i debetowe. Jenny przyjmuje też Visa, Mastercard, Apple Pay i Google Pay bezpośrednio, na zwykłej stronie płatności kartą, bez kroku z kryptowalutami.'
   - q: Uwaga dotycząca linków na Alibaba i opakowań
     a: Apple zwalcza linki do replik na AliExpress i Alibaba. Zamówienia przez Alibaba zawsze przychodzą w neutralnym opakowaniu (bez pudełka z logo Apple). Bezpośrednie strony sprzedawców i sklepy Weidian oferują więcej opcji opakowań.
 ---
@@ -26,6 +26,13 @@ Zamawianie jest proste: wybierz produkt, który chcesz i sfinalizuj zakup. Nie w
 ::: tip Czas weryfikacji Wise
 Płatności przez Wise wymagają ręcznej weryfikacji przez sprzedawcę, co może potrwać do 24 godzin, zanim Twoje zamówienie zostanie przetworzone.
 :::
+
+## Zanim zapłacisz: pudełko, bez KYC i VAT w UE
+
+- **Wybór pudełka a ryzyko celne:** Wybierz pudełko **bez logo** albo **podwójne/maskujące**, a nie samo pudełko z logo Apple. Opcja „z pudełkiem Apple” oznacza większe ryzyko zatrzymania paczki przez urząd celny, a w takim przypadku możesz nie otrzymać zwrotu pieniędzy. Jeśli wybierzesz pudełko Apple na stronie zaufanego sprzedawcy, zostanie ono wysłane w neutralnym kartonie zewnętrznym; zamówienia złożone przez Alibaba są zawsze wysyłane w neutralnym pudełku bez logo. Zdjęcia znajdziesz w [przewodniku po opakowaniach](/pl/introduction/packaging).
+- **Płatność bez KYC:** Bezpośrednie bramki kart kredytowych czasami proszą o weryfikację tożsamości (KYC). Aby uniknąć KYC, zapłać przez [Alipay](#paying-with-alipay).
+- **Zwykła płatność PayPal lub kartą:** Jeśli wolisz nie korzystać z kryptowalutowej bramki kart u sprzedawców, zamów przez [ZentBuy](/pl/ordering/zentbuy), który przyjmuje PayPal oraz międzynarodowe karty kredytowe i debetowe. Jenny przyjmuje też Visa, Mastercard, Apple Pay i Google Pay bezpośrednio, na zwykłej stronie płatności kartą, bez kroku z kryptowalutami.
+- **VAT w UE i deklaracje celne:** Nasi zaufani sprzedawcy z góry rozliczają VAT i podatki za kupujących z Europy, więc nie musisz płacić VAT, gdy paczka dotrze do UE. Na stronach sprzedawców, takich jak HiCity i Jenny, deklaracja celna i opakowanie maskujące są obsługiwane automatycznie. Pełne omówienie znajdziesz w artykule [Cło i VAT przy replikach AirPods](/pl/articles/airpods-replica-customs-and-vat).
 
 <span id="paying-with-alipay"></span>
 
@@ -48,7 +55,7 @@ Zaufani sprzedawcy akceptują wiele metod płatności, w tym karty kredytowe, Al
 ::: details Dlaczego jestem przekierowywany na stronę z kryptowalutami podczas płatności kartą kredytową?
 Zaufani sprzedawcy używają bezpiecznej bramki płatniczej do kryptowalut do przetwarzania płatności kartą kredytową. Twoja karta jest używana do zakupu kryptowalut, które następnie są używane do sfinalizowania zamówienia w bezpieczny i efektywny sposób.
 
-**HiCity** przyjmuje też **Visa i Mastercard** bezpośrednio: opcja **Visa / Mastercard** przy płatności to zwykła strona płatności kartą, bez kroku z kryptowalutami.
+**Jenny** przyjmuje też karty bezpośrednio: opcja **Card, Apple & Google Pay** przy płatności to zwykła strona płatności kartą (Visa, Mastercard, Apple Pay lub Google Pay), bez kroku z kryptowalutami.
 
 **Uwaga: niektórzy dostawcy płatności mogą czasami poprosić o weryfikację tożsamości (KYC), aby spełnić lokalne przepisy, choć nie zawsze jest to wymagane.**
 

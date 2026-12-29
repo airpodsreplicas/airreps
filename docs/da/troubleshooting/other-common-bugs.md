@@ -1,6 +1,6 @@
 ---
-title: AirPods Efterligning Almindelige Problemer & Løsninger
-description: 'Fejlfinding til almindelige AirPods efterligningsproblemer: forbindelse, lydafbrydelser, nulstillingsprocedurer og hardwarekontroller.'
+title: 'AirPods-kopier: Almindelige problemer og løsninger'
+description: 'Fejlfinding til almindelige problemer med AirPods-kopier: forbindelse, lydafbrydelser, nulstillingsprocedurer og hardwarekontroller.'
 ---
 # **Almindelige problemer**
 
@@ -58,5 +58,9 @@ For at fejlfinde forbindelse med AirPods, prøv følgende trin:
 
 ## **Hjalp ingen af disse?**
 Det er muligt, at dine AirPods ankom defekte eller nu er beskadigede ud over reparation. Du kan prøve at udføre bløde og hårde nulstillinger, såsom at lade enheden være uden opladning i en periode eller afspille musik frem for at glemme den, i et forsøg på at rette problemet. Hvis ingen af disse metoder virker, er din bedste mulighed at kontakte [sælger](/da/introduction/sellers) og anmode om refusion eller ombytning. Tjek også vores [iCloud-kompatibilitetsrettelse](/da/troubleshooting/AirReps-Incompatibility-with-iCloud) og [macOS-volumenrettelse](/da/troubleshooting/macOS-volume-slider-fixup), hvis de gælder for din situation.
+
+::: tip Skal du erstatte et ældre eller ukendt par?
+Se vores [pålidelige sælgere](/da/links/info) for aktuelle versioner med aktiv firmwaresupport, eller tag [quizzen på 1 minut](/da/quiz) for at finde en erstatning.
+:::
 
 <CommunityCta variant="unit" />

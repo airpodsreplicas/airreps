@@ -13,7 +13,7 @@ faq:
   - q: Meine Karte funktioniert nicht. Was soll ich tun?
     a: Kontaktiere den Verkäufer und frage nach alternativen Zahlungsmethoden. Bei manchen Methoden wie Wise gibt es keinen Käuferschutz. Du kannst auch eine andere Karte verwenden oder bei einem anderen Verkäufer kaufen.
   - q: Warum werde ich beim Bezahlen mit Kreditkarte auf eine Kryptoseite weitergeleitet?
-    a: 'Vertrauenswürdige Verkäufer nutzen ein sicheres Krypto-Zahlungsgateway, um Kreditkartenzahlungen abzuwickeln. Mit deiner Karte kaufst du Kryptowährung, wodurch die Bestellung abgeschlossen wird. Du möchtest lieber regulär bezahlen? Bestelle über ZentBuy, einen Agenten, der PayPal sowie internationale Kredit- und Debitkarten akzeptiert. HiCity akzeptiert außerdem Visa und Mastercard direkt auf einer regulären Kartenseite ohne Krypto-Schritt.'
+    a: 'Vertrauenswürdige Verkäufer nutzen ein sicheres Krypto-Zahlungsgateway, um Kreditkartenzahlungen abzuwickeln. Mit deiner Karte kaufst du Kryptowährung, wodurch die Bestellung abgeschlossen wird. Du möchtest lieber regulär bezahlen? Bestelle über ZentBuy, einen Agenten, der PayPal sowie internationale Kredit- und Debitkarten akzeptiert. Jenny akzeptiert außerdem Visa, Mastercard, Apple Pay und Google Pay direkt auf einer regulären Kartenseite ohne Krypto-Schritt.'
 ---
 # Wo kann man AirPods-Repliken kaufen?
 
@@ -40,6 +40,7 @@ Die Preise variieren je nach Modell und Version und schwanken im Laufe der Zeit.
 | AirPods 2 | ~$26 |
 | AirPods 3 | Derzeit bei vertrauenswürdigen Verkäufern nicht gelistet |
 | AirPods 4 | ~$29–53 |
+| AirPods 5 | ~$42–43 |
 | AirPods Pro 2 | ~$22–58 (V5.2+ $49–58) |
 | AirPods Pro 3 | ~$27–68 |
 | AirPods Max | ~$85–127 |
@@ -67,7 +68,7 @@ Alle vertrauenswürdigen Verkäufer akzeptieren mehrere Zahlungsmethoden, damit 
 | [**Wise**](https://airreps.link/wise) | ✅ | ✅ | ✅ |
 | [**Cash App (Lightning)**](https://cash.app/bitcoin) | ✅ | ✅ | ✅ |
 | **Bitcoin / Krypto** | ✅ | ✅ | ✅ |
-| **Banküberweisung** | ✅ | ❌ | ⚠️ Nur im Vereinigten Königreich |
+| **Banküberweisung** | ✅ | ❌ | ✅ |
 | **Weidian (über einen Agenten)** | ✅ | ✅ | ✅ |
 | **Trustly** | ❌ | ✅ | ❌ |
 | **Swish** | ❌ | ✅ | ❌ |
@@ -77,13 +78,13 @@ Alle vertrauenswürdigen Verkäufer akzeptieren mehrere Zahlungsmethoden, damit 
 | **Bancontact** | ❌ | ✅ | ❌ |
 | **EPS** | ❌ | ✅ | ❌ |
 
-Die aktivierten Zahlungsdienste der einzelnen Verkäufer wurden zuletzt am 26. November 2026 überprüft. Maßgeblich ist der Bezahlvorgang des Verkäufers; die aktuelle Verfügbarkeit kann je nach Land oder Bestellung variieren. Revolut wird für Rechnungsadressen in der EU/im EWR und im Vereinigten Königreich angezeigt. Jennys Banküberweisung ist nur im Vereinigten Königreich verfügbar.
+Die aktivierten Zahlungsdienste der einzelnen Verkäufer wurden zuletzt am 29. Dezember 2026 überprüft. Maßgeblich ist der Bezahlvorgang des Verkäufers; die aktuelle Verfügbarkeit kann je nach Land oder Bestellung variieren. Revolut wird für das Vereinigte Königreich und die meisten EU-/EWR-Länder angezeigt.
 
-Seit dem 14. Dezember 2026 akzeptiert HiCity außerdem Visa und Mastercard direkt: Die Option **Visa / Mastercard** ist eine reguläre Kartenseite ohne Krypto-Schritt. Kartenzahlungen bei Earhive und Jenny laufen über ein Krypto-Zahlungsgateway ([warum](#credit-card)).
+Jenny akzeptiert Karten außerdem direkt: Die Option **Card, Apple & Google Pay** ist eine reguläre Kartenseite (Visa, Mastercard, Apple Pay oder Google Pay) ohne Krypto-Schritt. Kartenzahlungen bei Earhive und HiCity laufen über ein Krypto-Zahlungsgateway ([warum](#credit-card)), ebenso Jennys separate Option **Credit or Debit Card**.
 
 Alipay-Zahlungen bei HiCity gehen direkt an den Verkäufer und werden manuell bestätigt. Deine Bestellung bleibt daher so lange ausstehend, bis der Verkäufer die Zahlung überprüft hat. Alipay-Zahlungen bei Earhive und Jenny werden automatisch bestätigt.
 
-Die OnlyPay-Methoden von HiCity hängen vom Rechnungsland ab: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX und Boleto (BR). Diese Länderoptionen stammen aus dem Bezahlvorgang von HiCity und wurden zuletzt am 29. Oktober 2026 anhand abgeschlossener Zahlungen überprüft. OnlyPay bestätigt die endgültige Verfügbarkeit für jede Bestellung. Käufer im Vereinigten Königreich sehen Trustly im Bezahlvorgang, aber Zahlungen aus dem Vereinigten Königreich werden nicht abgewickelt. Wähle dort daher eine andere Methode. Für die USA, Kanada, Australien und Frankreich wird keine OnlyPay-Option angeboten.
+Die OnlyPay-Methoden von HiCity hängen vom Rechnungsland ab: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX und Boleto (BR). Diese Länderoptionen stammen aus dem Bezahlvorgang von HiCity und wurden zuletzt am 29. Oktober 2026 anhand abgeschlossener Zahlungen überprüft. OnlyPay bestätigt die endgültige Verfügbarkeit für jede Bestellung. Für die USA, Kanada, das Vereinigte Königreich, Australien und Frankreich wird keine OnlyPay-Option angeboten.
 
 ::: tip Probleme beim Bezahlen?
 Wenn du auf den Websites der Verkäufer Probleme beim Bezahlen oder beim Abschluss der Bestellung hast, empfehlen wir [ZentBuy](https://airreps.link/zentbuy). Der Dienst unterstützt gängige Zahlungsmethoden wie PayPal und internationale Kredit- und Debitkarten, schlägt keine Aufschläge auf Artikelpreise auf und bietet kostenlose QC-Fotos. Der Weidian-Link jedes Verkäufers enthält eine ZentBuy-Schaltfläche, über die du direkt zum Angebot des Verkäufers auf ZentBuy gelangst. Sieh dir unseren [ZentBuy-Leitfaden](/de/ordering/zentbuy) an.
@@ -126,7 +127,7 @@ Wenn deine Karte nicht funktioniert, solltest du den Verkäufer kontaktieren und
 ::: details Warum werde ich bei der Zahlung mit Kreditkarte zu einer Krypto-Website weitergeleitet?
 Vertrauenswürdige Verkäufer verwenden ein sicheres Krypto-Zahlungsportal, um Kreditkartenzahlungen abzuwickeln. Mit deiner Karte kaufst du Kryptowährung, die anschließend dazu verwendet wird, deine Bestellung sicher und effizient abzuschließen.
 
-**HiCity** akzeptiert außerdem **Visa und Mastercard** direkt: Die Option **Visa / Mastercard** im Bezahlvorgang ist eine reguläre Kartenseite ohne Krypto-Schritt.
+**Jenny** akzeptiert Karten außerdem direkt: Die Option **Card, Apple & Google Pay** im Bezahlvorgang ist eine reguläre Kartenseite (Visa, Mastercard, Apple Pay oder Google Pay) ohne Krypto-Schritt.
 
 **Hinweis: Einige Zahlungsdienstleister können gelegentlich eine Identitätsprüfung (KYC) verlangen, um lokale Vorschriften einzuhalten. Dies ist jedoch nicht immer erforderlich.**
 

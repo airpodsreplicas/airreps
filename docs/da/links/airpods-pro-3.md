@@ -17,7 +17,7 @@ Replikaer af AirPods Pro 3 er den nyeste in-ear-model med de nyeste funktioner i
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (TB)</span><br>Bedste ANC / Nyeste TB</td>
+    <td><span class="version-badge">V7 (TB)</span><br>Bedst samlet (#1 valg)</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">
@@ -39,7 +39,7 @@ Replikaer af AirPods Pro 3 er den nyeste in-ear-model med de nyeste funktioner i
     </td>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (Huilian)</span><br>Bedste valg</td>
+    <td><span class="version-badge">V7 (Huilian)</span><br>Alternativ til iCloud uden flash</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">

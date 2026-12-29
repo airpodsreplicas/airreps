@@ -35,11 +35,11 @@ Some newer replicas have a working "About" page, which defeats checks 1–3. Tha
 
 ### 5. Try Find My
 
-Every AirPods replica on the market is missing Apple's **Find My network** — it's the one feature the community hasn't cracked. If "Find My" shows the earbuds in Apple's network, they're real. If the seller claims otherwise, they're wrong or lying. Read [Do Fake AirPods Work With Find My?](/articles/do-fake-airpods-work-with-find-my) for the full breakdown.
+Every AirPods replica on the market is missing Apple's **Find My network** — it's the one feature no clone maker has managed to copy. If "Find My" shows the earbuds in Apple's network, they're real. If the seller claims otherwise, they're wrong or lying. Read [Do Fake AirPods Work With Find My?](/articles/do-fake-airpods-work-with-find-my) for the full breakdown.
 
 ### 6. Weigh the price against reality
 
-Genuine AirPods Pro cost $150+ (often $249 at launch). Replicas from trusted sellers run roughly $26 for a basic pair to $127 for an over-ear [AirPods Max replica](/version-info/airpods-max). A "brand new sealed AirPods Pro" for $60 from a stranger online isn't a deal — it's a clone or a scam. Check 10 below explains why even a perfect-looking box proves nothing.
+Genuine AirPods Pro cost $150+ (often $249 at launch). Replicas from trusted sellers run roughly $26 for a basic pair to $127 for an over-ear [AirPods Max replica](/version-info/airpods-max). A "brand new sealed AirPods Pro" for $60 from a stranger online isn't a deal — it's a clone or a scam. Check 7 below explains why even a perfect-looking box proves nothing.
 
 ### 7. Inspect the box — but know its limits
 

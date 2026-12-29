@@ -1,6 +1,6 @@
 ---
 title: AirPods Max V3 TB & V3P-Nachbauten im Vergleich (2026)
-description: 'AirPods Max V3 TB (Metall, $126–127) vs. V3P ($85–94): Nachbauten im Vergleich nach Chip, CNC-Aluminium- vs. Kunststoffbauweise, ANC mit vier Mikrofonen, Head-Tracking und Preis.'
+description: 'AirPods Max V3 TB (Metall, $126–127) vs. V3P ($85–93): Nachbauten im Vergleich nach Chip, CNC-Aluminium- vs. Kunststoffbauweise, ANC mit vier Mikrofonen, Head-Tracking und Preis.'
 ---
 # AirPods Max
 
@@ -9,17 +9,17 @@ Alle AirPods-Max-Replika-Versionen auf einer Seite: die V3 Metal, die von den Ve
 <div class="pick-cards">
 
 - <span class="pick-label">Insgesamt am besten</span> **V3 Metal** (wird als Max V3 TB verkauft) · $126–127<br>Ohrmuscheln aus Metall, verbesserte hybride Geräuschunterdrückung und räumliches Audio mit Kopfbewegungserkennung. [V3-Übersicht](#v3-overview)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
-- <span class="pick-label">Günstiger</span> **V3P** · $85–94<br>Gehäuse aus Kunststoff und Stahl sowie ein älterer Chipsatz – sie ist also nicht einfach die V3 in einem Kunststoffgehäuse. Keine Kopfbewegungserkennung. [V3-Übersicht](#v3-overview)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
+- <span class="pick-label">Günstiger</span> **V3P** · $85–93<br>Gehäuse aus Kunststoff und Stahl sowie ein älterer Chipsatz – sie ist also nicht einfach die V3 in einem Kunststoffgehäuse. Keine Kopfbewegungserkennung. [V3-Übersicht](#v3-overview)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
 
 </div>
 
-Die Preise entsprechen den Angaben der Verkäufer am 26. November 2026; aktuelle Preise finden Sie unter [Kauflinks](/de/links/airpods-max). Klicken Sie in der Tabelle auf einen Versionsnamen, um Community-Bewertungen zu lesen.
+Die Preise entsprechen den Angaben der Verkäufer am 29. Dezember 2026; aktuelle Preise finden Sie unter [Kauflinks](/de/links/airpods-max). Klicken Sie in der Tabelle auf einen Versionsnamen, um Community-Bewertungen zu lesen.
 
 <div class="compare-table">
 
 | | [<span class="version-badge">V3 Metal</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v3) | [<span class="version-badge">V3P</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v3p) | [<span class="version-badge">V2.5</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v2.5) | [<span class="version-badge">V2 Metal</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v2) |
 |:---|:---:|:---:|:---:|:---:|
-| **Preis** | $126–127 | $85–94 | $124 | $110–112 |
+| **Preis** | $126–127 | $85–93 | $124 | $110–112 |
 | **Verkauft von** | Allen 3 | Earhive, Jenny | Earhive | Earhive, Jenny |
 | **Ohrmuscheln** | Metall | Kunststoff und Stahl | Aluminiumlegierung | Aluminiumlegierung |
 | **Geräuschunterdrückung** | Hybrid mit vier Mikrofonen¹ | Hybrid | Hybrid | Hybrid |
@@ -80,7 +80,7 @@ Die Verkäufer führen die V3 Metal als **Max V3 TB**. Sie ist die Flaggschiff-A
 - **Räumliches Audio mit Kopfbewegungserkennung:** ja
 - **Transparenzmodus:** natürlich
 - **Wechsel:** zwischen 2 Geräten
-- **App für EQ und Updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, Desktop — **Experimentelle Beta** für Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds für `H25`, neben **Chime & Identity Packs** ohne Code-Änderungen mit verbesserten AirPods-Tönen + Korrektur des Standardnamens `"AirPods Max"`, offiziellen 1-Klick-FlyCC-OTA-Updates sowie Digital Crown, ANC-Tastenzyklus & Headset-Style-Steuerung) und FlyCC (Android und iOS); siehe die [FlyCC-Anleitung](/de/articles/flycc-app-guide)
+- **App für EQ und Updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (Desktop — **Experimentelle Beta** für Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds für `H25`, neben **Chime & Identity Packs** ohne Code-Änderungen mit verbesserten AirPods-Tönen + Korrektur des Standardnamens `"AirPods Max"`, offiziellen 1-Klick-FlyCC-OTA-Updates sowie Digital Crown, ANC-Tastenzyklus & Headset-Style-Steuerung) und FlyCC (Android und iOS); siehe die [FlyCC-Anleitung](/de/articles/flycc-app-guide)
 - **Akku:** etwa 50 Stunden, geschätzt nach Nutzerberichten
 
 <span class="pick-buy">Max V3 TB kaufen bei [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
@@ -95,7 +95,7 @@ Die V3P ist die günstigere Version und wird von Earhive und Jenny angeboten. Si
 - **Räumliches Audio mit Kopfbewegungserkennung:** nein
 - **Transparenzmodus:** ordentlich
 - **Wechsel:** 1 Gerät
-- **App für EQ und Updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, Desktop — **Experimentelle Beta** für Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds für `H230`, neben **Chime & Identity Packs** ohne Code-Änderungen mit verbesserten AirPods-Tönen + Korrektur des Standardnamens `"AirPods Max"`, offiziellen 1-Klick-FlyCC-OTA-Updates sowie Digital Crown, ANC-Tastenzyklus & Headset-Style-Steuerung) und FlyCC (Android und iOS)
+- **App für EQ und Updates:** [AirReps Studio](https://studio.airpodsreplicas.com) (Desktop — **Experimentelle Beta** für Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds für `H230`, neben **Chime & Identity Packs** ohne Code-Änderungen mit verbesserten AirPods-Tönen + Korrektur des Standardnamens `"AirPods Max"`, offiziellen 1-Klick-FlyCC-OTA-Updates sowie Digital Crown, ANC-Tastenzyklus & Headset-Style-Steuerung) und FlyCC (Android und iOS)
 - **Akku:** etwa 50 Stunden; laut Verkäufern gleiche technische Daten wie beim V2 TB
 
 <span class="pick-buy">V3P kaufen bei [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
@@ -104,14 +104,14 @@ Sie können sich nicht entscheiden? [AirPods Max V3 vs. V3P](/de/articles/airpod
 
 ## Unterschiede zwischen den Versionen V2 und V2.5: {#v2-v2-5-version-differences}
 
-**V2 TB**: Das V2-Modell bietet eine zufriedenstellende Klangqualität und unterstützt EQ-Anpassungen über FlyCC und **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`), das jetzt auch **Experimentelle Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds für `H20` neben **Chime & Identity Packs** ohne Code-Änderungen (verbesserte AirPods-Töne + Korrektur des Standardnamens `"AirPods Max"`), offiziellen 1-Klick-FlyCC-OTA-Updates sowie Digital Crown, ANC-Tastenzyklus und Headset-Style-Steuerung enthält. Es hat ein stabileres Gehäuse und ist dank der Möglichkeit von Firmware-Updates zukunftssicherer.
+**V2 TB**: Das V2-Modell bietet eine zufriedenstellende Klangqualität und unterstützt EQ-Anpassungen über FlyCC und **[AirReps Studio](https://studio.airpodsreplicas.com)**, das jetzt auch **Experimentelle Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds für `H20` neben **Chime & Identity Packs** ohne Code-Änderungen (verbesserte AirPods-Töne + Korrektur des Standardnamens `"AirPods Max"`), offiziellen 1-Klick-FlyCC-OTA-Updates sowie Digital Crown, ANC-Tastenzyklus und Headset-Style-Steuerung enthält. Es hat ein stabileres Gehäuse und ist dank der Möglichkeit von Firmware-Updates zukunftssicherer.
 
 **V2.5**: Diese verbesserte Version bietet eine optimierte aktive Geräuschunterdrückung (ANC) und einen verbesserten Transparenzmodus. Außerdem hat sie im Vergleich zur V2 ein besseres Kopfbanddesign. Die Realtek-8763ESE-Version unterstützt OTA-Firmware-Updates und die Verbindung mit zwei Geräten. Kaufbereit? Sehen Sie sich unsere [Kauflinks für AirPods Max](/de/links/airpods-max) an.
 
 ## Häufig gestellte Fragen
 
 ::: details Worin unterscheiden sich AirPods Max V3 TB und V3P?
-Die **Max V3 TB** ($126–127) verwendet Ohrmuscheln aus Metall, den neueren Airoha-1562AE-Chipsatz, hybride ANC mit vier Mikrofonen, räumliches Audio mit Kopfbewegungserkennung und Multipoint für 2 Geräte. Die **V3P** ($85–94) hat ein Gehäuse aus Kunststoff und Stahl sowie den älteren Airoha-1561M-Chipsatz und bietet weder Kopfbewegungserkennung noch den Wechsel zwischen 2 Geräten.
+Die **Max V3 TB** ($126–127) verwendet Ohrmuscheln aus Metall, den neueren Airoha-1562AE-Chipsatz, hybride ANC mit vier Mikrofonen, räumliches Audio mit Kopfbewegungserkennung und Multipoint für 2 Geräte. Die **V3P** ($85–93) hat ein Gehäuse aus Kunststoff und Stahl sowie den älteren Airoha-1561M-Chipsatz und bietet weder Kopfbewegungserkennung noch den Wechsel zwischen 2 Geräten.
 :::
 
 ::: details Haben AirPods-Max-Repliken Ohrmuscheln aus Metall?
@@ -119,9 +119,9 @@ Ja, die **V3 Metal (Max V3 TB)**, V2.5 und V2 Metal haben Ohrmuscheln aus Metall
 :::
 
 ::: details Unterstützen AirPods-Max-Repliken iCloud Connect oder „Wo ist?“?
-Ab Werk nein — Max V3 TB wird mit standardmäßigem Bluetooth-Multipoint für 2 Geräte ausgeliefert. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) bietet jedoch jetzt **Experimentelle Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds für V3 Metal (`H25`), V3P (`H230`) und V2 TB (`H20`) (Xtensa iCloud Connect befindet sich derzeit in der **Experimentellen Beta**). Keine AirPods-Replika unterstützt Apples verschlüsseltes „Wo ist?“-Netzwerk.
+Ab Werk nein — Max V3 TB wird mit standardmäßigem Bluetooth-Multipoint für 2 Geräte ausgeliefert. **[AirReps Studio](https://studio.airpodsreplicas.com)** bietet jedoch jetzt **Experimentelle Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds für V3 Metal (`H25`), V3P (`H230`) und V2 TB (`H20`) (Xtensa iCloud Connect befindet sich derzeit in der **Experimentellen Beta**). Keine AirPods-Replika unterstützt Apples verschlüsseltes „Wo ist?“-Netzwerk.
 :::
 
 ::: details Welche App funktioniert mit AirPods Max V3 TB?
-Verwenden Sie **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) in Chrome oder Edge am Desktop (inkl. **Experimenteller Beta** für Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds, Chime & Identity Packs ohne Code-Änderungen mit verbesserten Tönen + Korrektur des Standardnamens `"AirPods Max"` für `H25`/`H230`/`H20`, offizieller 1-Klick-FlyCC-OTA-Updates, Digital Crown, ANC-Tastenzyklus, Headset Style, 10-Band-EQ & Firmware-Tools) oder **FlyCC** auf Android und im iOS App Store; siehe [Nützliche Apps](/de/useful-apps) und die [FlyCC-Anleitung](/de/articles/flycc-app-guide).
+Verwenden Sie **[AirReps Studio](https://studio.airpodsreplicas.com)** in Chrome oder Edge am Desktop (inkl. **Experimenteller Beta** für Apple iCloud Connect (`MagicPairing`) Xtensa-Firmware-Builds, Chime & Identity Packs ohne Code-Änderungen mit verbesserten Tönen + Korrektur des Standardnamens `"AirPods Max"` für `H25`/`H230`/`H20`, offizieller 1-Klick-FlyCC-OTA-Updates, Digital Crown, ANC-Tastenzyklus, Headset Style, 10-Band-EQ & Firmware-Tools) oder **FlyCC** auf Android und im iOS App Store; siehe [Nützliche Apps](/de/useful-apps) und die [FlyCC-Anleitung](/de/articles/flycc-app-guide).
 :::

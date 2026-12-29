@@ -1,7 +1,7 @@
 ---
 title: 'Cómo saber si los AirPods son falsos: 10 comprobaciones reales'
 description: 'Cómo saber si los AirPods son falsos en 2026: red Find My, coincidencia del número de serie, firmware, embalaje y aplicaciones de detección de chips (FlyCC y StarFun).'
-category: Falsos vs. auténticos
+category: Réplica vs. original
 order: 1
 ---
 # Cómo saber si unos AirPods son falsos
@@ -34,11 +34,11 @@ Algunas réplicas nuevas tienen una página «Información» funcional, lo que i
 
 ### 5. Prueba Buscar
 
-Todas las réplicas de AirPods del mercado carecen de la **red Buscar** de Apple: es la única función que la comunidad no ha logrado descifrar. Si «Buscar» muestra los auriculares en la red de Apple, son auténticos. Si el vendedor afirma lo contrario, se equivoca o miente. Lee [¿Los AirPods falsos funcionan con Buscar?](/es/articles/do-fake-airpods-work-with-find-my) para conocer todos los detalles.
+Todas las réplicas de AirPods del mercado carecen de la **red Buscar** de Apple: es la única función que nadie ha logrado copiar. Si «Buscar» muestra los auriculares en la red de Apple, son auténticos. Si el vendedor afirma lo contrario, se equivoca o miente. Lee [¿Los AirPods falsos funcionan con Buscar?](/es/articles/do-fake-airpods-work-with-find-my) para conocer todos los detalles.
 
 ### 6. Compara el precio con la realidad
 
-Los AirPods Pro genuinos cuestan más de 150 $ (a menudo 249 $ al lanzamiento). Las réplicas de vendedores de confianza cuestan aproximadamente 26 $ por un modelo básico y hasta 127 $ por una [réplica de AirPods Max](/es/version-info/airpods-max) de diadema. Unos «AirPods Pro nuevos y precintados» por 60 $ de un desconocido en internet no son una ganga: son un clon o una estafa. La comprobación 10 explica por qué incluso una caja de aspecto perfecto no demuestra nada.
+Los AirPods Pro genuinos cuestan más de $150 (a menudo $249 al lanzamiento). Las réplicas de vendedores de confianza cuestan aproximadamente $26 por un modelo básico y hasta $127 por una [réplica de AirPods Max](/es/version-info/airpods-max) de diadema. Unos «AirPods Pro nuevos y precintados» por $60 de un desconocido en internet no son una ganga: son un clon o una estafa. La comprobación 7 explica por qué incluso una caja de aspecto perfecto no demuestra nada.
 
 ### 7. Inspecciona la caja, pero ten en cuenta sus limitaciones
 
@@ -81,13 +81,13 @@ Ninguna comprobación por sí sola es concluyente: los mejores clones superan va
 
 Mucha gente hace estas comprobaciones al revés: *quiere* el clon, pero no quiere que la estafe un revendedor cualquiera. La opción segura es comprar a un vendedor verificado por la comunidad, donde sabes exactamente qué [versión](/es/version-info/general) estás comprando:
 
-<span class="pick-buy">Pro 3 V7 Huilian (67–68 $) en [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE (48 $) en [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB (55–57 $) en [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) en [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) en [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) en [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 - Consulta el [directorio de vendedores de confianza](/es/links/info), con los precios actuales de cada modelo
 - Haz el [cuestionario](/es/quiz) para recibir una recomendación según tu presupuesto
 - Lee [cómo comprar](/es/ordering/how-to-buy) para conocer los métodos de pago y el envío
 - Compara [AirPods réplica frente a AirPods reales](/es/articles/airpods-replicas-vs-real) para ver un análisis honesto de sus funciones
-- Consulta [Las mejores réplicas de AirPods por menos de 50 $](/es/articles/best-airpods-replicas-under-50) para encontrar opciones económicas
+- Consulta [Las mejores réplicas de AirPods por menos de $50](/es/articles/best-airpods-replicas-under-50) para encontrar opciones económicas
 - Lee [¿La gente puede darse cuenta de que tus AirPods son falsos?](/es/articles/can-people-tell-airpods-are-fake) para saber qué se nota en el uso diario
 - Si estás probando un par que falla, sigue [Cómo restablecer unos AirPods falsos](/es/articles/how-to-reset-fake-airpods) para borrar los datos almacenados
 

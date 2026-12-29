@@ -1,6 +1,6 @@
 ---
 title: 'Replika AirPods ile Gerçek AirPods: Dürüst Rehber'
-description: 'Replika ve gerçek AirPods dürüstçe karşılaştırıldı: ANC, ses, iOS açılır penceresi, iCloud Connect, Find My ağının bulunmaması, 2026 fiyatları (26–127 $) ve kimin hangisini satın aldığı.'
+description: 'Replika ve gerçek AirPods dürüstçe karşılaştırıldı: ANC, ses, iOS açılır penceresi, iCloud Connect, Find My ağının bulunmaması, 2026 fiyatları ($26–127) ve kimin hangisini satın aldığı.'
 category: Karşılaştırma
 order: 3
 ---
@@ -12,7 +12,7 @@ Sahte ürünler öyle bir noktaya geldi ki dürüstçe sorulması gereken soru a
 
 ## Fiyat farkı
 
-Orijinal AirPods yaklaşık $150’den başlar; Pro modellerin fiyatı ise bunun çok üzerindedir. [Güvenilir satıcılardaki](/tr/links/info) sahteler, aynı ürün gamını yaklaşık $26’dan (AirPods 2) $127’ye (AirPods Max V3 TB) kadar sunar; amiral gemisi Pro sürümleri ise yaklaşık $48–68 civarındadır. Tüm olay tek cümlede özetlenebilir: aşağıda sıralanan eksileri kabul ettiğiniz sürece, fiyatın çok küçük bir kısmını ödeyerek 3–4 yıl kullanabilirsiniz.
+Orijinal AirPods yaklaşık $150'dan başlar; Pro modellerin fiyatı ise bunun çok üzerindedir. [Güvenilir satıcılardaki](/tr/links/info) sahteler, aynı ürün gamını yaklaşık $26'dan (AirPods 2) $127'a (AirPods Max V3 TB) kadar sunar; amiral gemisi Pro sürümleri ise yaklaşık $48–68 civarındadır. Tüm olay tek cümlede özetlenebilir: aşağıda sıralanan eksileri kabul ettiğiniz sürece, fiyatın çok küçük bir kısmını ödeyerek 3–4 yıl kullanabilirsiniz.
 
 ## Sahtelerin başarılı olduğu noktalar
 
@@ -25,7 +25,7 @@ Orijinal AirPods yaklaşık $150’den başlar; Pro modellerin fiyatı ise bunun
 
 - **Find My ağı.** Fiyatı ne olursa olsun hiçbir sahtede bulunmayan tek özellik budur. Apple’ın ağı üzerinden kayıp kulaklıkları takip etmek sizin için önemliyse, gerçek AirPods almalısınız — bkz. [Sahte AirPods Find My ile Çalışır mı?](/tr/articles/do-fake-airpods-work-with-find-my).
 - **Kusursuz Uzamsal Ses.** Mevcut Pro 2 amiral gemisi sürümünde özellikle *kusursuz* Uzamsal Ses eksiktir — çalışır, ancak perakende üründekiyle birebir aynı değildir.
-- **Tam ekosistem geçişi.** Yalnızca Huilian tabanlı modeller, iCloud Connect üzerinden ve sadece Apple cihazları arasında çoklu cihaz geçişi sunar. AirPods Max sahtesinde de çoklu cihaz bağlantısından ve perakende üründeki ANC/şeffaflık ayarlarının bir kısmından ödün verilir.
+- **Tam ekosistem geçişi.** iCloud Connect ile Apple cihazları arasında geçiş, kutudan çıktığı gibi yalnızca Huilian tabanlı modellerde çalışır; Pro 3 V7 TB ve Pro 2 V5.3 TB için önce [AirReps Studio](https://studio.airpodsreplicas.com) üzerinden `ULTRA` yazılımını yüklemeniz gerekir. AirPods Max replikalarında bu özellik yoktur; bir cihaza (V3P) veya iki cihaza (V3 TB) bağlanırlar ve ANC ile şeffaflık modunda perakende ürün kadar iyi değillerdir.
 - **Apple garantisi ve ürün yazılımı.** Sahteler Apple ürün yazılımı güncellemelerini veya servis desteğini almaz. Güncellemeler topluluğun [uygulamalarından](/tr/useful-apps), destek ise satıcıdan ve topluluktan gelir.
 
 ## Kimsenin bahsetmediği sorun: sürüm kalitesi
@@ -36,14 +36,14 @@ Sahte dünyasındaki en büyük farkı anlatmak için “sahte ile gerçek” ya
 
 **Gerçek ürün alın, eğer:** Find My’a güveniyorsanız, Apple garantisi ve ikinci el satış değeri istiyorsanız ya da Apple ekosistemini o kadar yoğun kullanıyorsanız kusurlu cihaz geçişi her gün canınızı sıkacaksa.
 
-**Sahte alın, eğer:** önünüzdeki temel engel fiyatsa, kulaklıkları zorlu koşullarda kullanıyorsanız (spor salonu, seyahat, işe gidip gelme), $250’lık kulaklıkları asla götürmeyeceğiniz yerlere koymak için ikinci bir çift istiyorsanız ya da perakende fiyatını ödemeden önce denemek istiyorsanız.
+**Sahte alın, eğer:** önünüzdeki temel engel fiyatsa, kulaklıkları zorlu koşullarda kullanıyorsanız (spor salonu, seyahat, işe gidip gelme), $250'lık kulaklıkları asla götürmeyeceğiniz yerlere koymak için ikinci bir çift istiyorsanız ya da perakende fiyatını ödemeden önce denemek istiyorsanız.
 
 Sahte almaya karar verirseniz, size uygun ürünü seçmek için [testi](/tr/quiz) çözün, dolandırıcılıklardan kaçınmak için [nasıl satın alacağınızı](/tr/ordering/how-to-buy) okuyun ve [doğrulanmış bir satıcıdan](/tr/links/info) alın — gerçekten alacağınız sürüm, ödediğiniz fiyattan daha önemlidir. Zaten sahip olduğunuz bir çifti değerlendiriyorsanız (ya da ikinci el alıyorsanız), [AirPods’un sahte olduğu nasıl anlaşılır](/tr/articles/how-to-spot-fake-airpods) kılavuzumuz klonları ortaya çıkaran kontrolleri adım adım anlatır.
 
 <span class="pick-buy">Earhive'de [Pro 3 V7 Huilian ($67–68)](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Jenny'de [Pro 3 SE ($48)](https://airreps.link/jpro3se)</span> <span class="pick-buy">Earhive'de [Pro 2 V5.3 TB ($55–57)](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 İlgili karşılaştırma kılavuzları:
-- Bütçeniz kısıtlı mı? [50 doların altındaki en iyi AirPods sahtelerine](/tr/articles/best-airpods-replicas-under-50) göz atın.
+- Bütçeniz kısıtlı mı? [$50'ın altındaki en iyi AirPods sahtelerine](/tr/articles/best-airpods-replicas-under-50) göz atın.
 - Gerçek ürün alternatiflerini mi değerlendiriyorsunuz? [Sahte AirPods ile uygun fiyatlı kulaklıkların karşılaştırmasını](/tr/articles/fake-airpods-vs-budget-earbuds) okuyun.
 - Klonların güvenli olup olmadığını mı merak ediyorsunuz? [AirPods sahteleri güvenli mi?](/tr/articles/are-airpods-replicas-safe) yazısına bakın.
 - Kulak üstü kulaklıklarla mı ilgileniyorsunuz? [AirPods Max benzeri ürünler kılavuzumuzu](/tr/articles/airpods-max-dupe) okuyun.

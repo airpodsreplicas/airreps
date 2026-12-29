@@ -1,6 +1,6 @@
 ---
 title: 'AirPods falsos vs fones de ouvido econômicos: guia honesto'
-description: 'Réplicas de AirPods vs marcas econômicas (Anker Soundcore, EarFun, JLab): compare o ANC, o pop-up do iOS, a garantia, o risco alfandegário e os preços de 2026 (US$ 26–US$ 127).'
+description: 'Réplicas de AirPods vs marcas econômicas (Anker Soundcore, EarFun, JLab): compare o ANC, o pop-up do iOS, a garantia, o risco alfandegário e os preços de 2026 ($26–127).'
 category: Comparação
 order: 10
 ---

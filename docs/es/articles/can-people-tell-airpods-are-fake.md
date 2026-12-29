@@ -1,7 +1,7 @@
 ---
 title: ¿La gente puede darse cuenta de que tus AirPods son falsos?
 description: '¿Te preocupa que alguien descubra que tus AirPods son una réplica? Descubre qué delata a las copias de cerca, qué nadie nota en el día a día y cuáles son las mejores versiones.'
-category: Falsos vs. originales
+category: Réplica vs. original
 order: 6
 ---
 # ¿Puede la gente darse cuenta de que tus AirPods son falsos?
@@ -56,7 +56,7 @@ La salvedad sincera: si un amigo examina de verdad tus auriculares, los coge y s
 
 Hay una situación real en la que importa que alguien se dé cuenta: venderlos como si fueran originales. Es un problema distinto, con consecuencias distintas, y precisamente por eso existe nuestra [guía para detectarlos](/es/articles/how-to-spot-fake-airpods): para proteger a quienes compran de segunda mano. Llevar réplicas no es fraude. Vender imitaciones como si fueran originales sí lo es. No confundas ambas cosas.
 
-Si quieres el par que mejor resiste el escrutinio, busca las versiones superiores. La mejor opción actual es el **AirPods Pro 3 V7 Huilian**, el más reciente, con sensor de frecuencia cardíaca, gestos con la cabeza y ANC híbrida con IA; el V6 es el Pro 3 más económico, y los **AirPods Pro 2 V5.3 TB** son los mejores Pro 2, con la cancelación de ruido más eficaz de toda la línea Pro 2. Son los que tienen mejores bisagras, detalles de fabricación más parecidos a los originales y el conjunto de funciones más completo.
+Si quieres el par que mejor resiste el escrutinio, busca las versiones superiores. La mejor opción actual es el **AirPods Pro 3 V7 TB**, el más reciente, con sensor de frecuencia cardíaca, gestos con la cabeza y la mejor ANC de cualquier réplica; el V6 es el Pro 3 más económico, y los **AirPods Pro 2 V5.3 TB** son los mejores Pro 2, con la cancelación de ruido más eficaz de toda la línea Pro 2. Son los que tienen mejores bisagras, detalles de fabricación más parecidos a los originales y el conjunto de funciones más completo.
 
 Las versiones inferiores son más baratas por algo: tienen más diferencias visibles en los detalles y un ajuste y acabado más toscos. Aun así, nadie se dará cuenta en el día a día, pero son las que menos resisten una inspección.
 
@@ -67,7 +67,7 @@ Nadie inspecciona tus auriculares. Las comprobaciones que delatan las réplicas 
 Lecturas adicionales:
 - ¿Quieres saber cómo verificar un par por tu cuenta? Consulta [Cómo saber si los AirPods son falsos](/es/articles/how-to-spot-fake-airpods) y [¿Funcionan los AirPods falsos con Find My?](/es/articles/do-fake-airpods-work-with-find-my).
 - ¿Quieres saber a qué renuncias frente a Apple? Lee [AirPods réplica frente a AirPods originales](/es/articles/airpods-replicas-vs-real).
-- ¿Buscas las mejores opciones económicas? Consulta [Las mejores réplicas de AirPods por menos de 50 $](/es/articles/best-airpods-replicas-under-50) o responde nuestro [cuestionario de 1 minuto](/es/quiz).
+- ¿Buscas las mejores opciones económicas? Consulta [Las mejores réplicas de AirPods por menos de $50](/es/articles/best-airpods-replicas-under-50) o responde nuestro [cuestionario de 1 minuto](/es/quiz).
 
 ## Preguntas frecuentes
 
@@ -84,5 +84,5 @@ La ausencia de la red Find My. A todas las réplicas les falta, y es la única f
 :::
 
 ::: details ¿Qué versión de réplica es más difícil de distinguir de los originales?
-Las versiones superiores. La mejor opción actual es el AirPods Pro 3 V7 Huilian; los AirPods Pro 2 V5.3 TB son los mejores Pro 2, y la familia actual de AirPods Pro 3 (V6 y V7) tiene las funciones más recientes y los detalles de fabricación más parecidos a los originales. No resistirán una inspección minuciosa completa por parte de un experto, pero son los que mejor aguantan el uso cotidiano y las miradas casuales. Consulta la [comparativa de versiones](/es/version-info/general) para ver el análisis completo.
+Las versiones superiores. La mejor opción actual es el AirPods Pro 3 V7 TB; los AirPods Pro 2 V5.3 TB son los mejores Pro 2, y la familia actual de AirPods Pro 3 (V6 y V7) tiene las funciones más recientes y los detalles de fabricación más parecidos a los originales. No resistirán una inspección minuciosa completa por parte de un experto, pero son los que mejor aguantan el uso cotidiano y las miradas casuales. Consulta la [comparativa de versiones](/es/version-info/general) para ver el análisis completo.
 :::

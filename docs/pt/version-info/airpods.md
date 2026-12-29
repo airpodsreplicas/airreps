@@ -21,7 +21,7 @@ Todas as gerações de réplicas dos AirPods padrão em uma única página: AirP
 ## Perguntas frequentes
 
 ::: details Qual réplica dos AirPods 4 é a melhor?
-Os **AirPods 4 V3 TB** (US$ 52–53, Airoha 1571AM) são a melhor réplica open-fit no geral, com ANC híbrido de microfone duplo, áudio espacial com rastreamento da cabeça, reconhecimento de conversas e alternância entre 3 dispositivos. Escolha os **V2 Huilian** (US$ 39–42) se quiser o iCloud Connect entre dispositivos Apple, ou os **V2 TB** (US$ 29–30) para o menor preço dos AirPods 4.
+Os **AirPods 4 V3 TB** ($52–53, Airoha 1571AM) são a melhor réplica open-fit no geral, com ANC híbrido de microfone duplo, áudio espacial com rastreamento da cabeça, reconhecimento de conversas e alternância entre 3 dispositivos. Escolha os **V2 Huilian** ($39–42) se quiser o iCloud Connect entre dispositivos Apple, ou os **V2 TB** ($29–30) para o menor preço dos AirPods 4.
 :::
 
 ::: details Ainda posso comprar réplicas dos AirPods 3?
@@ -29,5 +29,5 @@ Nenhum dos nossos vendedores de confiança tem réplicas dos AirPods 3 em estoqu
 :::
 
 ::: details Qual é a réplica dos AirPods padrão mais barata que vale a pena comprar?
-Os **AirPods 2 V3E** (US$ 26, Airoha 1562E) são a réplica mais barata recomendada pela comunidade, com alternância entre dois dispositivos, carregamento sem fio e suporte ao [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder).
+Os **AirPods 2 V3E** ($26, Airoha 1562E) são a réplica mais barata recomendada pela comunidade, com alternância entre dois dispositivos, carregamento sem fio e suporte ao [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/pt/useful-apps#tigerbuilder).
 :::

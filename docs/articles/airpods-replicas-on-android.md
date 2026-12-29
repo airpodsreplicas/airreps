@@ -34,7 +34,7 @@ A few conveniences are Apple-software features and behave differently off iOS:
 
 - **Name changing and tap-control configuration** are done through iOS. The trick from our [features guide](/introduction/features): borrow an iPhone once, make your settings changes there, and they carry over to the buds themselves — most of the time it sticks.
 - **GPS location display** in Apple's services is iOS-only.
-- **iCloud Connect multi-device switching** (automatic device switching between Apple devices) only applies to Apple hardware, and only on Huilian models — on Android you switch devices manually like with any earbuds.
+- **iCloud Connect multi-device switching** (automatic device switching between Apple devices) only applies to Apple hardware — on Android you switch devices manually like with any earbuds.
 
 None of these affect day-to-day Android use; they're setup conveniences and Apple-ecosystem extras.
 

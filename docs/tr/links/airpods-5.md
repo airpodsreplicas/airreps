@@ -4,7 +4,7 @@ description: 'AirPods 5 taklitleri için güvenilir satıcı bağlantıları. İ
 ---
 # AirPods 5 Taklitlerini Satın Alın
 
-İlk AirPods 5 taklidi olan **5.1 Huilian**, Earhive'da 42 dolara, HiCity ve Jenny'de 43 dolara satılıyor. Özellikleri için [AirPods 5 sürüm bilgilerine](/tr/version-info/airpods-5) bakın.
+İlk AirPods 5 taklidi olan **5.1 Huilian**, Earhive'da $42'a, HiCity ve Jenny'de $43'a satılıyor. Özellikleri için [AirPods 5 sürüm bilgilerine](/tr/version-info/airpods-5) bakın.
 
 ## Sürümler ve Satıcılar
 
@@ -22,6 +22,7 @@ description: 'AirPods 5 taklitleri için güvenilir satıcı bağlantıları. İ
     <td>
       <div class="link-column">
         <a href="https://airreps.link/e51hl">Web sitesi</a>
+        <a href="https://airreps.link/earhivew">Weidian</a>
       </div>
     </td>
     <td>
@@ -32,11 +33,12 @@ description: 'AirPods 5 taklitleri için güvenilir satıcı bağlantıları. İ
     <td>
       <div class="link-column">
         <a href="https://airreps.link/j51hl">Web sitesi</a>
+        <a href="https://airreps.link/jennyw">Weidian</a>
       </div>
     </td>
   </tr>
 </table>
 
-::: tip Şimdilik yalnızca web sitesinde
-Satıcıların Weidian ilanlarında henüz 5.1 Huilian yok, bu yüzden web sitelerinden sipariş verin. HiCity'nin Weidian ilanına yakında eklenmeli; böylece ZentBuy üzerinden de sipariş verebilirsiniz. Diğer açık kulaklı sürümler için [AirPods 4 bağlantılarına](/tr/links/airpods-4) bakın.
+::: tip Weidian ve ZentBuy
+Earhive ve Jenny 5.1 Huilian'ı Weidian'da da satıyor; bu yüzden [ZentBuy](/tr/ordering/zentbuy) üzerinden sipariş verebilirsiniz. HiCity'nin Weidian ilanında henüz yok, HiCity'den alacaksanız web sitesinden sipariş verin. Diğer açık kulaklı sürümler için [AirPods 4 bağlantılarına](/tr/links/airpods-4) bakın.
 :::

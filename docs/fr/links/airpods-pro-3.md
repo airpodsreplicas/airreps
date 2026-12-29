@@ -17,7 +17,7 @@ Les répliques d’AirPods Pro 3 sont le modèle intra-auriculaire le plus réce
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (TB)</span><br>Meilleure ANC / Dernier TB</td>
+    <td><span class="version-badge">V7 (TB)</span><br>Meilleur choix global (n° 1)</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">
@@ -39,7 +39,7 @@ Les répliques d’AirPods Pro 3 sont le modèle intra-auriculaire le plus réce
     </td>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (Huilian)</span><br>Meilleur choix</td>
+    <td><span class="version-badge">V7 (Huilian)</span><br>Alternative iCloud sans flashage</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">

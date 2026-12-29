@@ -1,6 +1,6 @@
 ---
 title: AirPods Max V3 TB ve V3P Replikaları Karşılaştırıldı (2026)
-description: 'AirPods Max V3 TB (Metal, $126–127) ve V3P ($85–94) replikaları çip, CNC alüminyum ve plastik yapı, dört mikrofonlu ANC, kafa takibi ve fiyat açısından karşılaştırıldı.'
+description: 'AirPods Max V3 TB (Metal, $126–127) ve V3P ($85–93) replikaları çip, CNC alüminyum ve plastik yapı, dört mikrofonlu ANC, kafa takibi ve fiyat açısından karşılaştırıldı.'
 ---
 # AirPods Max
 
@@ -9,17 +9,17 @@ AirPods Max replikalarının (rep) her sürümü tek sayfada: Satıcıların **M
 <div class="pick-cards">
 
 - <span class="pick-label">Genel olarak en iyisi</span> **V3 Metal** (Max V3 TB olarak satılır) · $126–127<br>Metal kulaklık kapakları, geliştirilmiş hibrit gürültü engelleme ve kafa takibi özellikli uzamsal ses. [V3 genel bakışı](#v3-overview)<span class="pick-buy">[Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb) üzerinden satın alın</span>
-- <span class="pick-label">Daha düşük fiyat</span> **V3P** · $85–94<br>Plastik-çelik gövde ve daha eski bir yonga seti kullanır; yani plastik kasalı V3 değildir. Kafa takibi yoktur. [V3 genel bakışı](#v3-overview)<span class="pick-buy">[Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p) üzerinden satın alın</span>
+- <span class="pick-label">Daha düşük fiyat</span> **V3P** · $85–93<br>Plastik-çelik gövde ve daha eski bir yonga seti kullanır; yani plastik kasalı V3 değildir. Kafa takibi yoktur. [V3 genel bakışı](#v3-overview)<span class="pick-buy">[Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p) üzerinden satın alın</span>
 
 </div>
 
-Fiyatlar, satıcıların 26 Kasım 2026 tarihinde belirlediği fiyatlardır; güncel fiyatlar için [satın alma bağlantılarına](/tr/links/airpods-max) bakın. Topluluk incelemelerini okumak için tabloda bir sürüm adına tıklayın.
+Fiyatlar, satıcıların 29 Aralık 2026 tarihinde belirlediği fiyatlardır; güncel fiyatlar için [satın alma bağlantılarına](/tr/links/airpods-max) bakın. Topluluk incelemelerini okumak için tabloda bir sürüm adına tıklayın.
 
 <div class="compare-table">
 
 | | [<span class="version-badge">V3 Metal</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v3) | [<span class="version-badge">V3P</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v3p) | [<span class="version-badge">V2.5</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v2.5) | [<span class="version-badge">V2 Metal</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v2) |
 |:---|:---:|:---:|:---:|:---:|
-| **Fiyat** | $126–127 | $85–94 | $124 | $110–112 |
+| **Fiyat** | $126–127 | $85–93 | $124 | $110–112 |
 | **Satıcılar** | 3'ü de | Earhive, Jenny | Earhive | Earhive, Jenny |
 | **Kulaklık kapakları** | Metal | Plastik-çelik | Alüminyum alaşımı | Alüminyum alaşımı |
 | **Gürültü engelleme** | Dört mikrofonlu hibrit¹ | Hibrit | Hibrit | Hibrit |
@@ -80,7 +80,7 @@ Satıcılar V3 Metal'i **Max V3 TB** olarak listeler. Amiral gemisi AirPods Max 
 - **Kafa takibi özellikli uzamsal ses:** evet
 - **Şeffaflık modu:** doğal
 - **Geçiş:** 2 cihaz arasında
-- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, masaüstü — `H25` için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri, kod değişikliği gerektirmeyen **Ses ve Kimlik Paketleri** (yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemeleri ile Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrolleri) ve FlyCC (Android ve iOS); [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın
+- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (masaüstü — `H25` için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri, kod değişikliği gerektirmeyen **Ses ve Kimlik Paketleri** (yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemeleri ile Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrolleri) ve FlyCC (Android ve iOS); [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın
 - **Pil:** kullanıcı deneyimlerine göre tahminen yaklaşık 50 saat
 
 <span class="pick-buy">Max V3 TB'yi [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb) üzerinden satın alın</span>
@@ -95,7 +95,7 @@ V3P, daha düşük fiyatlı sürümdür ve Earhive ile Jenny tarafından satıl�
 - **Kafa takibi özellikli uzamsal ses:** hayır
 - **Şeffaflık modu:** iyi
 - **Geçiş:** 1 cihaz
-- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, masaüstü — `H230` için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri, kod değişikliği gerektirmeyen **Ses ve Kimlik Paketleri** (yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemeleri ile Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrolleri) ve FlyCC (Android ve iOS)
+- **EQ ve güncellemeler için uygulama:** [AirReps Studio](https://studio.airpodsreplicas.com) (masaüstü — `H230` için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri, kod değişikliği gerektirmeyen **Ses ve Kimlik Paketleri** (yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemeleri ile Digital Crown, ANC düğme döngüsü ve Kulaklık Stili kontrolleri) ve FlyCC (Android ve iOS)
 - **Pil:** yaklaşık 50 saat; satıcılar V2 TB ile aynı teknik özellikleri belirtiyor
 
 <span class="pick-buy">V3P'yi [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p) üzerinden satın alın</span>
@@ -104,14 +104,14 @@ V3P, daha düşük fiyatlı sürümdür ve Earhive ile Jenny tarafından satıl�
 
 ## V2 ve V2.5 sürümleri arasındaki farklar: {#v2-v2-5-version-differences}
 
-**V2 TB**: V2 modeli, FlyCC ve **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) üzerinden EQ ayarlarını destekleyerek tatmin edici ses kalitesi sunar; AirReps Studio artık `H20` için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümlerini, kod değişikliği gerektirmeyen **Ses ve Kimlik Paketlerini** (yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemelerini ve Digital Crown, ANC düğme döngüsü ile Kulaklık Stili kontrollerini içerir. Daha sağlam bir kasaya sahiptir ve aygıt yazılımı güncelleme özelliğiyle geleceğe dönük kullanım olanağı sağlar.
+**V2 TB**: V2 modeli, FlyCC ve **[AirReps Studio](https://studio.airpodsreplicas.com)** üzerinden EQ ayarlarını destekleyerek tatmin edici ses kalitesi sunar; AirReps Studio artık `H20` için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümlerini, kod değişikliği gerektirmeyen **Ses ve Kimlik Paketlerini** (yükseltilmiş AirPods sesleri + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemelerini ve Digital Crown, ANC düğme döngüsü ile Kulaklık Stili kontrollerini içerir. Daha sağlam bir kasaya sahiptir ve aygıt yazılımı güncelleme özelliğiyle geleceğe dönük kullanım olanağı sağlar.
 
 **V2.5**: Bu yükseltilmiş sürüm, daha iyi Aktif Gürültü Engelleme (ANC) ve geliştirilmiş şeffaflık modu sunar. Ayrıca V2'ye kıyasla daha üstün bir baş bandı tasarımına sahiptir. Realtek 8763ESE sürümü OTA aygıt yazılımı güncellemelerini ve iki cihaza bağlanmayı destekler. Satın almaya hazır mısınız? [AirPods Max satın alma bağlantılarımıza](/tr/links/airpods-max) bakın.
 
 ## Sık sorulan sorular
 
 ::: details AirPods Max V3 TB ile V3P arasındaki fark nedir?
-**Max V3 TB** ($126–127) metal kulaklık kapakları, daha yeni Airoha 1562AE yonga seti, dört mikrofonlu hibrit ANC, kafa takibi özellikli uzamsal ses ve iki cihazlı çoklu nokta bağlantısı kullanır. **V3P** ($85–94) ise plastik-çelik gövdeye ve daha eski Airoha 1561M yonga setine sahiptir; kafa takibi veya iki cihaz arasında geçiş özelliği yoktur.
+**Max V3 TB** ($126–127) metal kulaklık kapakları, daha yeni Airoha 1562AE yonga seti, dört mikrofonlu hibrit ANC, kafa takibi özellikli uzamsal ses ve iki cihazlı çoklu nokta bağlantısı kullanır. **V3P** ($85–93) ise plastik-çelik gövdeye ve daha eski Airoha 1561M yonga setine sahiptir; kafa takibi veya iki cihaz arasında geçiş özelliği yoktur.
 :::
 
 ::: details AirPods Max replikalarında metal kulaklık kapakları var mı?
@@ -119,9 +119,9 @@ V3P, daha düşük fiyatlı sürümdür ve Earhive ile Jenny tarafından satıl�
 :::
 
 ::: details AirPods Max replikaları iCloud Connect veya Find My özelliğini destekler mi?
-Kutudan çıktığı haliyle hayır — Max V3 TB, 2 cihaz arasında standart Bluetooth çoklu nokta bağlantısıyla gelir. Ancak **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) artık V3 Metal (`H25`), V3P (`H230`) ve V2 TB (`H20`) için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri sunmaktadır (Xtensa iCloud Connect şu anda **Deneysel Beta** aşamasındadır). Hiçbir AirPods replikası Apple'ın şifreli Find My ağını desteklemez.
+Kutudan çıktığı haliyle hayır — Max V3 TB, 2 cihaz arasında standart Bluetooth çoklu nokta bağlantısıyla gelir. Ancak **[AirReps Studio](https://studio.airpodsreplicas.com)** artık V3 Metal (`H25`), V3P (`H230`) ve V2 TB (`H20`) için **Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri sunmaktadır (Xtensa iCloud Connect şu anda **Deneysel Beta** aşamasındadır). Hiçbir AirPods replikası Apple'ın şifreli Find My ağını desteklemez.
 :::
 
 ::: details AirPods Max V3 TB ile hangi uygulama çalışır?
-Masaüstünde Chrome veya Edge'de **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) (**Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri, `H25`/`H230`/`H20` genelinde kod değişikliği gerektirmeyen Ses ve Kimlik Paketleri (yükseltilmiş sesler + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemeleri, Digital Crown, ANC düğme döngüsü, Kulaklık Stili, 10 bant EQ ve aygıt yazılımı araçları dahil) ya da Android ve iOS App Store'da **FlyCC** kullanın; [Kullanışlı uygulamalar](/tr/useful-apps) ve [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın.
+Masaüstünde Chrome veya Edge'de **[AirReps Studio](https://studio.airpodsreplicas.com)** (**Deneysel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa aygıt yazılımı sürümleri, `H25`/`H230`/`H20` genelinde kod değişikliği gerektirmeyen Ses ve Kimlik Paketleri (yükseltilmiş sesler + `"AirPods Max"` varsayılan ad düzeltmesi), tek tıkla resmi FlyCC OTA güncellemeleri, Digital Crown, ANC düğme döngüsü, Kulaklık Stili, 10 bant EQ ve aygıt yazılımı araçları dahil) ya da Android ve iOS App Store'da **FlyCC** kullanın; [Kullanışlı uygulamalar](/tr/useful-apps) ve [FlyCC kılavuzuna](/tr/articles/flycc-app-guide) bakın.
 :::

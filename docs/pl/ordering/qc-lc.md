@@ -49,4 +49,4 @@ Ta sekcja kiedyś była bardziej szczegółowa, ale w miarę jak podróbki staj�
 | **Rosja i WNP**    | Rosja, kraje WNP       | EAC (Eurasian Conformity)                                   |
 
 
-For additional help, join the [AirReps Discord](https://airreps.link/discord) to get advice and support from the AirReps community.
+Jeśli potrzebujesz dodatkowej pomocy, dołącz do [Discorda AirReps](https://airreps.link/discord), gdzie społeczność AirReps służy radą i wsparciem.

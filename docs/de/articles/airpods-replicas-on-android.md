@@ -1,7 +1,7 @@
 ---
 title: Funktionieren AirPods-Replikate mit Android? (2026)
 description: 'Ja — AirPods-Repliken funktionieren unter Android mit vollem Audioumfang, Anrufen und ANC. Erfahre, wofür ein iPhone nötig ist, wie FlyCC und StarFun funktionieren und welche Modelle die besten sind.'
-category: Deine Replikate verwenden
+category: Deine Repliken verwenden
 order: 4
 ---
 # Funktionieren AirPods-Nachbildungen mit Android?
@@ -33,7 +33,7 @@ Einige Komfortfunktionen basieren auf Apple-Software und verhalten sich außerha
 
 - **Namensänderungen und die Konfiguration der Tippsteuerung** werden über iOS vorgenommen. Der Trick aus unserem [Funktionsleitfaden](/de/introduction/features): Leih dir einmal ein iPhone, nimm dort deine Einstellungen vor und sie werden auf die Ohrhörer übertragen — meistens bleiben sie gespeichert.
 - **Die GPS-Standortanzeige** in Apples Diensten ist nur unter iOS verfügbar.
-- **Gerätewechsel per iCloud Connect** (automatischer Wechsel zwischen Apple-Geräten) ist nur auf Apple-Geräten verfügbar und funktioniert nur mit Huilian-Modellen — unter Android wechselst du wie bei allen Ohrhörern manuell zwischen den Geräten.
+- **Gerätewechsel per iCloud Connect** (automatischer Wechsel zwischen Apple-Geräten) ist nur auf Apple-Geräten verfügbar — unter Android wechselst du wie bei allen Ohrhörern manuell zwischen den Geräten.
 
 Nichts davon beeinträchtigt die tägliche Nutzung unter Android; es handelt sich um Komfortfunktionen bei der Einrichtung und Extras im Apple-Ökosystem.
 
@@ -60,7 +60,7 @@ Weitere Anleitungen für Android-Nutzer:
 - Gibt es Probleme beim Koppeln oder Verbindungsabbrüche? Folge der Anleitung [Gefälschte AirPods lassen sich nicht verbinden](/de/articles/fake-airpods-wont-connect).
 - Möchtest du gespeicherte Kopplungen löschen oder einen störrischen Ohrhörer neu starten? Sieh dir [Gefälschte AirPods zurücksetzen](/de/articles/how-to-reset-fake-airpods) an.
 - Vergleichst du Nachbildungen mit günstigen Android-Ohrhörern? Lies [Gefälschte AirPods vs. günstige Ohrhörer](/de/articles/fake-airpods-vs-budget-earbuds).
-- Suchst du nach geprüften günstigen Modellen? Sieh dir [Die besten AirPods-Nachbildungen unter 50 $](/de/articles/best-airpods-replicas-under-50) an.
+- Suchst du nach geprüften günstigen Modellen? Sieh dir [Die besten AirPods-Nachbildungen unter $50](/de/articles/best-airpods-replicas-under-50) an.
 
 ## Häufig gestellte Fragen
 

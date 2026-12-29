@@ -24,10 +24,10 @@ Nogle AirPods-kopier kan have kortere forsinkelse end originale AirPods, hvilket
 
 ## Tilslutning til flere enheder
 
-De fleste kopier understøtter i øjeblikket tilslutning til flere enheder på én gang. Huilian-modeller har **iCloud Connect** direkte ud af æsken, og **AirPods Pro 3 V7 TB** samt **AirPods Pro 2 V5.3 TB** understøtter nu også ægte Apple **iCloud Connect** efter flashing af `ULTRA v1.5.0`-firmware i **[AirReps Studio](https://studio.airpodsreplicas.com)**.
+De fleste kopier understøtter i øjeblikket tilslutning til flere enheder på én gang. Huilian-modeller har **iCloud Connect** direkte ud af æsken, og **AirPods Pro 3 V7 TB** samt **AirPods Pro 2 V5.3 TB** understøtter nu også ægte Apple **iCloud Connect** efter flashing af `ULTRA`-firmware i **[AirReps Studio](https://studio.airpodsreplicas.com)**.
 
 ::: tip iCloud Connect sammenlignet med Multipoint
-Tilslutning til flere enheder via **iCloud Connect** (problemfri synkronisering af enheder med Apple-id) virker direkte ud af æsken på Huilian-baserede modeller (AirPods Pro 2 V5.3 Huilian og V5.4 Huilian, AirPods Pro 3 V6 Huilian og V7 Huilian, AirPods 4 V2 Huilian og AirPods 5.1 Huilian) — og nu også på **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA.v1.5.0`) og **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA.v1.5.0`) via **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`**. TigerBuilder-/Airoha-modeller (som 1562AE/1571AM) understøtter desuden standard **Bluetooth Multipoint** på tværs af 2–3 enheder, også med Windows og Android.
+Tilslutning til flere enheder via **iCloud Connect** (problemfri synkronisering af enheder med Apple-id) virker direkte ud af æsken på Huilian-baserede modeller (AirPods Pro 2 V5.3 Huilian og V5.4 Huilian, AirPods Pro 3 V6 Huilian og V7 Huilian, AirPods 4 V2 Huilian og AirPods 5.1 Huilian) — og nu også på **AirPods Pro 3 V7 TB** (`V310.1.865.10.ULTRA`) og **AirPods Pro 2 V5.3 TB** (`V310.1.705.59.ULTRA`) via **[AirReps Studio](https://studio.airpodsreplicas.com)**. TigerBuilder-/Airoha-modeller (som 1562AE/1571AM) understøtter desuden standard **Bluetooth Multipoint** på tværs af 2–3 enheder, også med Windows og Android.
 :::
 
 ## Første tilslutning til iOS-enheder
