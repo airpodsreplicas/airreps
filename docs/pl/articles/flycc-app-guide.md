@@ -85,6 +85,12 @@ Jeśli FlyCC nie wykrywa słuchawek:
 - **Ustal, jaki masz układ**: Jeśli słuchawki nie chcą połączyć się z FlyCC, spróbuj skanowania za pomocą **[StarFun](/pl/articles/starfun-app-guide)** (w przypadku układów Huilian) lub **CloudCC** (to obejście problemu z uprawnieniami do pamięci w starszych układach TB). Jeśli żadna aplikacja się nie połączy, przeczytaj artykuł [Jak rozpoznać podrobione AirPods](/pl/articles/how-to-spot-fake-airpods), aby sprawdzić, czy masz budżetową podróbkę z układem Jieli.
 - **Wyczyść pamięć podręczną parowania**: Jeśli połączenia są przerywane, zresetuj kontroler, korzystając z naszego [przewodnika resetowania](/pl/articles/how-to-reset-fake-airpods).
 
+::: tip Żadna aplikacja nie znajduje słuchawek?
+Jeśli nie widzą ich ani FlyCC, ani StarFun, ani AirReps Studio, najprawdopodobniej mają chip Jieli, który nie działa z tymi aplikacjami i nie dostaje aktualizacji. Te wersje działają z FlyCC i AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) w sklepach [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) w sklepach [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 <CommunityCta variant="stuck" />
 
 ## Powiązane poradniki

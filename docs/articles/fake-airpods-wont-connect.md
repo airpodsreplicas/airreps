@@ -65,7 +65,7 @@ Important caveat: **very low-tier clones use a Jieli chipset and won't connect t
 A few behaviors are chipset- and version-specific rather than general faults:
 
 - **iCloud verification failures.** Some replicas can't fully support iCloud, which can block macOS pairing. The fix is to forget the buds on all iCloud devices, forget them on macOS, hold the back button for 15 seconds until the light flashes amber then white, and re-pair. This bug isn't present on the Huilian chipset — see the [iCloud compatibility fix](/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Automatic device switching.** Apple's iCloud Connect switching works out of the box on the five Huilian models (Pro 3 V7 Huilian & V6 Huilian, Pro 2 V5.4 Huilian & V5.3 Huilian, and AirPods 4 V2 Huilian), and on the Pro 3 V7 TB and Pro 2 V5.3 TB after you flash the `ULTRA` firmware in [AirReps Studio](https://studio.airpodsreplicas.com). Everything else connects via standard Bluetooth multipoint, where you switch manually. If your version isn't one of these, missing iCloud switching isn't a fault — it's a missing feature.
+- **Automatic device switching.** Apple's iCloud Connect switching works out of the box on the six Huilian models (Pro 3 V7 Huilian & V6 Huilian, Pro 2 V5.4 Huilian & V5.3 Huilian, AirPods 4 V2 Huilian, and AirPods 5.1 Huilian), and on the Pro 3 V7 TB and Pro 2 V5.3 TB after you flash the `ULTRA` firmware in [AirReps Studio](https://studio.airpodsreplicas.com). Everything else connects via standard Bluetooth multipoint, where you switch manually. If your version isn't one of these, missing iCloud switching isn't a fault — it's a missing feature.
 
 ## 7. macOS-specific issues
 
@@ -80,6 +80,10 @@ If the buds connect to your phone but misbehave on a Mac:
 If charging, a soft reset, a hard reset, and the iCloud fix all fail, you've probably received a faulty unit. A low-tier clone that no community app can see is a chip limitation — no setting turns a Jieli pair into a Huilian one.
 
 Trusted sellers replace faulty units, which is why the community points people to them. Contact your seller for a refund or replacement. If you're replacing a dead or low-tier clone, take our [1-minute quiz](/quiz) or buy from a [verified seller](/links/info) and follow the [ordering guide](/ordering/how-to-buy) so returns are easy.
+
+Replacing your pair? This is our top pick, and our pick under $50:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 SE ($48) at [Jenny](https://airreps.link/jpro3se)</span>
 
 <CommunityCta variant="unit" />
 

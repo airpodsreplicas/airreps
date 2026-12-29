@@ -8,19 +8,21 @@ description: Comprar a vendedores verificados frente a no verificados. Por qué 
 
 Comprar réplicas de Apple AirPods implica tratar con vendedores externos especializados en réplicas de alta calidad. Los vendedores de confianza verificados por nuestra comunidad ofrecen una muy buena experiencia de compra, con productos fiables, un servicio de atención al cliente atento y control de calidad. Aunque la experiencia quizá no sea idéntica a comprar directamente a Apple, los vendedores de confianza se comprometen a garantizar la satisfacción de sus clientes y se han ganado una sólida reputación dentro de la comunidad AirReps.
 
+## Los tres vendedores de confianza
+
+| Vendedor | Destaca por | Formas de pago | Modelos populares |
+| :--- | :--- | :--- | :--- |
+| **[Earhive](https://earhive.com)** | Los mejores precios en la mayoría de las versiones | Tarjeta (mediante pasarela cripto), Alipay, Revolut, Wise, transferencia bancaria | <span class="pick-buy">[Pro 3 V7 TB](https://airreps.link/eprov7tb) [Pro 2 V5.3 TB](https://airreps.link/eprov53tb) [AirPods 5.1](https://airreps.link/e51hl)</span> |
+| **[HiCity](https://hicitypods.com)** | La mayor variedad de métodos de pago | Tarjeta (mediante pasarela cripto), Alipay, Revolut, Wise, Trustly, PayU, Bancontact | <span class="pick-buy">[Pro 3 V7 TB](https://airreps.link/hcprov7tb) [Pro 2 V5.3 TB](https://airreps.link/hcprov53tb) [AirPods 5.1](https://airreps.link/hc51hl)</span> |
+| **[Jenny](https://jenny.airreps.info)** | El envío más rápido y el único vendedor de los Pro 3 SE | Página de tarjeta normal con Apple Pay y Google Pay, Alipay, Revolut, Wise, transferencia bancaria | <span class="pick-buy">[Pro 3 SE](https://airreps.link/jpro3se) [Pro 3 V7 TB](https://airreps.link/jprov7tb) [AirPods 5.1](https://airreps.link/j51hl)</span> |
+
+Los tres venden también en Weidian, así que puedes pedir a través de [ZentBuy](/es/ordering/zentbuy) y pagar con PayPal o una tarjeta normal. Consulta todas las versiones y precios en los [enlaces de compra](/es/links/info) y los detalles de pago en [métodos de pago por vendedor](/es/links/info#payment-methods). Algunos enlaces de vendedores y agentes de compra pueden generar una comisión para AirReps.
+
 ## Vendedores verificados y no verificados
 
 Hay muchos vendedores de réplicas de AirPods, pero la mejor experiencia la ofrecen los vendedores de confianza que nuestra comunidad ha evaluado. Nuestra comunidad ha probado a fondo a estos vendedores y han demostrado tener prácticas comerciales excelentes. Hemos probado a muchos vendedores, y estos son los mejores. Cuentan con reseñas verificadas en plataformas como el subreddit [r/AirReps](https://airreps.link/reddit) y nuestro [Discord](https://airreps.link/discord), y ofrecen constantemente productos de calidad y un excelente servicio de atención al cliente.
 
 Aunque puedes encontrar vendedores en sitios web chinos de comercio electrónico como AliExpress o DHgate, es posible que las reseñas de estas plataformas no siempre sean imparciales o legítimas. Comprar a vendedores no verificados conlleva más riesgos, ya que la calidad de los productos y el servicio de atención al cliente pueden variar considerablemente. Si compras a un vendedor no verificado y tienes algún problema, comparte tu experiencia con nuestro equipo.
-
-::: tip Lista de vendedores verificados
-Encuentra [aquí una lista de vendedores verificados por la comunidad y de confianza](/es/links/info). Algunos enlaces de vendedores y agentes de compra pueden generar una comisión para AirReps.
-:::
-
-::: tip Compra a vendedores de confianza
-Para disfrutar de la mejor experiencia, te recomendamos encarecidamente comprar a nuestros [vendedores de confianza verificados por la comunidad](/es/links/info). Han demostrado ser fiables y ofrecen productos de calidad con un buen servicio de atención al cliente.
-:::
 
 ## Revendedores y sus prácticas
 

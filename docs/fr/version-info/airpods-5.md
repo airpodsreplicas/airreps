@@ -1,5 +1,5 @@
 ---
-title: Versions et caractéristiques des répliques d’AirPods 5
+title: 'Versions des répliques d’AirPods 5 comparées (2027) : 5.1 Huilian'
 description: 'Versions des répliques d’AirPods 5 : la première, 5.1 Huilian (Huilian 247, $42–43 chez Earhive, HiCity et Jenny), ajoute le balayage sur la tige pour régler le volume et l’IP57. Puce et fonctionnalités.'
 ---
 # AirPods 5
@@ -68,4 +68,4 @@ Elle conserve aussi les fonctionnalités qui font la réputation de la gamme Hui
 À partir des AirPods 5, chaque nouveau modèle possède sa propre numérotation de version : la première version des AirPods 5 est la **5.1**, la suivante sera la 5.2, et ainsi de suite. Les versions antérieures conservent leur nom.
 :::
 
-Prêt à acheter ? Consultez les [liens d’achat des AirPods 5](/fr/links/airpods-5). Pour les autres versions à conception ouverte, consultez le [guide des AirPods 4](/fr/version-info/airpods-4).
+Prêt à acheter ? Consultez les [liens d’achat des AirPods 5](/fr/links/airpods-5). Pour les autres versions à conception ouverte, consultez le [guide des AirPods 4](/fr/version-info/airpods-4). Vous hésitez entre les deux générations ? Lisez [répliques d’AirPods 5 vs AirPods 4](/fr/articles/airpods-5-vs-airpods-4).

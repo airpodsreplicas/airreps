@@ -57,6 +57,8 @@ describe('related guides map', () => {
         expect(RELATED_GUIDES['version-info/airpods']).toContain('starfun-app-guide');
         expect(RELATED_GUIDES['version-info/pro']).toContain('starfun-app-guide');
         expect(RELATED_GUIDES['links/airpods']).toContain('airpods-4-v3-vs-v2');
+        expect(RELATED_GUIDES['version-info/airpods'][0]).toBe('airpods-5-vs-airpods-4');
+        expect(RELATED_GUIDES['links/airpods'][0]).toBe('airpods-5-vs-airpods-4');
     });
 });
 

@@ -1,6 +1,6 @@
 ---
 title: 'Руководство по приложению StarFun: реплики Huilian AirPods'
-description: 'Скачайте StarFun для Android и iOS: поддерживаемые реплики Huilian AirPods (V7, V6, V5.4, V5.3, AirPods 4 V2), настройка эквалайзера, безопасные обновления прошивки и исправления.'
+description: 'Скачайте StarFun для Android и iOS: поддерживаемые реплики Huilian AirPods (V7, V6, V5.4, V5.3, AirPods 4 V2, AirPods 5.1), настройка эквалайзера, безопасные обновления прошивки и исправления.'
 category: Использование ваших реплик
 order: 20
 ---
@@ -12,7 +12,7 @@ order: 20
 
 StarFun — это приложение-компаньон для реплик AirPods на чипсетах **Huilian** (247, 277, 377 и 377H3). Оно выполняет для моделей на Huilian ту же роль, что [FlyCC](/ru/articles/flycc-app-guide) для моделей на Airoha и TigerBuilder: с его помощью можно настраивать эквалайзер и обновлять прошивку. Если у вас есть реплика на Huilian, например AirPods Pro 3 V7 Huilian или Pro 2 V5.4, установите StarFun.
 
-> **Краткий ответ:** StarFun — это приложение для реплик AirPods на Huilian: AirPods Pro 3 V7 Huilian и V6 Huilian, AirPods Pro 2 V5.4 и V5.3 Huilian, а также AirPods 4 V2 Huilian. Скачайте приложение в формате APK для Android или из App Store для iOS по ссылке на странице [Полезные приложения](/ru/useful-apps#huilian). Используйте его для настройки эквалайзера, а прошивку обновляйте только в случае неисправности. Для моделей на TigerBuilder предназначено приложение FlyCC. Если ни одно приложение не подключается к наушникам, скорее всего, у вас недорогая копия на Jieli.
+> **Краткий ответ:** StarFun — это приложение для реплик AirPods на Huilian: AirPods Pro 3 V7 Huilian и V6 Huilian, AirPods Pro 2 V5.4 и V5.3 Huilian, а также AirPods 4 V2 Huilian и AirPods 5.1 Huilian. Скачайте приложение в формате APK для Android или из App Store для iOS по ссылке на странице [Полезные приложения](/ru/useful-apps#huilian). Используйте его для настройки эквалайзера, а прошивку обновляйте только в случае неисправности. Для моделей на TigerBuilder предназначено приложение FlyCC. Если ни одно приложение не подключается к наушникам, скорее всего, у вас недорогая копия на Jieli.
 
 ## Какие реплики используют StarFun
 
@@ -25,10 +25,11 @@ StarFun — это приложение-компаньон для реплик A
 | AirPods Pro 2 | V5.4 Huilian | Huilian 377 | ✅ |
 | AirPods Pro 2 | V5.3 Huilian | Huilian 277 Pro Max | ✅ |
 | AirPods 4 | V2 Huilian | Huilian 247 | ✅ |
+| AirPods 5 | 5.1 Huilian | Huilian 247 | ✅ |
 
 В таблице AirPods 3 для версии V1.2 (Huilian A10) также указано приложение StarFun, но проверенные продавцы сейчас не предлагают AirPods 3.
 
-Эти пять моделей также поддерживают iCloud Connect сразу из коробки, поэтому, если вы купили наушники, чтобы переключаться между устройствами Apple, вам понадобится StarFun. Среди моделей TigerBuilder Pro 3 V7 TB и Pro 2 V5.3 TB получают iCloud Connect через прошивку `ULTRA` в [AirReps Studio](https://studio.airpodsreplicas.com). Сравните версии на страницах [Pro](/ru/version-info/pro) и [AirPods](/ru/version-info/airpods).
+Эти шесть моделей также поддерживают iCloud Connect сразу из коробки, поэтому, если вы купили наушники, чтобы переключаться между устройствами Apple, вам понадобится StarFun. Среди моделей TigerBuilder Pro 3 V7 TB и Pro 2 V5.3 TB получают iCloud Connect через прошивку `ULTRA` в [AirReps Studio](https://studio.airpodsreplicas.com). Сравните версии на страницах [Pro](/ru/version-info/pro) и [AirPods](/ru/version-info/airpods).
 
 ## Скачать StarFun для Android или iOS
 
@@ -79,6 +80,12 @@ StarFun доступно в двух версиях, ссылки на обе е
 - **Не подключается ни одно приложение?** Скорее всего, у вас очень недорогая копия на чипсете Jieli, который не поддерживается приложениями сообщества. Настоящие AirPods от Apple тоже не реагируют на эти приложения.
 - **Соединение постоянно прерывается?** Очистите кэш сопряжения, сбросив контроллер по инструкции в [руководстве по сбросу](/ru/articles/how-to-reset-fake-airpods). Общие сведения о проблемах с подключением — в разделе [Реплики AirPods не подключаются](/ru/articles/fake-airpods-wont-connect).
 
+::: tip Нужна пара, которая работает со StarFun?
+Эти версии Huilian работают со StarFun и поддерживают iCloud Connect прямо из коробки:
+
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) у [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">AirPods 5.1 Huilian ($42–43) у [Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span>
+:::
+
 ## Дополнительные материалы
 
 - У вас модель на TigerBuilder? Прочитайте [руководство по FlyCC APK](/ru/articles/flycc-app-guide).
@@ -98,7 +105,7 @@ StarFun доступно в двух версиях, ссылки на обе е
 :::
 
 ::: details Какие реплики AirPods работают со StarFun?
-Реплики на Huilian: AirPods Pro 3 V7 Huilian и V6 Huilian, AirPods Pro 2 V5.4 и V5.3 Huilian, а также AirPods 4 V2 Huilian. В руководстве по прошивкам для StarFun указаны чипсеты Huilian 247, 277, 377 и 377H3.
+Реплики на Huilian: AirPods Pro 3 V7 Huilian и V6 Huilian, AirPods Pro 2 V5.4 и V5.3 Huilian, а также AirPods 4 V2 Huilian и AirPods 5.1 Huilian. В руководстве по прошивкам для StarFun указаны чипсеты Huilian 247, 277, 377 и 377H3.
 :::
 
 ::: details Какое приложение используют реплики TigerBuilder?

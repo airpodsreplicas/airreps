@@ -8,19 +8,21 @@ description: Onaylı ve onaysız satıcılardan alışveriş yapmak. Güvenilir 
 
 Apple AirPods replikaları satın almak, yüksek kaliteli replikalar konusunda uzmanlaşmış üçüncü taraf satıcılarla çalışmak anlamına gelir. Topluluğumuz tarafından doğrulanmış güvenilir satıcılar; güvenilir ürünler, hızlı yanıt veren müşteri hizmetleri ve kalite kontrolüyle çok iyi bir alışveriş deneyimi sunar. Deneyim doğrudan Apple'dan alışveriş yapmakla aynı olmayabilir, ancak güvenilir satıcılar müşteri memnuniyetini sağlamaya kararlıdır ve AirReps topluluğunda güçlü bir itibar kazanmıştır.
 
+## Üç güvenilir satıcı
+
+| Satıcı | Öne çıkan yönü | Ödeme | Popüler modeller |
+| :--- | :--- | :--- | :--- |
+| **[Earhive](https://earhive.com)** | Çoğu sürümde en iyi fiyatlar | Kart (kripto geçidi üzerinden), Alipay, Revolut, Wise, banka havalesi | <span class="pick-buy">[Pro 3 V7 TB](https://airreps.link/eprov7tb) [Pro 2 V5.3 TB](https://airreps.link/eprov53tb) [AirPods 5.1](https://airreps.link/e51hl)</span> |
+| **[HiCity](https://hicitypods.com)** | En geniş ödeme yöntemi seçeneği | Kart (kripto geçidi üzerinden), Alipay, Revolut, Wise, Trustly, PayU, Bancontact | <span class="pick-buy">[Pro 3 V7 TB](https://airreps.link/hcprov7tb) [Pro 2 V5.3 TB](https://airreps.link/hcprov53tb) [AirPods 5.1](https://airreps.link/hc51hl)</span> |
+| **[Jenny](https://jenny.airreps.info)** | En hızlı kargo ve Pro 3 SE'nin tek satıcısı | Apple Pay ve Google Pay içeren normal kart sayfası, Alipay, Revolut, Wise, banka havalesi | <span class="pick-buy">[Pro 3 SE](https://airreps.link/jpro3se) [Pro 3 V7 TB](https://airreps.link/jprov7tb) [AirPods 5.1](https://airreps.link/j51hl)</span> |
+
+Üçü de Weidian'da satış yapıyor; bu yüzden [ZentBuy](/tr/ordering/zentbuy) üzerinden sipariş verip PayPal veya normal bir kartla ödeyebilirsiniz. Tüm sürümler ve fiyatlar için [satın alma bağlantılarına](/tr/links/info), ödeme ayrıntıları için [satıcıya göre ödeme yöntemlerine](/tr/links/info#payment-methods) bakın. Bazı satıcı ve alışveriş aracısı bağlantıları AirReps'e komisyon kazandırabilir.
+
 ## Doğrulanmış ve doğrulanmamış satıcılar
 
 Pek çok AirPods replikası satıcısı vardır, ancak en iyi deneyimi topluluğumuzun inceleyip onayladığı güvenilir satıcılar sunar. Bu satıcılar topluluğumuz tarafından kapsamlı biçimde test edilmiş ve üstün iş uygulamaları sergilemiştir. Birçok satıcıyı test ettik ve bunlar en iyileri. [r/AirReps](https://airreps.link/reddit) alt dizini ve [Discord](https://airreps.link/discord) sunucumuz gibi platformlarda doğrulanmış yorumları bulunur; düzenli olarak kaliteli ürünler teslim eder ve mükemmel müşteri hizmeti sunarlar.
 
 AliExpress veya DHgate gibi Çin e-ticaret sitelerinde satıcılar bulabilirsiniz, ancak bu platformlardaki yorumlar her zaman tarafsız veya gerçek olmayabilir. Doğrulanmamış satıcılardan alışveriş yapmak daha risklidir; ürün kalitesi ve müşteri hizmetleri büyük ölçüde değişebilir. Doğrulanmamış bir satıcıdan alışveriş yapar ve sorun yaşarsanız lütfen deneyiminizi ekibimizle paylaşın.
-
-::: tip Doğrulanmış satıcı listesi
-Topluluk tarafından doğrulanmış ve saygın satıcıların [listesini burada bulabilirsiniz](/tr/links/info). Bazı satıcı ve alışveriş aracısı bağlantıları AirReps'e komisyon kazandırabilir.
-:::
-
-::: tip Güvenilir satıcılardan alışveriş yapın
-En iyi deneyim için [topluluk tarafından doğrulanmış güvenilir satıcılarımızdan](/tr/links/info) alışveriş yapmanızı önemle tavsiye ederiz. Güvenilir bir geçmişe sahip olduklarını kanıtlamışlardır ve iyi müşteri hizmetleriyle güvenilir ürünler sunarlar.
-:::
 
 ## Yeniden satıcılar ve uygulamaları
 

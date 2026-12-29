@@ -1,6 +1,6 @@
 ---
 title: 'Jak rozpoznać podróbkę AirPods: 10 sprawdzonych sposobów'
-description: 'Jak rozpoznać podróbkę AirPods w 2026 roku: sieć Znajdź, zgodność numeru seryjnego, firmware, opakowanie i aplikacje do wykrywania układów (FlyCC i StarFun).'
+description: 'Jak rozpoznać podróbkę AirPods w 2027 roku: sieć Znajdź, zgodność numeru seryjnego, firmware, opakowanie i aplikacje do wykrywania układów (AirReps Studio, FlyCC i StarFun).'
 category: Replika a oryginał
 order: 1
 ---

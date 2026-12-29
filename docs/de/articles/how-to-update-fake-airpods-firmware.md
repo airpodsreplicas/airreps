@@ -40,6 +40,12 @@ Wird eine Firmwaredatei für einen Airoha-Chip auf ein Huilian-Board geflasht, w
 - **Huilian-Chipsets (247, 277, 377, 377H3)** → Verwende **StarFun** (Lies unsere [StarFun-App-Anleitung](/de/articles/starfun-app-guide)).
 - **Jieli-(Jerry-)Chipsets** → Einfache Jieli-Klone unterstützen keine OTA-Firmware-Updates.
 
+::: tip Dein Paar lässt sich nicht aktualisieren?
+Jieli-Klone behalten die Firmware, mit der sie ausgeliefert wurden. Diese Versionen bekommen Updates über FlyCC und AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 ## Schritt 2: Schritt-für-Schritt-Anleitungen zum Update
 
 ### Methode A: Update mit FlyCC (Airoha)

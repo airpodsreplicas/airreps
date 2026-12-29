@@ -1,5 +1,5 @@
 ---
-title: AirPods Max V3 TB & V3P-Nachbauten im Vergleich (2026)
+title: AirPods Max V3 TB & V3P-Nachbauten im Vergleich (2027)
 description: 'AirPods Max V3 TB (Metall, $126–127) vs. V3P ($85–93): Nachbauten im Vergleich nach Chip, CNC-Aluminium- vs. Kunststoffbauweise, ANC mit vier Mikrofonen, Head-Tracking und Preis.'
 ---
 # AirPods Max

@@ -1,5 +1,5 @@
 ---
-title: "Do Fake AirPods Work With New iPhones?"
+title: "Do Fake AirPods Work With New iPhones & iOS 27? (2027)"
 description: "Yes — replica AirPods work with new iPhones and iOS 27. Learn what varies by version, iCloud Connect vs multipoint, firmware apps, and top picks."
 category: "Using your reps"
 order: 11
@@ -29,7 +29,7 @@ The practical note here is that these settings live on the buds once you make th
 
 Here's where the real compatibility questions live. Three things genuinely differ between versions, and none of them are about how new your iPhone is.
 
-- **iCloud Connect depends on the version.** Automatic switching between Apple devices works out of the box on the Huilian models: AirPods Pro 3 V7 Huilian and V6 Huilian, AirPods Pro 2 V5.4 Huilian and V5.3 Huilian, and AirPods 4 V2 Huilian. The Pro 3 V7 TB and Pro 2 V5.3 TB get it after you flash the `ULTRA` firmware in [AirReps Studio](https://studio.airpodsreplicas.com). Other chipsets connect to multiple devices at once via Bluetooth Multipoint, but you switch manually. Our [connectivity page](/introduction/connectivity) spells this out.
+- **iCloud Connect depends on the version.** Automatic switching between Apple devices works out of the box on the Huilian models: AirPods Pro 3 V7 Huilian and V6 Huilian, AirPods Pro 2 V5.4 Huilian and V5.3 Huilian, AirPods 4 V2 Huilian, and AirPods 5.1 Huilian. The Pro 3 V7 TB and Pro 2 V5.3 TB get it after you flash the `ULTRA` firmware in [AirReps Studio](https://studio.airpodsreplicas.com). Other chipsets connect to multiple devices at once via Bluetooth Multipoint, but you switch manually. Our [connectivity page](/introduction/connectivity) spells this out.
 - **Live Translation and the newer feature set are on the current Pro 3 versions.** The [AirPods Pro 3 page](/version-info/airpods-pro-3) lists Live Translation on the **V7 Huilian, V7 TB (on `865.10` / `ULTRA` firmware with an Apple Intelligence-compatible iPhone), V6 Huilian, and SE**, alongside iOS 27 support, the About page, optical heart rate sensing, and head gesture controls on both V7 builds. Older models simply don't have these, regardless of the phone.
 - **Older low-tier clones with Jieli chipsets may not connect to the community apps at all.** The [general FAQ](/version-info/general) and [useful apps](/useful-apps) page are both direct about this: if none of the firmware apps detect your pair, it's a low-tier clone. That's a chipset limitation, not an iPhone one.
 
@@ -54,7 +54,7 @@ Two practical notes before you hit "Update" on a major release:
 
 Nothing here is a guarantee of support on any future iOS release — check current reports for your specific version. Looking for an iOS 27-ready model? Start with our top current picks:
 
-<span class="pick-buy">Pro 3 V7 Huilian ($67–68) at [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) at [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 TB ($67–68) at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 V7 Huilian ($67–68) at [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) at [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 Related guides and compatibility checks:
 - Having trouble pairing to your iPhone? Walk through [Fake AirPods Won't Connect](/articles/fake-airpods-wont-connect).

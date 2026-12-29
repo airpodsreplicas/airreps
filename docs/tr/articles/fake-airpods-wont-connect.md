@@ -64,7 +64,7 @@ Eşleştirme tutarsızsa elinizde ne olduğunu bilmek faydalı olabilir. Toplulu
 Bazı davranışlar genel arızalardan ziyade kullanılan yonga setine ve sürüme özgüdür:
 
 - **iCloud doğrulama hataları.** Bazı replikalar iCloud'u tam olarak destekleyemez ve bu durum macOS ile eşleşmeyi engelleyebilir. Çözüm: Kulaklıkları tüm iCloud cihazlarınızda unutun, macOS'ta da unutun, ışık sarı ardından beyaz yanıp sönene kadar arka düğmeyi 15 saniye basılı tutun ve yeniden eşleştirin. Bu hata Huilian yonga setinde görülmez — [iCloud uyumluluğu çözümüne](/tr/troubleshooting/AirReps-Incompatibility-with-iCloud) bakın.
-- **Cihazlar arasında otomatik geçiş.** Apple'ın iCloud Connect geçişi beş Huilian modelinde kutudan çıktığı gibi çalışır (Pro 3 V7 Huilian ve V6 Huilian, Pro 2 V5.4 Huilian ve V5.3 Huilian, ayrıca AirPods 4 V2 Huilian); Pro 3 V7 TB ve Pro 2 V5.3 TB'de ise [AirReps Studio](https://studio.airpodsreplicas.com) üzerinden `ULTRA` yazılımını yükledikten sonra çalışır. Diğer tüm modeller standart Bluetooth çoklu nokta bağlantısı kullanır; bu modellerde cihazları elle değiştirmeniz gerekir. Sürümünüz bunlardan biri değilse iCloud geçişinin olmaması arıza değildir — bu özellik modelde yoktur.
+- **Cihazlar arasında otomatik geçiş.** Apple'ın iCloud Connect geçişi altı Huilian modelinde kutudan çıktığı gibi çalışır (Pro 3 V7 Huilian ve V6 Huilian, Pro 2 V5.4 Huilian ve V5.3 Huilian, ayrıca AirPods 4 V2 Huilian ve AirPods 5.1 Huilian); Pro 3 V7 TB ve Pro 2 V5.3 TB'de ise [AirReps Studio](https://studio.airpodsreplicas.com) üzerinden `ULTRA` yazılımını yükledikten sonra çalışır. Diğer tüm modeller standart Bluetooth çoklu nokta bağlantısı kullanır; bu modellerde cihazları elle değiştirmeniz gerekir. Sürümünüz bunlardan biri değilse iCloud geçişinin olmaması arıza değildir — bu özellik modelde yoktur.
 
 ## 7. macOS'a özgü sorunlar
 
@@ -79,6 +79,10 @@ Kulaklıklar telefonunuza bağlanıyor ama Mac'te sorun çıkarıyorsa:
 Şarj etme, basit sıfırlama, tam sıfırlama ve iCloud çözümü işe yaramadıysa muhtemelen arızalı bir cihaz almışsınızdır. Topluluk uygulamalarının hiçbirinin göremediği düşük kaliteli bir klonda sorun yonga setinin kısıtlamasıdır — hiçbir ayar Jieli'li bir çifti Huilian'lıya dönüştüremez.
 
 Güvenilir satıcılar arızalı cihazları değiştirir; topluluğun insanları onlara yönlendirmesinin nedeni budur. Para iadesi veya değişim için satıcınızla iletişime geçin. Çalışmayan ya da düşük kaliteli klonunuzu değiştiriyorsanız [1 dakikalık testimizi](/tr/quiz) yapın veya [doğrulanmış bir satıcıdan](/tr/links/info) alın ve iadeyi kolaylaştırmak için [sipariş kılavuzunu](/tr/ordering/how-to-buy) izleyin.
+
+Yeni bir çift mi alacaksınız? İşte en iyi seçimimiz ve $50 altındaki seçimimiz:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) satın al: [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 SE ($48) satın al: [Jenny](https://airreps.link/jpro3se)</span>
 
 <CommunityCta variant="unit" />
 

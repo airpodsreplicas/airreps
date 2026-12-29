@@ -61,6 +61,8 @@ description: 'Руководство по устранению неполадо�
 
 ::: tip Меняете старую или непроверенную пару?
 Посмотрите у наших [проверенных продавцов](/ru/links/info) актуальные версии с действующей поддержкой прошивки или пройдите [тест за 1 минуту](/ru/quiz), чтобы подобрать замену.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) у [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) у [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 :::
 
 <CommunityCta variant="unit" />

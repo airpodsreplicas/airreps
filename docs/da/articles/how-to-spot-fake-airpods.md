@@ -1,6 +1,6 @@
 ---
 title: 'Sådan ser du, om AirPods er falske: 10 ægte kontroller'
-description: 'Sådan ser du, om AirPods er falske i 2026: Find My-netværket, serienummerets paritet, firmware, emballage og chipdetektionsapps (FlyCC og StarFun).'
+description: 'Sådan ser du, om AirPods er falske i 2027: Find My-netværket, serienummerets paritet, firmware, emballage og chipdetektionsapps (AirReps Studio, FlyCC og StarFun).'
 category: Falske vs. ægte
 order: 1
 ---

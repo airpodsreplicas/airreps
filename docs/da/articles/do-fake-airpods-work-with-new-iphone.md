@@ -1,5 +1,5 @@
 ---
-title: Virker falske AirPods med nye iPhones?
+title: 'Virker falske AirPods med nye iPhones og iOS 27? (2027)'
 description: 'Ja — replika-AirPods virker med nye iPhones og iOS 27. Se, hvad der varierer fra version til version, iCloud Connect vs. multipoint, firmwareapps og de bedste valg.'
 category: Brug af dine kopier
 order: 11
@@ -28,7 +28,7 @@ Bemærk, at disse indstillinger gemmes på øretelefonerne, når du har foretage
 
 Det er her, de reelle spørgsmål om kompatibilitet hører hjemme. Tre ting varierer reelt mellem versionerne, og ingen af dem handler om, hvor ny din iPhone er.
 
-- **iCloud Connect afhænger af versionen.** Automatisk skift mellem Apple-enheder virker direkte ud af æsken på Huilian-modellerne: AirPods Pro 3 V7 Huilian og V6 Huilian, AirPods Pro 2 V5.4 Huilian og V5.3 Huilian samt AirPods 4 V2 Huilian. Pro 3 V7 TB og Pro 2 V5.3 TB får det, når du flasher `ULTRA`-firmwaren i [AirReps Studio](https://studio.airpodsreplicas.com). Andre chipsets kan forbindes til flere enheder på én gang via Bluetooth Multipoint, men du skal skifte manuelt. Vores [side om forbindelse](/da/introduction/connectivity) forklarer dette.
+- **iCloud Connect afhænger af versionen.** Automatisk skift mellem Apple-enheder virker direkte ud af æsken på Huilian-modellerne: AirPods Pro 3 V7 Huilian og V6 Huilian, AirPods Pro 2 V5.4 Huilian og V5.3 Huilian, AirPods 4 V2 Huilian og AirPods 5.1 Huilian. Pro 3 V7 TB og Pro 2 V5.3 TB får det, når du flasher `ULTRA`-firmwaren i [AirReps Studio](https://studio.airpodsreplicas.com). Andre chipsets kan forbindes til flere enheder på én gang via Bluetooth Multipoint, men du skal skifte manuelt. Vores [side om forbindelse](/da/introduction/connectivity) forklarer dette.
 - **Live Translation og det nyere funktionssæt findes på de aktuelle Pro 3-versioner.** Siden om [AirPods Pro 3](/da/version-info/airpods-pro-3) viser Live Translation på **V7 Huilian, V7 TB (på `865.10` / `ULTRA`-firmware med en Apple Intelligence-kompatibel iPhone), V6 Huilian og SE** sammen med understøttelse af iOS 27, siden Om, optisk pulsmåling og hovedbevægelsesstyring på begge V7-versioner. Ældre modeller har ganske enkelt ikke disse funktioner, uanset telefonen.
 - **Ældre kloner i den lave ende med Jieli-chipsets kan muligvis slet ikke forbindes til community-apps.** Både [den generelle FAQ](/da/version-info/general) og siden om [nyttige apps](/da/useful-apps) siger det direkte: Hvis ingen af firmware-appsene kan finde dit par, er det en klon i den lave ende. Det er en begrænsning ved chipsettet, ikke ved iPhone.
 
@@ -53,7 +53,7 @@ To praktiske råd, før du trykker på "Opdater" efter en større udgivelse:
 
 Intet her garanterer understøttelse af fremtidige iOS-udgivelser — tjek aktuelle meldinger for netop din version. Leder du efter en model, der er klar til iOS 27? Start med vores bedste aktuelle valg:
 
-<span class="pick-buy">Pro 3 V7 Huilian ($67–68) hos [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) hos [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) hos [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 TB ($67–68) hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 V7 Huilian ($67–68) hos [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) hos [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) hos [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 Relaterede vejledninger og kompatibilitetstjek:
 - Har du problemer med at parre med din iPhone? Følg vejledningen [Falske AirPods vil ikke oprette forbindelse](/da/articles/fake-airpods-wont-connect).

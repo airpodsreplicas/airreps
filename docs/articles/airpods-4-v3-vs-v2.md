@@ -48,7 +48,7 @@ Powered by the flagship **Airoha 1571AM** chipset, the **V3 TB** is the stronges
 
 ## 2. AirPods 4 V2 Huilian — best for Mac & Apple ecosystem ($39–42)
 
-The **V2 Huilian** (Huilian 247 chipset) is the only AirPods 4 replica with **iCloud Connect**, making it one of only five Huilian models across the entire guide that sync across your iPhone, iPad, and Mac via your Apple ID. It also avoids the macOS Intel volume-slider quirk found on non-Huilian chips, includes hybrid ANC (~35 dB), head-tracking spatial audio, and adaptive audio, and works with **StarFun** (Android & iOS) where custom EQ profiles sync directly across to iOS. See our [StarFun APK Guide](/articles/starfun-app-guide).
+The **V2 Huilian** (Huilian 247 chipset) is the only AirPods 4 replica with **iCloud Connect** out of the box, so it switches between your iPhone, iPad, and Mac via your Apple ID. It also avoids the macOS Intel volume-slider quirk found on non-Huilian chips, includes hybrid ANC (~35 dB), head-tracking spatial audio, and adaptive audio, and works with **StarFun** (Android & iOS) where custom EQ profiles sync directly across to iOS. See our [StarFun APK Guide](/articles/starfun-app-guide). The newer [AirPods 5.1 Huilian](/articles/airpods-5-vs-airpods-4) uses the same chip and costs $1–3 more.
 
 <span class="pick-buy">Buy AirPods 4 V2 Huilian at [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 
@@ -63,11 +63,11 @@ Built on the **Airoha 1563E** chipset, the **V2 TB** cuts the price to ~$30 whil
 - **Buy V3 TB ($52–53)** if you want the best open-ear ANC, head tracking, conversation awareness, and 3-device multipoint across non-Apple gear.
 - **Buy V2 Huilian ($39–42)** if you use an iPhone + Mac or iPad and want iCloud Connect plus StarFun EQ for $10–13 less than the V3 TB.
 - **Buy V2 TB ($29–30)** if you want a reliable ~$30 open-ear pair and don't care about strong ANC or head tracking.
-- **Want much stronger ANC?** Switch to in-ear silicone tips: the **AirPods Pro 3 V7 TB** ($67–68) is the best ANC replica overall, and the Jenny-only **AirPods Pro 3 SE** ($48) costs less than the AirPods 4 V3 TB while delivering strong in-ear ANC under $50. See [Best AirPods Replicas (2026)](/articles/best-airpods-replicas).
+- **Want much stronger ANC?** Switch to in-ear silicone tips: the **AirPods Pro 3 V7 TB** ($67–68) is the best ANC replica overall, and the Jenny-only **AirPods Pro 3 SE** ($48) costs less than the AirPods 4 V3 TB while delivering strong in-ear ANC under $50. See [Best AirPods Replicas (2027)](/articles/best-airpods-replicas).
 
 ## Related reading
 
-- Comparing open-ear vs in-ear across every price tier? Read [Best AirPods Replicas (2026)](/articles/best-airpods-replicas) and [Best AirPods Replicas Under $50](/articles/best-airpods-replicas-under-50).
+- Comparing open-ear vs in-ear across every price tier? Read [Best AirPods Replicas (2027)](/articles/best-airpods-replicas) and [Best AirPods Replicas Under $50](/articles/best-airpods-replicas-under-50).
 - Configuring your earbuds? Read the [FlyCC APK Guide](/articles/flycc-app-guide) (V3 TB / V2 TB) or [StarFun APK Guide](/articles/starfun-app-guide) (V2 Huilian).
 - Want a personalized recommendation? Take the [AirReps Quiz](/quiz).
 - Ready to buy? Check [AirPods 4 Purchase Links](/links/airpods#airpods-4) and [How to Buy Safely](/ordering/how-to-buy).
@@ -83,11 +83,11 @@ Yes if you use ANC, head-tracking spatial audio, conversation awareness, or swit
 :::
 
 ::: details Does the AirPods 4 V3 TB have iCloud Connect?
-No. The AirPods 4 V3 TB uses the Airoha 1571AM chipset with 3-device Bluetooth multipoint, not iCloud Connect. If you want iCloud Connect on an AirPods 4 replica, buy the **AirPods 4 V2 Huilian** ($39–42).
+Not out of the box. The AirPods 4 V3 TB switches between 3 devices over Bluetooth multipoint. [AirReps Studio](https://studio.airpodsreplicas.com) has an experimental build that adds iCloud Connect, but it has only been tested in an emulator so far. If you want iCloud Connect, buy the **AirPods 4 V2 Huilian** ($39–42) or the **AirPods 5.1 Huilian** ($42–43).
 :::
 
 ::: details Do AirPods 4 replicas have stem volume swipe controls?
-No. Just like genuine AirPods 4, AirPods 4 replicas use Force Touch pinch controls on the stem rather than capacitive volume swipes. Stem slide volume control is an AirPods Pro feature.
+No. Just like genuine AirPods 4, AirPods 4 replicas use Force Touch pinch controls on the stem rather than capacitive volume swipes. For volume swipe on an open-ear pair, look at the [AirPods 5.1 Huilian](/articles/airpods-5-vs-airpods-4).
 :::
 
 ::: details How does AirPods 4 replica ANC compare to AirPods Pro replicas?

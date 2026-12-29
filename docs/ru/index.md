@@ -61,7 +61,7 @@ features:
 - <span class="pick-stage"><img src="/images/home/airpods-pro-2.webp" alt="AirPods Pro 2" width="326" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Лучшие Pro 2</span> **[AirPods Pro 2 V5.3 TB](/ru/version-info/pro#airpods-pro-2)** <span class="pick-price">$55–57</span><span class="pick-blurb">Проверенные · ANC до 41 дБ</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-stage"><img src="/images/home/airpods-pro-3.webp" alt="AirPods Pro 3" width="318" height="280" loading="lazy" decoding="async"></span><span class="pick-label">iCloud без прошивки</span> **[AirPods Pro 3 V7 Huilian](/ru/version-info/pro#airpods-pro-3)** <span class="pick-price">$67–68</span><span class="pick-blurb">iCloud сразу из коробки</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
 - <span class="pick-stage"><img src="/images/home/airpods-4.webp" alt="AirPods 4" width="263" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Лучшие открытые</span> **[AirPods 4 V3 TB](/ru/version-info/airpods#airpods-4)** <span class="pick-price">$52–53</span><span class="pick-blurb">ANC · пространственный звук · 3 устройства</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-stage"><img src="/images/home/airpods-max.webp" alt="AirPods Max" width="795" height="420" loading="lazy" decoding="async"></span><span class="pick-label">Лучшие полноразмерные</span> **[AirPods Max V3 TB](/ru/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Алюминиевые чашки · ANC с 4 микрофонами</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
+- <span class="pick-stage"><img src="/images/home/airpods-max.webp" alt="AirPods Max" width="795" height="420" loading="lazy" decoding="async"></span><span class="pick-label">Лучшие полноразмерные</span> **[AirPods Max V3 TB](/ru/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Алюминиевые чашки · ~50 ч работы</span><span class="pick-buy">Купить у [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
 </HomePicks>
 
@@ -71,7 +71,7 @@ features:
 
 - [AirReps Studio](https://studio.airpodsreplicas.com)
 - [Версии AirPods Pro](/ru/version-info/pro)
-- [Версии AirPods 4 и 2](/ru/version-info/airpods)
+- [Версии AirPods 5, 4 и 2](/ru/version-info/airpods)
 - [Версии AirPods Max](/ru/version-info/airpods-max)
 - [Общая информация о версиях](/ru/version-info/general)
 - [Полезные приложения](/ru/useful-apps)

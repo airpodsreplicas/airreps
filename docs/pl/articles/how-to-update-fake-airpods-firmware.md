@@ -40,6 +40,12 @@ Wgranie pliku oprogramowania układowego przeznaczonego dla układu Airoha na p�
 - **Chipsety Huilian (247, 277, 377, 377H3)** → Użyj **StarFun** (przeczytaj [przewodnik po aplikacji StarFun](/pl/articles/starfun-app-guide)).
 - **Chipsety Jieli (Jerry)** → Tanie repliki oparte na układach Jieli nie obsługują aktualizacji oprogramowania układowego OTA.
 
+::: tip Nie możesz zaktualizować swojej pary?
+Klony Jieli zostają przy oprogramowaniu, z którym opuściły fabrykę. Te wersje dostają aktualizacje przez FlyCC i AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) w sklepach [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) w sklepach [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 ## Krok 2: Procedury aktualizacji krok po kroku
 
 ### Metoda A: Aktualizacja za pomocą FlyCC (Airoha)

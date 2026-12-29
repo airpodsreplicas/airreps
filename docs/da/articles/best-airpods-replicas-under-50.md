@@ -1,6 +1,6 @@
 ---
-title: Bedste AirPods-kopier under $50 (2026)
-description: 'Bedste AirPods-kopier under $50 i 2026: Pro 3 SE ($48) med den bedste ANC, Pro 3 V5.5 ($27–28), AirPods 4 V2 TB ($29–30), AirPods 2 V3E ($26) og lidt dyrere valg.'
+title: 'Bedste AirPods-kopier under $50 (2027): Pro 3 SE, AirPods 5.1 m.fl.'
+description: 'Bedste AirPods-kopier under $50 i 2027: Pro 3 SE ($48) med den bedste ANC, AirPods 5.1 Huilian ($42–43), Pro 3 V5.5 ($27–28), AirPods 4 V2 TB ($29–30), AirPods 2 V3E ($26) og lidt dyrere valg.'
 category: Køb
 order: 2
 ---
@@ -8,7 +8,7 @@ order: 2
 
 Under $50 kan du vælge mellem ægte AirPods-budgetmodeller og kopier af Apples *bedste* modeller. Kopierne vinder let den kamp — en [$27 AirPods Pro 3-kopi](/da/version-info/airpods-pro-3) leverer mere, end et ægte par AirPods i budgetklassen nogensinde vil gøre. Her er, hvad der faktisk er værd at købe til hver pris, baseret på de versioner, fællesskabet anbefaler lige nu.
 
-> **Kort svar:** De bedste billige falske AirPods under $50 i 2026 er **AirPods Pro 3 SE** ($48, eksklusivt hos Jenny), som leverer effektiv støjreduktion til prisen og fungerende head tracking. **AirPods Pro 3 V5.5** ($27–28) er den billigste Pro 3-klon med fungerende ANC og silikonepropper, og **AirPods 4 V2 TB** ($29–30) er det bedste valg, hvis du foretrækker et åbent design. Hvis du kan strække budgettet til over $50, er **AirPods Pro 2 V5.3 TB** ($55–57) den bedste Pro 2-klon (34,5 dB i gennemsnit / 41 dB i spidsbelastning for ANC), og **Pro 3 V7 TB** ($67–68) indtager førstepladsen for den bedste ANC samlet set. Brug [quizzen på 1 minut](/da/quiz) til at finde det bedste match til din telefon og dit budget, og bestil kun via den verificerede [oversigt over købslinks](/da/links/info).
+> **Kort svar:** De bedste billige falske AirPods under $50 i 2027 er **AirPods Pro 3 SE** ($48, eksklusivt hos Jenny), som leverer effektiv støjreduktion til prisen og fungerende head tracking. **AirPods Pro 3 V5.5** ($27–28) er den billigste Pro 3-klon med fungerende ANC og silikonepropper, og **AirPods 4 V2 TB** ($29–30) er det bedste valg, hvis du foretrækker et åbent design. Den nye **AirPods 5.1 Huilian** ($42–43) tilføjer lydstyrkestryg på stilken og iCloud Connect til det åbne design. Hvis du kan strække budgettet til over $50, er **AirPods Pro 2 V5.3 TB** ($55–57) den bedste Pro 2-klon (34,5 dB i gennemsnit / 41 dB i spidsbelastning for ANC), og **Pro 3 V7 TB** ($67–68) indtager førstepladsen for den bedste ANC samlet set. Brug [quizzen på 1 minut](/da/quiz) til at finde det bedste match til din telefon og dit budget, og bestil kun via den verificerede [oversigt over købslinks](/da/links/info).
 
 ::: tip Priserne varierer
 Priserne på kopier svinger afhængigt af partier og kampagner. Tallene nedenfor er typiske priser hos [betroede sælgere](/da/links/info) — tjek linkoversigterne for at se, hvad der er på lager lige nu.
@@ -20,6 +20,7 @@ Priserne på kopier svinger afhængigt af partier og kampagner. Tallene nedenfor
 |--------|------|---------------|-----|
 | Under $30 | [AirPods 2 V3E](/da/version-info/airpods-2) | $26 | Det billigste valg, der stadig er rigtig godt |
 | $30–40 | [AirPods 4 V2 TB](/da/version-info/airpods-4) | $29–30 | Bedre lyd og pasform end 2, stadig meget billige |
+| $40–50 | [AirPods 5.1 Huilian](/da/version-info/airpods#airpods-5) | $42–43 | Den første AirPods 5-kopi: åbent design, lydstyrkestryg og iCloud Connect |
 | $40–50 | [AirPods Pro 3 SE](/da/version-info/airpods-pro-3) | $48 | Bedste værdi under $50: effektiv ANC til prisen, fungerende head tracking og Pro 3-design |
 | Kan du strække budgettet til $60? | [AirPods Pro 2 V5.3 TB](/da/version-info/airpods-pro-2) | $55–57 | Den bedste Pro 2 med den mest effektive støjreduktion i Pro 2-serien — værd at strække budgettet for |
 
@@ -43,6 +44,12 @@ AirPods 4-kopierne har et åbent design og koster cirka $29–53 afhængigt af v
 
 <span class="pick-buy">Køb V3 hos [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
 
+### AirPods 5.1 Huilian — det nyeste valg med åbent design
+
+Til $42–43 er **5.1 Huilian** den første AirPods 5-kopi. Den ligner AirPods 4, men tilføjer lydstyrkestryg på stilken og IP57-vandafvisning og har iCloud Connect direkte ud af æsken. Funktionerne stammer fra sælgernes specifikationsark, og fællesskabet har ikke testet dem endnu. Se forskellene i [AirPods 5 vs. AirPods 4-kopier](/da/articles/airpods-5-vs-airpods-4).
+
+<span class="pick-buy">AirPods 5.1 Huilian ($42–43) hos [Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span>
+
 ### AirPods Pro 3 SE — det bedste køb under $50
 
 Til $48 er den eksklusive **AirPods Pro 3 SE** fra Jenny et særligt godt køb på markedet under $50. Den leverer meget effektiv Aktiv støjreduktion til prisen, fejlfri rumlig lyd med head tracking og kraftfuld lyd med tydelig transparens. (Hvis effektiv støjreduktion er din højeste prioritet, og du kan bruge $67–68, er **Pro 3 V7 TB** nu vores bedste valg samlet set for ANC.) Ulemperne ved SE til $48 er Bluetooth til én enhed (ingen iCloud Connect) og en upræcis pulsmåler. Hvis du vil have Pro 3-designet til en lavere pris, tilbyder **V5.5** ($27–28) hæderlig ANC til endnu mindre.
@@ -51,13 +58,13 @@ Til $48 er den eksklusive **AirPods Pro 3 SE** fra Jenny et særligt godt køb p
 
 ### Valget, der kræver lidt ekstra: AirPods Pro 2 V5.3 TB
 
-Den koster som regel et par dollar mere end $50, men Pro 2 V5.3 TB er den bedste Pro 2: den mest effektive støjreduktion i Pro 2-serien (34,5 dB i gennemsnit, 41 dB i spidsbelastning), head tracking, adaptiv lyd og mulighed for at skifte mellem 3 enheder. De kendte mangler er iCloud-skift og Find My-netværket; hvis du vil have iCloud-skift, har V5.4 Huilian (ca. $58) det. Hvis du kan finde de ekstra $8, er dette valget, de fleste bør stoppe med at scrolle ved.
+Den koster som regel et par dollar mere end $50, men Pro 2 V5.3 TB er den bedste Pro 2: den mest effektive støjreduktion i Pro 2-serien (34,5 dB i gennemsnit, 41 dB i spidsbelastning), head tracking, adaptiv lyd og mulighed for at skifte mellem 3 enheder. Den får iCloud Connect, når du flasher `ULTRA`-firmwaren i [AirReps Studio](https://studio.airpodsreplicas.com); hvis du helst ikke vil flashe noget, har V5.4 Huilian (ca. $58) det direkte ud af æsken. Hvis du kan finde de ekstra $8, er dette valget, de fleste bør stoppe med at scrolle ved.
 
 <span class="pick-buy">Køb hos [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 ## Hvad alle kopier under $50 mangler
 
-Ingen kopier, uanset pris, har Apples **Find My-netværk**, så forvent ikke at kunne spore mistede øretelefoner. I denne prisklasse findes iCloud Connect (automatisk skift mellem Apple-enheder) kun på Huilian-modeller som Pro 3 V6 Huilian og AirPods 4 V2 Huilian. Alt andet, folk forbinder med AirPods — ANC, transparens, parringsvinduet og navneændring — virker, men kvaliteten varierer fra version til version.
+Ingen kopier, uanset pris, har Apples **Find My-netværk**, så forvent ikke at kunne spore mistede øretelefoner. I denne prisklasse findes iCloud Connect (automatisk skift mellem Apple-enheder) kun på Huilian-modeller som Pro 3 V6 Huilian, AirPods 5.1 Huilian og AirPods 4 V2 Huilian. Alt andet, folk forbinder med AirPods — ANC, transparens, parringsvinduet og navneændring — virker, men kvaliteten varierer fra version til version.
 
 ## Sådan køber du uden at blive snydt
 

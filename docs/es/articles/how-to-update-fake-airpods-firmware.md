@@ -40,6 +40,12 @@ Instalar un archivo de firmware destinado a un chip Airoha en una placa Huilian 
 - **Chipsets Huilian (247, 277, 377, 377H3)** → Usa **StarFun** (Lee nuestra [guía de la aplicación StarFun](/es/articles/starfun-app-guide)).
 - **Chipsets Jieli (Jerry)** → Los clones Jieli de gama baja no admiten actualizaciones OTA del firmware.
 
+::: tip ¿No puedes actualizar tus auriculares?
+Los clones Jieli se quedan con el firmware con el que salieron de fábrica. Estas versiones reciben actualizaciones a través de FlyCC y AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) en [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) en [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 ## Paso 2: procedimientos de actualización paso a paso
 
 ### Método A: actualizar con FlyCC (Airoha)

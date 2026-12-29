@@ -1,6 +1,6 @@
 ---
 title: Сравнение версий реплик AirPods
-description: 'Сравните все версии реплик AirPods в 2026 году: лучшие модели, актуальные цены, общие функции, отсутствующие функции и способы определить свой чип.'
+description: 'Сравните все версии реплик AirPods в 2027 году: лучшие модели, актуальные цены, общие функции, отсутствующие функции и способы определить свой чип.'
 ---
 # Общая информация
 
@@ -20,7 +20,7 @@ description: 'Сравните все версии реплик AirPods в 2026 
 Пройдите наш [короткий тест](/ru/quiz) — ответьте на несколько вопросов и получите персональную рекомендацию.
 :::
 
-## Лучшие модели по категориям (декабрь 2026)
+## Лучшие модели по категориям (2027)
 
 | Категория | Рекомендуемая версия | Обычная цена | Купить у проверенных продавцов |
 | :--- | :--- | :---: | :--- |
@@ -29,6 +29,7 @@ description: 'Сравните все версии реплик AirPods в 2026 
 | **Лучшее соотношение цены и качества до $50** | [Pro 3 SE](/ru/version-info/airpods-pro-3#se-overview) | $48 | <span class="pick-buy">[Jenny](https://airreps.link/jpro3se)</span> |
 | **Лучшая модель AirPods Pro 2** | [Pro 2 V5.3 TB](/ru/version-info/airpods-pro-2) | $55–57 | <span class="pick-buy">[Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> |
 | **Лучшая модель открытого типа (AirPods 4)** | [AirPods 4 V3 TB](/ru/version-info/airpods-4) | $52–53 | <span class="pick-buy">[Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span> |
+| **Новинка открытого типа (AirPods 5)** | [AirPods 5.1 Huilian](/ru/version-info/airpods-5) | $42–43 | <span class="pick-buy">[Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span> |
 | **Лучшая полноразмерная модель (AirPods Max)** | [Max V3 TB](/ru/version-info/airpods-max) | $126–127 | <span class="pick-buy">[Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span> |
 | **Самая доступная модель для знакомства** | [AirPods 2 V3E](/ru/version-info/airpods-2) | $26 | <span class="pick-buy">[Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span> |
 

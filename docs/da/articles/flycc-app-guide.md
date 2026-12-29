@@ -85,6 +85,12 @@ Hvis FlyCC ikke kan finde dine øretelefoner:
 - **Find ud af, hvilken chip du har**: Hvis dine øretelefoner ikke vil oprette forbindelse til FlyCC, kan du prøve at scanne med **[StarFun](/da/articles/starfun-app-guide)** (til Huilian-chips) eller **CloudCC** (kun en omvej ved ældre problemer med TB-lagringstilladelser). Hvis ingen apps kan oprette forbindelse, kan du se [Sådan genkender du falske AirPods](/da/articles/how-to-spot-fake-airpods) for at undersøge, om det er en Jieli-kopi i budgetklassen.
 - **Ryd parringens cache**: Hvis forbindelsen afbrydes, skal du nulstille styringenheden med vores [nulstillingsvejledning](/da/articles/how-to-reset-fake-airpods).
 
+::: tip Kan ingen app finde dine øretelefoner?
+Hvis hverken FlyCC, StarFun eller AirReps Studio kan finde dem, har dit par højst sandsynligt en Jieli-chip, som hverken kan bruge disse apps eller få opdateringer. Disse versioner virker med FlyCC og AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) hos [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) hos [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 <CommunityCta variant="stuck" />
 
 ## Relaterede vejledninger

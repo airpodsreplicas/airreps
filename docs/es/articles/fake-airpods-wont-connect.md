@@ -64,7 +64,7 @@ Importante: **los clones de gama muy baja usan un chipset Jieli y no se conectan
 Algunos comportamientos dependen del chipset y de la versión, y no son fallos generales:
 
 - **Fallos de verificación de iCloud.** Algunas réplicas no son totalmente compatibles con iCloud, lo que puede impedir el emparejamiento con macOS. Para solucionarlo, olvida los auriculares en todos los dispositivos de iCloud, olvídalos en macOS, mantén pulsado el botón trasero durante 15 segundos hasta que la luz parpadee en ámbar y luego en blanco, y vuelve a emparejarlos. Este error no está presente en el chipset Huilian; consulta la [solución de compatibilidad con iCloud](/es/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Cambio automático de dispositivo.** El cambio de dispositivo de Apple mediante iCloud Connect funciona de fábrica en los cinco modelos Huilian (Pro 3 V7 Huilian y V6 Huilian, Pro 2 V5.4 Huilian y V5.3 Huilian, y AirPods 4 V2 Huilian), y en los Pro 3 V7 TB y Pro 2 V5.3 TB después de flashear el firmware `ULTRA` en [AirReps Studio](https://studio.airpodsreplicas.com). El resto se conecta mediante Bluetooth multipunto estándar, que requiere cambiar de dispositivo manualmente. Si tu versión no es una de estas, que no cambie mediante iCloud no es un fallo: es una función que no incluye.
+- **Cambio automático de dispositivo.** El cambio de dispositivo de Apple mediante iCloud Connect funciona de fábrica en los seis modelos Huilian (Pro 3 V7 Huilian y V6 Huilian, Pro 2 V5.4 Huilian y V5.3 Huilian, y AirPods 4 V2 Huilian y AirPods 5.1 Huilian), y en los Pro 3 V7 TB y Pro 2 V5.3 TB después de flashear el firmware `ULTRA` en [AirReps Studio](https://studio.airpodsreplicas.com). El resto se conecta mediante Bluetooth multipunto estándar, que requiere cambiar de dispositivo manualmente. Si tu versión no es una de estas, que no cambie mediante iCloud no es un fallo: es una función que no incluye.
 
 ## 7. Problemas específicos de macOS
 
@@ -79,6 +79,10 @@ Si los auriculares se conectan al teléfono, pero dan problemas en un Mac:
 Si fallan la carga, el reinicio suave, el reinicio completo y la solución para iCloud, probablemente te han enviado una unidad defectuosa. Si una aplicación de la comunidad no detecta un clon de gama baja, es una limitación del chip: ningún ajuste puede convertir un par Jieli en uno Huilian.
 
 Los vendedores de confianza sustituyen las unidades defectuosas; por eso la comunidad los recomienda. Ponte en contacto con el vendedor para solicitar un reembolso o un reemplazo. Si vas a sustituir un clon que no funciona o es de gama baja, responde a nuestro [cuestionario de 1 minuto](/es/quiz) o compra a un [vendedor verificado](/es/links/info) y sigue la [guía de compra](/es/ordering/how-to-buy) para que las devoluciones sean sencillas.
+
+¿Vas a cambiar de auriculares? Esta es nuestra mejor opción y la que recomendamos por menos de $50:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) en [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 SE ($48) en [Jenny](https://airreps.link/jpro3se)</span>
 
 <CommunityCta variant="unit" />
 

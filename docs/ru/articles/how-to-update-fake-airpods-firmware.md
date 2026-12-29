@@ -40,6 +40,12 @@ order: 16
 - **Чипсеты Huilian (247, 277, 377, 377H3)** → Используйте **StarFun** (читайте наше [руководство по приложению StarFun](/ru/articles/starfun-app-guide)).
 - **Чипсеты Jieli (Jerry)** → Клоны Jieli начального уровня не поддерживают обновление прошивки по OTA.
 
+::: tip Не получается обновить наушники?
+Клоны на Jieli остаются на той прошивке, с которой вышли с завода. Эти версии получают обновления через FlyCC и AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) у [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) у [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 ## Шаг 2: пошаговые инструкции по обновлению
 
 ### Способ A: обновление с помощью FlyCC (Airoha)

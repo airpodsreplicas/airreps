@@ -85,6 +85,12 @@ FlyCC kulaklıklarınızı görmüyorsa:
 - **Yonganızı belirleyin**: Kulaklıklarınız FlyCC'ye bağlanmıyorsa Huilian yongaları için **[StarFun](/tr/articles/starfun-app-guide)** veya yalnızca eski TB depolama izni sorunlarına yönelik geçici çözüm olan **CloudCC** ile taramayı deneyin. Hiçbir uygulama bağlanmıyorsa giriş seviyesi bir Jieli kopyası olup olmadığını kontrol etmek için [Sahte AirPods Nasıl Anlaşılır](/tr/articles/how-to-spot-fake-airpods) yazısına bakın.
 - **Eşleştirme önbelleğini temizleyin**: Bağlantı kesiliyorsa [Sıfırlama Rehberimizdeki](/tr/articles/how-to-reset-fake-airpods) talimatları izleyerek denetleyiciyi sıfırlayın.
 
+::: tip Hiçbir uygulama kulaklıklarınızı bulamıyor mu?
+FlyCC, StarFun ve AirReps Studio kulaklıklarınızı bulamıyorsa büyük olasılıkla Jieli çiplidirler; bu çip bu uygulamalarla çalışmaz ve güncelleme almaz. Şu sürümler FlyCC ve AirReps Studio ile çalışır:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) satın al: [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) satın al: [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 <CommunityCta variant="stuck" />
 
 ## İlgili rehberler

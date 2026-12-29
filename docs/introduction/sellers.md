@@ -9,19 +9,21 @@ description: Buying from verified vs. unverified sellers. Why trusted sellers of
 
 Purchasing Apple AirPods replicas means working with third-party sellers who specialize in high-quality replicas. Our community-verified trusted sellers provide a very good purchasing experience with reliable products, responsive customer service, and quality control. While the experience may not be identical to purchasing directly from Apple, trusted sellers are committed to ensuring customer satisfaction and have built strong reputations within the AirReps community.
 
+## The three trusted sellers
+
+| Seller | Known for | Ways to pay | Popular picks |
+| :--- | :--- | :--- | :--- |
+| **[Earhive](https://earhive.com)** | Best prices on most versions | Card (via crypto gateway), Alipay, Revolut, Wise, bank transfer | <span class="pick-buy">[Pro 3 V7 TB](https://airreps.link/eprov7tb) [Pro 2 V5.3 TB](https://airreps.link/eprov53tb) [AirPods 5.1](https://airreps.link/e51hl)</span> |
+| **[HiCity](https://hicitypods.com)** | Widest choice of payment methods | Card (via crypto gateway), Alipay, Revolut, Wise, Trustly, PayU, Bancontact | <span class="pick-buy">[Pro 3 V7 TB](https://airreps.link/hcprov7tb) [Pro 2 V5.3 TB](https://airreps.link/hcprov53tb) [AirPods 5.1](https://airreps.link/hc51hl)</span> |
+| **[Jenny](https://jenny.airreps.info)** | Fastest shipping, and the only seller of the Pro 3 SE | Regular card page with Apple Pay and Google Pay, Alipay, Revolut, Wise, bank transfer | <span class="pick-buy">[Pro 3 SE](https://airreps.link/jpro3se) [Pro 3 V7 TB](https://airreps.link/jprov7tb) [AirPods 5.1](https://airreps.link/j51hl)</span> |
+
+All three also sell on Weidian, so you can order through [ZentBuy](/ordering/zentbuy) and pay with PayPal or a regular card. For every version and price, see the [purchase links](/links/info); for payment details, see [payment methods per seller](/links/info#payment-methods). Some seller and shopping-agent links may earn AirReps a commission.
+
 ## Verified vs. Unverified Sellers
 
 There are many AirPods replica sellers available, but the best experience comes from our community-vetted trusted sellers. These sellers have been thoroughly tested by our community and have shown outstanding business practices. We've tested a lot of sellers, and these are the best. They have verified reviews on platforms like the [r/AirReps](https://airreps.link/reddit) subreddit and our [Discord](https://airreps.link/discord), and they consistently deliver quality products and provide excellent customer service.
 
 While you may find sellers on Chinese e-commerce websites like AliExpress or DHgate, reviews on these platforms may not always be unbiased or legitimate. Purchasing from unverified sellers carries more risk, as product quality and customer service can vary significantly. If you do purchase from an unverified seller and encounter issues, please share your experience with our staff team.
-
-::: tip Verified seller list
-Find a [list of community-verified and reputable sellers here](/links/info). Some seller and shopping-agent links may earn AirReps a commission.
-:::
-
-::: tip Buy from trusted sellers
-For the best experience, we strongly recommend purchasing from our [community-verified trusted sellers](/links/info). They have proven track records and provide reliable products with good customer service.
-:::
 
 ## Resellers and their Practices
 

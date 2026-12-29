@@ -33,11 +33,17 @@ Aşağıdaki tabloyu kullanarak uygulamanızı yonga setinizle eşleştirin. And
 | :--- | :--- | :--- | :--- | :--- |
 | **TigerBuilder, Huilian ve HR** (Web) | Tüm başlıca TB, Huilian ve HR replikaları | [AirReps Studio (Chrome; TigerBuilder, Huilian test edilmemiştir, HR için bilgisayar gerekir)](https://studio.airpodsreplicas.com) | [AirReps Studio (Bluefy; TigerBuilder, Huilian test edilmemiştir, HR için bilgisayar gerekir)](/tr/articles/airreps-studio#on-iphone-or-ipad) | **Önerilen (yükleme gerekmez)** |
 | **TigerBuilder / Airoha** (1562AE, 1562E, 1563E, 1571AM) | Pro 3 V7 TB, V6 TB, Pro 2 V5.3 TB, V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods 2 V3E, Max V3 TB / V3P | [FlyCC APK](https://airreps.link/flycc) | [FlyCC (App Store)](https://airreps.link/iflycc) | Etkin (birincil) |
-| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Etkin (birincil) |
+| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Etkin (birincil) |
 | **HR** (Airoha 1562AE/E HR derlemeleri) | Eski Pro 2 V5.3 HR / V5.2 HR | [BullSuper APK](https://airreps.link/bullsuperhr) | [G&Link (App Store)](https://airreps.link/gnlink) | Etkin (eski modeller) |
 | **TigerBuilder (geçici çözüm)** | FlyCC depolama izni hatasıyla karşılaşan eski TB cihazları | [CloudCC APK](https://airreps.link/cloudcc) | — | Kullanımdan kaldırıldı (yalnızca geçici çözüm) |
 | **BES** | Üretimi durdurulmuş BES modelleri (ör. V4.8 / V1.3 / Max V2 BES) | — | [HBluetooth (App Store)](https://airreps.link/hbluetooth) | Eski |
 | **V2.5 / KKX** (Realtek 8763ESE) | AirPods Max V2.5 | [KKX APK](https://airreps.link/kkx) | — | Etkin (yalnızca Max V2.5) |
+
+::: tip Uygulama bağlanmıyor veya yükseltme mi arıyorsunuz?
+Bu uygulamaların hiçbiri kulaklıklarınızı algılamıyorsa büyük olasılıkla düşük kaliteli bir Jieli klonuna (veya orijinal Apple AirPods’a) sahipsiniz. Doğrulanmış bir Airoha ya da Huilian modeline yükseltmek mi istiyorsunuz? [AirPods Pro satıcı bağlantılarımıza](/tr/links/pro) göz atın veya size uygun modeli bulmak için [1 dakikalık testi](/tr/quiz) çözün.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) satın al: [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) satın al: [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">AirPods 5.1 Huilian ($42–43) satın al: [Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span>
+:::
 
 ## **TigerBuilder**
 
@@ -76,10 +82,6 @@ Airoha156x yalnızca AirPods Max V2 (Airoha 1561M) ve V3 (Airoha 1562AE) modelle
 
 | [![KKX (Android)](/app_icon/kkx.png)](https://airreps.link/kkx) KKX (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/kkx" aria-label="KKX için APK indir (Android)" target="_blank" rel="noreferrer">APK indir</a></span> |
 |---|
-
-::: tip Uygulama bağlanmıyor veya yükseltme mi arıyorsunuz?
-Bu uygulamaların hiçbiri kulaklıklarınızı algılamıyorsa büyük olasılıkla düşük kaliteli bir Jieli klonuna (veya orijinal Apple AirPods’a) sahipsiniz. Doğrulanmış bir Airoha ya da Huilian modeline yükseltmek mi istiyorsunuz? [AirPods Pro satıcı bağlantılarımıza](/tr/links/pro) göz atın veya size uygun modeli bulmak için [1 dakikalık testi](/tr/quiz) çözün.
-:::
 
 ## SSS
 

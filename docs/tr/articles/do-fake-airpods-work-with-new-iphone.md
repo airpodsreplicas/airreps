@@ -1,5 +1,5 @@
 ---
-title: Sahte AirPods Yeni iPhone'larla Çalışır mı?
+title: 'Sahte AirPods Yeni iPhone''lar ve iOS 27 ile Çalışır mı? (2027)'
 description: 'Evet — replika AirPods yeni iPhone''larla ve iOS 27 ile çalışır. Sürüme göre nelerin değiştiğini, iCloud Connect ile çoklu bağlantı arasındaki farkı, aygıt yazılımı uygulamalarını ve öne çıkan seçenekleri öğrenin.'
 category: Replikalarınızı kullanma
 order: 11
@@ -28,7 +28,7 @@ Buradaki pratik not şu: bu ayarları yaptıktan sonra kulaklıklara kaydedilirl
 
 Gerçek uyumluluk soruları burada başlıyor. Sürümler arasında gerçekten farklı olan üç şey var ve hiçbiri iPhone’unuzun ne kadar yeni olduğuyla ilgili değil.
 
-- **iCloud Connect sürüme bağlıdır.** Apple aygıtları arasında otomatik geçiş, Huilian modellerinde kutudan çıktığı gibi çalışır: AirPods Pro 3 V7 Huilian ve V6 Huilian, AirPods Pro 2 V5.4 Huilian ve V5.3 Huilian ve AirPods 4 V2 Huilian. Pro 3 V7 TB ve Pro 2 V5.3 TB bu özelliği [AirReps Studio](https://studio.airpodsreplicas.com) üzerinden `ULTRA` yazılımını yükledikten sonra kazanır. Diğer yonga setleri Bluetooth Multipoint üzerinden aynı anda birden fazla cihaza bağlanır, ancak geçişi elle yapmanız gerekir. [Bağlantı sayfamızda](/tr/introduction/connectivity) bu konu ayrıntılı olarak açıklanıyor.
+- **iCloud Connect sürüme bağlıdır.** Apple aygıtları arasında otomatik geçiş, Huilian modellerinde kutudan çıktığı gibi çalışır: AirPods Pro 3 V7 Huilian ve V6 Huilian, AirPods Pro 2 V5.4 Huilian ve V5.3 Huilian, AirPods 4 V2 Huilian ve AirPods 5.1 Huilian. Pro 3 V7 TB ve Pro 2 V5.3 TB bu özelliği [AirReps Studio](https://studio.airpodsreplicas.com) üzerinden `ULTRA` yazılımını yükledikten sonra kazanır. Diğer yonga setleri Bluetooth Multipoint üzerinden aynı anda birden fazla cihaza bağlanır, ancak geçişi elle yapmanız gerekir. [Bağlantı sayfamızda](/tr/introduction/connectivity) bu konu ayrıntılı olarak açıklanıyor.
 - **Canlı Çeviri ve daha yeni özellikler, mevcut Pro 3 sürümlerinde bulunur.** [AirPods Pro 3 sayfasında](/tr/version-info/airpods-pro-3) iOS 27 desteğinin, Hakkında sayfasının, optik kalp atış hızı algılamanın ve her iki V7 modelinde baş hareketi denetimlerinin yanı sıra **V7 Huilian, V7 TB (Apple Intelligence uyumlu iPhone ile `865.10` / `ULTRA` yazılımında), V6 Huilian ve SE** modellerindeki Canlı Çeviri listeleniyor. Daha eski modellerde telefon ne olursa olsun bu özellikler yoktur.
 - **Jieli yonga setli eski, düşük segment klonlar topluluk uygulamalarına hiç bağlanmayabilir.** [Genel SSS](/tr/version-info/general) ve [faydalı uygulamalar](/tr/useful-apps) sayfaları bu konuda açık: aygıt yazılımı uygulamalarının hiçbiri çiftinizi algılamıyorsa düşük segment bir klondur. Bu, yonga setiyle ilgili bir sınırlamadır; iPhone’la ilgili değildir.
 
@@ -53,7 +53,7 @@ Büyük bir sürümde “Güncelle” düğmesine basmadan önce dikkat etmeniz 
 
 Buradaki hiçbir şey, gelecekteki herhangi bir iOS sürümünde destek garantisi değildir — kullandığınız sürüme ilişkin güncel bildirimleri kontrol edin. iOS 27’ye hazır bir model mi arıyorsunuz? Güncel en iyi seçimlerimizle başlayın:
 
-<span class="pick-buy">Pro 3 V7 Huilian ($67–68), [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl) mağazalarında</span> <span class="pick-buy">Pro 3 SE ($48), [Jenny](https://airreps.link/jpro3se) mağazasında</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57), [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb) mağazalarında</span>
+<span class="pick-buy">Pro 3 V7 TB ($67–68), [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb) mağazalarında</span> <span class="pick-buy">Pro 3 V7 Huilian ($67–68), [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl) mağazalarında</span> <span class="pick-buy">Pro 3 SE ($48), [Jenny](https://airreps.link/jpro3se) mağazasında</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57), [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb) mağazalarında</span>
 
 İlgili rehberler ve uyumluluk kontrolleri:
 - iPhone’unuzla eşleştirmede sorun mu yaşıyorsunuz? [Sahte AirPods Bağlanmıyor](/tr/articles/fake-airpods-wont-connect) adımlarını izleyin.

@@ -61,6 +61,8 @@ AirPods'unuz arızalı olarak gelmiş veya artık onarılamayacak şekilde hasar
 
 ::: tip Eski veya doğrulanmamış bir çifti mi değiştiriyorsunuz?
 Aktif yazılım desteği olan güncel sürümler için [güvenilir satıcılarımıza](/tr/links/info) göz atın veya yeni bir çift seçmek için [1 dakikalık testi](/tr/quiz) çözün.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) satın al: [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) satın al: [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 :::
 
 <CommunityCta variant="unit" />

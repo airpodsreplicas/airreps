@@ -61,6 +61,8 @@ Es ist möglich, dass Ihre AirPods defekt angekommen sind oder jetzt irreparabel
 
 ::: tip Möchten Sie ein älteres oder nicht verifiziertes Paar ersetzen?
 Bei unseren [vertrauenswürdigen Verkäufern](/de/links/info) finden Sie aktuelle Versionen mit laufendem Firmware-Support. Oder machen Sie das [1-Minuten-Quiz](/de/quiz), um einen Ersatz auszuwählen.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 :::
 
 <CommunityCta variant="unit" />

@@ -33,11 +33,17 @@ Wähle anhand der folgenden Tabelle die passende App für deinen Chipsatz aus. U
 | :--- | :--- | :--- | :--- | :--- |
 | **TigerBuilder, Huilian & HR** (Web) | Alle gängigen TB-, Huilian- und HR-Klone | [AirReps Studio (Chrome; TigerBuilder, Huilian ungetestet, HR benötigt einen Computer)](https://studio.airpodsreplicas.com) | [AirReps Studio (Bluefy; TigerBuilder, Huilian ungetestet, HR benötigt einen Computer)](/de/articles/airreps-studio#on-iphone-or-ipad) | **Empfohlen (keine Installation)** |
 | **TigerBuilder / Airoha** (1562AE, 1562E, 1563E, 1571AM) | Pro 3 V7 TB, V6 TB, Pro 2 V5.3 TB, V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods 2 V3E, Max V3 TB / V3P | [FlyCC APK](https://airreps.link/flycc) | [FlyCC (App Store)](https://airreps.link/iflycc) | Aktiv (primär) |
-| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Aktiv (primär) |
+| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Aktiv (primär) |
 | **HR** (Airoha-1562AE/E-HR-Builds) | Ältere Pro 2 V5.3 HR / V5.2 HR | [BullSuper APK](https://airreps.link/bullsuperhr) | [G&Link (App Store)](https://airreps.link/gnlink) | Aktiv (ältere Modelle) |
 | **TigerBuilder (Behelfslösung)** | Ältere TB-Geräte mit FlyCC-Speicherberechtigungsfehler | [CloudCC APK](https://airreps.link/cloudcc) | — | Veraltet (nur als Behelfslösung) |
 | **BES** | Eingestellte BES-Modelle (z. B. V4.8 / V1.3 / Max V2 BES) | — | [HBluetooth (App Store)](https://airreps.link/hbluetooth) | Altbestand |
 | **V2.5 / KKX** (Realtek 8763ESE) | AirPods Max V2.5 | [KKX APK](https://airreps.link/kkx) | — | Aktiv (nur Max V2.5) |
+
+::: tip App kann keine Verbindung herstellen oder du möchtest ein Upgrade?
+Wenn keine dieser Apps deine Ohrhörer erkennt, hast du wahrscheinlich einen Jieli-Klon der unteren Preisklasse (oder echte Apple AirPods). Möchtest du auf ein verifiziertes Airoha- oder Huilian-Modell umsteigen? Sieh dir unsere [Verkäuferlinks für AirPods Pro](/de/links/pro) an oder mach das [1-Minuten-Quiz](/de/quiz), um das passende Modell zu finden.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) bei [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">AirPods 5.1 Huilian ($42–43) bei [Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span>
+:::
 
 ## **TigerBuilder**
 
@@ -76,10 +82,6 @@ Airoha156x sollte nur verwendet werden, um die Equalizer-Einstellungen von AirPo
 
 | [![KKX (Android)](/app_icon/kkx.png)](https://airreps.link/kkx) KKX (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/kkx" aria-label="APK für KKX (Android) herunterladen" target="_blank" rel="noreferrer">APK herunterladen</a></span> |
 |---|
-
-::: tip App kann keine Verbindung herstellen oder du möchtest ein Upgrade?
-Wenn keine dieser Apps deine Ohrhörer erkennt, hast du wahrscheinlich einen Jieli-Klon der unteren Preisklasse (oder echte Apple AirPods). Möchtest du auf ein verifiziertes Airoha- oder Huilian-Modell umsteigen? Sieh dir unsere [Verkäuferlinks für AirPods Pro](/de/links/pro) an oder mach das [1-Minuten-Quiz](/de/quiz), um das passende Modell zu finden.
-:::
 
 ## FAQ
 

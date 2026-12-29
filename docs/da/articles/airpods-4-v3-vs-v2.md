@@ -47,7 +47,7 @@ Hav realistiske forventninger til støjreduktionen: Da øretelefoner med åbent 
 
 ## 2. AirPods 4 V2 Huilian — bedst til Mac og Apples økosystem ($39–42)
 
-**V2 Huilian** (Huilian 247-chipset) er den eneste AirPods 4-replika med **iCloud Connect**, hvilket gør den til en af kun fem Huilian-modeller i hele guiden, der synkroniseres mellem din iPhone, iPad og Mac via dit Apple-id. Den undgår også lydstyrkeskyderproblemet i macOS på Intel, som findes på chips, der ikke er fra Huilian, har hybrid-ANC (~35 dB), rumlig lyd med hovedsporing og adaptiv lyd og fungerer med **StarFun** (Android og iOS), hvor brugerdefinerede EQ-profiler synkroniseres direkte med iOS. Se vores [StarFun APK-guide](/da/articles/starfun-app-guide).
+**V2 Huilian** (Huilian 247-chipset) er den eneste AirPods 4-replika med **iCloud Connect** direkte ud af æsken, så den skifter mellem din iPhone, iPad og Mac via dit Apple-id. Den undgår også lydstyrkeskyderproblemet i macOS på Intel, som findes på chips, der ikke er fra Huilian, har hybrid-ANC (~35 dB), rumlig lyd med hovedsporing og adaptiv lyd og fungerer med **StarFun** (Android og iOS), hvor brugerdefinerede EQ-profiler synkroniseres direkte med iOS. Se vores [StarFun APK-guide](/da/articles/starfun-app-guide). Den nyere [AirPods 5.1 Huilian](/da/articles/airpods-5-vs-airpods-4) bruger samme chip og koster $1–3 mere.
 
 <span class="pick-buy">Køb AirPods 4 V2 Huilian hos [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 
@@ -62,11 +62,11 @@ Hav realistiske forventninger til støjreduktionen: Da øretelefoner med åbent 
 - **Køb V3 TB ($52–53)**, hvis du vil have den bedste ANC med åbent design, hovedsporing, samtalebevidsthed og multipoint til 3 enheder på tværs af udstyr, der ikke er fra Apple.
 - **Køb V2 Huilian ($39–42)**, hvis du bruger en iPhone og en Mac eller iPad og vil have iCloud Connect samt StarFun-EQ for $10–13 mindre end V3 TB.
 - **Køb V2 TB ($29–30)**, hvis du vil have et pålideligt par øretelefoner med åbent design til cirka $30 og ikke går op i stærk ANC eller hovedsporing.
-- **Vil du have meget stærkere ANC?** Skift til ørespidser af silikone til in-ear-brug: **AirPods Pro 3 V7 TB** ($67–68) er den bedste ANC-replika samlet set, og **AirPods Pro 3 SE**, som kun fås hos Jenny ($48), koster mindre end AirPods 4 V3 TB og leverer stærk ANC til in-ear-brug for under $50. Se [bedste AirPods-replikaer (2026)](/da/articles/best-airpods-replicas).
+- **Vil du have meget stærkere ANC?** Skift til ørespidser af silikone til in-ear-brug: **AirPods Pro 3 V7 TB** ($67–68) er den bedste ANC-replika samlet set, og **AirPods Pro 3 SE**, som kun fås hos Jenny ($48), koster mindre end AirPods 4 V3 TB og leverer stærk ANC til in-ear-brug for under $50. Se [bedste AirPods-replikaer (2027)](/da/articles/best-airpods-replicas).
 
 ## Relateret læsning
 
-- Sammenligner du åbent design med in-ear på tværs af alle prisklasser? Læs [bedste AirPods-replikaer (2026)](/da/articles/best-airpods-replicas) og [bedste AirPods-replikaer under $50](/da/articles/best-airpods-replicas-under-50).
+- Sammenligner du åbent design med in-ear på tværs af alle prisklasser? Læs [bedste AirPods-replikaer (2027)](/da/articles/best-airpods-replicas) og [bedste AirPods-replikaer under $50](/da/articles/best-airpods-replicas-under-50).
 - Skal du konfigurere dine øretelefoner? Læs [FlyCC APK-guiden](/da/articles/flycc-app-guide) (V3 TB / V2 TB) eller [StarFun APK-guiden](/da/articles/starfun-app-guide) (V2 Huilian).
 - Vil du have en personlig anbefaling? Tag [AirReps-quizzen](/da/quiz).
 - Klar til at købe? Se [købslinks til AirPods 4](/da/links/airpods#airpods-4) og [sådan køber du sikkert](/da/ordering/how-to-buy).
@@ -82,11 +82,11 @@ Ja, hvis du bruger ANC, rumlig lyd med hovedsporing eller samtalebevidsthed, ell
 :::
 
 ::: details Har AirPods 4 V3 TB iCloud Connect?
-Nej. AirPods 4 V3 TB bruger Airoha 1571AM-chipsettet med Bluetooth-multipoint til 3 enheder, ikke iCloud Connect. Hvis du vil have iCloud Connect i en AirPods 4-replika, skal du købe **AirPods 4 V2 Huilian** ($39–42).
+Ikke direkte ud af æsken. AirPods 4 V3 TB skifter mellem 3 enheder via Bluetooth-multipoint. [AirReps Studio](https://studio.airpodsreplicas.com) har en eksperimentel version, der tilføjer iCloud Connect, men den er indtil videre kun testet i en emulator. Hvis du vil have iCloud Connect, skal du købe **AirPods 4 V2 Huilian** ($39–42) eller **AirPods 5.1 Huilian** ($42–43).
 :::
 
 ::: details Har AirPods 4-replikaer lydstyrkestyring med stryg på stilken?
-Nej. Ligesom ægte AirPods 4 bruger AirPods 4-replikaer Force Touch-knibestyring på stilken i stedet for kapacitive strygebevægelser til lydstyrken. Lydstyrkestyring ved at stryge langs stilken er en AirPods Pro-funktion.
+Nej. Ligesom ægte AirPods 4 bruger AirPods 4-replikaer Force Touch-knibestyring på stilken i stedet for kapacitive strygebevægelser til lydstyrken. Vil du have lydstyrkestryg på et par med åbent design, så se på [AirPods 5.1 Huilian](/da/articles/airpods-5-vs-airpods-4).
 :::
 
 ::: details Hvordan klarer ANC i AirPods 4-replikaer sig i forhold til ANC i AirPods Pro-replikaer?

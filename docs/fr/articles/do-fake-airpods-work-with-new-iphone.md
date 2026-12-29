@@ -1,5 +1,5 @@
 ---
-title: Les faux AirPods fonctionnent-ils avec les nouveaux iPhone ?
+title: 'Les faux AirPods fonctionnent-ils avec les nouveaux iPhone et iOS 27 ? (2027)'
 description: 'Oui — les AirPods répliques fonctionnent avec les nouveaux iPhone et iOS 27. Découvrez ce qui varie selon la version, iCloud Connect ou le multipoint, les applications de firmware et les meilleurs choix.'
 category: Utiliser vos répliques
 order: 11
@@ -28,7 +28,7 @@ En pratique, ces réglages sont enregistrés sur les écouteurs une fois que vou
 
 C’est là que se posent les véritables questions de compatibilité. Trois éléments diffèrent réellement d’une version à l’autre, et aucun ne dépend de l’ancienneté de votre iPhone.
 
-- **iCloud Connect dépend de la version.** Le basculement automatique entre les appareils Apple fonctionne dès la sortie de la boîte sur les modèles Huilian : AirPods Pro 3 V7 Huilian et V6 Huilian, AirPods Pro 2 V5.4 Huilian et V5.3 Huilian, et AirPods 4 V2 Huilian. Les Pro 3 V7 TB et Pro 2 V5.3 TB l’obtiennent après le flashage du firmware `ULTRA` dans [AirReps Studio](https://studio.airpodsreplicas.com). Les autres chipsets se connectent à plusieurs appareils à la fois grâce au Bluetooth Multipoint, mais le basculement se fait manuellement. Notre [page sur la connectivité](/fr/introduction/connectivity) donne tous les détails.
+- **iCloud Connect dépend de la version.** Le basculement automatique entre les appareils Apple fonctionne dès la sortie de la boîte sur les modèles Huilian : AirPods Pro 3 V7 Huilian et V6 Huilian, AirPods Pro 2 V5.4 Huilian et V5.3 Huilian, AirPods 4 V2 Huilian et AirPods 5.1 Huilian. Les Pro 3 V7 TB et Pro 2 V5.3 TB l’obtiennent après le flashage du firmware `ULTRA` dans [AirReps Studio](https://studio.airpodsreplicas.com). Les autres chipsets se connectent à plusieurs appareils à la fois grâce au Bluetooth Multipoint, mais le basculement se fait manuellement. Notre [page sur la connectivité](/fr/introduction/connectivity) donne tous les détails.
 - **La traduction en direct et les nouvelles fonctionnalités sont disponibles sur les versions actuelles des Pro 3.** La [page des AirPods Pro 3](/fr/version-info/airpods-pro-3) indique que la traduction en direct est disponible sur les versions **V7 Huilian, V7 TB (sous firmware `865.10` / `ULTRA` avec un iPhone compatible Apple Intelligence), V6 Huilian et SE**, ainsi que la prise en charge d’iOS 27, la page À propos, la mesure optique de la fréquence cardiaque et les commandes gestuelles de la tête sur les deux versions V7. Les modèles plus anciens n’ont tout simplement pas ces fonctionnalités, quel que soit le téléphone.
 - **Les anciennes contrefaçons d’entrée de gamme équipées de chipsets Jieli peuvent ne se connecter à aucune des applications de la communauté.** La [FAQ générale](/fr/version-info/general) et la page des [applications utiles](/fr/useful-apps) sont sans équivoque : si aucune des applications de firmware ne détecte votre paire, c’est une contrefaçon d’entrée de gamme. Il s’agit d’une limite du chipset, pas de l’iPhone.
 
@@ -53,7 +53,7 @@ Deux conseils pratiques avant d’appuyer sur « Mettre à jour » lors d’une 
 
 Rien de tout cela ne garantit la compatibilité avec les prochaines versions d’iOS — consultez les signalements récents concernant votre version. Vous cherchez un modèle compatible avec iOS 27 ? Commencez par nos meilleurs choix actuels :
 
-<span class="pick-buy">Pro 3 V7 Huilian ($67–68) chez [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) chez [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 TB ($67–68) chez [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 3 V7 Huilian ($67–68) chez [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) chez [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 Guides associés et vérifications de compatibilité :
 - Vous avez du mal à jumeler vos écouteurs avec votre iPhone ? Suivez les étapes de [Mes faux AirPods ne se connectent pas](/fr/articles/fake-airpods-wont-connect).

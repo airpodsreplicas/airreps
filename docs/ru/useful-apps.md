@@ -33,11 +33,17 @@ description: 'Скачайте FlyCC, CloudCC, StarFun, BullSuper, HBluetooth и
 | :--- | :--- | :--- | :--- | :--- |
 | **TigerBuilder, Huilian и HR** (веб) | Все основные реплики TB, Huilian и HR | [AirReps Studio (Chrome; TigerBuilder, поддержка Huilian не проверена, для HR нужен компьютер)](https://studio.airpodsreplicas.com) | [AirReps Studio (Bluefy; TigerBuilder, поддержка Huilian не проверена, для HR нужен компьютер)](/ru/articles/airreps-studio#on-iphone-or-ipad) | **Рекомендуется (установка не нужна)** |
 | **TigerBuilder / Airoha** (1562AE, 1562E, 1563E, 1571AM) | Pro 3 V7 TB, V6 TB, Pro 2 V5.3 TB, V5.2 TB, AirPods 4 V3 TB / V2 TB, AirPods 2 V3E, Max V3 TB / V3P | [FlyCC APK](https://airreps.link/flycc) | [FlyCC (App Store)](https://airreps.link/iflycc) | Активно (основное приложение) |
-| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Активно (основное приложение) |
+| **Huilian** (247, 277, 377, 377H3) | Pro 3 V7 Huilian, V6 Huilian, Pro 2 V5.4 / V5.3 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian | [StarFun APK](https://airreps.link/starfun) | [StarFun (App Store)](https://airreps.link/istarfun) | Активно (основное приложение) |
 | **HR** (сборки Airoha 1562AE/E HR) | Старые Pro 2 V5.3 HR / V5.2 HR | [BullSuper APK](https://airreps.link/bullsuperhr) | [G&Link (App Store)](https://airreps.link/gnlink) | Активно (устаревшие модели) |
 | **TigerBuilder (обходной вариант)** | Старые устройства TB, на которых возникает ошибка разрешения доступа к хранилищу в FlyCC | [CloudCC APK](https://airreps.link/cloudcc) | — | Устарело (только как обходной вариант) |
 | **BES** | Снятые с производства модели BES (например, V4.8 / V1.3 / Max V2 BES) | — | [HBluetooth (App Store)](https://airreps.link/hbluetooth) | Устаревшее |
 | **V2.5 / KKX** (Realtek 8763ESE) | AirPods Max V2.5 | [KKX APK](https://airreps.link/kkx) | — | Активно (только Max V2.5) |
+
+::: tip Приложение не подключается или хотите перейти на более новую модель?
+Если ни одно из этих приложений не обнаруживает ваши наушники, вероятно, у вас недорогая копия на чипсете Jieli (или оригинальные Apple AirPods). Хотите перейти на проверенную модель Airoha или Huilian? Посмотрите [ссылки на продавцов AirPods Pro](/ru/links/pro) или пройдите [опрос за 1 минуту](/ru/quiz), чтобы подобрать подходящий вариант.
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) у [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) у [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">AirPods 5.1 Huilian ($42–43) у [Earhive](https://airreps.link/e51hl) [HiCity](https://airreps.link/hc51hl) [Jenny](https://airreps.link/j51hl)</span>
+:::
 
 ## **TigerBuilder**
 
@@ -76,10 +82,6 @@ Airoha156x следует использовать только для изме�
 
 | [![KKX (Android)](/app_icon/kkx.png)](https://airreps.link/kkx) KKX (Android)<br><span class="app-download-action"><a class="app-download" href="https://airreps.link/kkx" aria-label="Скачать APK для KKX (Android)" target="_blank" rel="noreferrer">Скачать APK</a></span> |
 |---|
-
-::: tip Приложение не подключается или хотите перейти на более новую модель?
-Если ни одно из этих приложений не обнаруживает ваши наушники, вероятно, у вас недорогая копия на чипсете Jieli (или оригинальные Apple AirPods). Хотите перейти на проверенную модель Airoha или Huilian? Посмотрите [ссылки на продавцов AirPods Pro](/ru/links/pro) или пройдите [опрос за 1 минуту](/ru/quiz), чтобы подобрать подходящий вариант.
-:::
 
 ## Часто задаваемые вопросы
 

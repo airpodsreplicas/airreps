@@ -61,7 +61,7 @@ Probados por la comunidad y a la venta en nuestros tres vendedores de confianza.
 - <span class="pick-stage"><img src="/images/home/airpods-pro-2.webp" alt="AirPods Pro 2" width="326" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Mejores Pro 2</span> **[AirPods Pro 2 V5.3 TB](/es/version-info/pro#airpods-pro-2)** <span class="pick-price">$55–57</span><span class="pick-blurb">Probados · hasta 41 dB de ANC</span><span class="pick-buy">Comprar en [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-stage"><img src="/images/home/airpods-pro-3.webp" alt="AirPods Pro 3" width="318" height="280" loading="lazy" decoding="async"></span><span class="pick-label">iCloud sin flashear</span> **[AirPods Pro 3 V7 Huilian](/es/version-info/pro#airpods-pro-3)** <span class="pick-price">$67–68</span><span class="pick-blurb">iCloud desde el primer momento</span><span class="pick-buy">Comprar en [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
 - <span class="pick-stage"><img src="/images/home/airpods-4.webp" alt="AirPods 4" width="263" height="280" loading="lazy" decoding="async"></span><span class="pick-label">Mejores de oído abierto</span> **[AirPods 4 V3 TB](/es/version-info/airpods#airpods-4)** <span class="pick-price">$52–53</span><span class="pick-blurb">ANC · audio espacial · 3 dispositivos</span><span class="pick-buy">Comprar en [Earhive](https://airreps.link/e4v3tb) [HiCity](https://airreps.link/hc4v3tb) [Jenny](https://airreps.link/j4v3tb)</span>
-- <span class="pick-stage"><img src="/images/home/airpods-max.webp" alt="AirPods Max" width="795" height="420" loading="lazy" decoding="async"></span><span class="pick-label">Mejores de diadema</span> **[AirPods Max V3 TB](/es/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Copas de aluminio · ANC con 4 micrófonos</span><span class="pick-buy">Comprar en [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
+- <span class="pick-stage"><img src="/images/home/airpods-max.webp" alt="AirPods Max" width="795" height="420" loading="lazy" decoding="async"></span><span class="pick-label">Mejores de diadema</span> **[AirPods Max V3 TB](/es/version-info/airpods-max)** <span class="pick-price">$126–127</span><span class="pick-blurb">Copas de aluminio · ~50 h de batería</span><span class="pick-buy">Comprar en [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
 </HomePicks>
 
@@ -71,7 +71,7 @@ Probados por la comunidad y a la venta en nuestros tres vendedores de confianza.
 
 - [AirReps Studio](https://studio.airpodsreplicas.com)
 - [Versiones de AirPods Pro](/es/version-info/pro)
-- [Versiones de AirPods 4 y 2](/es/version-info/airpods)
+- [Versiones de AirPods 5, 4 y 2](/es/version-info/airpods)
 - [Versiones de AirPods Max](/es/version-info/airpods-max)
 - [Información general sobre versiones](/es/version-info/general)
 - [Aplicaciones útiles](/es/useful-apps)

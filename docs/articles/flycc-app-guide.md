@@ -86,6 +86,12 @@ If FlyCC refuses to see your earbuds:
 - **Identify your chip**: If your earbuds refuse to connect to FlyCC, try scanning with **[StarFun](/articles/starfun-app-guide)** (for Huilian chips) or **CloudCC** (workaround only for older TB storage permission issues). If no app connects, see [How to Spot Fake AirPods](/articles/how-to-spot-fake-airpods) to check for a budget Jieli clone.
 - **Clear pairing cache**: If connections drop, perform a controller reset using our [Reset Guide](/articles/how-to-reset-fake-airpods).
 
+::: tip No app finds your earbuds?
+If FlyCC, StarFun and AirReps Studio all fail to find them, your pair most likely has a Jieli chip, which can't use these apps or get updates. These versions work with FlyCC and AirReps Studio:
+
+<span class="pick-buy">Pro 3 V7 TB ($67–68) at [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) at [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+:::
+
 <CommunityCta variant="stuck" />
 
 ## Related guides
