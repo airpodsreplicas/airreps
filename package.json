@@ -27,7 +27,7 @@
     "@resvg/resvg-js": "^2.6.2",
     "fs-extra": "^11.4.1",
     "gray-matter": "^4.0.3",
-    "image-size": "^2.0.4",
+    "image-size": "^2.4.0",
     "openai": "^7.53.0",
     "satori": "^0.62.0",
     "satori-html": "^0.3.2",
