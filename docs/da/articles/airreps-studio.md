@@ -1,7 +1,7 @@
 ---
 title: 'AirReps Studio: Gratis browserapp til AirPods-replikaer'
 description: 'Brug AirReps Studio v1.5.0 i Chrome eller Edge (Bluefy på iPhone) som et gratis alternativ til FlyCC, StarFun og BullSuper på PC, Mac, Android og iPhone — flash ULTRA v1.5.0 (fra en computer eller Android) for ægte Apple iCloud Connect på Pro 3 V7 TB og Pro 2 V5.3 TB, 10-bånds EQ og ANC.'
-category: Brug af dine replikaer
+category: Brug af dine kopier
 order: 1
 ---
 # AirReps Studio: Den gratis browserbaserede ledsagerapp til AirPods-kopier

@@ -57,7 +57,7 @@ Den koster som regel et par dollar mere end $50, men Pro 2 V5.3 TB er den bedste
 
 ## Hvad alle kopier under $50 mangler
 
-Ingen kopier, uanset pris, har Apples **Find My-netværk**, så forvent ikke at kunne spore mistede øretelefoner. De lavere versioner mangler også iCloud Connect (automatisk skift mellem Apple-enheder) — kun Huilian-modeller understøtter skift mellem flere enheder, og kun mellem Apple-enheder. Alt andet, folk forbinder med AirPods — ANC, transparens, parringsvinduet og navneændring — virker, men kvaliteten varierer fra version til version.
+Ingen kopier, uanset pris, har Apples **Find My-netværk**, så forvent ikke at kunne spore mistede øretelefoner. I denne prisklasse findes iCloud Connect (automatisk skift mellem Apple-enheder) kun på Huilian-modeller som Pro 3 V6 Huilian og AirPods 4 V2 Huilian. Alt andet, folk forbinder med AirPods — ANC, transparens, parringsvinduet og navneændring — virker, men kvaliteten varierer fra version til version.
 
 ## Sådan køber du uden at blive snydt
 

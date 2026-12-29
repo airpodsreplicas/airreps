@@ -1,7 +1,7 @@
 ---
 title: Funktionieren gefälschte AirPods mit „Wo ist?“?
 description: 'Keine AirPods-Replik funktioniert unabhängig vom Preis mit dem „Wo ist?“-Netzwerk von Apple, und Firmware-Updates können diese Funktion nicht hinzufügen. Erfahre, was stattdessen funktioniert und wie du Fälschungen erkennst.'
-category: Deine Replikate verwenden
+category: Deine Repliken verwenden
 order: 19
 ---
 # Funktionieren gefälschte AirPods mit „Wo ist?“?

@@ -59,7 +59,7 @@ Açıkça belirtilmesi gereken pratik bir konu da var: tescilli markalara ait g�
 Replika almaya yatkınsanız size özel bir öneri için [anketi](/tr/quiz) doldurun, ardından her sürümün gerçekte neler içerdiğini görmek için [sürüm bilgisi](/tr/version-info/general) sayfasına bakın. Bunları orijinal AirPods’larla da karşılaştırıyorsanız [replika ve orijinal karşılaştırmamız](/tr/articles/airpods-replicas-vs-real) bu konuyu ayrıca ele alıyor.
 
 İlgili satın alma rehberleri:
-- $50 altı replika seçeneklerini mi arıyorsunuz? [50 Dolar Altındaki En İyi AirPods Replikaları](/tr/articles/best-airpods-replicas-under-50) sayfasına bakın.
+- $50 altı replika seçeneklerini mi arıyorsunuz? [$50 Altındaki En İyi AirPods Replikaları](/tr/articles/best-airpods-replicas-under-50) sayfasına bakın.
 - Gümrük risklerini ve AB KDV’sini mi merak ediyorsunuz? [AirPods Replikalarında Gümrük ve KDV](/tr/articles/airpods-replica-customs-and-vat) yazısını okuyun.
 - Güvenlik ve pil ömrü konusunda mı endişelisiniz? [AirPods Replikaları Güvenli mi?](/tr/articles/are-airpods-replicas-safe) yazısına bakın.
 - Birilerinin kulaklıklarınızın sahte olduğunu anlayacağından mı endişelisiniz? [İnsanlar AirPods’larınızın Sahte Olduğunu Anlayabilir mi?](/tr/articles/can-people-tell-airpods-are-fake) yazısına bakın.

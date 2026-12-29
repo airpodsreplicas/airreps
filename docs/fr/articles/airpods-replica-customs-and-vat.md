@@ -38,7 +38,7 @@ Une exception à connaître : **les commandes passées via Alibaba sont toujours
 
 L’autre grande inquiétude liée aux douanes, c’est la facture surprise — une demande de paiement avant la remise de votre colis. Si vous commandez auprès d’un [vendeur de confiance](/fr/links/info), cela n’arrive généralement pas.
 
-Le [guide d’achat](/fr/ordering/how-to-buy) recommande de ne s’adresser qu’à des vendeurs de confiance qui « s’occupent à l’avance de la TVA et des taxes pour les acheteurs européens, afin que vous n’ayez pas à payer la TVA à l’arrivée du colis dans l’UE ». Vous payez au moment de la commande ; il n’y a pas de deuxième frais à l’arrivée. Le [récapitulatif des modèles à moins de 50 $](/fr/articles/best-airpods-replicas-under-50) répète la même chose pour les acheteurs à petit budget.
+Le [guide d’achat](/fr/ordering/how-to-buy) recommande de ne s’adresser qu’à des vendeurs de confiance qui « s’occupent à l’avance de la TVA et des taxes pour les acheteurs européens, afin que vous n’ayez pas à payer la TVA à l’arrivée du colis dans l’UE ». Vous payez au moment de la commande ; il n’y a pas de deuxième frais à l’arrivée. Le [récapitulatif des modèles à moins de $50](/fr/articles/best-airpods-replicas-under-50) répète la même chose pour les acheteurs à petit budget.
 
 Si vous commandez directement sur les sites de HiCity ou de Jenny, vous n’avez même rien à faire — le guide d’achat précise que, sur ces sites, les déclarations douanières et le type de boîte sont gérés automatiquement, vous n’avez donc rien à configurer. Chez les autres vendeurs, vous gérez ces choix vous-même. C’est le compromis, et c’est pourquoi commander sur le site du vendeur ou dans sa boutique Weidian est généralement la solution la plus sûre.
 
@@ -58,15 +58,15 @@ La situation varie selon les pays et évolue au fil du temps : ce qui suit ne co
 
 ## À vous de décider du risque que vous acceptez
 
-Tout ce qui précède tient en un point essentiel : **c’est vous qui choisissez le risque que vous prenez.** La recommandation de base de la communauté est simple : achetez auprès d’un vendeur de confiance, optez pour la boîte neutre ou la double boîte, et laissez le vendeur s’occuper de la TVA. C’est la solution la moins risquée et celle que présupposent les [sélections à moins de 50 $](/fr/articles/best-airpods-replicas-under-50).
+Tout ce qui précède tient en un point essentiel : **c’est vous qui choisissez le risque que vous prenez.** La recommandation de base de la communauté est simple : achetez auprès d’un vendeur de confiance, optez pour la boîte neutre ou la double boîte, et laissez le vendeur s’occuper de la TVA. C’est la solution la moins risquée et celle que présupposent les [sélections à moins de $50](/fr/articles/best-airpods-replicas-under-50).
 
 Demander une boîte avec logo Apple est le seul risque que vous pouvez facilement éviter, et y renoncer ne vous coûte rien d’autre que du carton de marque. Si vous la voulez quand même, vous êtes libre d’accepter ce compromis — faites-le simplement en connaissance de cause. Prêt à commander auprès d’un vendeur qui prend en charge la TVA de l’UE à l’avance ? Répondez à notre [quiz d’une minute](/fr/quiz) ou passez directement à nos meilleurs choix :
 
-<span class="pick-buy">Pro 3 V7 Huilian (67–68 $) chez [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE (48 $) chez [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB (55–57 $) chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) chez [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) chez [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 Guides d’achat et de gestion des risques connexes :
 - Besoin d’informations sur la sécurité matérielle ? Lisez [Les répliques d’AirPods sont-elles sans danger ?](/fr/articles/are-airpods-replicas-safe).
-- Vous évaluez les options à moins de 50 $ ? Consultez [Les meilleures répliques d’AirPods à moins de 50 $](/fr/articles/best-airpods-replicas-under-50).
+- Vous évaluez les options à moins de $50 ? Consultez [Les meilleures répliques d’AirPods à moins de $50](/fr/articles/best-airpods-replicas-under-50).
 - Vous cherchez un casque circum-aural ? Lisez notre [guide des alternatives aux AirPods Max](/fr/articles/airpods-max-dupe).
 - Vous comparez les copies aux produits vendus en magasin ? Consultez [Répliques d’AirPods et vrais AirPods](/fr/articles/airpods-replicas-vs-real).
 

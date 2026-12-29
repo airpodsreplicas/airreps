@@ -18,7 +18,7 @@ De fleste, der føler sig snydt af kopier, er ikke kommet til skade på grund af
 
 Der er tre almindelige varianter af dette:
 
-- **At betale ægte priser for en kopi.** Hvis nogen, du ikke kender, tilbyder et »helt nyt, forseglet AirPods Pro« til 60 $, er der én af to ting på færde, og ingen af dem er gode. Tjek de aktuelle priser på kopier, og sammenlign dem derefter med en ægte annonce — forskellen burde fortælle dig alt. Vores [guide til at spotte kopier](/da/articles/how-to-spot-fake-airpods) gennemgår priskontrollen og resten.
+- **At betale ægte priser for en kopi.** Hvis nogen, du ikke kender, tilbyder et »helt nyt, forseglet AirPods Pro« til $60, er der én af to ting på færde, og ingen af dem er gode. Tjek de aktuelle priser på kopier, og sammenlign dem derefter med en ægte annonce — forskellen burde fortælle dig alt. Vores [guide til at spotte kopier](/da/articles/how-to-spot-fake-airpods) gennemgår priskontrollen og resten.
 - **En pakke, der bliver beslaglagt i tolden.** En æske med Apple-logoer er en æske, som toldmyndighederne har grund til at åbne. Hvis du beder om en »Apple-æske«, øger det reelt risikoen for beslaglæggelse, bøder eller destruktion, og derfor sender betroede sælgere Apple-æsker i en almindelig, vildledende yderæske. Neutral emballage er det sikrere valg, og det er den eneste mulighed via Alibaba.
 - **Ingen mulighed for at få hjælp, hvis noget går galt.** Nogle betalingsmetoder, som Wise og bankoverførsel, tilbyder ikke køberbeskyttelse. Det er fint, når alt fungerer; det er et problem, når det ikke gør. Ved at bestille fra en [betroet sælger](/da/introduction/sellers) og gennemgå QC-billederne før afsendelse kan du holde risikoen nede.
 

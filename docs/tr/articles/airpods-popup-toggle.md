@@ -1,13 +1,13 @@
 ---
 title: 'iOS AirPods Açılır Penceresini Açma veya Kapatma (ya da Seri Numarasını Değiştirme)'
 description: 'iOS eşleştirme açılır penceresi Pro 3 V7 TB''de bir aygıt yazılımı bayrağıdır. AirReps Studio ile tek tıkla hem açılır pencereyi hem seri numarasını geri yükleyin (veya ULTRA yükleyin) ya da FlyCC / CLI aracını kullanın.'
-category: Kopyalarınızı kullanma
+category: Replikalarınızı kullanma
 order: 18
 ---
 # iOS AirPods Açılır Penceresini Açma veya Kapatma (ya da Seri Numarasını Değiştirme)
 
 ::: tip En Kolay Seçenek: Chrome veya Edge'de AirReps Studio'yu Kullanın
-Android telefona veya terminal komutlarına gerek yok: **[AirReps Studio](https://studio.airpodsreplicas.com)**, masaüstünde doğrudan Chrome veya Edge üzerinden hem iOS açılır penceresini hem de seri numarasını tek tıkla geri yükler — ayrıca topluluk yapımı **`V310.1.865.10.ULTRA`** yazılımını (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve geri yüklenmiş açılır pencere) ve tam `v1.1.0` FlyCC, StarFun ve BullSuper denkliğini içerir. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
+Android telefona veya terminal komutlarına gerek yok: **[AirReps Studio](https://studio.airpodsreplicas.com)**, masaüstünde doğrudan Chrome veya Edge üzerinden hem iOS açılır penceresini hem de seri numarasını tek tıkla geri yükler — ayrıca topluluk yapımı **`V310.1.865.10.ULTRA`** yazılımını (Canlı Çeviri, 48 kHz AirPods Pro sesleri ve geri yüklenmiş açılır pencere) ve tam FlyCC, StarFun ve BullSuper denkliğini içerir. **[AirReps Studio'yu Aç →](https://studio.airpodsreplicas.com)**
 :::
 
 iPhone'daki animasyonlu "AirPods bağlandı" açılır penceresi çoğu replikada gerçeğe uygundur — ancak herkes bundan hoşlanmaz. Bazı kişiler bu pencereyi kaldırmak ister (dikkat çeker veya istemedikleri bir cihazda sürekli açılır). Bazıları ise bir FlyCC yazılım güncellemesinden sonra kaybetmiştir, açılır penceresiz bir çift almıştır veya önceki sahibi kapattığı için geri getiremiyordur. İyi haber: **bu yalnızca açıp kapatabileceğiniz bir aygıt yazılımı ayarıdır** ve her iki yönde de çalışır.

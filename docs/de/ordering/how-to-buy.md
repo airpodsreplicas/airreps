@@ -5,7 +5,7 @@ faq:
   - q: Welche Zahlungsmethoden akzeptieren vertrauenswürdige Verkäufer?
     a: 'Vertrauenswürdige Verkäufer akzeptieren Kreditkarten, Alipay, Revolut, Wise und Bitcoin. Alle Verkäufer haben Weidian-Shops, die über Agenten wie ZentBuy zugänglich sind. PayPal ist bei Earhive und HiCity manchmal verfügbar, und der ZentBuy-Agent akzeptiert es ebenfalls.'
   - q: Warum werde ich beim Bezahlen mit Kreditkarte auf eine Krypto-Webseite weitergeleitet?
-    a: 'Vertrauenswürdige Verkäufer nutzen ein sicheres Krypto-Zahlungs-Gateway, um Kreditkartenzahlungen abzuwickeln. Ihre Karte kauft Krypto, womit die Bestellung abgeschlossen wird. Lieber ganz normal bezahlen? Bestellen Sie über ZentBuy — einen Agenten, der PayPal und internationale Kredit-/Debitkarten akzeptiert. HiCity akzeptiert außerdem Visa und Mastercard direkt auf einer regulären Kartenseite ohne Krypto-Schritt.'
+    a: 'Vertrauenswürdige Verkäufer nutzen ein sicheres Krypto-Zahlungs-Gateway, um Kreditkartenzahlungen abzuwickeln. Ihre Karte kauft Krypto, womit die Bestellung abgeschlossen wird. Lieber ganz normal bezahlen? Bestellen Sie über ZentBuy — einen Agenten, der PayPal und internationale Kredit-/Debitkarten akzeptiert. Jenny akzeptiert außerdem Visa, Mastercard, Apple Pay und Google Pay direkt auf einer regulären Kartenseite ohne Krypto-Schritt.'
   - q: Hinweis zu Alibaba-Links und Verpackung
     a: Apple geht gegen Replica-Links auf AliExpress und Alibaba vor. Bestellungen über Alibaba werden stets in neutraler Verpackung geliefert (kein Apple-Logo-Karton). Die direkten Webseiten der Verkäufer und Weidian-Shops bieten mehr Verpackungsoptionen.
 ---
@@ -26,6 +26,13 @@ Das Bestellen ist einfach: Wählen Sie das gewünschte Produkt und schließen Si
 ::: tip Prüfzeit bei Wise
 Zahlungen über Wise erfordern eine manuelle Prüfung durch den Verkäufer, die bis zu 24 Stunden dauern kann, bevor Ihre Bestellung bearbeitet wird.
 :::
+
+## Vor dem Bezahlen: Verpackung, ohne KYC & EU-Mehrwertsteuer
+
+- **Verpackung und Zollrisiko:** Wählen Sie eine Verpackung **ohne Logo** oder eine **doppelte bzw. getarnte Verpackung** statt einer reinen Apple-Verpackung mit Logo. Bei der Option „mit Apple-Verpackung“ ist das Risiko höher, dass der Zoll das Paket beschlagnahmt, und in diesem Fall erhalten Sie möglicherweise keine Rückerstattung. Wenn Sie die Apple-Verpackung auf der Website eines vertrauenswürdigen Verkäufers wählen, wird sie in einem neutralen Umkarton verschickt; Bestellungen über Alibaba kommen immer in einer neutralen Verpackung ohne Logo. Fotos finden Sie im [Verpackungsleitfaden](/de/introduction/packaging).
+- **Zahlung ohne KYC:** Direkte Kreditkarten-Gateways verlangen gelegentlich eine Identitätsprüfung (KYC). Um KYC zu vermeiden, zahlen Sie mit [Alipay](#paying-with-alipay).
+- **Normale PayPal- oder Kartenzahlung:** Wenn Sie das Krypto-Kartengateway der Verkäufer nicht nutzen möchten, bestellen Sie über [ZentBuy](/de/ordering/zentbuy), das PayPal sowie internationale Kredit- und Debitkarten akzeptiert. Jenny akzeptiert außerdem Visa, Mastercard, Apple Pay und Google Pay direkt auf einer regulären Kartenseite ohne Krypto-Schritt.
+- **EU-Mehrwertsteuer und Zollanmeldung:** Unsere vertrauenswürdigen Verkäufer kümmern sich für europäische Käufer vorab um Mehrwertsteuer und Abgaben, sodass Sie bei der Ankunft des Pakets in der EU keine Mehrwertsteuer zahlen müssen. Auf den Websites der Verkäufer wie HiCity und Jenny werden Zollanmeldung und Tarnverpackung automatisch erledigt. Alle Details zum Zoll finden Sie unter [Zoll und Mehrwertsteuer bei AirPods-Nachbildungen](/de/articles/airpods-replica-customs-and-vat).
 
 <span id="paying-with-alipay"></span>
 
@@ -48,7 +55,7 @@ Vertrauenswürdige Verkäufer akzeptieren mehrere Zahlungsmethoden, darunter Kre
 ::: details Warum werde ich beim Bezahlen mit Kreditkarte auf eine Krypto-Website weitergeleitet?
 Vertrauenswürdige Verkäufer verwenden ein sicheres Krypto-Zahlungsgateway, um Kreditkartenzahlungen zu verarbeiten. Ihre Karte wird verwendet, um Krypto zu kaufen, das dann zur sicheren und effizienten Abwicklung Ihrer Bestellung verwendet wird.
 
-**HiCity** akzeptiert außerdem **Visa und Mastercard** direkt: Die Option **Visa / Mastercard** im Bezahlvorgang ist eine reguläre Kartenseite ohne Krypto-Schritt.
+**Jenny** akzeptiert Karten außerdem direkt: Die Option **Card, Apple & Google Pay** im Bezahlvorgang ist eine reguläre Kartenseite (Visa, Mastercard, Apple Pay oder Google Pay) ohne Krypto-Schritt.
 
 **Hinweis: Manche Zahlungsdienstleister können gelegentlich eine Identitätsprüfung (KYC) anfordern, um lokale Vorschriften einzuhalten, obwohl dies nicht immer erforderlich ist.**
 

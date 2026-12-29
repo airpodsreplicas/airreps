@@ -64,7 +64,7 @@ Ważne zastrzeżenie: **podróbki najniższej klasy używają chipsetu Jieli i n
 Niektóre zachowania zależą od chipsetu i wersji, a nie są ogólnymi usterkami:
 
 - **Problemy z weryfikacją iCloud.** Niektóre podróbki nie obsługują w pełni iCloud, co może uniemożliwiać parowanie z macOS. Rozwiązaniem jest usunięcie słuchawek ze wszystkich urządzeń iCloud, usunięcie ich z macOS, przytrzymanie tylnego przycisku przez 15 sekund, aż kontrolka zacznie migać na bursztynowo, a potem na biało, i ponowne sparowanie. Ten błąd nie występuje w przypadku chipsetu Huilian — zobacz [rozwiązanie problemów ze zgodnością z iCloud](/pl/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Automatyczne przełączanie urządzeń.** Funkcja przełączania iCloud Connect firmy Apple działa wyłącznie na pięciu modelach Huilian (Pro 3 V7 Huilian i V6 Huilian, Pro 2 V5.4 Huilian i V5.3 Huilian oraz AirPods 4 V2 Huilian). Wszystkie pozostałe łączą się przez standardowy Bluetooth multipoint, który wymaga ręcznego przełączania. Jeśli oczekujesz przełączania przez iCloud w modelu innym niż Huilian, nie jest to usterka — po prostu brakuje tej funkcji.
+- **Automatyczne przełączanie urządzeń.** Przełączanie Apple przez iCloud Connect działa od razu po wyjęciu z pudełka w pięciu modelach Huilian (Pro 3 V7 Huilian i V6 Huilian, Pro 2 V5.4 Huilian i V5.3 Huilian oraz AirPods 4 V2 Huilian), a w Pro 3 V7 TB i Pro 2 V5.3 TB po wgraniu firmware `ULTRA` w [AirReps Studio](https://studio.airpodsreplicas.com). Wszystkie pozostałe łączą się przez standardowy Bluetooth multipoint, który wymaga ręcznego przełączania. Jeśli Twojej wersji nie ma na tej liście, brak przełączania przez iCloud nie jest usterką — po prostu nie ma tej funkcji.
 
 ## 7. Problemy specyficzne dla macOS
 

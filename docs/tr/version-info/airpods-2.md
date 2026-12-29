@@ -8,7 +8,7 @@ description: 'AirPods 2 replika sürümlerini çip, özellikler ve eksik özelli
 Geliştirme daha yeni modellere kaydığı için üreticiler bu ürün serisini artık etkin olarak güncellemiyor. AirPods 2 replikaları hâlâ mükemmel ürünler ve popüler seçenekler olmaya devam ediyor. En yeni özellikleri ve iyileştirmeleri arıyorsanız [AirPods 3](/tr/version-info/airpods-3) veya [AirPods 4](/tr/version-info/airpods-4) modellerine göz atabilirsiniz.
 :::
 
-**Kısa değerlendirme:** **V3E (Airoha 1562E)**, aktif olarak üretilmeye devam eden tek AirPods Gen 2 replikasıdır; rakipsiz bütçe dostu fiyatıyla çift cihaz bağlantısı, [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) EQ özelleştirmesi, güvenilir 5–6 saat pil ömrü ve iOS 27 desteği sunar. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) artık Classic Gen 2 V3E (`S235`) için tek tıkla resmi FlyCC OTA güncellemelerinin (Android gerekmez) yanı sıra **Deneysel Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods Ses ve Ad** sürümlerini (`"AirPods"` varsayılan ad düzeltmesi) sunuyor. [AirPods 2 satın alma bağlantılarına](/tr/links/airpods-2) göz atın.
+**Kısa değerlendirme:** **V3E (Airoha 1562E)**, aktif olarak üretilmeye devam eden tek AirPods Gen 2 replikasıdır; rakipsiz bütçe dostu fiyatıyla çift cihaz bağlantısı, [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/tr/useful-apps#tigerbuilder) EQ özelleştirmesi, güvenilir 5–6 saat pil ömrü ve iOS 27 desteği sunar. **[AirReps Studio](https://studio.airpodsreplicas.com)** artık Classic Gen 2 V3E (`S235`) için tek tıkla resmi FlyCC OTA güncellemelerinin (Android gerekmez) yanı sıra **Deneysel Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods Ses ve Ad** sürümlerini (`"AirPods"` varsayılan ad düzeltmesi) sunuyor. [AirPods 2 satın alma bağlantılarına](/tr/links/airpods-2) göz atın.
 
 <span class="pick-buy">V3E'yi [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e) üzerinden satın alın</span>
 
@@ -16,7 +16,7 @@ Geliştirme daha yeni modellere kaydığı için üreticiler bu ürün serisini 
 Tüm Gen 2 modellerinde şu özellikler bulunur: orijinal uzun saplı klasik kulak içi tasarım, dokunmatik kontroller (oynatmak/duraklatmak/atlamak için iki kez dokunma), kulak içi optik algılama, Lightning şarjı ve Hakkında sayfasında açılır pencereyle iOS 27 desteği. Gen 2 kulaklıklarda ANC veya Uzamsal Ses bulunmadığını unutmayın.
 :::
 
-Satıcıların 26 Kasım 2026 tarihindeki fiyatları; güncel fiyatlar için [satın alma bağlantılarına](/tr/links/airpods-2) göz atın. Topluluk incelemelerini okumak için sürüm adına tıklayın.
+Satıcıların 29 Aralık 2026 tarihindeki fiyatları; güncel fiyatlar için [satın alma bağlantılarına](/tr/links/airpods-2) göz atın. Topluluk incelemelerini okumak için sürüm adına tıklayın.
 
 <div class="compare-table">
 

@@ -1,7 +1,7 @@
 ---
 title: AirPods falsos funcionam com o Buscar?
 description: 'Nenhuma réplica de AirPods funciona com a rede Buscar da Apple, seja qual for o preço, e atualizações de firmware não podem adicionar esse recurso. Saiba o que funciona e como identificar falsificações.'
-category: Usando seus fones réplica
+category: Usando suas réplicas
 order: 19
 ---
 # Os AirPods falsos funcionam com o Buscar?

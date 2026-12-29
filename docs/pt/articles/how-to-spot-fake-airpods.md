@@ -1,110 +1,110 @@
 ---
 title: 'Como saber se os AirPods são falsos: 10 verificações reais'
 description: 'Como saber se os AirPods são falsos em 2026: rede Buscar, paridade do número de série, firmware, embalagem e apps de detecção de chip (FlyCC e StarFun).'
-category: Falso vs. verdadeiro
+category: Réplica vs. original
 order: 1
 ---
-# Cómo saber si unos AirPods son falsos
+# Como saber se os AirPods são falsos
 
-Las réplicas de AirPods han mejorado mucho: las mejores tienen cancelación activa de ruido, audio espacial y la ventana emergente de iOS. Eso también significa que los consejos de antes, como «los falsos se sienten baratos» o «la ventana emergente los delata», ya no sirven. Aquí tienes lo que sí funciona, de la comprobación más rápida a la más concluyente.
+Os AirPods falsos (réplicas) ficaram bons — os melhores clones têm ANC funcional, Áudio Espacial e o pop-up do iOS. Isso também significa que conselhos antigos, como "os falsos parecem baratos" ou "o pop-up entrega", não servem mais. Veja o que realmente funciona, da verificação mais rápida à mais conclusiva.
 
-> **Respuesta rápida:** La forma más rápida y concluyente de detectar unos AirPods falsos es comprobar la **red Buscar** de Apple (ninguna réplica, por cara que sea, se conecta al seguimiento nativo de Buscar), verificar que el número de serie de **Ajustes → General → Información** coincide con el diminuto texto del interior de la tapa, o conectarse a aplicaciones comunitarias de detección de chips como **[FlyCC](/pt/useful-apps#tigerbuilder)** (Airoha/TigerBuilder) o **StarFun** (Huilian), que los AirPods auténticos ignoran por completo.
+> **Resposta rápida:** A forma mais rápida e conclusiva de identificar AirPods falsos é verificar a **rede Buscar** da Apple (nenhum clone, a preço nenhum, se conecta ao rastreamento nativo do Buscar), confirmar que o número de série em **Ajustes → Geral → Sobre** é igual ao texto microscópico dentro da tampa, ou conectar os fones a aplicativos de detecção de chip da comunidade, como **[FlyCC](/pt/useful-apps#tigerbuilder)** (Airoha/TigerBuilder) ou **StarFun** (Huilian), que os AirPods genuínos ignoram completamente.
 
-::: tip ¿Los compraste de segunda mano?
-Aquí es donde más gente sale perdiendo: el anuncio parecía auténtico, la caja parecía auténtica y el precio era «demasiado bueno para dejarlo pasar». Haz las comprobaciones de abajo **antes** de pagar, o compra a un [vendedor verificado](/pt/links/info) y evita tener que adivinar.
+::: tip Comprou usado?
+É aqui que a maioria das pessoas se dá mal: o anúncio parecia genuíno, a caixa parecia genuína e o preço era "bom demais para recusar". Faça as verificações abaixo **antes** de pagar — ou compre de um [vendedor verificado](/pt/links/info) e pule o jogo de adivinhação.
 :::
 
-## Las 10 comprobaciones
+## As 10 verificações
 
-### 1. Comprueba la página «Información» de Ajustes
+### 1. Confira a página "Sobre" nos Ajustes
 
-Conecta los AirPods a un iPhone y ve a **Ajustes → General → Información**. Si hay unos AirPods auténticos conectados, al desplazarte hacia abajo aparecerá una **sección de AirPods**. ¿No aparece? Casi con toda seguridad tienes una réplica.
+Conecte os AirPods a um iPhone e vá em **Ajustes → Geral → Sobre**. Se um par genuíno estiver conectado, uma **seção AirPods** aparece quando você rola a tela para baixo. Não há seção AirPods? É quase certo que você tem um par falso nas mãos.
 
-### 2. Compara los números de serie
+### 2. Compare os números de série
 
-En esa misma página de Información, compara el número de serie que aparece allí con el impreso en el interior de la tapa del estuche de carga ([dónde buscarlo](https://airreps.info/aboutsection)). En los AirPods auténticos coinciden. Si no coinciden, es una de las señales más claras de que son falsos.
+Na mesma página Sobre, compare o número de série mostrado com o que está impresso na parte interna da tampa do estojo de carregamento ([onde olhar](https://airreps.info/aboutsection)). Nos AirPods genuínos, eles são iguais. Uma diferença é um dos sinais mais claros de falsificação.
 
-### 3. Comprueba la versión del firmware
+### 3. Verifique a versão do firmware
 
-En la página de Información, busca la versión del firmware y compárala con la versión más reciente que Apple haya publicado para ese modelo. Las réplicas no reciben firmware de Apple: una versión desactualizada o con una numeración extraña es una señal de alerta. (Una réplica se puede *actualizar*, pero solo con [aplicaciones de firmware](/pt/useful-apps) comunitarias, nunca a través de Apple).
+Ainda na página Sobre, veja a versão do firmware e compare com a mais recente que a Apple lançou para aquele modelo. As réplicas não recebem firmware da Apple — uma versão desatualizada ou com numeração estranha é um sinal de alerta. (Uma réplica *pode* ser atualizada, mas só com os [aplicativos de firmware](/pt/useful-apps) da comunidade, nunca pela Apple.)
 
-### 4. Prueba el audio espacial y el seguimiento de la cabeza
+### 4. Teste o Áudio Espacial e o rastreamento da cabeça
 
-Algunas réplicas recientes tienen una página «Información» funcional, lo que invalida las comprobaciones 1–3. Aquí es cuando hay que probar las funciones: reproduce algo con audio espacial y gira la cabeza. El seguimiento de la cabeza real responde de forma natural; muchas réplicas no lo implementan correctamente. También es la forma más rápida de detectar una réplica de alta calidad, algo importante si compras de segunda mano y quieres saber *qué* estás comprando, no solo *si* es falsa.
+Algumas réplicas mais novas têm uma página "Sobre" funcional, o que derruba as verificações 1–3. É aí que entra o teste de recursos: reproduza algo com Áudio Espacial e vire a cabeça. O rastreamento real responde com naturalidade; muitos clones não o implementam direito. Essa também é a forma mais rápida de identificar um clone de alta qualidade — o que importa se você está comprando usado e quer saber *o que* está levando, não só *se* é falso.
 
-### 5. Prueba Buscar
+### 5. Teste o Buscar
 
-Todas las réplicas de AirPods del mercado carecen de la **red Buscar** de Apple: es la única función que la comunidad no ha conseguido replicar. Si «Buscar» muestra los auriculares en la red de Apple, son auténticos. Si el vendedor afirma lo contrario, se equivoca o miente. Lee [¿Los AirPods falsos funcionan con Buscar?](/pt/articles/do-fake-airpods-work-with-find-my) para conocer todos los detalles.
+Todas as réplicas de AirPods do mercado não têm a **rede Buscar** da Apple — é o único recurso que a comunidade ainda não conseguiu reproduzir. Se o app "Buscar" mostra os fones na rede da Apple, eles são originais. Se o vendedor afirma o contrário, ele está enganado ou mentindo. Leia [AirPods falsos funcionam com o Buscar?](/pt/articles/do-fake-airpods-work-with-find-my) para ver a explicação completa.
 
-### 6. Compara el precio con la realidad
+### 6. Compare o preço com a realidade
 
-Los AirPods Pro auténticos cuestan más de 150 $ (a menudo 249 $ en su lanzamiento). Las réplicas de vendedores de confianza cuestan aproximadamente 26 $ para un modelo básico y hasta 127 $ por una réplica supraaural de [AirPods Max](/pt/version-info/airpods-max). Unos «AirPods Pro nuevos y sellados» por 60 $ de un desconocido en Internet no son una ganga: son una réplica o una estafa. La comprobación 10 explica por qué ni siquiera una caja que parece perfecta demuestra nada.
+Os AirPods Pro genuínos custam mais de $150 (muitas vezes $249 no lançamento). As réplicas de vendedores confiáveis vão de cerca de $26 por um par básico a $127 por uma [réplica over-ear do AirPods Max](/pt/version-info/airpods-max). "AirPods Pro novos e lacrados" por $60 de um desconhecido na internet não são uma pechincha — são um clone ou um golpe. A verificação 7 abaixo explica por que nem uma caixa perfeita prova alguma coisa.
 
-### 7. Inspecciona la caja, pero ten en cuenta sus limitaciones
+### 7. Inspecione a caixa — mas conheça os limites
 
-El embalaje auténtico está bien hecho: texto grabado en relieve con precisión, etiquetas alineadas y números de serie en el manual. La impresión descuidada, la falta de números de serie o los cables genéricos son señales de que son falsos. Pero no te fíes demasiado de una caja *perfecta*: las réplicas también se envían en cajas con el logotipo de Apple, y los vendedores suelen ocultarlas dentro de una caja señuelo genérica para pasar la aduana.
+A embalagem genuína é bem-feita: texto em relevo correto, etiquetas alinhadas, números de série no manual. Impressão malfeita, números de série ausentes ou cabos genéricos indicam falsificação. Mas não tire conclusões demais de uma caixa *perfeita*: as réplicas também são enviadas em caixas com o logo da Apple, e os vendedores costumam escondê-las dentro de uma caixa genérica de disfarce para passar pela alfândega.
 
 <div class="box-gallery">
   <figure>
-    <img src="/nologobox.webp" alt="Caja de réplica de AirPods sin logotipo" width="300" height="400"/>
-    <figcaption>Caja sin logotipo</figcaption>
+    <img src="/nologobox.webp" alt="Caixa de réplica de AirPods sem logo" width="300" height="400"/>
+    <figcaption>Caixa sem logo</figcaption>
   </figure>
   <figure>
-    <img src="/applebox.webp" alt="Caja de réplica de AirPods con el logotipo de Apple" width="300" height="400"/>
-    <figcaption>Caja con el logotipo de Apple</figcaption>
+    <img src="/applebox.webp" alt="Caixa de réplica de AirPods com o logo da Apple" width="300" height="400"/>
+    <figcaption>Caixa com o logo da Apple</figcaption>
   </figure>
   <figure>
-    <img src="/doublebox.webp" alt="Caja doble o señuelo con una caja con el logotipo de Apple oculta en su interior" width="300" height="400"/>
-    <figcaption>Caja doble / señuelo</figcaption>
+    <img src="/doublebox.webp" alt="Caixa dupla ou de disfarce com uma caixa com o logo da Apple escondida dentro" width="300" height="400"/>
+    <figcaption>Caixa dupla / de disfarce</figcaption>
   </figure>
 </div>
 
-Las tres son cajas de réplicas: la caja te dice qué quería mostrarte el vendedor, no si los AirPods son auténticos. Nuestra [guía de embalajes](/pt/introduction/packaging) explica cada tipo de caja en detalle.
+As três são embalagens de réplica — a caixa mostra o que o vendedor quis que você visse, não se os AirPods são genuínos. Nosso [guia de embalagens](/pt/introduction/packaging) explica cada tipo de caixa em detalhes.
 
-### 8. Prueba las aplicaciones comunitarias de detección de chips
+### 8. Experimente os aplicativos de detecção de chip da comunidade
 
-La comunidad mantiene [aplicaciones de utilidad gratuitas](/pt/useful-apps) que identifican el chip que usan tus AirPods: **[FlyCC](/pt/articles/flycc-app-guide)** (detecta los chipsets Airoha 1562AE/E, 1563E y 1571AM; Android e iOS) y **[StarFun](/pt/articles/starfun-app-guide)** (detecta Huilian 247, 277, 377 y 377H3; Android e iOS), además de BullSuper/G&Link para los modelos HR (CloudCC está obsoleta). Instálalas y comprueba cuál se conecta. Los AirPods auténticos de Apple no responderán a ninguna de estas aplicaciones de terceros. Una salvedad: las réplicas más baratas usan un chipset Jieli (Jerry) económico que también ignora estas aplicaciones; así que, si no se conecta ninguna, puede tratarse de una réplica barata *o* de unos AirPods auténticos, pero no es una prueba definitiva de autenticidad.
+A comunidade mantém [aplicativos utilitários gratuitos](/pt/useful-apps) que identificam o chip dos seus AirPods: o **[FlyCC](/pt/articles/flycc-app-guide)** (detecta os chipsets Airoha 1562AE/E, 1563E e 1571AM — Android e iOS) e o **[StarFun](/pt/articles/starfun-app-guide)** (detecta Huilian 247, 277, 377 e 377H3 — Android e iOS), além de BullSuper/G&Link para modelos HR (o CloudCC foi descontinuado). Instale-os e veja qual conecta. Os AirPods genuínos da Apple não respondem a nenhum desses utilitários de terceiros. Uma ressalva: os clones mais baratos usam um chipset Jieli (Jerry) que também ignora esses aplicativos. Por isso, "nenhum aplicativo conecta" pode significar tanto um falso barato *quanto* um original, e nunca garante a autenticidade.
 
-### 9. No te fíes de las palabras de moda
+### 9. Ignore as palavras da moda
 
-«i9999», «Superpods», «AirPods Pro 3 Super Copy»: estos nombres antes indicaban mejoras, pero ahora los vendedores los ponen a los mismos productos de siempre para que parezcan más recientes. Los nombres no significan nada. Evalúa las funciones reales o, mejor aún, compra una versión verificada por personas que las prueban a diario.
+"i9999", "Superpods", "AirPods Pro 3 Super Copy" — esses nomes já indicaram melhorias, mas hoje os vendedores os colocam nos mesmos produtos antigos para que pareçam mais novos. Eles não significam nada. Avalie os recursos reais ou, melhor ainda, compre uma versão verificada por quem testa isso todos os dias.
 
-### 10. Pregunta a la comunidad
+### 10. Pergunte à comunidade
 
-¿Sigues sin estar seguro? Publica en [r/AirReps](https://www.reddit.com/r/AirReps/) o únete al [Discord](https://airreps.link/discord): la gente identifica réplicas a partir de una sola foto de control de calidad a todas horas. Es gratis y más rápido que cualquier sitio web para comprobar números de serie.
+Ainda na dúvida? Publique no [r/AirReps](https://www.reddit.com/r/AirReps/) ou entre no [Discord](https://airreps.link/discord) — lá, as pessoas identificam clones o dia todo a partir de uma única foto de QC. É grátis e mais rápido do que qualquer site de verificação de número de série.
 
 ::: warning
-Ninguna comprobación por sí sola es concluyente: las mejores réplicas superan varias. Si ya has verificado unos AirPods usados, ahora sabes exactamente qué son: no una estafa, sino una réplica. Que eso sea un problema depende del precio que hayas pagado.
+Nenhuma verificação isolada é conclusiva — os melhores clones passam em várias delas. Se você verificou um par usado, agora sabe exatamente o que ele é: não um golpe, apenas uma réplica. Se isso é um problema depende do preço que você pagou.
 :::
 
-## Si solo quieres réplicas auténticas (a propósito)
+## Se você quer mesmo réplicas (de propósito)
 
-Mucha gente hace estas comprobaciones al revés: *quiere* la réplica y simplemente no quiere que la estafe un revendedor cualquiera. La opción segura es comprar a un vendedor verificado por la comunidad, donde sabes exactamente qué [versión](/pt/version-info/general) vas a recibir:
+Muita gente faz essas verificações ao contrário — *quer* o clone e só não quer ser enganada por um revendedor qualquer. O caminho seguro é comprar de um vendedor verificado pela comunidade, em que você sabe exatamente qual [versão](/pt/version-info/general) vai receber:
 
-<span class="pick-buy">Pro 3 V7 Huilian (67–68 $) en [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE (48 $) en [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB (55–57 $) en [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) na [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) na [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) na [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
-- Explora el [directorio de vendedores de confianza](/pt/links/info), con precios actuales por modelo
-- Responde el [cuestionario](/pt/quiz) para encontrar una opción que se ajuste a tu presupuesto
-- Lee [cómo comprar](/pt/ordering/how-to-buy) para conocer los métodos de pago y el envío
-- Compara [AirPods réplica frente a AirPods auténticos](/pt/articles/airpods-replicas-vs-real) para ver un desglose honesto de las funciones
-- Consulta [Las mejores réplicas de AirPods por menos de 50 $](/pt/articles/best-airpods-replicas-under-50) para encontrar opciones económicas
-- Lee [¿La gente se da cuenta de que tus AirPods son falsos?](/pt/articles/can-people-tell-airpods-are-fake) para saber qué se nota en el uso diario
-- Si estás probando unos auriculares con fallos, sigue [Cómo restablecer unos AirPods falsos](/pt/articles/how-to-reset-fake-airpods) para borrar los datos guardados
+- Consulte o [diretório de vendedores confiáveis](/pt/links/info) com os preços atuais de cada modelo
+- Faça o [questionário](/pt/quiz) para receber uma recomendação dentro do seu orçamento
+- Leia [como comprar](/pt/ordering/how-to-buy) para conhecer as formas de pagamento e o envio
+- Compare [réplicas de AirPods e AirPods originais](/pt/articles/airpods-replicas-vs-real) para ver uma análise honesta dos recursos
+- Veja as [melhores réplicas de AirPods por menos de $50](/pt/articles/best-airpods-replicas-under-50) para opções econômicas
+- Leia [As pessoas percebem que seus AirPods são falsos?](/pt/articles/can-people-tell-airpods-are-fake) para saber o que aparece no uso diário
+- Se estiver testando um par com falhas, siga [Como redefinir AirPods falsos](/pt/articles/how-to-reset-fake-airpods) para limpar os dados salvos
 
-## Preguntas frecuentes
+## Perguntas frequentes
 
-::: details ¿Pueden los AirPods falsos tener un número de serie funcional?
-Sí: las buenas réplicas muestran un número de serie en la página Información de iOS. Por eso importa la comprobación 2: en los AirPods auténticos, el número de serie de la página Información coincide con el del interior de la tapa, mientras que los de las réplicas normalmente no coinciden. Algunas réplicas también copian ese número, así que combina varias comprobaciones en lugar de confiar en una sola.
+::: details AirPods falsos podem ter um número de série funcional?
+Sim — boas réplicas mostram um número de série na página Sobre do iOS. É por isso que a verificação 2 importa: nos AirPods genuínos, o número da página Sobre é igual ao de dentro da tampa, enquanto nos clones normalmente não é. E alguns clones já copiam isso também, então combine as verificações em vez de confiar em uma só.
 :::
 
-::: details ¿Los AirPods falsos muestran la ventana emergente de iOS?
-Las réplicas de versiones superiores sí muestran la ventana emergente de iOS, a veces incluso más rápido que los AirPods auténticos. La ventana emergente, por sí sola, no demuestra nada en ningún sentido.
+::: details AirPods falsos mostram o pop-up do iOS?
+As réplicas de versões mais altas mostram o pop-up do iOS, às vezes até mais rápido do que os AirPods genuínos. Sozinho, o pop-up não prova nada em nenhum dos sentidos.
 :::
 
-::: details ¿Son peligrosos los AirPods falsos?
-La estafa es un riesgo mayor que el hardware: pagar el precio de unos auténticos por una réplica o que aduanas retenga un paquete por llevar una caja con el logotipo de Apple. En cuanto al hardware, los chipsets de réplicas de vendedores de confianza no son más arriesgados que los de cualquier otro auricular sin marca. Compra a [vendedores verificados](/pt/links/info) y evitarás la mayoría de ambos problemas.
+::: details AirPods falsos são perigosos?
+O golpe é um risco maior do que o hardware: pagar preço de original por um clone ou ter o pacote apreendido na alfândega por causa de uma caixa com o logo da Apple. Quanto ao hardware, os chipsets de clones de boa reputação não são mais arriscados do que os de qualquer outro fone sem marca. Compre de [vendedores verificados](/pt/links/info) e você evita a maior parte dos dois problemas.
 :::
 
-::: details ¿Cómo puedo comprobar si mis AirPods son falsos sin un iPhone?
-Es más difícil sin iOS: las comprobaciones de la página Información y del firmware requieren un iPhone. En Android puedes probar las [aplicaciones comunitarias de detección de chips](/pt/useful-apps): los AirPods auténticos no se conectarán a ninguna, y tampoco lo harán las réplicas más baratas. La inspección física y comprobar si el precio tiene sentido (comprobación 6) funcionan en cualquier dispositivo.
+::: details Como verificar se meus AirPods são falsos sem um iPhone?
+É mais difícil sem o iOS — as verificações da página Sobre e do firmware exigem um iPhone. No Android, você pode testar os [aplicativos de detecção de chip](/pt/useful-apps) da comunidade: os AirPods genuínos não se conectam a nenhum deles, e os clones mais baratos também não. A inspeção física e o bom senso com o preço (verificação 6) funcionam em qualquer lugar.
 :::

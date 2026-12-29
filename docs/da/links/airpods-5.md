@@ -22,6 +22,7 @@ Den første AirPods 5-kopi, **5.1 Huilian**, sælges af Earhive ($42), HiCity ($
     <td>
       <div class="link-column">
         <a href="https://airreps.link/e51hl">Hjemmeside</a>
+        <a href="https://airreps.link/earhivew">Weidian</a>
       </div>
     </td>
     <td>
@@ -32,11 +33,12 @@ Den første AirPods 5-kopi, **5.1 Huilian**, sælges af Earhive ($42), HiCity ($
     <td>
       <div class="link-column">
         <a href="https://airreps.link/j51hl">Hjemmeside</a>
+        <a href="https://airreps.link/jennyw">Weidian</a>
       </div>
     </td>
   </tr>
 </table>
 
-::: tip Kun via webstedet indtil videre
-Sælgernes Weidian-opslag har endnu ikke 5.1 Huilian, så bestil den på deres hjemmesider. HiCitys Weidian-opslag bør snart tilføje den, så du også kan bestille den via ZentBuy. Se [links til AirPods 4](/da/links/airpods-4) for andre versioner med åbent design.
+::: tip Weidian og ZentBuy
+Earhive og Jenny har også 5.1 Huilian på Weidian, så du kan bestille den via [ZentBuy](/da/ordering/zentbuy). HiCitys Weidian-opslag har den endnu ikke, så bestil HiCitys på hjemmesiden. Se [links til AirPods 4](/da/links/airpods-4) for andre versioner med åbent design.
 :::

@@ -58,7 +58,7 @@ It usually lands a few dollars over $50, but the Pro 2 V5.3 TB is the best Pro 2
 
 ## What every replica under $50 is missing
 
-No replica at any price has Apple's **Find My network**, so don't expect to track lost earbuds. Lower versions also skip iCloud Connect (automatic device switching across Apple devices) — only Huilian models do multi-device switching, and only between Apple devices. Everything else people associate with AirPods — ANC, transparency, the pairing popup, name changing — works, just with quality that varies by version.
+No replica at any price has Apple's **Find My network**, so don't expect to track lost earbuds. In this price range, iCloud Connect (automatic device switching across Apple devices) is limited to Huilian models such as the Pro 3 V6 Huilian and AirPods 4 V2 Huilian. Everything else people associate with AirPods — ANC, transparency, the pairing popup, name changing — works, just with quality that varies by version.
 
 ## How to buy without getting scammed
 

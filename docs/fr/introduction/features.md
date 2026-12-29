@@ -12,12 +12,12 @@ Tous les modèles actuels de répliques d’AirPods prennent en charge le change
 
 Les modèles plus récents proposent des fonctionnalités supplémentaires :
 - **Recharge USB-C** (AirPods Pro 2 V5.2+, AirPods Pro 3, AirPods 4, AirPods Max V3)
-- **Connexion iCloud** (dès la sortie de la boîte sur AirPods Pro 2 V5.3 Huilian et V5.4 Huilian, AirPods Pro 3 V6 Huilian et V7 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian ; également sur **AirPods Pro 3 V7 TB** et **AirPods Pro 2 V5.3 TB** via [AirReps Studio](https://studio.airpodsreplicas.com) `ULTRA v1.5.0`)
+- **iCloud Connect** (dès la sortie de la boîte sur AirPods Pro 2 V5.3 Huilian et V5.4 Huilian, AirPods Pro 3 V6 Huilian et V7 Huilian, AirPods 4 V2 Huilian, AirPods 5.1 Huilian ; également sur **AirPods Pro 3 V7 TB** et **AirPods Pro 2 V5.3 TB** via [AirReps Studio](https://studio.airpodsreplicas.com) `ULTRA`)
 - **Audio adaptatif** (AirPods Pro 2 V5.2+, AirPods 4 V2 Huilian et V3 TB)
-- **Détection des conversations** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 et V6 Huilian, AirPods 4 V2 Huilian et V3 TB)
-- **Traduction en direct** (AirPods Pro 3 V7 Huilian, V7 TB sous firmware `865.10` / `ULTRA v1.5.0`, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
-- **Suivi de la fréquence cardiaque** (AirPods Pro 3 V7, Pro 3 SE)
-- **Commandes par mouvements de tête** (AirPods Pro 2 V5.4, AirPods Pro 3 V7)
+- **Détection des conversations** (AirPods Pro 2 V5.2+, AirPods Pro 3 V7 Huilian, V7 TB et V6 Huilian, AirPods 4 V2 Huilian et V3 TB)
+- **Traduction en direct** (AirPods Pro 3 V7 Huilian, V7 TB sous firmware `865.10` / `ULTRA`, V6 Huilian, Pro 3 SE, AirPods 5.1 Huilian)
+- **Suivi de la fréquence cardiaque** (AirPods Pro 3 V7 Huilian et V7 TB, Pro 3 SE)
+- **Commandes par mouvements de tête** (AirPods Pro 2 V5.4 Huilian, AirPods Pro 3 V7 Huilian et V7 TB)
 
 ::: details Les réglages peuvent-ils être modifiés à l’aide d’un appareil Android ?
 Si vous utilisez Android, vous pouvez modifier tous vos réglages tactiles sur un iPhone à l’adresse [https://airreps.info/iossettings](https://airreps.info/iossettings). Ces modifications devraient être conservées sur votre appareil Android, même si cela ne fonctionne pas toujours. Certains fabricants proposent également [leurs propres applications Android](/fr/useful-apps), qui permettent de modifier ces réglages et bien plus encore sur les appareils Android. Pour avoir une vue d’ensemble complète d’Android — appairage, applications et particularités — consultez notre article sur les [répliques d’AirPods sur Android](/fr/articles/airpods-replicas-on-android).

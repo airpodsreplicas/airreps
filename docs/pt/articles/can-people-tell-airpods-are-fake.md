@@ -1,7 +1,7 @@
 ---
 title: As pessoas conseguem perceber que seus AirPods são falsos?
 description: 'Tem receio de que alguém perceba que seus AirPods são réplicas? Veja o que denuncia as cópias de perto, o que ninguém nota no dia a dia e quais são as melhores versões.'
-category: Falso vs. verdadeiro
+category: Réplica vs. original
 order: 6
 ---
 # As pessoas conseguem perceber que seus AirPods são falsos?
@@ -56,7 +56,7 @@ A ressalva honesta: se um amigo realmente inspecionar seus fones, pegá-los e so
 
 Há uma situação real em que ser descoberto importa: revendê-los como originais. É outro problema, com outras consequências, e é exatamente por isso que existe nosso [guia para identificar réplicas](/pt/articles/how-to-spot-fake-airpods) — para proteger quem compra produtos de segunda mão. Usar réplicas não é fraude. Vender cópias como se fossem originais é. Não confunda as duas coisas.
 
-Se você quer o par que melhor resiste a uma inspeção, escolha as versões mais avançadas. A principal recomendação atual é o **AirPods Pro 3 V7 Huilian** — o mais novo, com sensor de frequência cardíaca, gestos com a cabeça e ANC Híbrido com IA —, com o V6 como opção mais barata dos Pro 3; já o **AirPods Pro 2 V5.3 TB** é o melhor Pro 2, com o cancelamento de ruído mais eficaz da linha Pro 2. São os modelos com dobradiças melhores, detalhes de construção mais parecidos com os originais e conjuntos de recursos mais completos.
+Se você quer o par que melhor resiste a uma inspeção, escolha as versões mais avançadas. A principal recomendação atual é o **AirPods Pro 3 V7 TB** — o mais novo, com sensor de frequência cardíaca, gestos com a cabeça e o melhor ANC entre todas as réplicas —, com o V6 como opção mais barata dos Pro 3; já o **AirPods Pro 2 V5.3 TB** é o melhor Pro 2, com o cancelamento de ruído mais eficaz da linha Pro 2. São os modelos com dobradiças melhores, detalhes de construção mais parecidos com os originais e conjuntos de recursos mais completos.
 
 As versões inferiores são mais baratas por um motivo: têm mais diferenças visíveis nos detalhes e acabamento menos refinado. Ainda assim, ninguém vai notar no dia a dia, mas são as que deixam os sinais mais evidentes numa inspeção.
 
@@ -67,7 +67,7 @@ Ninguém inspeciona seus fones. Os sinais que denunciam réplicas — cor da dob
 Leia também:
 - Quer saber como verificar um par por conta própria? Veja [Como saber se os AirPods são falsos](/pt/articles/how-to-spot-fake-airpods) e [AirPods falsos funcionam com o Find My?](/pt/articles/do-fake-airpods-work-with-find-my).
 - Quer saber a que você abre mão em comparação com os da Apple? Leia [AirPods de réplica vs. AirPods originais](/pt/articles/airpods-replicas-vs-real).
-- Procurando as melhores opções econômicas? Veja [Melhores réplicas de AirPods por menos de US$ 50](/pt/articles/best-airpods-replicas-under-50) ou responda ao nosso [questionário de 1 minuto](/pt/quiz).
+- Procurando as melhores opções econômicas? Veja [Melhores réplicas de AirPods por menos de $50](/pt/articles/best-airpods-replicas-under-50) ou responda ao nosso [questionário de 1 minuto](/pt/quiz).
 
 ## Perguntas frequentes
 
@@ -84,5 +84,5 @@ A ausência da rede Find My. Nenhuma réplica tem acesso a ela, e esse é o úni
 :::
 
 ::: details Qual versão de réplica é mais difícil de distinguir do modelo original?
-As versões mais avançadas. A principal recomendação atual é o AirPods Pro 3 V7 Huilian, o AirPods Pro 2 V5.3 TB é o melhor Pro 2, e a linha atual AirPods Pro 3 (V6 e V7) tem os recursos mais recentes e os detalhes de construção mais parecidos com os originais. Não resistiriam a uma inspeção minuciosa feita por um especialista, mas são os que melhor se saem no uso diário e em olhares desatentos. Veja a [comparação de versões](/pt/version-info/general) para conferir todos os detalhes.
+As versões mais avançadas. A principal recomendação atual é o AirPods Pro 3 V7 TB, o AirPods Pro 2 V5.3 TB é o melhor Pro 2, e a linha atual AirPods Pro 3 (V6 e V7) tem os recursos mais recentes e os detalhes de construção mais parecidos com os originais. Não resistiriam a uma inspeção minuciosa feita por um especialista, mas são os que melhor se saem no uso diário e em olhares desatentos. Veja a [comparação de versões](/pt/version-info/general) para conferir todos os detalhes.
 :::

@@ -1,6 +1,6 @@
 ---
 title: AirPods Max V3 TB & V3P-kopier sammenlignet (2026)
-description: 'AirPods Max V3 TB (metal, $126–127) vs. V3P ($85–94): kopier sammenlignet efter chip, CNC-fræset aluminium vs. plastkonstruktion, ANC med fire mikrofoner, hovedsporing og pris.'
+description: 'AirPods Max V3 TB (metal, $126–127) vs. V3P ($85–93): kopier sammenlignet efter chip, CNC-fræset aluminium vs. plastkonstruktion, ANC med fire mikrofoner, hovedsporing og pris.'
 ---
 # AirPods Max
 
@@ -9,17 +9,17 @@ Alle versioner af AirPods Max-replikaer på én side: V3 Metal, som sælgerne an
 <div class="pick-cards">
 
 - <span class="pick-label">Bedst samlet set</span> **V3 Metal** (sælges som Max V3 TB) · $126–127<br>Ørekopper af metal, opgraderet hybridstøjreduktion og rumlig lyd med hovedsporing. [Oversigt over V3](#v3-overview)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
-- <span class="pick-label">Lavere pris</span> **V3P** · $85–94<br>En skal af plast og stål og et ældre chipsæt, så den er ikke bare V3 i et plastikhus. Ingen hovedsporing. [Oversigt over V3](#v3-overview)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
+- <span class="pick-label">Lavere pris</span> **V3P** · $85–93<br>En skal af plast og stål og et ældre chipsæt, så den er ikke bare V3 i et plastikhus. Ingen hovedsporing. [Oversigt over V3](#v3-overview)<span class="pick-buy">Køb hos [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
 
 </div>
 
-Priserne er de beløb, sælgerne tog den 26. november 2026; se [købslinkene](/da/links/airpods-max) for aktuelle priser. Klik på et versionsnavn i tabellen for at læse fællesskabets anmeldelser.
+Priserne er de beløb, sælgerne tog den 29. december 2026; se [købslinkene](/da/links/airpods-max) for aktuelle priser. Klik på et versionsnavn i tabellen for at læse fællesskabets anmeldelser.
 
 <div class="compare-table">
 
 | | [<span class="version-badge">V3 Metal</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v3) | [<span class="version-badge">V3P</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v3p) | [<span class="version-badge">V2.5</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v2.5) | [<span class="version-badge">V2 Metal</span>](https://www.reddit.com/r/AirReps/search?restrict_sr=1&q=max%20v2) |
 |:---|:---:|:---:|:---:|:---:|
-| **Pris** | $126–127 | $85–94 | $124 | $110–112 |
+| **Pris** | $126–127 | $85–93 | $124 | $110–112 |
 | **Sælges af** | Alle 3 | Earhive, Jenny | Earhive | Earhive, Jenny |
 | **Ørekopper** | Metal | Plast og stål | Aluminiumslegering | Aluminiumslegering |
 | **Støjreduktion** | Hybrid med fire mikrofoner¹ | Hybrid | Hybrid | Hybrid |
@@ -80,7 +80,7 @@ Sælgerne angiver V3 Metal som **Max V3 TB**. Det er den førende AirPods Max-re
 - **Rumlig lyd med hovedsporing:** ja
 - **Transparent tilstand:** naturlig
 - **Skift:** mellem 2 enheder
-- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, desktop — **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til `H25`, sammen med **Chime & Identity Packs** uden kodeændringer med opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"`, 1-kliks officielle FlyCC OTA-opdateringer samt Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger) og FlyCC (Android og iOS); se [FlyCC-vejledningen](/da/articles/flycc-app-guide)
+- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop — **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til `H25`, sammen med **Chime & Identity Packs** uden kodeændringer med opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"`, 1-kliks officielle FlyCC OTA-opdateringer samt Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger) og FlyCC (Android og iOS); se [FlyCC-vejledningen](/da/articles/flycc-app-guide)
 - **Batteri:** ca. 50 timer, anslået ud fra brugernes erfaringer
 
 <span class="pick-buy">Køb Max V3 TB hos [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
@@ -95,7 +95,7 @@ V3P er den billigere version og sælges af Earhive og Jenny. Den har en skal af 
 - **Rumlig lyd med hovedsporing:** nej
 - **Transparent tilstand:** god
 - **Skift:** 1 enhed
-- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (`v1.8.0`, desktop — **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til `H230`, sammen med **Chime & Identity Packs** uden kodeændringer med opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"`, 1-kliks officielle FlyCC OTA-opdateringer samt Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger) og FlyCC (Android og iOS)
+- **App til EQ og opdateringer:** [AirReps Studio](https://studio.airpodsreplicas.com) (desktop — **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til `H230`, sammen med **Chime & Identity Packs** uden kodeændringer med opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"`, 1-kliks officielle FlyCC OTA-opdateringer samt Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger) og FlyCC (Android og iOS)
 - **Batteri:** ca. 50 timer; sælgerne angiver samme specifikationer som V2 TB
 
 <span class="pick-buy">Køb V3P hos [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
@@ -104,14 +104,14 @@ Skal du vælge mellem dem? [AirPods Max V3 sammenlignet med V3P](/da/articles/ai
 
 ## Forskelle på versionerne V2 og V2.5: {#v2-v2-5-version-differences}
 
-**V2 TB**: V2-modellen leverer tilfredsstillende lydkvalitet og understøtter EQ-justeringer via FlyCC og **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`), som nu også inkluderer **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til `H20` sammen med **Chime & Identity Packs** uden kodeændringer (opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"`), 1-kliks officielle FlyCC OTA-opdateringer samt Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger. Den har et mere solidt hus og er fremtidssikret med mulighed for firmwareopdateringer.
+**V2 TB**: V2-modellen leverer tilfredsstillende lydkvalitet og understøtter EQ-justeringer via FlyCC og **[AirReps Studio](https://studio.airpodsreplicas.com)**, som nu også inkluderer **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til `H20` sammen med **Chime & Identity Packs** uden kodeændringer (opgraderede AirPods-lyde + rettelse af standardnavnet `"AirPods Max"`), 1-kliks officielle FlyCC OTA-opdateringer samt Digital Crown-, ANC-knapcyklus- og Headset Style-indstillinger. Den har et mere solidt hus og er fremtidssikret med mulighed for firmwareopdateringer.
 
 **V2.5**: Denne opgraderede version har forbedret aktiv støjreduktion (ANC) og en bedre transparent tilstand. Den har også et bedre hovedbøjledesign end V2. Realtek 8763ESE-versionen understøtter OTA-firmwareopdateringer og forbindelse til to enheder. Klar til at købe? Se vores [købslinks til AirPods Max](/da/links/airpods-max).
 
 ## Ofte stillede spørgsmål
 
 ::: details Hvad er forskellen på AirPods Max V3 TB og V3P?
-**Max V3 TB** ($126–127) har ørekopper af metal, det nyere Airoha 1562AE-chipsæt, hybrid ANC med fire mikrofoner, rumlig lyd med hovedsporing og multipunktforbindelse til 2 enheder. **V3P** ($85–94) har en skal af plast og stål og det ældre Airoha 1561M-chipsæt uden hovedsporing eller skift mellem 2 enheder.
+**Max V3 TB** ($126–127) har ørekopper af metal, det nyere Airoha 1562AE-chipsæt, hybrid ANC med fire mikrofoner, rumlig lyd med hovedsporing og multipunktforbindelse til 2 enheder. **V3P** ($85–93) har en skal af plast og stål og det ældre Airoha 1561M-chipsæt uden hovedsporing eller skift mellem 2 enheder.
 :::
 
 ::: details Har AirPods Max-replikaer ørekopper af metal?
@@ -119,9 +119,9 @@ Ja, på **V3 Metal (Max V3 TB)**, V2.5 og V2 Metal. Den billigere **V3P** har en
 :::
 
 ::: details Understøtter AirPods Max-replikaer iCloud Connect eller Find My?
-Fra fabrikken nej — Max V3 TB leveres med almindelig Bluetooth-multipunktforbindelse på tværs af 2 enheder. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) tilbyder dog nu **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til V3 Metal (`H25`), V3P (`H230`) og V2 TB (`H20`) (Xtensa iCloud Connect er i øjeblikket i **Eksperimentel Beta**). Ingen AirPods-replika understøtter Apples krypterede Find My-netværk.
+Fra fabrikken nej — Max V3 TB leveres med almindelig Bluetooth-multipunktforbindelse på tværs af 2 enheder. **[AirReps Studio](https://studio.airpodsreplicas.com)** tilbyder dog nu **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds til V3 Metal (`H25`), V3P (`H230`) og V2 TB (`H20`) (Xtensa iCloud Connect er i øjeblikket i **Eksperimentel Beta**). Ingen AirPods-replika understøtter Apples krypterede Find My-netværk.
 :::
 
 ::: details Hvilken app fungerer med AirPods Max V3 TB?
-Brug **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) i Chrome eller Edge på computeren (inkl. **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds, Chime & Identity Packs uden kodeændringer med opgraderede lyde + rettelse af standardnavnet `"AirPods Max"` på tværs af `H25`/`H230`/`H20`, 1-kliks officielle FlyCC OTA-opdateringer, Digital Crown, ANC-knapcyklus, Headset Style, 10-bånds EQ og firmwareværktøjer) eller **FlyCC** på Android og i iOS App Store; se [Nyttige apps](/da/useful-apps) og [FlyCC-vejledningen](/da/articles/flycc-app-guide).
+Brug **[AirReps Studio](https://studio.airpodsreplicas.com)** i Chrome eller Edge på computeren (inkl. **Eksperimentel Beta** Apple iCloud Connect (`MagicPairing`) Xtensa-firmwarebuilds, Chime & Identity Packs uden kodeændringer med opgraderede lyde + rettelse af standardnavnet `"AirPods Max"` på tværs af `H25`/`H230`/`H20`, 1-kliks officielle FlyCC OTA-opdateringer, Digital Crown, ANC-knapcyklus, Headset Style, 10-bånds EQ og firmwareværktøjer) eller **FlyCC** på Android og i iOS App Store; se [Nyttige apps](/da/useful-apps) og [FlyCC-vejledningen](/da/articles/flycc-app-guide).
 :::

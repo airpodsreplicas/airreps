@@ -46,7 +46,7 @@ Esta sección fue más detallada en el pasado, pero a medida que las réplicas s
 |                    | Emiratos Árabes Unidos   | ESMA (Emirates Authority for Standardization and Metrology)  |
 | **Latin America**  | Brasil                   | Anatel (National Telecommunications Agency)                  |
 |                    | México                   | IFT (Instituto Federal de Telecomunicaciones)                |
-| **Russia and CIS** | Rusia, países de la CEI  | EAC (Eurasian Conformity)                                    |
+| **Rusia y CEI** | Rusia, países de la CEI  | EAC (Eurasian Conformity)                                    |
 
 
 Para ayuda adicional, únete al [AirReps Discord](https://airreps.link/discord) para obtener consejos y soporte de la comunidad AirReps.

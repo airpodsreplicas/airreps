@@ -1,14 +1,14 @@
 ---
 title: "iOS AirPods-Pop-up ein- oder ausschalten (oder Seriennummer ändern)"
 description: "Das iOS-Kopplungs-Pop-up ist ein Firmware-Flag auf der Pro 3 V7 TB. Stelle Pop-up & Seriennummer mit einem Klick in AirReps Studio wieder her (oder flashe ULTRA-Firmware), oder nutze FlyCC / das CLI-Tool."
-category: "Deine Replikate verwenden"
+category: Deine Repliken verwenden
 order: 18
 ---
 
 # iOS AirPods-Pop-up ein- oder ausschalten (oder die Seriennummer ändern)
 
 ::: tip Einfachste Option: AirReps Studio in Chrome oder Edge nutzen
-Kein Android-Handy und keine Terminal-Befehle nötig: **[AirReps Studio](https://studio.airpodsreplicas.com)** stellt sowohl das iOS-Pop-up als auch die Seriennummer mit einem Klick direkt in Chrome oder Edge am Desktop wieder her — und enthält die Community-Firmware **`V310.1.865.10.ULTRA`** (Live Translation, 48 kHz AirPods Pro-Töne & wiederhergestelltes Pop-up) plus volle `v1.1.0`-Parität für FlyCC, StarFun & BullSuper. **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
+Kein Android-Handy und keine Terminal-Befehle nötig: **[AirReps Studio](https://studio.airpodsreplicas.com)** stellt sowohl das iOS-Pop-up als auch die Seriennummer mit einem Klick direkt in Chrome oder Edge am Desktop wieder her — und enthält die Community-Firmware **`V310.1.865.10.ULTRA`** (Live Translation, 48 kHz AirPods Pro-Töne & wiederhergestelltes Pop-up) plus volle Parität für FlyCC, StarFun & BullSuper. **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
 :::
 
 Das animierte „AirPods verbunden“-Pop-up auf dem iPhone funktioniert bei den meisten Repliken — ist aber nicht jedermanns Geschmack. Manche möchten es loswerden (es fällt auf oder erscheint ständig auf einem Gerät, auf dem es stört). Andere haben es nach einem FlyCC-Firmware-Update verloren, ein Paar ohne Pop-up erhalten oder können es nicht zurückholen, weil ein Vorbesitzer es deaktiviert hat. Die gute Nachricht: **Es ist einfach eine Firmware-Einstellung, die sich umschalten lässt** — und das in beide Richtungen.

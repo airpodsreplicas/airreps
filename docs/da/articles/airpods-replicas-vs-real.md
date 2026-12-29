@@ -25,7 +25,7 @@ Kopier er nået til et punkt, hvor det ærlige spørgsmål ikke er »virker de?�
 
 - **Find My-netværket.** Den ene funktion, som ingen kopier har, uanset pris. Hvis det er vigtigt for dig at kunne spore mistede øretelefoner via Apples netværk, skal du købe ægte AirPods — se [Virker falske AirPods med Find My?](/da/articles/do-fake-airpods-work-with-find-my).
 - **Perfekt rumlig lyd.** Det aktuelle Pro 2-flagskib mangler specifikt *perfekt* rumlig lyd — funktionen virker, men ikke helt som på butiksmodellen.
-- **Fuld integration med Apples økosystem.** Kun modeller baseret på Huilian understøtter skift mellem flere enheder via iCloud Connect, og kun mellem Apple-enheder. AirPods Max-kopien mangler også tilslutning til flere enheder og har en mindre gennemført ANC- og transparensfunktion end butiksmodellen.
+- **Fuld integration med Apples økosystem.** Skift mellem Apple-enheder via iCloud Connect virker kun direkte ud af æsken på Huilian-baserede modeller; Pro 3 V7 TB og Pro 2 V5.3 TB kræver først `ULTRA`-firmwaren fra [AirReps Studio](https://studio.airpodsreplicas.com). AirPods Max-kopier har det ikke, forbinder til én enhed (V3P) eller to (V3 TB) og har en mindre gennemført ANC- og transparensfunktion end butiksmodellen.
 - **Apple-garanti og firmware.** Kopier får ikke firmwareopdateringer eller service fra Apple. Opdateringer kommer fra fællesskabets [apps](/da/useful-apps), og supporten kommer fra sælgeren og fællesskabet.
 
 ## Hagen, ingen nævner: versionskvalitet

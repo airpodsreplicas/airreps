@@ -13,7 +13,7 @@ faq:
   - q: Kartım çalışmıyor. Ne yapmalıyım?
     a: Alternatif ödeme yöntemlerini sormak için satıcıyla iletişime geçin. Wise gibi bazı yöntemler alıcı koruması sunmaz. Farklı bir kart deneyebilir veya başka bir satıcıdan satın alabilirsiniz.
   - q: Kredi Kartıyla ödeme yaparken neden bir kripto web sitesine yönlendiriliyorum?
-    a: 'Güvenilir satıcılar, Kredi Kartı ödemelerini işleme almak için güvenli bir kripto ödeme altyapısı kullanır. Kartınız kripto satın alır ve bu da siparişi tamamlar. Normal ödeme sayfasını mı tercih edersiniz? PayPal ve uluslararası kredi/banka kartlarını kabul eden bir aracı olan ZentBuy üzerinden sipariş verin. HiCity ayrıca Visa ve Mastercard kartları, kripto adımı olmadan normal bir kart ödeme sayfasında doğrudan kabul ediyor.'
+    a: 'Güvenilir satıcılar, Kredi Kartı ödemelerini işleme almak için güvenli bir kripto ödeme altyapısı kullanır. Kartınız kripto satın alır ve bu da siparişi tamamlar. Normal ödeme sayfasını mı tercih edersiniz? PayPal ve uluslararası kredi/banka kartlarını kabul eden bir aracı olan ZentBuy üzerinden sipariş verin. Jenny ayrıca Visa, Mastercard, Apple Pay ve Google Pay''i kripto adımı olmadan normal bir kart ödeme sayfasında doğrudan kabul ediyor.'
 ---
 # AirPods replikaları nereden satın alınır
 
@@ -40,11 +40,12 @@ Fiyatlar modele ve sürüme göre değişir ve zaman içinde dalgalanır; ancak 
 | AirPods 2 | ~$26 |
 | AirPods 3 | Şu anda güvenilir satıcılarda listelenmiyor |
 | AirPods 4 | ~$29–53 |
+| AirPods 5 | ~$42–43 |
 | AirPods Pro 2 | ~$22–58 (V5.2+ $49–58) |
 | AirPods Pro 3 | ~$27–68 |
 | AirPods Max | ~$85–127 |
 
-Her modelde daha yüksek bir sürüm numarası genellikle daha pahalıdır ve ek özellikler sunar. Size uygun seçeneği bulmak için [testi](/tr/quiz) çözün ya da sürümlere göre seçeneklerin tam listesini görmek için yukarıdaki bir modelin bağlantılar sayfasını açın. Bütçeniz kısıtlı mı? [50 doların altındaki en iyi AirPods replikalarını](/tr/articles/best-airpods-replicas-under-50) karşılaştıran derlememize göz atın.
+Her modelde daha yüksek bir sürüm numarası genellikle daha pahalıdır ve ek özellikler sunar. Size uygun seçeneği bulmak için [testi](/tr/quiz) çözün ya da sürümlere göre seçeneklerin tam listesini görmek için yukarıdaki bir modelin bağlantılar sayfasını açın. Bütçeniz kısıtlı mı? [$50'ın altındaki en iyi AirPods replikalarını](/tr/articles/best-airpods-replicas-under-50) karşılaştıran derlememize göz atın.
 
 ## Güvenilir satıcılar (resmî web siteleri)
 
@@ -67,7 +68,7 @@ Tüm güvenilir satıcılar kolaylığınız için birden fazla ödeme yöntemin
 | [**Wise**](https://airreps.link/wise) | ✅ | ✅ | ✅ |
 | [**Cash App (Lightning)**](https://cash.app/bitcoin) | ✅ | ✅ | ✅ |
 | **Bitcoin / kripto** | ✅ | ✅ | ✅ |
-| **Banka havalesi** | ✅ | ❌ | ⚠️ Yalnızca Birleşik Krallık |
+| **Banka havalesi** | ✅ | ❌ | ✅ |
 | **Weidian (aracı üzerinden)** | ✅ | ✅ | ✅ |
 | **Trustly** | ❌ | ✅ | ❌ |
 | **Swish** | ❌ | ✅ | ❌ |
@@ -77,13 +78,13 @@ Tüm güvenilir satıcılar kolaylığınız için birden fazla ödeme yöntemin
 | **Bancontact** | ❌ | ✅ | ❌ |
 | **EPS** | ❌ | ✅ | ❌ |
 
-Her satıcının etkin ödeme ağ geçitleri en son 26 Kasım 2026'da kontrol edilmiştir. Satıcının ödeme sayfasındaki bilgiler esas alınmalıdır; kullanılabilirlik ülkeye veya siparişe göre değişebilir. Revolut, AB/AEA ve Birleşik Krallık fatura adresleri için gösterilir; Jenny'nin banka havalesi seçeneği yalnızca Birleşik Krallık'ta geçerlidir.
+Her satıcının etkin ödeme ağ geçitleri en son 29 Aralık 2026'da kontrol edilmiştir. Satıcının ödeme sayfasındaki bilgiler esas alınmalıdır; kullanılabilirlik ülkeye veya siparişe göre değişebilir. Revolut, Birleşik Krallık ve çoğu AB/AEA ülkesi için gösterilir.
 
-14 Aralık 2026'dan beri HiCity ayrıca Visa ve Mastercard kartları doğrudan kabul ediyor: **Visa / Mastercard** seçeneği, kripto adımı olmayan normal bir kart ödeme sayfasıdır. Earhive ve Jenny'deki kartlı ödemeler bir kripto ödeme geçidinden geçer ([neden](#credit-card)).
+Jenny kartları doğrudan da kabul ediyor: **Card, Apple & Google Pay** seçeneği, kripto adımı olmayan normal bir kart ödeme sayfasıdır (Visa, Mastercard, Apple Pay veya Google Pay). Earhive ve HiCity'deki kartlı ödemeler bir kripto ödeme geçidinden geçer ([neden](#credit-card)); Jenny'nin ayrı **Credit or Debit Card** seçeneği de öyle.
 
 HiCity'nin Alipay ödemeleri doğrudan satıcıya gider ve elle onaylanır; bu nedenle satıcı ödemeyi kontrol edene kadar siparişiniz beklemede kalır. Earhive ve Jenny'nin Alipay ödemeleri otomatik olarak onaylanır.
 
-HiCity'nin OnlyPay yöntemleri fatura ülkesine bağlıdır: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX ve Boleto (BR). Bu ülke seçenekleri HiCity'nin ödeme ekranından alınmıştır ve en son 29 Ekim 2026'da tamamlanmış ödemelerle karşılaştırılarak kontrol edilmiştir. Her sipariş için nihai kullanılabilirliği OnlyPay belirler. Birleşik Krallık'taki alıcılar ödeme ekranında Trustly'yi görür; ancak Birleşik Krallık ödemeleri tamamlanamadığından başka bir yöntem seçin. ABD, Kanada, Avustralya veya Fransa için OnlyPay seçeneği sunulmaz.
+HiCity'nin OnlyPay yöntemleri fatura ülkesine bağlıdır: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX ve Boleto (BR). Bu ülke seçenekleri HiCity'nin ödeme ekranından alınmıştır ve en son 29 Ekim 2026'da tamamlanmış ödemelerle karşılaştırılarak kontrol edilmiştir. Her sipariş için nihai kullanılabilirliği OnlyPay belirler. ABD, Kanada, Birleşik Krallık, Avustralya veya Fransa için OnlyPay seçeneği sunulmaz.
 
 ::: tip Ödeme yapmakta sorun mu yaşıyorsunuz?
 Satıcıların web sitelerinde ödeme yaparken veya siparişi tamamlarken sorun yaşıyorsanız [ZentBuy](https://airreps.link/zentbuy) kullanmanızı öneririz. PayPal ve uluslararası kredi/banka kartları gibi yaygın ödeme yöntemlerini destekler, ürün fiyatlarına ek ücret yansıtmaz ve ücretsiz QC fotoğrafları sunar. Her satıcının Weidian bağlantısında, sizi satıcının ZentBuy'daki ilanına götüren bir ZentBuy düğmesi bulunur. [ZentBuy kılavuzumuza](/tr/ordering/zentbuy) göz atın.
@@ -126,7 +127,7 @@ Kartınız çalışmıyorsa satıcıyla iletişime geçip farklı bir ödeme yö
 ::: details Kredi kartıyla ödeme yaparken neden bir kripto para sitesine yönlendiriliyorum?
 Güvenilir satıcılar, kredi kartı ödemelerini işleme almak için güvenli bir kripto para ödeme ağ geçidi kullanır. Kartınızla kripto para satın alınır ve bu para siparişinizi güvenli ve verimli bir şekilde tamamlamak için kullanılır.
 
-**HiCity** ayrıca **Visa ve Mastercard** kartları doğrudan kabul ediyor: ödeme sırasındaki **Visa / Mastercard** seçeneği, kripto adımı olmayan normal bir kart ödeme sayfasıdır.
+**Jenny** kartları doğrudan da kabul ediyor: ödeme sırasındaki **Card, Apple & Google Pay** seçeneği, kripto adımı olmayan normal bir kart ödeme sayfasıdır (Visa, Mastercard, Apple Pay veya Google Pay).
 
 **Not: Bazı ödeme işlemcileri yerel düzenlemelere uymak için zaman zaman kimlik doğrulaması (KYC) isteyebilir; ancak bu her zaman gerekli değildir.**
 

@@ -1,5 +1,5 @@
 ---
-title: AirPods Réplica Problemas Comuns & Soluções
+title: 'Réplicas de AirPods: problemas comuns e soluções'
 description: 'Guia de solução de problemas para problemas comuns em réplicas de AirPods: conectividade, pausas de áudio, procedimentos de redefinição, e verificações de hardware.'
 ---
 # **Problemas Comuns**
@@ -58,5 +58,9 @@ Para solucionar problemas de conexão com AirPods, tente os seguintes passos:
 
 ## **Nada disso resolveu?**
 É possível que seus AirPods tenham chegado com defeito ou agora estejam danificados além do reparo. Você pode tentar realizar reinicializações suaves e forçadas, como deixar o dispositivo sem carga por um período de tempo ou tocar música em vez de esquecer o dispositivo, na tentativa de resolver o problema. Se nenhum desses métodos funcionar, sua melhor opção é contatar o [vendedor](/pt/introduction/sellers) e solicitar um reembolso ou substituição. Verifique também nossa [correção de compatibilidade com iCloud](/pt/troubleshooting/AirReps-Incompatibility-with-iCloud) e [correção do volume do macOS](/pt/troubleshooting/macOS-volume-slider-fixup) se elas se aplicarem ao seu caso.
+
+::: tip Vai substituir um par antigo ou não verificado?
+Consulte nossos [vendedores confiáveis](/pt/links/info) para ver as versões atuais com suporte ativo de firmware ou faça o [quiz de 1 minuto](/pt/quiz) para escolher um substituto.
+:::
 
 <CommunityCta variant="unit" />

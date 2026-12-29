@@ -1,13 +1,13 @@
 ---
 title: 'FlyCC App Guide: Airoha-AirPods-Replikate abstimmen'
 description: 'So lädst du FlyCC sicher herunter, installierst und verwendest es — individuelle EQ-Einstellungen, Touch-Steuerung zuweisen, Firmware-Updates und Verbindungsprobleme beheben.'
-category: Deine Replikate verwenden
+category: Deine Repliken verwenden
 order: 13
 ---
 # FlyCC-APK-Anleitung: Airoha-AirPods-Repliken konfigurieren und optimieren
 
 ::: tip Probiere AirReps Studio — direkt im Browser ohne Installation
-Kein APK-Sideloading am PC nötig: **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) läuft direkt in **Chrome oder Edge** mit voller FlyCC-, StarFun- & BullSuper-Parität — Auto-Commit Dual-Bud-FOTA & **`V310.1.865.10.ULTRA`**-Firmware (Live Translation, 48 kHz AirPods Pro-Töne & Ein-Klick-Wiederherstellung von Pop-up/Seriennummer), 10-Band-Live-PEQ (4 Flash-Slots), FlyCC ANC-Szenen (`Traffic / Indoor / Meditation`), L/R-Regler für In-Ear-Empfindlichkeit, AirPods Max-Steuerung, Sound Check Lab & NVKEY Lab. **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
+Kein APK-Sideloading am PC nötig: **[AirReps Studio](https://studio.airpodsreplicas.com)** läuft direkt in **Chrome oder Edge** mit voller FlyCC-, StarFun- & BullSuper-Parität — Auto-Commit Dual-Bud-FOTA & **`V310.1.865.10.ULTRA`**-Firmware (Live Translation, 48 kHz AirPods Pro-Töne & Ein-Klick-Wiederherstellung von Pop-up/Seriennummer), 10-Band-Live-PEQ (4 Flash-Slots), FlyCC ANC-Szenen (`Traffic / Indoor / Meditation`), L/R-Regler für In-Ear-Empfindlichkeit, AirPods Max-Steuerung, Sound Check Lab & NVKEY Lab. **[AirReps Studio öffnen →](https://studio.airpodsreplicas.com)**
 :::
 
 FlyCC ist die unverzichtbare Begleit-App für AirPods-Repliken mit **Airoha-Chipsätzen** (darunter Airoha 1562AE, 1562E, 1562F und 1571AM). Da Apples native iOS-Einstellungen nur grundlegende Optionen bieten, ermöglicht FlyCC den direkten Zugriff auf den Chip: individuelle parametrische EQ-Einstellungen, Kalibrierung der Berührungssensoren, Anpassung der aktiven Geräuschunterdrückung (ANC) und das Flashen von OTA-Firmware.
@@ -37,7 +37,7 @@ Wenn FlyCC endlos scannt und deine Ohrhörer nie erkennt, verwenden sie Chips ei
 
 Da FlyCC mit Bluetooth-Hardware ohne MFi-Zertifizierung kommuniziert, wird die App direkt als APK und nicht über Google Play vertrieben.
 
-1. Lade die neueste verifizierte APK direkt aus dem Verzeichnis [Nützliche Apps](/de/useful-apps) herunter.
+1. Lade die neueste verifizierte APK direkt aus dem Verzeichnis [Nützliche Apps](/de/useful-apps#tigerbuilder) herunter.
 2. Öffne auf deinem Android-Gerät **Einstellungen → Sicherheit** und aktiviere **„Unbekannte Apps installieren“** für deinen Browser oder Dateimanager.
 3. Öffne die heruntergeladene `.apk`-Datei und tippe auf **Installieren**.
 4. Erteile die angeforderten Berechtigungen für **Bluetooth / Geräte in der Nähe** und **Standort**. (Android benötigt Standortberechtigungen, um Bluetooth-Low-Energy-Geräte in der Nähe zu suchen; FlyCC erfasst keine GPS-Daten.)

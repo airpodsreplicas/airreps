@@ -10,13 +10,13 @@ Die Hersteller verlagern ihren Entwicklungsfokus langsam auf neuere Modelle. Air
 
 <div class="pick-cards">
 
-- <span class="pick-label">Insgesamt am besten</span> **V5.3 TB** · $55–57<br>Die stärkste ANC der Pro 2-Reihe, Head-Tracking, Multipoint für 3 Geräte und echtes Apple iCloud Connect (über AirReps Studio `ULTRA v1.5.0`). [V5.3-Details](#v5-3-version-differences)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-label">Insgesamt am besten</span> **V5.3 TB** · $55–57<br>Die stärkste ANC der Pro 2-Reihe, Head-Tracking, Multipoint für 3 Geräte und echtes Apple iCloud Connect (über AirReps Studio `ULTRA`). [V5.3-Details](#v5-3-version-differences)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-label">iCloud ab Werk</span> **V5.4 Huilian** · $58<br>iCloud Connect direkt ab Werk ohne Flashen, adaptives Audio und eine nahezu handelsübliche Geräuschunterdrückung, dazu starke Allround-Leistung. [V5.4-Details](#v5-4-version-differences)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span>
 - <span class="pick-label">Niedrigster Preis</span> **V5.2 TB** · $49–52<br>Starke Geräuschunterdrückung und Head-Tracking zum kleineren Preis, jeweils nur mit einem Gerät gleichzeitig. [V5.2-Details](#v5-2-version-differences)<span class="pick-buy">Kaufen bei [Earhive](https://airreps.link/eprov52tb) [HiCity](https://airreps.link/hcprov52tb) [Jenny](https://airreps.link/jprov52tb)</span>
 
 </div>
 
-Die Preise entsprechen den Angaben der Verkäufer vom 26. November 2026; aktuelle Preise findest du unter [Kauflinks](/de/links/airpods-pro-2). Klicke in der Tabelle auf einen Versionsnamen, um Community-Bewertungen zu lesen.
+Die Preise entsprechen den Angaben der Verkäufer vom 29. Dezember 2026; aktuelle Preise findest du unter [Kauflinks](/de/links/airpods-pro-2). Klicke in der Tabelle auf einen Versionsnamen, um Community-Bewertungen zu lesen.
 
 <div class="compare-table">
 
@@ -29,7 +29,7 @@ Die Preise entsprechen den Angaben der Verkäufer vom 26. November 2026; aktuell
 | **Adaptives Audio** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Gesprächserkennung** | ✅ | ✅ | ✅ | ✅ | Huilian-Ausführung² |
 | **Kopfgesten (Nicken / Schütteln)** | ✅ | ❌ | Angegeben¹ | ❌ | ❌ |
-| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Erfordert das Flashen von ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) über AirReps Studio für echtes Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio öffnen" /> | ✅ | Beta <InfoTip text="Experimentelle Beta für Apple iCloud Connect (Xtensa MagicPairing) ist über AirReps Studio v1.8.0 verfügbar." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio öffnen" /> | ❌ |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Erfordert das Flashen von ULTRA (V310.1.705.59.ULTRA) über AirReps Studio für echtes Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio öffnen" /> | ✅ | Beta <InfoTip text="Experimentelle Beta für Apple iCloud Connect (Xtensa MagicPairing) ist über AirReps Studio verfügbar." href="https://studio.airpodsreplicas.com" linkLabel="AirReps Studio öffnen" /> | ❌ |
 | **Zwischen Geräten wechseln** | iCloud Connect | 3 Geräte + iCloud³ | iCloud Connect | 1 Gerät | 1 Gerät |
 | **App für EQ und Einstellungen** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/de/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/de/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / je nach Chip |
 
@@ -41,7 +41,7 @@ Die Preise entsprechen den Angaben der Verkäufer vom 26. November 2026; aktuell
 
 ² Nur die Huilian-Ausführung der V5.3 Lite verfügt darüber.
 
-³ Echtes Apple **iCloud Connect** (`MagicPairing`) funktioniert auf der V5.3 TB nach dem Flashen von **`V310.1.705.59.ULTRA.v1.5.0`** über **[AirReps Studio](https://studio.airpodsreplicas.com)** (Huilian-Modelle bieten iCloud Connect direkt ab Werk ohne Flashen).
+³ Echtes Apple **iCloud Connect** (`MagicPairing`) funktioniert auf der V5.3 TB nach dem Flashen von **`V310.1.705.59.ULTRA`** über **[AirReps Studio](https://studio.airpodsreplicas.com)** (Huilian-Modelle bieten iCloud Connect direkt ab Werk ohne Flashen).
 
 Die V5.3 und V5.2 gibt es auch als HR-Ausführung, die weiter unten näher beschrieben wird. Die vertrauenswürdigen Verkäufer führen derzeit die TB-Ausführungen.
 
@@ -84,7 +84,7 @@ Diese Version ist nur für Huilian-Modelle ein Upgrade; sie bringt einige Verbes
 
 ## Unterschiede zwischen den Versionen V5.3: {#v5-3-version-differences}
 
-**TB** – Die TB-Ohrhörer sind für ihr weißes, robusteres Case bekannt, das schweißresistenter als das HR-Modell ist. Außerdem verfügen sie über ein ST-Gyroskop, ähnlich wie die V4.7 und die Handelsversionen, das hervorragendes räumliches Audio ermöglicht. Die Akkulaufzeit des TB-Modells beträgt 8 Stunden ohne ANC und 6 Stunden mit eingeschalteter ANC. Die Abstimmung ist bassbetont. Die TB hat die beste ANC unter den V5.3-Modellen (durchschnittlich 34,5 dB, Spitzenwert 41 dB), und mit **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`** (`V310.1.705.59.ULTRA.v1.5.0`) unterstützt sie jetzt auch echtes Apple **iCloud Connect** (`MagicPairing`) neben Multipoint für 3 Geräte und gepufferten 48-kHz-AirPods-Pro-Tönen.
+**TB** – Die TB-Ohrhörer sind für ihr weißes, robusteres Case bekannt, das schweißresistenter als das HR-Modell ist. Außerdem verfügen sie über ein ST-Gyroskop, ähnlich wie die V4.7 und die Handelsversionen, das hervorragendes räumliches Audio ermöglicht. Die Akkulaufzeit des TB-Modells beträgt 8 Stunden ohne ANC und 6 Stunden mit eingeschalteter ANC. Die Abstimmung ist bassbetont. Die TB hat die beste ANC unter den V5.3-Modellen (durchschnittlich 34,5 dB, Spitzenwert 41 dB), und mit **[AirReps Studio](https://studio.airpodsreplicas.com)** (`V310.1.705.59.ULTRA`) unterstützt sie jetzt auch echtes Apple **iCloud Connect** (`MagicPairing`) neben Multipoint für 3 Geräte und gepufferten 48-kHz-AirPods-Pro-Tönen.
 
 **HR** – Die HR-Ohrhörer haben ein gelbliches, weicheres Case, das weniger schweißresistent als das TB-Modell ist. Die Akkulaufzeit des HR-Modells beträgt 7,5 Stunden ohne ANC und 5,5 Stunden mit eingeschalteter ANC. Die Abstimmung ist ausgewogen und leicht bassbetont. Die HR hat auch den besten Transparenzmodus. Bei der ANC liegt sie wegen des älteren 1562AE-Chipsatzes hinter der TB zurück (34,4 dB, Spitzenwert 39 dB).
 
@@ -96,7 +96,7 @@ Bereit, eine V5.3 zu kaufen? Sieh dir die [Kauflinks für AirPods Pro 2](/de/lin
 
 ## Unterschiede zwischen den Versionen V5.2: {#v5-2-version-differences}
 
-**TB** – Die TB-Ohrhörer sind für ihr weißes, robusteres Case bekannt, das schweißresistenter als das HR-Modell ist. Außerdem verfügen sie über ein ST-Gyroskop, ähnlich wie die V4.7 und die Handelsversionen, das hervorragendes räumliches Audio ermöglicht. Die Akkulaufzeit des TB-Modells beträgt 8 Stunden ohne ANC und 6 Stunden mit eingeschalteter ANC. Die Abstimmung ist bassbetont. Die TB hat eine deutlich bessere ANC als Huilian (durchschnittlich 33,6 dB, Spitzenwert 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) bietet jetzt **Experimentelle Beta Apple iCloud Connect (`MagicPairing`) + 48-kHz-AirPods-Töne & Name**-Builds (Korrektur des Standardnamens `"AirPods Pro"`), neben offiziellen 1-Klick-FlyCC-OTA-Updates (kein Android erforderlich), für Pro 2 V5.2 TB (`S505`).
+**TB** – Die TB-Ohrhörer sind für ihr weißes, robusteres Case bekannt, das schweißresistenter als das HR-Modell ist. Außerdem verfügen sie über ein ST-Gyroskop, ähnlich wie die V4.7 und die Handelsversionen, das hervorragendes räumliches Audio ermöglicht. Die Akkulaufzeit des TB-Modells beträgt 8 Stunden ohne ANC und 6 Stunden mit eingeschalteter ANC. Die Abstimmung ist bassbetont. Die TB hat eine deutlich bessere ANC als Huilian (durchschnittlich 33,6 dB, Spitzenwert 39 dB). **[AirReps Studio](https://studio.airpodsreplicas.com)** bietet jetzt **Experimentelle Beta Apple iCloud Connect (`MagicPairing`) + 48-kHz-AirPods-Töne & Name**-Builds (Korrektur des Standardnamens `"AirPods Pro"`), neben offiziellen 1-Klick-FlyCC-OTA-Updates (kein Android erforderlich), für Pro 2 V5.2 TB (`S505`).
 
 **HR** – Die HR-Ohrhörer haben ein gelbliches, weicheres Case, das weniger schweißresistent als das TB-Modell ist. Die Akkulaufzeit des HR-Modells beträgt 7 Stunden ohne ANC und 5 Stunden mit eingeschalteter ANC. Die Abstimmung ist bassbetont. Die HR hat außerdem den besten Transparenzmodus und die beste ANC-Leistung (durchschnittlich 34,2 dB, Spitzenwert 39 dB), auch wenn sie der TB in den meisten Situationen ähnelt.
 

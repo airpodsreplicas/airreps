@@ -13,7 +13,7 @@ faq:
   - q: Ma carte ne fonctionne pas. Que dois-je faire ?
     a: 'Contactez le vendeur pour lui demander quels autres moyens de paiement sont disponibles. Certains moyens, comme Wise, n’offrent pas de protection des acheteurs. Vous pouvez aussi essayer une autre carte ou acheter auprès d’un autre vendeur.'
   - q: Pourquoi suis-je redirigé vers un site de cryptomonnaie lorsque je paie par carte bancaire ?
-    a: 'Les vendeurs de confiance utilisent une passerelle de paiement sécurisée en cryptomonnaie pour traiter les paiements par carte bancaire. Votre carte sert à acheter des cryptomonnaies, ce qui permet de finaliser la commande. Vous préférez passer par une caisse classique ? Commandez via ZentBuy, un agent qui accepte PayPal ainsi que les cartes de crédit et de débit internationales. HiCity accepte aussi Visa et Mastercard directement, sur une page de carte classique, sans étape crypto.'
+    a: 'Les vendeurs de confiance utilisent une passerelle de paiement sécurisée en cryptomonnaie pour traiter les paiements par carte bancaire. Votre carte sert à acheter des cryptomonnaies, ce qui permet de finaliser la commande. Vous préférez passer par une caisse classique ? Commandez via ZentBuy, un agent qui accepte PayPal ainsi que les cartes de crédit et de débit internationales. Jenny accepte aussi Visa, Mastercard, Apple Pay et Google Pay directement, sur une page de carte classique, sans étape crypto.'
 ---
 # Où acheter des répliques d’AirPods
 
@@ -37,14 +37,15 @@ Les prix varient selon le modèle et la version, et fluctuent au fil du temps, m
 
 | Modèle | Prix habituel (USD) |
 |-------|---------------------|
-| AirPods 2 | ~26 $ |
+| AirPods 2 | ~$26 |
 | AirPods 3 | Actuellement indisponibles auprès des vendeurs de confiance |
-| AirPods 4 | ~29–53 $ |
-| AirPods Pro 2 | ~22–58 $ (V5.2+ 49–58 $) |
-| AirPods Pro 3 | ~27–68 $ |
-| AirPods Max | ~85–127 $ |
+| AirPods 4 | ~$29–53 |
+| AirPods 5 | ~$42–43 |
+| AirPods Pro 2 | ~$22–58 (V5.2+ $49–58) |
+| AirPods Pro 3 | ~$27–68 |
+| AirPods Max | ~$85–127 |
 
-Pour chaque modèle, une version avec un numéro supérieur coûte généralement plus cher et offre davantage de fonctionnalités. Répondez au [quiz](/fr/quiz) pour obtenir une recommandation adaptée, ou consultez la page de liens d’un modèle ci-dessus pour connaître les options exactes pour chaque version. Votre budget est serré ? Notre sélection des [meilleures répliques d’AirPods à moins de 50 $](/fr/articles/best-airpods-replicas-under-50) compare les modèles abordables.
+Pour chaque modèle, une version avec un numéro supérieur coûte généralement plus cher et offre davantage de fonctionnalités. Répondez au [quiz](/fr/quiz) pour obtenir une recommandation adaptée, ou consultez la page de liens d’un modèle ci-dessus pour connaître les options exactes pour chaque version. Votre budget est serré ? Notre sélection des [meilleures répliques d’AirPods à moins de $50](/fr/articles/best-airpods-replicas-under-50) compare les modèles abordables.
 
 ## Vendeurs de confiance (sites officiels)
 
@@ -67,7 +68,7 @@ Tous les vendeurs de confiance acceptent plusieurs modes de paiement pour vous f
 | [**Wise**](https://airreps.link/wise) | ✅ | ✅ | ✅ |
 | [**Cash App (Lightning)**](https://cash.app/bitcoin) | ✅ | ✅ | ✅ |
 | **Bitcoin / cryptomonnaies** | ✅ | ✅ | ✅ |
-| **Virement bancaire** | ✅ | ❌ | ⚠️ Royaume-Uni uniquement |
+| **Virement bancaire** | ✅ | ❌ | ✅ |
 | **Weidian (par l’intermédiaire d’un agent)** | ✅ | ✅ | ✅ |
 | **Trustly** | ❌ | ✅ | ❌ |
 | **Swish** | ❌ | ✅ | ❌ |
@@ -77,13 +78,13 @@ Tous les vendeurs de confiance acceptent plusieurs modes de paiement pour vous f
 | **Bancontact** | ❌ | ✅ | ❌ |
 | **EPS** | ❌ | ✅ | ❌ |
 
-Les modes de paiement activés chez chaque vendeur ont été vérifiés pour la dernière fois le 26 novembre 2026. Les informations affichées lors du paiement chez le vendeur font foi, et la disponibilité actuelle peut varier selon le pays ou la commande. Revolut est indiqué pour les adresses de facturation dans l’UE/EEE et au Royaume-Uni, et l’option de virement bancaire de Jenny est réservée au Royaume-Uni.
+Les modes de paiement activés chez chaque vendeur ont été vérifiés pour la dernière fois le 29 décembre 2026. Les informations affichées lors du paiement chez le vendeur font foi, et la disponibilité actuelle peut varier selon le pays ou la commande. Revolut est proposé au Royaume-Uni et dans la plupart des pays de l’UE/EEE.
 
-Depuis le 14 décembre 2026, HiCity accepte aussi Visa et Mastercard directement : son option **Visa / Mastercard** est une page de carte classique, sans étape crypto. Chez Earhive et Jenny, les paiements par carte passent par une passerelle de paiement crypto ([pourquoi](#credit-card)).
+Jenny accepte aussi les cartes directement : son option **Card, Apple & Google Pay** est une page de carte classique (Visa, Mastercard, Apple Pay ou Google Pay), sans étape crypto. Chez Earhive et HiCity, les paiements par carte passent par une passerelle de paiement crypto ([pourquoi](#credit-card)), tout comme l’option séparée **Credit or Debit Card** de Jenny.
 
 Les paiements Alipay chez HiCity sont versés directement au vendeur et confirmés manuellement : votre commande reste donc en attente jusqu’à ce que le vendeur vérifie le paiement. Les paiements Alipay chez Earhive et Jenny sont confirmés automatiquement.
 
-Les modes de paiement OnlyPay chez HiCity varient selon le pays de facturation : Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE) ; Swish (SE) ; PayU (CZ, PL) ; Bancontact (BE) ; EPS (AT) ; PIX et Boleto (BR). Ces options par pays proviennent de la page de paiement de HiCity et ont été vérifiées pour la dernière fois à partir de paiements effectués le 29 octobre 2026. OnlyPay confirme la disponibilité définitive pour chaque commande. Les acheteurs au Royaume-Uni voient Trustly sur la page de paiement, mais les paiements britanniques n’aboutissent pas ; choisissez donc un autre mode de paiement. Aucune option OnlyPay n’est proposée aux États-Unis, au Canada, en Australie ou en France.
+Les modes de paiement OnlyPay chez HiCity varient selon le pays de facturation : Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE) ; Swish (SE) ; PayU (CZ, PL) ; Bancontact (BE) ; EPS (AT) ; PIX et Boleto (BR). Ces options par pays proviennent de la page de paiement de HiCity et ont été vérifiées pour la dernière fois à partir de paiements effectués le 29 octobre 2026. OnlyPay confirme la disponibilité définitive pour chaque commande. Aucune option OnlyPay n’est proposée aux États-Unis, au Canada, au Royaume-Uni, en Australie ou en France.
 
 ::: tip Un problème pour payer ?
 Si vous rencontrez des difficultés pour payer ou finaliser votre commande sur les sites des vendeurs, nous vous recommandons [ZentBuy](https://airreps.link/zentbuy). Ce service prend en charge les modes de paiement habituels, comme PayPal et les cartes de crédit/débit internationales, n’ajoute aucune majoration au prix des articles et inclut des photos QC gratuites. Le lien Weidian de chaque vendeur comporte un bouton ZentBuy qui vous mène à son annonce sur ZentBuy. Consultez notre [guide ZentBuy](/fr/ordering/zentbuy).
@@ -126,7 +127,7 @@ Si votre carte ne fonctionne pas, contactez le vendeur et demandez-lui s’il ac
 ::: details Pourquoi suis-je redirigé vers un site de cryptomonnaies lorsque je paie par carte de crédit ?
 Les vendeurs de confiance utilisent une passerelle de paiement sécurisée en cryptomonnaies pour traiter les paiements par carte de crédit. Votre carte sert à acheter des cryptomonnaies, qui sont ensuite utilisées pour finaliser votre commande de façon sûre et efficace.
 
-**HiCity** accepte aussi **Visa et Mastercard** directement : son option **Visa / Mastercard** au paiement ouvre une page de carte classique, sans étape crypto.
+**Jenny** accepte aussi les cartes directement : son option **Card, Apple & Google Pay** au paiement ouvre une page de carte classique (Visa, Mastercard, Apple Pay ou Google Pay), sans étape crypto.
 
 **Remarque : certains prestataires de paiement peuvent parfois demander une vérification d’identité (KYC) pour se conformer aux réglementations locales, mais cette vérification n’est pas toujours nécessaire.**
 

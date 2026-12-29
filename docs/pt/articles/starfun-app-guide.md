@@ -7,7 +7,7 @@ order: 20
 # Guia do APK StarFun: EQ e firmware para réplicas de AirPods Huilian
 
 ::: tip Experimente o AirReps Studio — sem instalações no navegador
-Configure suas réplicas **Huilian** diretamente no **Chrome ou Edge** no computador com o **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) — paridade completa com o StarFun via handshake LFSR, incluindo EQ de 10 bandas ao vivo + **gravação/leitura SLEQ v2 na flash** (persiste após reinicializações), Assistência Auditiva 3×3 + controles deslizantes E/D separados, Volume Personalizado, Redução de Sons Altos, remapeador de haste sensível ao contexto, anéis de carregamento ao vivo, Sound Check Lab e **atualização OTA `.up` experimental para Huilian** (além de paridade completa para TigerBuilder e HR) sem instalar aplicativos. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+Configure suas réplicas **Huilian** diretamente no **Chrome ou Edge** no computador com o **[AirReps Studio](https://studio.airpodsreplicas.com)** — paridade completa com o StarFun via handshake LFSR, incluindo EQ de 10 bandas ao vivo + **gravação/leitura SLEQ v2 na flash** (persiste após reinicializações), Assistência Auditiva 3×3 + controles deslizantes E/D separados, Volume Personalizado, Redução de Sons Altos, remapeador de haste sensível ao contexto, anéis de carregamento ao vivo, Sound Check Lab e **atualização OTA `.up` experimental para Huilian** (além de paridade completa para TigerBuilder e HR) sem instalar aplicativos. **[Abrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 StarFun é o app complementar para réplicas de AirPods com chipsets **Huilian** (247, 277, 377 e 377H3). Ele faz para os modelos Huilian o que [FlyCC](/pt/articles/flycc-app-guide) faz para os modelos Airoha e TigerBuilder: você pode usá-lo para ajustar o EQ e atualizar o firmware. Se você tem uma réplica Huilian, como os AirPods Pro 3 V7 Huilian ou os Pro 2 V5.4, o StarFun é o app que deve instalar.
@@ -18,7 +18,7 @@ StarFun é o app complementar para réplicas de AirPods com chipsets **Huilian**
 
 Estas são as versões do guia cujas tabelas indicam o StarFun como app para EQ e configurações:
 
-| Modelo | Versão | Chipset | Conexão iCloud |
+| Modelo | Versão | Chipset | iCloud Connect |
 | :--- | :--- | :--- | :--- |
 | AirPods Pro 3 | V7 Huilian | Huilian 377H3 | ✅ |
 | AirPods Pro 3 | V6 Huilian | Huilian 247 | ✅ |
@@ -28,7 +28,7 @@ Estas são as versões do guia cujas tabelas indicam o StarFun como app para EQ 
 
 A tabela dos AirPods 3 também indica o StarFun para a versão V1.2 (Huilian A10), mas os vendedores confiáveis não oferecem AirPods 3 no momento.
 
-Estes cinco modelos também são os modelos com Conexão iCloud do guia. A Conexão iCloud é exclusiva das réplicas com Huilian, então, se você comprou um par para alternar entre seus dispositivos Apple, o StarFun é o app ideal. Compare as versões nas páginas de versões [Pro](/pt/version-info/pro) e [AirPods](/pt/version-info/airpods).
+Estes cinco modelos também são os que têm iCloud Connect de fábrica neste guia; então, se você comprou um par para alternar entre seus dispositivos Apple, o StarFun é o app ideal. No lado da TigerBuilder, o Pro 3 V7 TB e o Pro 2 V5.3 TB ganham iCloud Connect com o firmware `ULTRA` no [AirReps Studio](https://studio.airpodsreplicas.com). Compare as versões nas páginas de versões [Pro](/pt/version-info/pro) e [AirPods](/pt/version-info/airpods).
 
 ## Baixe o StarFun para Android ou iOS
 

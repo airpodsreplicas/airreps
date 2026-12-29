@@ -33,7 +33,7 @@ Bazı kolaylıklar Apple yazılımına özgü özelliklerdir ve iOS dışında f
 
 - **Ad değiştirme ve dokunmatik kontrolleri yapılandırma** iOS üzerinden yapılır. [Özellikler kılavuzumuzdaki](/tr/introduction/features) yöntemi deneyin: Bir iPhone'u bir kez ödünç alın, ayarlarınızı orada değiştirin; bunlar kulaklıkların kendisine aktarılır — çoğu zaman kalıcı olur.
 - Apple servislerindeki **GPS konum görüntüleme** yalnızca iOS'ta kullanılabilir.
-- **iCloud Connect ile cihazlar arası geçiş** (Apple cihazları arasında otomatik geçiş) yalnızca Apple donanımlarında ve yalnızca Huilian modellerde geçerlidir — Android'de diğer kulaklıklarda olduğu gibi cihazlar arasında elle geçiş yaparsınız.
+- **iCloud Connect ile cihazlar arası geçiş** (Apple cihazları arasında otomatik geçiş) yalnızca Apple donanımlarında geçerlidir — Android'de diğer kulaklıklarda olduğu gibi cihazlar arasında elle geçiş yaparsınız.
 
 Bunların hiçbiri Android'i günlük kullanımda etkilemez; bunlar kurulum kolaylıkları ve Apple ekosistemine özgü ekstralardır.
 
@@ -60,7 +60,7 @@ Android kullanıcılarına yönelik ilgili kılavuzlar:
 - Eşleştirme sorunları ya da bağlantı kopmaları mı yaşıyorsunuz? [Sahte AirPods bağlanmıyor](/tr/articles/fake-airpods-wont-connect) kılavuzunu izleyin.
 - Saklanan eşleştirme bilgilerini silmeniz veya sorun çıkaran bir kulaklığı yeniden başlatmanız mı gerekiyor? [Sahte AirPods nasıl sıfırlanır](/tr/articles/how-to-reset-fake-airpods) kılavuzuna bakın.
 - Kopyaları perakende satıştaki Android kulaklıklarla mı karşılaştırıyorsunuz? [Sahte AirPods ve uygun fiyatlı kulaklıklar](/tr/articles/fake-airpods-vs-budget-earbuds) yazısını okuyun.
-- Doğrulanmış, uygun fiyatlı modeller mi arıyorsunuz? [50 doların altındaki en iyi AirPods kopyaları](/tr/articles/best-airpods-replicas-under-50) yazısına göz atın.
+- Doğrulanmış, uygun fiyatlı modeller mi arıyorsunuz? [$50'ın altındaki en iyi AirPods kopyaları](/tr/articles/best-airpods-replicas-under-50) yazısına göz atın.
 
 ## SSS
 

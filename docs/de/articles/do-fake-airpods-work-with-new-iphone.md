@@ -1,7 +1,7 @@
 ---
 title: Funktionieren gefälschte AirPods mit neuen iPhones?
 description: 'Ja — AirPods-Replikate funktionieren mit neuen iPhones und iOS 27. Erfahre, was je nach Version variiert: iCloud Connect oder Multipoint, Firmware-Apps und die besten Modelle.'
-category: Deine Replikate verwenden
+category: Deine Repliken verwenden
 order: 11
 ---
 # Funktionieren gefälschte AirPods mit neuen iPhones?
@@ -28,7 +28,7 @@ Wichtig ist dabei: Diese Einstellungen werden nach ihrer Änderung auf den Ohrh�
 
 Hier geht es um die tatsächlichen Kompatibilitätsfragen. Zwischen den Versionen gibt es drei echte Unterschiede, und keiner davon hängt davon ab, wie neu dein iPhone ist.
 
-- **iCloud Connect gibt es nur bei Huilian.** Automatisches Wechseln zwischen Apple-Geräten funktioniert nur bei fünf Modellen mit Huilian-Chipsatz — AirPods Pro 3 V7 Huilian und V6 Huilian, AirPods Pro 2 V5.4 Huilian und V5.3 Huilian sowie AirPods 4 V2 Huilian. Andere Chipsätze können sich gleichzeitig per Bluetooth Multipoint mit mehreren Geräten verbinden, aber du musst manuell wechseln. Auf unserer [Konnektivitätsseite](/de/introduction/connectivity) wird das genauer erklärt.
+- **iCloud Connect hängt von der Version ab.** Automatisches Wechseln zwischen Apple-Geräten funktioniert ab Werk bei den Huilian-Modellen: AirPods Pro 3 V7 Huilian und V6 Huilian, AirPods Pro 2 V5.4 Huilian und V5.3 Huilian sowie AirPods 4 V2 Huilian. Die Pro 3 V7 TB und Pro 2 V5.3 TB erhalten es, sobald du die `ULTRA`-Firmware in [AirReps Studio](https://studio.airpodsreplicas.com) flashst. Andere Chipsätze können sich gleichzeitig per Bluetooth Multipoint mit mehreren Geräten verbinden, aber du musst manuell wechseln. Auf unserer [Konnektivitätsseite](/de/introduction/connectivity) wird das genauer erklärt.
 - **Live-Übersetzung und die neueren Funktionen gibt es bei den aktuellen Pro-3-Versionen.** Auf der [AirPods-Pro-3-Seite](/de/version-info/airpods-pro-3) ist Live-Übersetzung für **V7 Huilian, V7 TB (mit `865.10` / `ULTRA`-Firmware und einem Apple-Intelligence-kompatiblen iPhone), V6 Huilian und SE** aufgeführt, zusammen mit iOS-27-Unterstützung, der Seite „Info“, optischer Herzfrequenzmessung und Kopfgestensteuerung bei beiden V7-Versionen. Ältere Modelle haben diese Funktionen schlicht nicht, unabhängig vom iPhone.
 - **Ältere günstige Nachbauten mit Jieli-Chipsätzen lassen sich möglicherweise gar nicht mit den Community-Apps verbinden.** Sowohl die [allgemeinen häufig gestellten Fragen](/de/version-info/general) als auch die Seite zu [nützlichen Apps](/de/useful-apps) sagen das ganz offen: Wenn keine der Firmware-Apps dein Paar erkennt, handelt es sich um einen günstigen Nachbau. Das ist eine Einschränkung des Chipsatzes, nicht des iPhones.
 
@@ -44,7 +44,7 @@ Wenn du eine ältere iOS-Version verwendest, brauchst du keinen neuesten Nachbau
 
 In der Regel nicht — aber es kommt vor, und es ist gut, das Muster zu kennen. Die große Mehrheit der Versionen, die vor einem iOS-Update funktioniert haben, funktioniert auch danach weiter. Wenn etwas doch nicht mehr funktioniert, liegt es fast immer an einem **großen** iOS-Release statt an einem Punktupdate, und betroffen sind **ältere** Versionen, deren Firmware vor der Änderung entwickelt wurde. Die Einführung von iOS 27 ist das jüngste Beispiel, auf das die Community gestoßen ist.
 
-Die gute Nachricht: Das Problem wird meist schnell behoben. Wenn ein großes iOS-Release eine Version beeinträchtigt, veröffentlicht der Hersteller normalerweise recht bald ein Firmware-Update. Mit dem Update des Nachbaus werden die Funktionen wiederhergestellt — es handelt sich um eine vorübergehende Inkompatibilität, nicht um ein unbrauchbares Produkt. Das Update läuft über die Community-[Firmware-Apps](/de/useful-apps): Sowohl **FlyCC** (TigerBuilder/Airoha) als auch **StarFun** (Huilian) gibt es im iOS App Store und für Android. Für vollständige OTA-Flashvorgänge und ältere Tools ist ein Android-Gerät allerdings weiterhin praktisch. Im schlimmsten Fall erhält eine Version, für die nie eine Fehlerbehebung erscheint, meist keine Updates mehr, weil sie älter oder ein günstigeres Modell ist.
+Die gute Nachricht: Das Problem wird meist schnell behoben. Wenn ein großes iOS-Release eine Version beeinträchtigt, veröffentlicht der Hersteller normalerweise recht bald ein Firmware-Update. Mit dem Update des Nachbaus werden die Funktionen wiederhergestellt — es handelt sich um eine vorübergehende Inkompatibilität, nicht um ein unbrauchbares Produkt. Das Update läuft über die Community-[Firmware-Apps](/de/useful-apps): Sowohl **[FlyCC](/de/useful-apps#tigerbuilder)** (TigerBuilder/Airoha) als auch **StarFun** (Huilian) gibt es im iOS App Store und für Android. Für vollständige OTA-Flashvorgänge und ältere Tools ist ein Android-Gerät allerdings weiterhin praktisch. Im schlimmsten Fall erhält eine Version, für die nie eine Fehlerbehebung erscheint, meist keine Updates mehr, weil sie älter oder ein günstigeres Modell ist.
 
 Zwei praktische Hinweise, bevor du bei einem großen Release auf „Aktualisieren“ tippst:
 
@@ -53,7 +53,7 @@ Zwei praktische Hinweise, bevor du bei einem großen Release auf „Aktualisiere
 
 Nichts davon ist eine Garantie für Unterstützung bei zukünftigen iOS-Releases — prüfe aktuelle Meldungen zu deiner konkreten Version. Suchst du ein Modell mit Unterstützung für iOS 27? Hier sind unsere aktuellen Top-Empfehlungen:
 
-<span class="pick-buy">Pro 3 V7 Huilian (67–68 $) bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE (48 $) bei [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB (55–57 $) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+<span class="pick-buy">Pro 3 V7 Huilian ($67–68) bei [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 3 SE ($48) bei [Jenny](https://airreps.link/jpro3se)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) bei [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 
 Verwandte Anleitungen und Kompatibilitätsprüfungen:
 - Probleme beim Koppeln mit deinem iPhone? Folge der Anleitung [Gefälschte AirPods lassen sich nicht verbinden](/de/articles/fake-airpods-wont-connect).

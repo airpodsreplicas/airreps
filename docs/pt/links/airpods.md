@@ -1,6 +1,6 @@
 ---
-title: Compre réplicas de AirPods 4 e AirPods 2
-description: 'Links de vendedores confiáveis e preços em tempo real de réplicas de AirPods 4 (V3 TB, V2 Huilian, V2 TB) e AirPods 2 (V3E) em sites, Weidian e Alibaba.'
+title: 'Comprar réplicas de AirPods 5, 4 e 2: links'
+description: 'Links de vendedores confiáveis e preços atuais de réplicas de AirPods 5 (5.1 Huilian), AirPods 4 (V3 TB, V2 Huilian, V2 TB) e AirPods 2 (V3E) em sites, Weidian e Alibaba.'
 ---
 <!-- product-family -->
 

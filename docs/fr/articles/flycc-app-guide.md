@@ -7,7 +7,7 @@ order: 13
 # Guide de l’APK FlyCC : configurer et régler les répliques d’AirPods Airoha
 
 ::: tip Essayez AirReps Studio — sans installation dans votre navigateur
-Pas besoin de sideloader un APK sur ordinateur : **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) fonctionne directement dans **Chrome ou Edge** avec la parité complète FlyCC, StarFun et BullSuper — FOTA double écouteur à validation automatique et firmware **`V310.1.865.10.ULTRA`** (traduction en direct, sons AirPods Pro 48 kHz et restauration en un clic du pop-up/numéro de série), égaliseur paramétrique 10 bandes en direct (4 emplacements flash), scènes ANC FlyCC (`Trafic / Intérieur / Méditation`), curseurs de sensibilité intra-auriculaire G/D, commandes AirPods Max, Sound Check Lab et NVKEY Lab. **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+Pas besoin de sideloader un APK sur ordinateur : **[AirReps Studio](https://studio.airpodsreplicas.com)** fonctionne directement dans **Chrome ou Edge** avec la parité complète FlyCC, StarFun et BullSuper — FOTA double écouteur à validation automatique et firmware **`V310.1.865.10.ULTRA`** (traduction en direct, sons AirPods Pro 48 kHz et restauration en un clic du pop-up/numéro de série), égaliseur paramétrique 10 bandes en direct (4 emplacements flash), scènes ANC FlyCC (`Trafic / Intérieur / Méditation`), curseurs de sensibilité intra-auriculaire G/D, commandes AirPods Max, Sound Check Lab et NVKEY Lab. **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 FlyCC est l’application compagnon indispensable pour les répliques d’AirPods équipées de **puces Airoha** (notamment les Airoha 1562AE, 1562E, 1562F et 1571AM). Comme les réglages natifs d’iOS d’Apple n’exposent que des commandes basiques, FlyCC permet d’accéder aux fonctions avancées de la puce : réglage personnalisé de l’égaliseur paramétrique, étalonnage des capteurs tactiles, équilibrage de la réduction active du bruit (ANC) et installation du micrologiciel par OTA.
@@ -37,7 +37,7 @@ Si FlyCC recherche les écouteurs indéfiniment sans jamais les détecter, votre
 
 Comme FlyCC communique avec du matériel Bluetooth non MFi, l’application est distribuée directement sous forme d’APK plutôt que par Google Play.
 
-1. Téléchargez la dernière APK vérifiée depuis le [répertoire des applications utiles](/fr/useful-apps).
+1. Téléchargez la dernière APK vérifiée depuis le [répertoire des applications utiles](/fr/useful-apps#tigerbuilder).
 2. Sur votre appareil Android, accédez à **Paramètres → Sécurité** et activez **« Installer des applications inconnues »** pour votre navigateur ou votre gestionnaire de fichiers.
 3. Ouvrez le fichier `.apk` téléchargé et appuyez sur **Installer**.
 4. Accordez les autorisations demandées pour le **Bluetooth / les appareils à proximité** et la **localisation**. (Android exige l’autorisation de localisation pour rechercher des périphériques Bluetooth Low Energy ; FlyCC ne suit pas les données GPS.)

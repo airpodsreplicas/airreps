@@ -18,7 +18,7 @@ Kılıf ve kulaklıklar genellikle yeterli ağırlığa sahiptir. Çoğu model o
 ## Menteşe
 
 Bazı modeller metalik boya ile kaplanmış plastik menteşe kullanırken, diğerleri gerçek metal menteşe kullanır. Bazı plastik menteşeler ucuz hissi verebilir, gıcırdayabilir, oynayabilir ve sağlamlık eksikliği gösterebilir. Kullanılabilir olsalar da orijinal AirPods ile kıyaslandığında fark edilirler. Metal menteşeler belirgin şekilde daha iyi hissettirir.
-Bilmeniz gereken önemli bir nokta: AirReps'te satılan tüm replikalarda metal menteşe vardır. Bazı birimler (ör. Huilian ve HR+) Apple menteşesinin neredeyse kusursuz bir kopyasını kullanır. Şu anda HR+ bazı hizalanma sorunlarına sahip, bu yüzden fiyat farkı haklı görülemeyebilir. TB, HR ve Huilian yapıları arasındaki detaylı farklar için [AirPods Pro 2 version comparison](/tr/version-info/airpods-pro-2) sayfasına bakın.
+Bilmeniz gereken önemli bir nokta: AirReps'in güvenilir satıcılarının sattığı tüm replikalarda metal menteşe vardır. Huilian modelleri Apple menteşesinin neredeyse kusursuz bir kopyasını, TigerBuilder modelleri ise sağlam bir metal menteşe ile daha dayanıklı ve tere karşı daha dirençli beyaz bir kutu kullanır. Üreticiler arasındaki yapı farkları için [AirPods Pro 2 sürüm karşılaştırmasına](/tr/version-info/airpods-pro-2) ve [AirPods Pro 3 sürüm karşılaştırmasına](/tr/version-info/airpods-pro-3) bakın.
 
 ## Yazı
 

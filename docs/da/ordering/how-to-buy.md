@@ -5,7 +5,7 @@ faq:
   - q: Hvilke betalingsmetoder accepterer betroede sælgere?
     a: 'Betroede sælgere accepterer Kreditkort, Alipay, Revolut, Wise og Bitcoin. Alle sælgere har Weidian-butikker, der kan tilgås gennem agenter som ZentBuy. PayPal er nogle gange tilgængelig hos Earhive og HiCity, og ZentBuy-agenten accepterer det også.'
   - q: 'Hvorfor bliver jeg omdirigeret til et krypto-websted, når jeg betaler med Kreditkort?'
-    a: 'Betroede sælgere bruger en sikker krypto-betalingsgateway til at behandle Kreditkortbetalinger. Dit kort køber krypto, hvilket fuldfører ordren. Vil du hellere betale på almindelig vis? Bestil gennem ZentBuy — en agent, der accepterer PayPal og internationale kredit-/debetkort. HiCity tager også imod Visa og Mastercard direkte på en almindelig kortside uden krypto-trin.'
+    a: 'Betroede sælgere bruger en sikker krypto-betalingsgateway til at behandle Kreditkortbetalinger. Dit kort køber krypto, hvilket fuldfører ordren. Vil du hellere betale på almindelig vis? Bestil gennem ZentBuy — en agent, der accepterer PayPal og internationale kredit-/debetkort. Jenny tager også imod Visa, Mastercard, Apple Pay og Google Pay direkte på en almindelig kortside uden krypto-trin.'
   - q: Bemærkning om Alibaba-links og emballage
     a: Apple går hårdt ind mod links til kopivarer på AliExpress og Alibaba. Ordrer via Alibaba leveres altid i neutral emballage (ingen Apple-logoæske). Sælgeres direkte hjemmesider og Weidian-butikker tilbyder flere emballagemuligheder.
 ---
@@ -26,6 +26,13 @@ Bestilling er enkelt: vælg det produkt, du ønsker, og betal. Er du ikke sikker
 ::: tip Behandlingstid for Wise
 Betalinger via Wise kræver manuel gennemgang af sælgeren, hvilket kan tage op til 24 timer, før din ordre behandles.
 :::
+
+## Før du betaler: æske, uden KYC og EU-moms
+
+- **Valg af æske og toldrisiko:** Vælg en æske **uden logo** eller en **dobbelt-/camouflageæske** frem for en ren Apple-æske med logo. Muligheden "med Apple-æske" giver større risiko for, at tolden beslaglægger pakken, og du får måske ikke pengene tilbage, hvis det sker. Når du vælger Apple-æsken på en betroet sælgers hjemmeside, sender de den i en neutral yderæske; ordrer via Alibaba sendes altid i en neutral æske uden logo. Se billeder i [guiden til emballage](/da/introduction/packaging).
+- **Betaling uden KYC:** Direkte kreditkortløsninger beder af og til om ID-tjek (KYC). Vil du undgå KYC, så betal med [Alipay](#paying-with-alipay).
+- **Almindelig PayPal- eller kortbetaling:** Vil du helst ikke bruge sælgernes krypto-kortløsning, så bestil gennem [ZentBuy](/da/ordering/zentbuy), der tager imod PayPal og internationale kredit- og debetkort. Jenny tager også imod Visa, Mastercard, Apple Pay og Google Pay direkte på en almindelig kortside uden krypto-trin.
+- **EU-moms og toldangivelser:** Vores betroede sælgere ordner moms og afgifter på forhånd for europæiske købere, så du ikke skal betale moms, når pakken ankommer til EU. På sælgernes egne hjemmesider som HiCity og Jenny håndteres toldangivelse og camouflageemballage automatisk. Læs den fulde gennemgang i [Told og moms på AirPods-kopier](/da/articles/airpods-replica-customs-and-vat).
 
 <span id="paying-with-alipay"></span>
 
@@ -48,7 +55,7 @@ Betroede sælgere accepterer flere betalingsmetoder, herunder kreditkort, Alipay
 ::: details Hvorfor bliver jeg omdirigeret til en crypto-hjemmeside, når jeg betaler med kreditkort?
 Betroede sælgere bruger en sikker crypto-betalingsgateway til at behandle kreditkortbetalinger. Dit kort bruges til at købe crypto, som derefter bruges til at færdiggøre din ordre sikkert og effektivt.
 
-**HiCity** tager også imod **Visa og Mastercard** direkte: muligheden **Visa / Mastercard** ved betalingen er en almindelig kortside uden krypto-trin.
+**Jenny** tager også imod kort direkte: muligheden **Card, Apple & Google Pay** ved betalingen er en almindelig kortside (Visa, Mastercard, Apple Pay eller Google Pay) uden krypto-trin.
 
 **Bemærk:** Nogle betalingsudbydere kan lejlighedsvis bede om en ID-kontrol (KYC) for at overholde lokale regler, selvom dette ikke altid er påkrævet.
 

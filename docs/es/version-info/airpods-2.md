@@ -8,7 +8,7 @@ description: 'Compara las versiones réplica de AirPods 2 por chip, funciones y 
 Los fabricantes ya no actualizan activamente esta línea de productos, ya que el desarrollo se ha centrado en modelos más recientes. Las réplicas de AirPods 2 siguen siendo excelentes productos y continúan siendo opciones populares. Si buscas las funciones y mejoras más recientes, considera echar un vistazo a [AirPods 3](/es/version-info/airpods-3) o [AirPods 4](/es/version-info/airpods-4).
 :::
 
-**Veredicto rápido:** el **V3E (Airoha 1562E)** es la única réplica de AirPods Gen 2 que se sigue fabricando activamente: ofrece conectividad con dos dispositivos, personalización del ecualizador con [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/es/useful-apps#tigerbuilder), una autonomía fiable de 5–6 horas y una sólida compatibilidad con iOS 27, todo a un precio económico imbatible. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) ahora ofrece compilaciones de **Beta experimental de Apple iCloud Connect (`MagicPairing`) + sonidos de AirPods de 48 kHz y nombre** (corrección del nombre predeterminado `"AirPods"`), junto con actualizaciones OTA oficiales de FlyCC en 1 clic (sin necesidad de Android), para los Classic Gen 2 V3E (`S235`). Consulta los [enlaces de compra de AirPods 2](/es/links/airpods-2).
+**Veredicto rápido:** el **V3E (Airoha 1562E)** es la única réplica de AirPods Gen 2 que se sigue fabricando activamente: ofrece conectividad con dos dispositivos, personalización del ecualizador con [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/es/useful-apps#tigerbuilder), una autonomía fiable de 5–6 horas y una sólida compatibilidad con iOS 27, todo a un precio económico imbatible. **[AirReps Studio](https://studio.airpodsreplicas.com)** ahora ofrece compilaciones de **Beta experimental de Apple iCloud Connect (`MagicPairing`) + sonidos de AirPods de 48 kHz y nombre** (corrección del nombre predeterminado `"AirPods"`), junto con actualizaciones OTA oficiales de FlyCC en 1 clic (sin necesidad de Android), para los Classic Gen 2 V3E (`S235`). Consulta los [enlaces de compra de AirPods 2](/es/links/airpods-2).
 
 <span class="pick-buy">Compra el V3E en [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -16,7 +16,7 @@ Los fabricantes ya no actualizan activamente esta línea de productos, ya que el
 Todos los modelos Gen 2 cuentan con el ajuste clásico de auriculares originales de tallo largo, controles táctiles (doble toque para reproducir, pausar o saltar), detección óptica en el oído, carga Lightning y compatibilidad con iOS 27, incluida la ventana emergente en la página «Acerca de». Ten en cuenta que los auriculares Gen 2 no cuentan con ANC ni audio espacial.
 :::
 
-Precios de los vendedores a 26 de noviembre de 2026; consulta los [enlaces de compra](/es/links/airpods-2) para ver los precios actuales. Haz clic en el nombre de una versión para leer las reseñas de la comunidad.
+Precios de los vendedores a 29 de diciembre de 2026; consulta los [enlaces de compra](/es/links/airpods-2) para ver los precios actuales. Haz clic en el nombre de una versión para leer las reseñas de la comunidad.
 
 <div class="compare-table">
 

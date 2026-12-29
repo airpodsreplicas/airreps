@@ -13,7 +13,7 @@ faq:
   - q: Mit kort virker ikke. Hvad skal jeg gøre?
     a: 'Kontakt sælgeren for at spørge om alternative betalingsmetoder. Nogle metoder, såsom Wise, tilbyder ikke køberbeskyttelse. Du kan også prøve et andet kort eller købe hos en anden sælger.'
   - q: 'Hvorfor bliver jeg omdirigeret til et kryptowebsted, når jeg betaler med kreditkort?'
-    a: 'Pålidelige sælgere bruger en sikker betalingsgateway til kryptovaluta til at behandle kreditkortbetalinger. Dit kort bruges til at købe kryptovaluta, som gennemfører bestillingen. Foretrækker du almindelig betaling? Bestil gennem ZentBuy, en agent, der accepterer PayPal samt internationale kredit- og debetkort. HiCity tager også imod Visa og Mastercard direkte på en almindelig kortside uden krypto-trin.'
+    a: 'Pålidelige sælgere bruger en sikker betalingsgateway til kryptovaluta til at behandle kreditkortbetalinger. Dit kort bruges til at købe kryptovaluta, som gennemfører bestillingen. Foretrækker du almindelig betaling? Bestil gennem ZentBuy, en agent, der accepterer PayPal samt internationale kredit- og debetkort. Jenny tager også imod Visa, Mastercard, Apple Pay og Google Pay direkte på en almindelig kortside uden krypto-trin.'
 ---
 # Hvor kan man købe AirPods-kopier
 
@@ -40,6 +40,7 @@ Priserne varierer efter model og version og svinger over tid, men som en grov ve
 | AirPods 2 | ~$26 |
 | AirPods 3 | Ikke aktuelt udbudt af betroede sælgere |
 | AirPods 4 | ~$29–53 |
+| AirPods 5 | ~$42–43 |
 | AirPods Pro 2 | ~$22–58 (V5.2+ $49–58) |
 | AirPods Pro 3 | ~$27–68 |
 | AirPods Max | ~$85–127 |
@@ -67,7 +68,7 @@ Alle betroede sælgere accepterer flere betalingsmetoder for din bekvemmelighed:
 | [**Wise**](https://airreps.link/wise) | ✅ | ✅ | ✅ |
 | [**Cash App (Lightning)**](https://cash.app/bitcoin) | ✅ | ✅ | ✅ |
 | **Bitcoin / krypto** | ✅ | ✅ | ✅ |
-| **Bankoverførsel** | ✅ | ❌ | ⚠️ Kun UK |
+| **Bankoverførsel** | ✅ | ❌ | ✅ |
 | **Weidian (via agent)** | ✅ | ✅ | ✅ |
 | **Trustly** | ❌ | ✅ | ❌ |
 | **Swish** | ❌ | ✅ | ❌ |
@@ -77,13 +78,13 @@ Alle betroede sælgere accepterer flere betalingsmetoder for din bekvemmelighed:
 | **Bancontact** | ❌ | ✅ | ❌ |
 | **EPS** | ❌ | ✅ | ❌ |
 
-Hver sælgers tilgængelige betalingsløsninger blev senest kontrolleret den 26. november 2026. Sælgerens betalingsside er den autoritative kilde, og den aktuelle tilgængelighed kan variere efter land eller ordre. Revolut vises for faktureringsadresser i EU/EØS og UK, og Jennys mulighed for bankoverførsel gælder kun UK.
+Hver sælgers tilgængelige betalingsløsninger blev senest kontrolleret den 29. december 2026. Sælgerens betalingsside er den autoritative kilde, og den aktuelle tilgængelighed kan variere efter land eller ordre. Revolut vises for UK og de fleste EU/EØS-lande.
 
-Siden 14. december 2026 tager HiCity også imod Visa og Mastercard direkte: muligheden **Visa / Mastercard** er en almindelig kortside uden krypto-trin. Kortbetalinger hos Earhive og Jenny går gennem en kryptobetalingsløsning ([hvorfor](#credit-card)).
+Jenny tager også imod kort direkte: muligheden **Card, Apple & Google Pay** er en almindelig kortside (Visa, Mastercard, Apple Pay eller Google Pay) uden krypto-trin. Kortbetalinger hos Earhive og HiCity går gennem en kryptobetalingsløsning ([hvorfor](#credit-card)), og det samme gør Jennys separate mulighed **Credit or Debit Card**.
 
 HiCitys Alipay-betalinger går direkte til sælgeren og bekræftes manuelt, så din ordre sættes på hold, indtil sælgeren har kontrolleret betalingen. Earhives og Jennys Alipay-betalinger bekræftes automatisk.
 
-HiCitys OnlyPay-metoder afhænger af faktureringslandet: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX og Boleto (BR). Disse landemuligheder stammer fra HiCitys betalingsside og blev senest kontrolleret mod gennemførte betalinger den 29. oktober 2026. OnlyPay bekræfter den endelige tilgængelighed for hver ordre. Købere i UK kan se Trustly på betalingssiden, men betalinger fra UK går ikke igennem, så vælg en anden metode dér. OnlyPay tilbyder ikke nogen mulighed i USA, Canada, Australien eller Frankrig.
+HiCitys OnlyPay-metoder afhænger af faktureringslandet: Trustly (AT, DK, EE, FI, DE, LV, LT, NL, NO, ES, SE); Swish (SE); PayU (CZ, PL); Bancontact (BE); EPS (AT); PIX og Boleto (BR). Disse landemuligheder stammer fra HiCitys betalingsside og blev senest kontrolleret mod gennemførte betalinger den 29. oktober 2026. OnlyPay bekræfter den endelige tilgængelighed for hver ordre. OnlyPay tilbyder ikke nogen mulighed i USA, Canada, UK, Australien eller Frankrig.
 
 ::: tip Problemer med betalingen?
 Hvis du har problemer med at betale eller gennemføre købet på sælgernes hjemmesider, anbefaler vi [ZentBuy](https://airreps.link/zentbuy). Tjenesten understøtter almindelige betalingsmetoder som PayPal og internationale kredit-/debetkort, lægger ikke noget tillæg på varernes priser og inkluderer gratis QC-billeder. Hver sælgers Weidian-link har en ZentBuy-knap, der fører dig til sælgerens opslag på ZentBuy. Se vores [ZentBuy-guide](/da/ordering/zentbuy).
@@ -126,7 +127,7 @@ Hvis dit kort ikke virker, bør du kontakte sælgeren og spørge, om vedkommende
 ::: details Hvorfor bliver jeg omdirigeret til en kryptohjemmeside, når jeg betaler med kreditkort?
 Betroede sælgere bruger en sikker kryptobetalingsløsning til at behandle kreditkortbetalinger. Dit kort bruges til at købe krypto, som derefter bruges til at gennemføre din ordre sikkert og effektivt.
 
-**HiCity** tager også imod **Visa og Mastercard** direkte: muligheden **Visa / Mastercard** ved betalingen er en almindelig kortside uden krypto-trin.
+**Jenny** tager også imod kort direkte: muligheden **Card, Apple & Google Pay** ved betalingen er en almindelig kortside (Visa, Mastercard, Apple Pay eller Google Pay) uden krypto-trin.
 
 **Bemærk: Nogle betalingsformidlere kan lejlighedsvis bede om ID-verifikation (KYC) for at overholde lokale regler, men det er ikke altid nødvendigt.**
 

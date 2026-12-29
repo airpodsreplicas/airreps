@@ -17,7 +17,7 @@ AirPods Pro 3 replikaları, en yeni özellikleri farklı fiyat seçenekleriyle s
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (TB)</span><br>En iyi ANC / En yeni TB</td>
+    <td><span class="version-badge">V7 (TB)</span><br>Genel olarak en iyisi (#1 tercih)</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">
@@ -39,7 +39,7 @@ AirPods Pro 3 replikaları, en yeni özellikleri farklı fiyat seçenekleriyle s
     </td>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (Huilian)</span><br>En iyi seçim</td>
+    <td><span class="version-badge">V7 (Huilian)</span><br>Yazılım yüklemeden iCloud alternatifi</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">

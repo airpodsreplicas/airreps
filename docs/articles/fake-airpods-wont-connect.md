@@ -65,7 +65,7 @@ Important caveat: **very low-tier clones use a Jieli chipset and won't connect t
 A few behaviors are chipset- and version-specific rather than general faults:
 
 - **iCloud verification failures.** Some replicas can't fully support iCloud, which can block macOS pairing. The fix is to forget the buds on all iCloud devices, forget them on macOS, hold the back button for 15 seconds until the light flashes amber then white, and re-pair. This bug isn't present on the Huilian chipset — see the [iCloud compatibility fix](/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Automatic device switching.** Apple's iCloud Connect switching works exclusively on the five Huilian models (Pro 3 V7 Huilian & V6 Huilian, Pro 2 V5.4 Huilian & V5.3 Huilian, and AirPods 4 V2 Huilian). Everything else connects via standard Bluetooth multipoint, where you switch manually. Expecting iCloud switching from a non-Huilian unit isn't a fault — it's a missing feature.
+- **Automatic device switching.** Apple's iCloud Connect switching works out of the box on the five Huilian models (Pro 3 V7 Huilian & V6 Huilian, Pro 2 V5.4 Huilian & V5.3 Huilian, and AirPods 4 V2 Huilian), and on the Pro 3 V7 TB and Pro 2 V5.3 TB after you flash the `ULTRA` firmware in [AirReps Studio](https://studio.airpodsreplicas.com). Everything else connects via standard Bluetooth multipoint, where you switch manually. If your version isn't one of these, missing iCloud switching isn't a fault — it's a missing feature.
 
 ## 7. macOS-specific issues
 

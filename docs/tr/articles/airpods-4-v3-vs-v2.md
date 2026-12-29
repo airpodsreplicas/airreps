@@ -26,7 +26,7 @@ AirPods 4 replikaları, AirPods Pro klonlarına açık kulaklı bir alternatif s
 | **Kutu hoparlörü ve USB-C** | ✅ | ✅ | ✅ |
 | **Eşlikçi uygulama (EQ ve OTA)** | [FlyCC](/tr/useful-apps#tigerbuilder) (Android ve iOS) | StarFun (Android ve iOS) | FlyCC (Android ve iOS) |
 
-Fiyatlar, Kasım 2026 itibarıyla güvenilir satıcıların listelemelerini yansıtır. Güncel fiyatlar için [AirPods 4 satın alma bağlantılarına](/tr/links/airpods#airpods-4), tüm teknik özellikler için [AirPods 4 sürüm bilgilerine](/tr/version-info/airpods#airpods-4) göz atın.
+Fiyatlar, Aralık 2026 itibarıyla güvenilir satıcıların listelemelerini yansıtır. Güncel fiyatlar için [AirPods 4 satın alma bağlantılarına](/tr/links/airpods#airpods-4), tüm teknik özellikler için [AirPods 4 sürüm bilgilerine](/tr/version-info/airpods#airpods-4) göz atın.
 
 ## Üç AirPods 4 sürümünün ortak özellikleri
 
@@ -62,11 +62,11 @@ Amiral gemisi **Airoha 1571AM** yonga setiyle çalışan **V3 TB**, piyasadaki e
 - En iyi açık kulaklı ANC'yi, baş takibini, konuşma farkındalığını ve Apple dışı cihazlarda 3 cihazlı çoklu bağlantıyı istiyorsanız **V3 TB'yi ($52–53)** alın.
 - iPhone ve Mac veya iPad kullanıyor, V3 TB'den $10–13 daha ucuza iCloud Connect ile StarFun EQ istiyorsanız **V2 Huilian'ı ($39–42)** alın.
 - Güvenilir, yaklaşık $30'lık bir açık kulaklı çift istiyor ve güçlü ANC ya da baş takibini önemsemiyorsanız **V2 TB'yi ($29–30)** alın.
-- **Çok daha güçlü ANC mi istiyorsunuz?** Silikon uçlu kulak içi modellere geçin: **AirPods Pro 3 V7 TB** ($67–68) genel olarak en iyi ANC replikasıdır; yalnızca Jenny'de bulunan **AirPods Pro 3 SE** ($48) ise AirPods 4 V3 TB'den daha ucuzdur ve $50'nin altında güçlü kulak içi ANC sunar. [En iyi AirPods replikalarına (2026)](/tr/articles/best-airpods-replicas) göz atın.
+- **Çok daha güçlü ANC mi istiyorsunuz?** Silikon uçlu kulak içi modellere geçin: **AirPods Pro 3 V7 TB** ($67–68) genel olarak en iyi ANC replikasıdır; yalnızca Jenny'de bulunan **AirPods Pro 3 SE** ($48) ise AirPods 4 V3 TB'den daha ucuzdur ve $50'ın altında güçlü kulak içi ANC sunar. [En iyi AirPods replikalarına (2026)](/tr/articles/best-airpods-replicas) göz atın.
 
 ## İlgili okumalar
 
-- Her fiyat aralığında açık kulaklı ve kulak içi modelleri mi karşılaştırıyorsunuz? [En iyi AirPods replikalarını (2026)](/tr/articles/best-airpods-replicas) ve [50 doların altındaki en iyi AirPods replikalarını](/tr/articles/best-airpods-replicas-under-50) okuyun.
+- Her fiyat aralığında açık kulaklı ve kulak içi modelleri mi karşılaştırıyorsunuz? [En iyi AirPods replikalarını (2026)](/tr/articles/best-airpods-replicas) ve [$50'ın altındaki en iyi AirPods replikalarını](/tr/articles/best-airpods-replicas-under-50) okuyun.
 - Kulaklıklarınızı yapılandırmak mı istiyorsunuz? [FlyCC APK Rehberini](/tr/articles/flycc-app-guide) (V3 TB / V2 TB) veya [StarFun APK Rehberini](/tr/articles/starfun-app-guide) (V2 Huilian) okuyun.
 - Size özel bir öneri mi istiyorsunuz? [AirReps testini](/tr/quiz) çözün.
 - Satın almaya hazır mısınız? [AirPods 4 satın alma bağlantılarına](/tr/links/airpods#airpods-4) ve [Güvenli bir şekilde nasıl satın alınır?](/tr/ordering/how-to-buy) sayfasına göz atın.

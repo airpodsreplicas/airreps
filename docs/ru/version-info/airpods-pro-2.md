@@ -10,13 +10,13 @@ description: 'Сравните версии реплик AirPods Pro 2 по чи
 
 <div class="pick-cards">
 
-- <span class="pick-label">Лучший в целом</span> **V5.3 TB** · $55–57<br>Самое эффективное шумоподавление в линейке Pro 2, отслеживание движений головы, мультиподключение к 3 устройствам и настоящий Apple iCloud Connect (через AirReps Studio `ULTRA v1.5.0`). [Подробнее о V5.3](#v5-3-version-differences)<span class="pick-buy">Купить в [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
+- <span class="pick-label">Лучший в целом</span> **V5.3 TB** · $55–57<br>Самое эффективное шумоподавление в линейке Pro 2, отслеживание движений головы, мультиподключение к 3 устройствам и настоящий Apple iCloud Connect (через AirReps Studio `ULTRA`). [Подробнее о V5.3](#v5-3-version-differences)<span class="pick-buy">Купить в [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span>
 - <span class="pick-label">iCloud из коробки</span> **V5.4 Huilian** · $58<br>iCloud Connect прямо из коробки без перепрошивки, адаптивный звук и шумоподавление, близкое к розничным моделям, а также отличные характеристики в целом. [Подробнее о V5.4](#v5-4-version-differences)<span class="pick-buy">Купить в [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span>
 - <span class="pick-label">Самая низкая цена</span> **V5.2 TB** · $49–52<br>Эффективное шумоподавление и отслеживание движений головы по более низкой цене; одновременно можно подключить только одно устройство. [Подробнее о V5.2](#v5-2-version-differences)<span class="pick-buy">Купить в [Earhive](https://airreps.link/eprov52tb) [HiCity](https://airreps.link/hcprov52tb) [Jenny](https://airreps.link/jprov52tb)</span>
 
 </div>
 
-Цены указаны по состоянию на 26 ноября 2026 года; актуальные цены смотрите по [ссылкам для покупки](/ru/links/airpods-pro-2). Нажмите на название версии в таблице, чтобы прочитать отзывы сообщества.
+Цены указаны по состоянию на 29 декабря 2026 года; актуальные цены смотрите по [ссылкам для покупки](/ru/links/airpods-pro-2). Нажмите на название версии в таблице, чтобы прочитать отзывы сообщества.
 
 <div class="compare-table">
 
@@ -29,19 +29,19 @@ description: 'Сравните версии реплик AirPods Pro 2 по чи
 | **Адаптивный звук** | ✅ | ✅ | ✅ | ✅ | ❌ |
 | **Распознавание разговора** | ✅ | ✅ | ✅ | ✅ | Версия Huilian² |
 | **Жесты головой (кивок / поворот)** | ✅ | ❌ | Заявлены¹ | ❌ | ❌ |
-| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Требуется установка ULTRA v1.5.0 (V310.1.705.59.ULTRA.v1.5.0) через AirReps Studio для настоящего Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Открыть AirReps Studio" /> | ✅ | Beta <InfoTip text="Экспериментальная бета-версия Apple iCloud Connect (Xtensa MagicPairing) доступна через AirReps Studio v1.8.0." href="https://studio.airpodsreplicas.com" linkLabel="Открыть AirReps Studio" /> | ❌ |
-| **Переключение между устройствами** | Подключение iCloud | 3 устройства + iCloud³ | Подключение iCloud | 1 устройство | 1 устройство |
+| **iCloud Connect** | ✅ | ✅³ <InfoTip text="Требуется установка ULTRA (V310.1.705.59.ULTRA) через AirReps Studio для настоящего Apple MagicPairing iCloud Connect." href="https://studio.airpodsreplicas.com" linkLabel="Открыть AirReps Studio" /> | ✅ | Beta <InfoTip text="Экспериментальная бета-версия Apple iCloud Connect (Xtensa MagicPairing) доступна через AirReps Studio." href="https://studio.airpodsreplicas.com" linkLabel="Открыть AirReps Studio" /> | ❌ |
+| **Переключение между устройствами** | iCloud Connect | 3 устройства + iCloud³ | iCloud Connect | 1 устройство | 1 устройство |
 | **Приложение для эквалайзера и настроек** | [AirReps Studio](https://studio.airpodsreplicas.com) / [StarFun](/ru/useful-apps#huilian) | [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/ru/useful-apps#tigerbuilder) | [AirReps Studio](https://studio.airpodsreplicas.com) / StarFun | [AirReps Studio](https://studio.airpodsreplicas.com) / FlyCC | [AirReps Studio](https://studio.airpodsreplicas.com) / зависит от чипа |
 
 </div>
 
 <div class="compare-notes">
 
-¹ V5.3 Huilian — отдельная версия, отличающаяся от TB и HR. В [описании товара Jenny](https://jenny.airreps.info/product/v5-3-huilian/) указаны чипсет Huilian 277 Pro Max, отслеживание движений головы, адаптивный звук, распознавание разговора и подключение к iCloud; заявленные функции управления жестами могут зависеть от прошивки. Описание проверено 22 сентября 2026 года.
+¹ V5.3 Huilian — отдельная версия, отличающаяся от TB и HR. В [описании товара Jenny](https://jenny.airreps.info/product/v5-3-huilian/) указаны чипсет Huilian 277 Pro Max, отслеживание движений головы, адаптивный звук, распознавание разговора и iCloud Connect; заявленные функции управления жестами могут зависеть от прошивки. Описание проверено 22 сентября 2026 года.
 
 ² Эта функция есть только у версии V5.3 Lite на Huilian.
 
-³ Настоящий Apple **iCloud Connect** (`MagicPairing`) работает на V5.3 TB после прошивки **`V310.1.705.59.ULTRA.v1.5.0`** через **[AirReps Studio](https://studio.airpodsreplicas.com)** (модели Huilian поддерживают iCloud Connect из коробки без перепрошивки).
+³ Настоящий Apple **iCloud Connect** (`MagicPairing`) работает на V5.3 TB после прошивки **`V310.1.705.59.ULTRA`** через **[AirReps Studio](https://studio.airpodsreplicas.com)** (модели Huilian поддерживают iCloud Connect из коробки без перепрошивки).
 
 V5.3 и V5.2 также выпускаются в версии HR; подробности приведены ниже. В настоящее время проверенные продавцы предлагают версии TB.
 
@@ -84,7 +84,7 @@ V5.3 и V5.2 также выпускаются в версии HR; подроб�
 
 ## Отличия версии V5.3: {#v5-3-version-differences}
 
-**TB** — Наушники TB известны белым, более прочным кейсом, который лучше защищён от пота, чем модель HR. В них также установлен гироскоп ST, как в V4.7 и розничных версиях, который обеспечивает отличное пространственное аудио. Время работы модели TB составляет 8 часов без шумоподавления и 6 часов с включённым шумоподавлением. Настройка звука подчёркивает басы. У TB самое эффективное шумоподавление среди версий 5.3 (в среднем 34,5 дБ, пик 41 дБ), а с **[AirReps Studio](https://studio.airpodsreplicas.com) `v1.5.0`** (`V310.1.705.59.ULTRA.v1.5.0`) модель теперь также поддерживает настоящий Apple **iCloud Connect** (`MagicPairing`) наряду с мультиподключением к 3 устройствам и звуками AirPods Pro 48 кГц с плавным окончанием.
+**TB** — Наушники TB известны белым, более прочным кейсом, который лучше защищён от пота, чем модель HR. В них также установлен гироскоп ST, как в V4.7 и розничных версиях, который обеспечивает отличное пространственное аудио. Время работы модели TB составляет 8 часов без шумоподавления и 6 часов с включённым шумоподавлением. Настройка звука подчёркивает басы. У TB самое эффективное шумоподавление среди версий 5.3 (в среднем 34,5 дБ, пик 41 дБ), а с **[AirReps Studio](https://studio.airpodsreplicas.com)** (`V310.1.705.59.ULTRA`) модель теперь также поддерживает настоящий Apple **iCloud Connect** (`MagicPairing`) наряду с мультиподключением к 3 устройствам и звуками AirPods Pro 48 кГц с плавным окончанием.
 
 **HR** — У наушников HR желтоватый, более мягкий кейс, который хуже защищён от пота, чем модель TB. Время работы модели HR составляет 7,5 часа без шумоподавления и 5,5 часа с включённым шумоподавлением. Звук настроен сбалансированно, с лёгким акцентом на басы. У HR также лучший режим прозрачности. Шумоподавление уступает TB из-за более старого чипсета 1562AE (34,4 дБ, пик 39 дБ).
 
@@ -96,7 +96,7 @@ V5.3 и V5.2 также выпускаются в версии HR; подроб�
 
 ## Отличия версии V5.2: {#v5-2-version-differences}
 
-**TB** — Наушники TB известны белым, более прочным кейсом, который лучше защищён от пота, чем модель HR. В них также установлен гироскоп ST, как в V4.7 и розничных версиях, который обеспечивает отличное пространственное аудио. Время работы модели TB составляет 8 часов без шумоподавления и 6 часов с включённым шумоподавлением. Настройка звука подчёркивает басы. Шумоподавление у TB заметно эффективнее, чем у Huilian (в среднем 33,6 дБ, пик 39 дБ). **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) теперь предлагает сборки **экспериментальной бета-версии Apple iCloud Connect (`MagicPairing`) + звуки AirPods 48 кГц и имя** (исправление имени по умолчанию `"AirPods Pro"`), наряду с официальными OTA-обновлениями FlyCC в 1 клик (Android не требуется), для Pro 2 V5.2 TB (`S505`).
+**TB** — Наушники TB известны белым, более прочным кейсом, который лучше защищён от пота, чем модель HR. В них также установлен гироскоп ST, как в V4.7 и розничных версиях, который обеспечивает отличное пространственное аудио. Время работы модели TB составляет 8 часов без шумоподавления и 6 часов с включённым шумоподавлением. Настройка звука подчёркивает басы. Шумоподавление у TB заметно эффективнее, чем у Huilian (в среднем 33,6 дБ, пик 39 дБ). **[AirReps Studio](https://studio.airpodsreplicas.com)** теперь предлагает сборки **экспериментальной бета-версии Apple iCloud Connect (`MagicPairing`) + звуки AirPods 48 кГц и имя** (исправление имени по умолчанию `"AirPods Pro"`), наряду с официальными OTA-обновлениями FlyCC в 1 клик (Android не требуется), для Pro 2 V5.2 TB (`S505`).
 
 **HR** — У наушников HR желтоватый, более мягкий кейс, который хуже защищён от пота, чем модель TB. Время работы модели HR составляет 7 часов без шумоподавления и 5 часов с включённым шумоподавлением. Настройка звука подчёркивает басы. У HR также лучший режим прозрачности и самое эффективное шумоподавление (в среднем 34,2 дБ, пик 39 дБ), хотя в большинстве ситуаций оно сопоставимо с TB.
 

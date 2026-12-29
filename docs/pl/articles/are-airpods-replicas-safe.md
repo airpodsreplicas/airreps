@@ -18,7 +18,7 @@ Większość osób, które czują się oszukane przez repliki, nie ucierpiała z
 
 Są trzy częste scenariusze:
 
-- **Płacenie ceny jak za oryginał za podróbkę.** Jeśli nieznajomy oferuje „fabrycznie nowe, zapieczętowane AirPods Pro” za 60 USD, dzieje się jedna z dwóch rzeczy i żadna nie jest dobra. Sprawdź aktualne ceny replik i porównaj je z prawdziwą ofertą — różnica powinna powiedzieć ci wszystko. Nasz [poradnik rozpoznawania podróbek](/pl/articles/how-to-spot-fake-airpods) omawia sprawdzanie, czy cena ma sens, i pozostałe kwestie.
+- **Płacenie ceny jak za oryginał za podróbkę.** Jeśli nieznajomy oferuje „fabrycznie nowe, zapieczętowane AirPods Pro” za $60, dzieje się jedna z dwóch rzeczy i żadna nie jest dobra. Sprawdź aktualne ceny replik i porównaj je z prawdziwą ofertą — różnica powinna powiedzieć ci wszystko. Nasz [poradnik rozpoznawania podróbek](/pl/articles/how-to-spot-fake-airpods) omawia sprawdzanie, czy cena ma sens, i pozostałe kwestie.
 - **Paczka zatrzymana przez urząd celny.** Pudełko z logo Apple to powód, dla którego urząd celny może je otworzyć. Zamówienie „pudełka Apple” rzeczywiście zwiększa ryzyko zatrzymania, grzywny lub zniszczenia paczki, dlatego zaufani sprzedawcy wkładają pudełka Apple do zwykłego, maskującego pudełka. Neutralne opakowanie jest bezpieczniejszym rozwiązaniem, a przez Alibaba to jedyna dostępna opcja.
 - **Brak możliwości dochodzenia swoich praw, gdy coś pójdzie nie tak.** Niektóre metody płatności, takie jak Wise i przelew bankowy, nie zapewniają ochrony kupującego. Gdy wszystko działa, nie ma problemu; gorzej, gdy coś pójdzie nie tak. Zamawianie u [zaufanego sprzedawcy](/pl/introduction/sellers) i sprawdzanie zdjęć QC przed wysyłką pozwala ograniczyć to ryzyko.
 

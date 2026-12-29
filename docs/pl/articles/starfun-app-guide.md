@@ -7,7 +7,7 @@ order: 20
 # Przewodnik po StarFun APK: korektor i oprogramowanie sprzętowe do replik AirPods z układami Huilian
 
 ::: tip Wypróbuj AirReps Studio — bez instalacji w przeglądarce
-Konfiguruj repliki **Huilian** bezpośrednio w **Chrome lub Edge** na komputerze dzięki **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.1.0`) — pełna zgodność ze StarFun przez uzgadnianie LFSR, w tym 10-pasmowy EQ na żywo + **zapis/odczyt SLEQ v2 w pamięci flash** (trwały po restarcie), wspomaganie słuchu 3×3 + oddzielne suwaki L/P, Spersonalizowana głośność, Redukcja głośnych dźwięków, kontekstowe mapowanie trzonków, pierścienie ładowania na żywo, Sound Check Lab i **eksperymentalne wgrywanie OTA `.up` dla Huilian** (oraz pełna zgodność z TigerBuilder i HR) bez instalowania aplikacji. **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
+Konfiguruj repliki **Huilian** bezpośrednio w **Chrome lub Edge** na komputerze dzięki **[AirReps Studio](https://studio.airpodsreplicas.com)** — pełna zgodność ze StarFun przez uzgadnianie LFSR, w tym 10-pasmowy EQ na żywo + **zapis/odczyt SLEQ v2 w pamięci flash** (trwały po restarcie), wspomaganie słuchu 3×3 + oddzielne suwaki L/P, Spersonalizowana głośność, Redukcja głośnych dźwięków, kontekstowe mapowanie trzonków, pierścienie ładowania na żywo, Sound Check Lab i **eksperymentalne wgrywanie OTA `.up` dla Huilian** (oraz pełna zgodność z TigerBuilder i HR) bez instalowania aplikacji. **[Otwórz AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 StarFun to aplikacja towarzysząca do replik AirPods z układami **Huilian** (247, 277, 377 i 377H3). W przypadku modeli Huilian robi to, co [FlyCC](/pl/articles/flycc-app-guide) robi dla modeli Airoha i TigerBuilder: służy do regulacji korektora i aktualizacji oprogramowania sprzętowego. Jeśli masz replikę Huilian, taką jak AirPods Pro 3 V7 Huilian lub Pro 2 V5.4, zainstaluj StarFun.
@@ -18,7 +18,7 @@ StarFun to aplikacja towarzysząca do replik AirPods z układami **Huilian** (24
 
 Poniżej znajdują się wersje, dla których tabele wersji w przewodniku wskazują StarFun jako aplikację do korektora i ustawień:
 
-| Model | Wersja | Układ | Połączenie iCloud |
+| Model | Wersja | Układ | iCloud Connect |
 | :--- | :--- | :--- | :--- |
 | AirPods Pro 3 | V7 Huilian | Huilian 377H3 | ✅ |
 | AirPods Pro 3 | V6 Huilian | Huilian 247 | ✅ |
@@ -28,7 +28,7 @@ Poniżej znajdują się wersje, dla których tabele wersji w przewodniku wskazuj
 
 Tabela AirPods 3 również wskazuje StarFun dla wersji V1.2 (Huilian A10), ale zaufani sprzedawcy nie mają obecnie w ofercie żadnych AirPods 3.
 
-Te pięć modeli obsługuje też funkcję Połączenie iCloud. Jest ona dostępna wyłącznie w replikach z układami Huilian, więc jeśli kupiono je z myślą o przełączaniu między urządzeniami Apple, StarFun będzie odpowiednią aplikacją. Porównaj wersje na stronach z wersjami [Pro](/pl/version-info/pro) i [AirPods](/pl/version-info/airpods).
+Te pięć modeli to także modele z iCloud Connect od razu po wyjęciu z pudełka, więc jeśli kupujesz słuchawki z myślą o przełączaniu między urządzeniami Apple, StarFun będzie odpowiednią aplikacją. W przypadku TigerBuilder modele Pro 3 V7 TB i Pro 2 V5.3 TB zyskują iCloud Connect dzięki firmware `ULTRA` w [AirReps Studio](https://studio.airpodsreplicas.com). Porównaj wersje na stronach z wersjami [Pro](/pl/version-info/pro) i [AirPods](/pl/version-info/airpods).
 
 ## Pobierz StarFun na Androida lub iOS
 

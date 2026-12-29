@@ -64,7 +64,7 @@ Vigtigt forbehold: **Kloner i den helt billige ende bruger et Jieli-chipset og k
 Enkelte funktioner afhænger af chipset og version og er ikke generelle fejl:
 
 - **Fejl ved iCloud-verifikation.** Nogle replikaer understøtter ikke iCloud fuldt ud, hvilket kan forhindre parring med macOS. Løsningen er at glemme øretelefonerne på alle iCloud-enheder, glemme dem på macOS, holde knappen på bagsiden nede i 15 sekunder, indtil lyset blinker ravgult og derefter hvidt, og parre igen. Denne fejl findes ikke på Huilian-chipsættet — se [løsningen på iCloud-kompatibilitet](/da/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Automatisk skift mellem enheder.** Apples iCloud Connect-skift fungerer kun på de fem Huilian-modeller (Pro 3 V7 Huilian og V6 Huilian, Pro 2 V5.4 Huilian og V5.3 Huilian samt AirPods 4 V2 Huilian). Alle andre opretter forbindelse via standard-Bluetooth-multipunkt, hvor du skifter manuelt. Det er ikke en fejl, hvis du forventer iCloud-skift fra en enhed, der ikke er Huilian — funktionen mangler bare.
+- **Automatisk skift mellem enheder.** Apples iCloud Connect-skift virker direkte ud af æsken på de fem Huilian-modeller (Pro 3 V7 Huilian og V6 Huilian, Pro 2 V5.4 Huilian og V5.3 Huilian samt AirPods 4 V2 Huilian) og på Pro 3 V7 TB og Pro 2 V5.3 TB, når du har flashet `ULTRA`-firmwaren i [AirReps Studio](https://studio.airpodsreplicas.com). Alle andre opretter forbindelse via almindelig Bluetooth-multipoint, hvor du skifter manuelt. Er din version ikke en af disse, er manglende iCloud-skift ikke en fejl — funktionen er der bare ikke.
 
 ## 7. Problemer, der er specifikke for macOS
 

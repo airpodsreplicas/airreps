@@ -26,7 +26,7 @@ Genuine AirPods start around $150 and the Pro models sit well above that. Replic
 
 - **Find My network.** The one feature no replica has, at any price. If tracking lost earbuds through Apple's network matters to you, that's a genuine AirPods purchase — see [Do Fake AirPods Work With Find My?](/articles/do-fake-airpods-work-with-find-my).
 - **Perfect Spatial Audio.** The current Pro 2 flagship is missing *perfect* Spatial Audio specifically — it works, just not identically to retail.
-- **Full ecosystem switching.** Only Huilian-based models do multi-device switching via iCloud Connect, and only between Apple devices. The AirPods Max replica also gives up multi-device connect and some ANC/transparency polish compared to retail.
+- **Full ecosystem switching.** Switching between Apple devices via iCloud Connect works out of the box on Huilian-based models only; the Pro 3 V7 TB and Pro 2 V5.3 TB need the `ULTRA` firmware from [AirReps Studio](https://studio.airpodsreplicas.com) first. AirPods Max replicas don't have it, connect to one device (V3P) or two (V3 TB), and give up some ANC/transparency polish compared to retail.
 - **Apple warranty and firmware.** Replicas don't get Apple firmware updates or service. Updates come from community [apps](/useful-apps); support comes from the seller and the community.
 
 ## The catch nobody mentions: version quality

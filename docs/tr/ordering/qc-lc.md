@@ -46,6 +46,6 @@ Bu bölüm eskiden daha ayrıntılıydı, ancak replikalar çok daha gelişmiş 
 |                    | UAE                    | ESMA (Emirates Authority for Standardization and Metrology) |
 | **Latin America**  | Brazil                 | Anatel (National Telecommunications Agency)                 |
 |                    | Mexico                 | IFT (Instituto Federal de Telecomunicaciones)               |
-| **Russia and CIS** | Russia, CIS countries  | EAC (Eurasian Conformity)                                   |
+| **Rusya ve BDT** | Rusya, BDT ülkeleri  | EAC (Eurasian Conformity)                                   |
 
 Daha fazla yardım ve topluluk tavsiyesi için [AirReps Discord](https://airreps.link/discord) sunucusuna katılabilirsiniz.

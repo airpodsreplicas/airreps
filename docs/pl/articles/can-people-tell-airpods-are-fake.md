@@ -1,7 +1,7 @@
 ---
 title: 'Czy ludzie rozpoznają, że Twoje AirPods są podróbkami?'
 description: 'Martwisz się, że ktoś rozpozna Twoje podróbki AirPods? Zobacz, co zdradza klony z bliska, czego nikt nie zauważa na co dzień i które wersje są najlepsze.'
-category: Podróbki a oryginały
+category: Replika a oryginał
 order: 6
 ---
 # Czy ludzie potrafią rozpoznać, że masz podróbki AirPods?
@@ -56,7 +56,7 @@ Uczciwe zastrzeżenie: jeśli znajomy naprawdę obejrzy Twoje słuchawki, weźmi
 
 Jest jedna sytuacja z prawdziwego życia, w której rozpoznanie repliki ma znaczenie: sprzedaż ich jako oryginałów. To zupełnie inna sprawa, z innymi konsekwencjami, i właśnie dlatego powstał nasz [poradnik rozpoznawania podróbek](/pl/articles/how-to-spot-fake-airpods) — żeby chronić kupujących używane produkty. Samo noszenie replik nie jest oszustwem. Sprzedawanie podróbek jako oryginałów — owszem. Nie należy tych rzeczy mylić.
 
-Jeśli chcesz pary, która najlepiej wypada przy dokładnym sprawdzaniu, wybierz wyższą wersję. Obecnie najlepszym wyborem są **AirPods Pro 3 V7 Huilian** — najnowsze, z czujnikiem tętna, sterowaniem gestami głowy i hybrydowym ANC z AI — a tańszą wersją Pro 3 jest V6. **AirPods Pro 2 V5.3 TB** to najlepsze Pro 2, z najmocniejszą redukcją hałasu w całej linii Pro 2. Te modele mają lepsze zawiasy, staranniej odwzorowane szczegóły wykonania i najbardziej kompletny zestaw funkcji.
+Jeśli chcesz pary, która najlepiej wypada przy dokładnym sprawdzaniu, wybierz wyższą wersję. Obecnie najlepszym wyborem są **AirPods Pro 3 V7 TB** — najnowsze, z czujnikiem tętna, sterowaniem gestami głowy i najlepszym ANC spośród wszystkich replik — a tańszą wersją Pro 3 jest V6. **AirPods Pro 2 V5.3 TB** to najlepsze Pro 2, z najmocniejszą redukcją hałasu w całej linii Pro 2. Te modele mają lepsze zawiasy, staranniej odwzorowane szczegóły wykonania i najbardziej kompletny zestaw funkcji.
 
 Niższe wersje są tańsze nie bez powodu: mają więcej widocznych różnic w szczegółach i gorsze dopasowanie oraz wykończenie. Nadal nikt nie zauważy ich na co dzień, ale to one najszybciej nie przejdą dokładnych oględzin.
 
@@ -67,7 +67,7 @@ Nikt nie ogląda dokładnie Twoich słuchawek. Oznaki zdradzające repliki — k
 Dalsza lektura:
 - Chcesz wiedzieć, jak samodzielnie sprawdzić słuchawki? Zobacz [Jak rozpoznać podróbki AirPods](/pl/articles/how-to-spot-fake-airpods) i [Czy podróbki AirPods działają z funkcją Znajdź?](/pl/articles/do-fake-airpods-work-with-find-my).
 - Chcesz wiedzieć, z czego rezygnujesz w porównaniu z Apple? Przeczytaj [Repliki AirPods a oryginalne AirPods](/pl/articles/airpods-replicas-vs-real).
-- Szukasz najlepszych tanich modeli? Zobacz [Najlepsze repliki AirPods poniżej 50 USD](/pl/articles/best-airpods-replicas-under-50) albo rozwiąż nasz [jednominutowy quiz](/pl/quiz).
+- Szukasz najlepszych tanich modeli? Zobacz [Najlepsze repliki AirPods poniżej $50](/pl/articles/best-airpods-replicas-under-50) albo rozwiąż nasz [jednominutowy quiz](/pl/quiz).
 
 ## FAQ
 
@@ -84,5 +84,5 @@ Brak dostępu do sieci Znajdź. Nie ma go w żadnej replice i jest to jedyna fun
 :::
 
 ::: details Którą wersję repliki najtrudniej odróżnić od oryginału?
-Wyższe wersje. Obecnie najlepszym wyborem są AirPods Pro 3 V7 Huilian, AirPods Pro 2 V5.3 TB to najlepsze Pro 2, a obecna rodzina AirPods Pro 3 (V6 i V7) ma najnowsze funkcje i najstaranniej odwzorowane szczegóły wykonania. Nie przejdą pełnych oględzin z bliska przeprowadzonych przez eksperta, ale najlepiej sprawdzają się w codziennym użytkowaniu i przy pobieżnym spojrzeniu. Pełne omówienie znajdziesz w [porównaniu wersji](/pl/version-info/general).
+Wyższe wersje. Obecnie najlepszym wyborem są AirPods Pro 3 V7 TB, AirPods Pro 2 V5.3 TB to najlepsze Pro 2, a obecna rodzina AirPods Pro 3 (V6 i V7) ma najnowsze funkcje i najstaranniej odwzorowane szczegóły wykonania. Nie przejdą pełnych oględzin z bliska przeprowadzonych przez eksperta, ale najlepiej sprawdzają się w codziennym użytkowaniu i przy pobieżnym spojrzeniu. Pełne omówienie znajdziesz w [porównaniu wersji](/pl/version-info/general).
 :::

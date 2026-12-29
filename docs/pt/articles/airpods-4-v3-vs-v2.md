@@ -1,6 +1,6 @@
 ---
 title: 'Réplicas dos AirPods 4: V3 TB vs V2 Huilian vs V2 TB'
-description: 'Versões de réplicas dos AirPods 4 comparadas: V3 TB ($52–53) vs V2 Huilian ($39–42) vs V2 TB ($29–30) em ANC de ouvido aberto, conexão ao iCloud, áudio espacial e apps complementares.'
+description: 'Versões de réplicas dos AirPods 4 comparadas: V3 TB ($52–53) vs V2 Huilian ($39–42) vs V2 TB ($29–30) em ANC de ouvido aberto, iCloud Connect, áudio espacial e apps complementares.'
 category: Comparação
 order: 22
 ---
@@ -26,7 +26,7 @@ As réplicas dos AirPods 4 são a alternativa de design aberto às réplicas dos
 | **Alto-falante no estojo e USB-C** | ✅ | ✅ | ✅ |
 | **Aplicativo complementar (equalização e OTA)** | [FlyCC](/pt/useful-apps#tigerbuilder) (Android e iOS) | StarFun (Android e iOS) | FlyCC (Android e iOS) |
 
-Os preços refletem os anúncios de vendedores confiáveis em novembro de 2026. Consulte os [links de compra dos AirPods 4](/pt/links/airpods#airpods-4) para ver os preços atuais e as [informações sobre as versões dos AirPods 4](/pt/version-info/airpods#airpods-4) para ver as especificações completas.
+Os preços refletem os anúncios de vendedores confiáveis em dezembro de 2026. Consulte os [links de compra dos AirPods 4](/pt/links/airpods#airpods-4) para ver os preços atuais e as [informações sobre as versões dos AirPods 4](/pt/version-info/airpods#airpods-4) para ver as especificações completas.
 
 ## O que as três versões dos AirPods 4 têm em comum
 

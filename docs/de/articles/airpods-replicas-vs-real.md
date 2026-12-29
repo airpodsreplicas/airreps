@@ -1,6 +1,6 @@
 ---
 title: 'Replica AirPods vs. echte AirPods: Ehrlicher Ratgeber'
-description: 'Replica AirPods und echte AirPods ehrlich verglichen: ANC, Klang, iOS-Popup, iCloud Connect, fehlendes Find My-Netzwerk, Preise 2026 (26–127 $) und wer welche kauft.'
+description: 'Replica AirPods und echte AirPods ehrlich verglichen: ANC, Klang, iOS-Popup, iCloud Connect, fehlendes Find My-Netzwerk, Preise 2026 ($26–127) und wer welche kauft.'
 category: Vergleich
 order: 3
 ---
@@ -25,7 +25,7 @@ Echte AirPods kosten ab etwa $150, und die Pro-Modelle liegen deutlich darüber.
 
 - **„Wo ist?“-Netzwerk.** Diese Funktion hat keine Nachbildung, unabhängig vom Preis. Wenn dir das Orten verlorener Ohrhörer über Apples Netzwerk wichtig ist, solltest du echte AirPods kaufen – siehe [Funktionieren gefälschte AirPods mit „Wo ist?“?](/de/articles/do-fake-airpods-work-with-find-my).
 - **Perfektes 3D-Audio.** Beim aktuellen Pro-2-Flaggschiff fehlt speziell *perfektes* 3D-Audio – es funktioniert, aber nicht identisch wie bei den Modellen aus dem Handel.
-- **Vollständiger Wechsel im Ökosystem.** Nur Modelle auf Huilian-Basis unterstützen den Wechsel zwischen mehreren Geräten über iCloud Connect, und das auch nur zwischen Apple-Geräten. Bei der AirPods-Max-Nachbildung fehlen ebenfalls die Verbindung mit mehreren Geräten und ein Teil der Feinabstimmung bei ANC und Transparenzmodus im Vergleich zum Original.
+- **Vollständiger Wechsel im Ökosystem.** Der Wechsel zwischen Apple-Geräten über iCloud Connect funktioniert ab Werk nur bei Modellen auf Huilian-Basis; Pro 3 V7 TB und Pro 2 V5.3 TB brauchen dafür zuerst die `ULTRA`-Firmware aus [AirReps Studio](https://studio.airpodsreplicas.com). AirPods-Max-Nachbildungen haben es nicht, verbinden sich mit einem Gerät (V3P) oder zwei Geräten (V3 TB) und sind bei ANC und Transparenzmodus weniger fein abgestimmt als das Original.
 - **Apple-Garantie und Firmware.** Nachbildungen erhalten weder Apple-Firmwareupdates noch Apple-Service. Updates kommen über Community-[Apps](/de/useful-apps); Support bieten der Verkäufer und die Community.
 
 ## Der selten erwähnte Haken: die Qualität der Version

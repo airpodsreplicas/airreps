@@ -18,7 +18,7 @@ AirPods Pro 3 replicas are the newest in-ear model, with the latest features at 
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (TB)</span><br>Best ANC / Newest TB</td>
+    <td><span class="version-badge">V7 (TB)</span><br>Best overall (#1 pick)</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">
@@ -40,7 +40,7 @@ AirPods Pro 3 replicas are the newest in-ear model, with the latest features at 
     </td>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (Huilian)</span><br>Top pick</td>
+    <td><span class="version-badge">V7 (Huilian)</span><br>No-flash iCloud alternative</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">

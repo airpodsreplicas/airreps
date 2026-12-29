@@ -4,42 +4,42 @@ description: Comprar de vendedores verificados vs. não verificados. Por que ven
 ---
 # Vendedores
 
-## Conociendo a los vendedores
+## Entendendo os vendedores
 
-Comprar réplicas de Apple AirPods implica tratar con vendedores externos especializados en réplicas de alta calidad. Nuestros vendedores de confianza, verificados por la comunidad, ofrecen una muy buena experiencia de compra, con productos fiables, atención al cliente rápida y control de calidad. Aunque la experiencia quizá no sea idéntica a comprar directamente a Apple, los vendedores de confianza se comprometen a garantizar la satisfacción de sus clientes y se han labrado una sólida reputación en la comunidad de AirReps.
+Comprar réplicas dos AirPods da Apple significa lidar com vendedores terceirizados especializados em réplicas de alta qualidade. Nossos vendedores confiáveis, verificados pela comunidade, oferecem uma experiência de compra muito boa, com produtos confiáveis, atendimento ágil e controle de qualidade. A experiência pode não ser idêntica à de comprar diretamente da Apple, mas os vendedores confiáveis se dedicam à satisfação dos clientes e construíram uma ótima reputação na comunidade AirReps.
 
-## Vendedores verificados y no verificados
+## Vendedores verificados vs. não verificados
 
-Hay muchos vendedores de réplicas de AirPods, pero la mejor experiencia se consigue con los vendedores de confianza seleccionados por nuestra comunidad. La comunidad ha probado exhaustivamente a estos vendedores, que han demostrado tener prácticas comerciales excelentes. Hemos probado a muchos vendedores y estos son los mejores. Tienen reseñas verificadas en plataformas como el subreddit [r/AirReps](https://airreps.link/reddit) y nuestro [Discord](https://airreps.link/discord), y ofrecen productos de calidad y una atención al cliente excelente de forma constante.
+Há muitos vendedores de réplicas de AirPods, mas a melhor experiência vem dos nossos vendedores confiáveis, avaliados pela comunidade. Eles foram testados a fundo e demonstraram práticas comerciais excelentes. Já testamos muitos vendedores, e estes são os melhores. Eles têm avaliações verificadas em plataformas como o subreddit [r/AirReps](https://airreps.link/reddit) e o nosso [Discord](https://airreps.link/discord), entregam produtos de qualidade de forma consistente e oferecem um excelente atendimento.
 
-Aunque puedes encontrar vendedores en sitios chinos de comercio electrónico como AliExpress o DHgate, es posible que las reseñas de estas plataformas no siempre sean imparciales o legítimas. Comprar a vendedores no verificados conlleva más riesgos, ya que la calidad de los productos y la atención al cliente pueden variar mucho. Si compras a un vendedor no verificado y tienes algún problema, comparte tu experiencia con nuestro equipo.
+Você também encontra vendedores em sites chineses de comércio eletrônico, como AliExpress ou DHgate, mas as avaliações nessas plataformas nem sempre são imparciais ou legítimas. Comprar de vendedores não verificados traz mais risco, pois a qualidade dos produtos e o atendimento podem variar bastante. Se você comprar de um vendedor não verificado e tiver problemas, conte sua experiência à nossa equipe.
 
 ::: tip Lista de vendedores verificados
-Consulta aquí la [lista de vendedores reputados y verificados por la comunidad](/pt/links/info). Algunos enlaces de vendedores y agentes de compra pueden generar una comisión para AirReps.
+Veja aqui a [lista de vendedores verificados e de boa reputação na comunidade](/pt/links/info). Alguns links de vendedores e agentes de compras podem render comissão à AirReps.
 :::
 
-::: tip Compra a vendedores de confianza
-Para disfrutar de la mejor experiencia, recomendamos encarecidamente comprar a nuestros [vendedores de confianza verificados por la comunidad](/pt/links/info). Han demostrado tener una trayectoria sólida y ofrecen productos fiables con una buena atención al cliente.
+::: tip Compre de vendedores confiáveis
+Para ter a melhor experiência, recomendamos fortemente comprar dos nossos [vendedores confiáveis verificados pela comunidade](/pt/links/info). Eles têm um histórico comprovado e oferecem produtos confiáveis com bom atendimento.
 :::
 
-## Revendedores y sus prácticas
+## Revendedores e suas práticas
 
-Algunos revendedores ofrecen réplicas de AirPods a precios más altos, a veces con servicios adicionales como garantías, protección al comprador o envío urgente. Sin embargo, estos servicios tienen un coste adicional, y un precio más alto no garantiza necesariamente un producto mejor. Los vendedores de confianza que recomendamos suelen ofrecer productos de la misma calidad o mejores a precios más competitivos. Para ver una guía paso a paso para hacer un pedido, consulta [cómo comprar](/pt/ordering/how-to-buy).
+Alguns revendedores oferecem réplicas de AirPods a preços mais altos, às vezes com serviços adicionais, como garantia, proteção ao comprador ou envio expresso. Porém, esses serviços custam mais, e um preço maior não garante necessariamente um produto melhor. Os vendedores confiáveis que recomendamos normalmente oferecem produtos da mesma qualidade, ou melhores, a preços mais competitivos. Para um passo a passo de como fazer um pedido, veja [como comprar](/pt/ordering/how-to-buy).
 
-::: tip Vendedores de confianza y revendedores
-Los vendedores de confianza que recomendamos ofrecen una excelente relación calidad-precio. Aunque los revendedores pueden ofrecer servicios adicionales, a menudo puedes conseguir los mismos productos directamente de vendedores de confianza a mejores precios.
+::: tip Vendedores confiáveis vs. revendedores
+Os vendedores confiáveis que recomendamos oferecem excelente custo-benefício e qualidade. Embora os revendedores possam oferecer serviços adicionais, muitas vezes você consegue os mesmos produtos diretamente dos vendedores confiáveis por preços melhores.
 :::
 
 ::: warning
-Ten cuidado al comprar a revendedores, especialmente a los que no figuran en nuestra sección de vendedores de confianza. Algunos pueden inflar los precios o recurrir a prácticas cuestionables. Un precio más alto no garantiza una calidad superior.
+Tenha cuidado ao comprar de revendedores, principalmente dos que não estão na nossa seção de vendedores confiáveis. Alguns podem cobrar caro demais ou adotar práticas duvidosas. Um preço mais alto não garante melhor qualidade.
 :::
 
-## Preguntas frecuentes
+## Perguntas frequentes
 
-::: details ¿Cuál es el mejor vendedor de réplicas de AirPods?
-No hay un único vendedor que sea el mejor: los vendedores de confianza (Earhive, HiCity y Jenny) suelen ofrecer las mismas versiones, así que la opción adecuada depende de tus prioridades. Earhive suele tener los mejores precios, Jenny ofrece el envío más rápido y HiCity cuenta con la mayor variedad de métodos de pago y opciones de asistencia. Compáralos y consulta sus productos en la página de [enlaces de compra](/pt/links/info).
+::: details Qual é o melhor vendedor de réplicas de AirPods?
+Não existe um único melhor vendedor — os vendedores confiáveis (Earhive, HiCity e Jenny) muitas vezes oferecem as mesmas versões, então a escolha certa depende das suas prioridades. A Earhive costuma ter os melhores preços, a Jenny o envio mais rápido, e a HiCity a maior variedade de formas de pagamento e o melhor suporte. Compare os vendedores e seus produtos na página de [links de compra](/pt/links/info).
 :::
 
-::: details ¿Cómo sé si un vendedor es de confianza?
-Limítate a los vendedores verificados que aparecen en esta guía. La comunidad de AirReps los ha evaluado a lo largo del tiempo en cuanto a calidad de los productos, fiabilidad de los envíos y asistencia. Evita a los vendedores que no figuran en la lista y las publicaciones en plataformas de compraventa con precios inusualmente bajos: un precio menor suele indicar una versión más antigua o una experiencia peor, y no contarás con el historial de la comunidad como respaldo.
+::: details Como saber se um vendedor é confiável?
+Fique com os vendedores verificados listados neste guia. A comunidade AirReps os avaliou ao longo do tempo quanto à qualidade dos produtos, à confiabilidade do envio e ao suporte. Evite vendedores que não estão na lista e anúncios de marketplace com preços baixos demais — um preço menor muitas vezes significa uma versão mais antiga ou uma experiência pior, e você perde a segurança que o histórico da comunidade oferece.
 :::

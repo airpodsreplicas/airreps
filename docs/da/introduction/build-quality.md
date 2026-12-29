@@ -18,7 +18,7 @@ Etui og pods har generelt en god vægt. De fleste modeller matcher den korrekte 
 ## Hængsel
 
 Nogle modeller bruger et plast-hængsel med metallisk maling, mens andre benytter et rigtigt metalhængsel. Nogle plast-hængsler kan føles billige, knirke, bevæge sig og mangle soliditet. Selvom de er brugbare, er de mærkbare sammenlignet med de originale AirPods. Metalhængsler føles betydeligt bedre.
-Det er vigtigt at vide, at alle replikaer solgt i AirReps har metalhængsler. Nogle enheder (såsom Huilian og HR+) bruger en nær‑perfekt kopi af Apple-hængslet. Lige nu har HR+ dog nogle justeringsproblemer, så prisforskellen er måske ikke berettiget. Se [Sammenligning af AirPods Pro 2-versioner](/da/version-info/airpods-pro-2) for detaljerede forskelle mellem TB-, HR- og Huilian‑byggerier.
+Det er vigtigt at vide, at alle kopier fra AirReps' betroede sælgere har metalhængsler. Huilian-modeller bruger en næsten perfekt kopi af Apples hængsel, og TigerBuilder-modeller har et solidt metalhængsel og et mere robust, svedbestandigt hvidt etui. Se [sammenligningen af AirPods Pro 2-versioner](/da/version-info/airpods-pro-2) og [sammenligningen af AirPods Pro 3-versioner](/da/version-info/airpods-pro-3) for forskelle i byggekvalitet mellem producenterne.
 
 ## Tekst
 

@@ -8,9 +8,9 @@ order: 14
 
 AirPods Pro 3 replikalarının (özellikle **V7 Huilian**, **V7 TB**, **SE** ve **V6**) piyasaya sürülmesiyle alıcılar önemli bir kararla karşı karşıya: En yeni Pro 3 klonunu mu satın almalısınız, yoksa kendini kanıtlamış ve iyice geliştirilmiş **AirPods Pro 2 replikasına** (V5.3 TB veya V5.4 Huilian) mı bağlı kalmalısınız?
 
-Her iki seri de iyi birer tercih. Pro 2 serisi yıllar içinde pek çok parti revizyonundan geçti; Pro 3 serisi ise en yeni tasarımı ve özellikleri sunuyor. Aşağıda topluluk testlerine dayanan dürüst bir karşılaştırma bulabilirsiniz (fiyatlar Kasım 2026'da doğrulandı).
+Her iki seri de iyi birer tercih. Pro 2 serisi yıllar içinde pek çok parti revizyonundan geçti; Pro 3 serisi ise en yeni tasarımı ve özellikleri sunuyor. Aşağıda topluluk testlerine dayanan dürüst bir karşılaştırma bulabilirsiniz (fiyatlar Aralık 2026'da doğrulandı).
 
-> **Kısa yanıt:** 2026'da sahte AirPods Pro 2 ile Pro 3 arasında seçim yapıyorsanız, genel olarak ilk önerimiz **AirPods Pro 3 V7 Huilian** ($67–68): Pro 3 tasarımı, AI Hybrid ANC (~38–42 dB), iCloud Connect, optik kalp atış hızı sensörü, kafa hareketleri, Canlı Çeviri ve StarFun uygulama desteği sunuyor. Genel olarak **en iyi ANC**, 3 cihazlı çoklu bağlantı ve FlyCC için **Pro 3 V7 TB**'yi ($67–68); $50 altındaki en iyi seçenek ve fiyatına göre güçlü ANC sunan Jenny'ye özel **Pro 3 SE**'yi ($48) veya gerçek ANC'ye sahip, olgunlaşmış en iyi AirPods Pro 2 klonu olan **AirPods Pro 2 V5.3 TB**'yi ($55–57) tercih edin (iCloud Connect için $58'lık V5.4 Huilian'ı seçin). Telefonunuza veya Mac'inize uygun olanı bulmak için [1 dakikalık testi](/tr/quiz) yapın ve satın almak için doğrulanmış [Satın Alma Bağlantıları dizinini](/tr/links/info) kullanın.
+> **Kısa yanıt:** 2026'da sahte AirPods Pro 2 ile Pro 3 arasında seçim yapıyorsanız, genel olarak **1 numaralı önerimiz** **AirPods Pro 3 V7 TB** ($67–68): replikalar arasındaki **en iyi ANC**, 3 cihazlı çoklu bağlantı, optik kalp atış hızı sensörü, kafa hareketleri, ayrıca [AirReps Studio](https://studio.airpodsreplicas.com) içindeki `ULTRA` yazılımıyla Canlı Çeviri ve gerçek Apple iCloud Connect ile [FlyCC](/tr/useful-apps#tigerbuilder) uygulama desteği sunuyor. Yazılım yüklemeden kutudan çıktığı gibi iCloud Connect istiyorsanız veya Intel işlemcili Mac kullanıyorsanız **Pro 3 V7 Huilian**'ı ($67–68); $50 altındaki en iyi seçenek ve fiyatına göre güçlü ANC sunan Jenny'ye özel **Pro 3 SE**'yi ($48) veya gerçek ANC'ye sahip, olgunlaşmış en iyi AirPods Pro 2 klonu olan **AirPods Pro 2 V5.3 TB**'yi ($55–57) tercih edin (iCloud Connect için $58'lık V5.4 Huilian'ı seçin). Telefonunuza veya Mac'inize uygun olanı bulmak için [1 dakikalık testi](/tr/quiz) yapın ve satın almak için doğrulanmış [Satın Alma Bağlantıları dizinini](/tr/links/info) kullanın.
 
 ::: tip Olgunlaşmış seri mi, en yeni seri mi?
 AirPods Pro 2 replikaları ekosistemi olgunluğunun zirvesinde. Amiral gemisi V7'nin (Huilian ve TigerBuilder modelleri) öncülük ettiği AirPods Pro 3 ailesi en yeni donanımı sunuyor: kalp atış hızı ölçümü, kafa hareketleri ve Canlı Çeviri (V7 Huilian, `865.10` / `ULTRA` yazılımlı V7 TB, V6 Huilian ve SE modellerinde). Aşağıdaki karşılaştırma sizin için hangisinin uygun olduğunu gösteriyor.
@@ -20,7 +20,7 @@ AirPods Pro 2 replikaları ekosistemi olgunluğunun zirvesinde. Amiral gemisi V7
 
 | Kategori | AirPods Pro 2 (V5.3 TB / V5.4 Huilian) | AirPods Pro 3 (V7 Huilian / V7 TB / SE) |
 | :--- | :--- | :--- |
-| **Tipik fiyat (Kasım 2026)** | $49–$58 (V5.3 TB $55–57; V5.4 $58) | $37–$45 (V6) / $48 (SE) / $67–$68 (V7 HL ve TB) |
+| **Tipik fiyat (Aralık 2026)** | $49–$58 (V5.3 TB $55–57; V5.4 $58) | $37–$45 (V6) / $48 (SE) / $67–$68 (V7 HL ve TB) |
 | **Ana yonga seti** | Airoha 1571AM (V5.3 TB) / Huilian 377 (V5.4) | Huilian 377H3 (V7 HL) / Airoha 1571AM (V7 TB) / XiaoBai (SE) |
 | **Aktif Gürültü Engelleme** | Ortalama 34.5 dB, en yüksek 41 dB (V5.3 TB); ~35–38 dB (V5.4) | Genel olarak en iyi ANC (V7 TB); çok güçlü ~38–42 dB (V7 HL ve SE) |
 | **Cihazlar arası geçiş** | 3 cihaz (V5.3 TB) / iCloud Connect (V5.4 HL) | iCloud Connect (V7/V6 HL); 3 cihaz (V7 TB); 1 cihaz (SE) |

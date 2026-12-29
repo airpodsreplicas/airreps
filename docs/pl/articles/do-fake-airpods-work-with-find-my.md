@@ -6,7 +6,7 @@ order: 19
 ---
 # Czy podróbki AirPods działają z aplikacją Znajdź?
 
-Krótka odpowiedź: nie. Sieć Znajdź Apple to jedyna funkcja, której nie ma żadna replika AirPods. Dotyczy to każdego modelu i każdej wersji w każdej cenie — od najtańszej repliki AirPods 2 po metalowe AirPods Max V3. To jedyna funkcja na liście „brak we wszystkich” w poradniku i luka, której społeczności nie udało się wypełnić.
+Krótka odpowiedź: nie. Sieć Znajdź Apple to jedyna funkcja, której nie ma żadna replika AirPods. Dotyczy to każdego modelu i każdej wersji w każdej cenie — od najtańszej repliki AirPods 2 po metalowe AirPods Max V3. To jedyna funkcja na liście „brak we wszystkich” w poradniku i luka, której nikomu nie udało się wypełnić.
 
 > **Krótka odpowiedź:** Nie. Żadna replika AirPods nie działa z siecią Znajdź Apple — niezależnie od modelu, wersji czy ceny — a aktualizacja oprogramowania sprzętowego nie może dodać tej funkcji: Znajdź opiera się na zastrzeżonych certyfikatach kryptograficznych Apple. Jeśli ktoś sparuje replikę i otworzy aplikację Znajdź, nie będzie mógł precyzyjnie lokalizować słuchawek, co sprawia, że Znajdź to jeden z najpewniejszych sposobów na rozpoznanie podróbek. Jeśli zależy Ci na śledzeniu zagubionych słuchawek przez sieć Apple, kup oryginalne AirPods.
 
@@ -66,7 +66,7 @@ Znalazłeś ofertę, w której sprzedawca obiecuje obsługę funkcji Znajdź? Za
 ## Najczęściej zadawane pytania
 
 ::: details Czy jakiekolwiek repliki AirPods działają z aplikacją Znajdź?
-Nie. Każdej replice AirPods brakuje dostępu do sieci Znajdź Apple — niezależnie od modelu, wersji czy ceny. To jedyna funkcja, której społeczności nie udało się odtworzyć.
+Nie. Każdej replice AirPods brakuje dostępu do sieci Znajdź Apple — niezależnie od modelu, wersji czy ceny. To jedyna funkcja, której żadnemu producentowi klonów nie udało się odtworzyć.
 :::
 
 ::: details Czy aktualizacja oprogramowania sprzętowego może dodać funkcję Znajdź do podróbek AirPods?

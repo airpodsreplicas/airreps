@@ -1,6 +1,6 @@
 ---
 title: 'Gefälschte AirPods vs. günstige Ohrhörer: Ehrlicher Ratgeber'
-description: 'AirPods-Nachbildungen vs. günstige Marken (Anker Soundcore, EarFun, JLab): Vergleich von ANC, iOS-Popup, Garantie, Zollrisiko und Preisen 2026 (26–127 $).'
+description: 'AirPods-Nachbildungen vs. günstige Marken (Anker Soundcore, EarFun, JLab): Vergleich von ANC, iOS-Popup, Garantie, Zollrisiko und Preisen 2026 ($26–127).'
 category: Vergleich
 order: 10
 ---

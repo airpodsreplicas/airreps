@@ -1,103 +1,103 @@
 ---
-title: 'AirPods Max V3 TB vs V3P: Metal vale $30 a mais?'
-description: 'AirPods Max V3 TB ($126–127) vs V3P ($85–94) em comparação: conchas de alumínio CNC vs plástico, Airoha 1562AE vs 1561M, ANC com quatro microfones, rastreamento da cabeça e veredicto.'
-category: Comprando
+title: 'AirPods Max V3 TB vs V3P: o metal vale $30 a mais?'
+description: 'AirPods Max V3 TB ($126–127) vs V3P ($85–93) em comparação: conchas de alumínio CNC vs plástico, Airoha 1562AE vs 1561M, ANC com quatro microfones, rastreamento da cabeça e veredicto.'
+category: Compra
 order: 15
 ---
-# AirPods Max V3 vs V3P: ¿Vale la pena pagar $30 más por la construcción metálica?
+# AirPods Max V3 vs V3P: a construção em metal vale $30 a mais?
 
-Al buscar réplicas supraaurales de AirPods Max en vendedores de confianza de la comunidad, encontrarás enseguida dos categorías distintas: el modelo insignia **AirPods Max V3 Metal (Max V3 TB)** ($126–127) y el económico **AirPods Max V3P** ($85–94, según el color y el vendedor).
+Ao procurar réplicas dos AirPods Max com vendedores confiáveis da comunidade, você logo encontra duas categorias bem distintas: o modelo topo de linha **AirPods Max V3 Metal (Max V3 TB)** ($126–127) e o econômico **AirPods Max V3P** ($85–93, dependendo da cor e do vendedor).
 
-Ambos modelos comparten dimensiones estéticas idénticas, cuentan con coronas digitales funcionales y activan la ventana emergente animada de emparejamiento de iOS. Sin embargo, están fabricados con materiales y chipsets completamente distintos. Esto es lo que realmente obtienes por esa diferencia de precio y si la mejora al modelo insignia está justificada.
+Os dois têm as mesmas dimensões externas, uma Digital Crown funcional e abrem o pop-up animado de emparelhamento do iOS. Porém, são feitos com materiais e chipsets totalmente diferentes. Veja o que essa diferença de preço realmente compra e se vale a pena escolher o modelo topo de linha.
 
-> **Respuesta rápida:** Sí, los **AirPods Max V3 TB ($126–127)** merecen la inversión para quien busque una estética auténtica, seguimiento de cabeza y una sensación prémium. Cuentan con copas de aluminio auténtico mecanizadas por CNC y anodizadas, con un tacto frío; un conjunto de diadema metálico y pesado; el chipset Airoha 1562AE, más reciente; y ANC híbrida con cuatro micrófonos. Los **V3P ($85–94)** usan una carcasa de plástico y acero y el chipset Airoha 1561M, más antiguo. Aunque son más ligeros en la cabeza, carecen de seguimiento de cabeza y al tocarlos se nota enseguida que son una réplica.
+> **Resposta rápida:** Sim, o **AirPods Max V3 TB ($126–127)** compensa para quem busca aparência autêntica, rastreamento da cabeça e sensação premium. Ele traz conchas de alumínio genuíno usinadas em CNC, com anodização fria ao toque, arco de metal com peso, o chipset mais novo Airoha 1562AE e ANC híbrido com quatro microfones. O **V3P ($85–93)** usa uma carcaça de plástico e aço e o chipset mais antigo Airoha 1561M; ele é mais leve na cabeça, mas não tem rastreamento da cabeça e parece um clone assim que você o segura.
 
-::: tip En los auriculares supraaurales, los materiales son lo más importante
-Los auriculares intraaurales quedan ocultos dentro del canal auditivo, donde el plástico es lo habitual. Los supraaurales se llevan por fuera como accesorios de moda y se manipulan constantemente. Los materiales físicos de los Max determinan si el producto parece y se siente auténtico.
+::: tip Em fones over-ear, o material é o que mais importa
+Fones intra-auriculares ficam escondidos no canal auditivo, onde o plástico é o padrão. Já os fones over-ear ficam à vista, funcionam como acessório de moda e são manuseados o tempo todo. São os materiais que definem se o Max parece autêntico, tanto no visual quanto no toque.
 :::
 
-## Comparación directa de especificaciones
+## Comparação direta de especificações
 
-| Característica | AirPods Max V3 TB (modelo insignia) | AirPods Max V3P (económico) |
+| Recurso | AirPods Max V3 TB (topo de linha) | AirPods Max V3P (econômico) |
 | :--- | :--- | :--- |
-| **Precio habitual** | $126–127 | $85–94 |
+| **Preço típico** | $126–127 | $85–93 |
 | **Chipset** | Airoha 1562AE | Airoha 1561M |
-| **Material de las copas** | Aluminio anodizado auténtico mecanizado por CNC | Plástico y acero / ABS pintado |
-| **Conjunto de diadema** | Núcleo de acero inoxidable con malla tejida | Plástico compuesto y aleación |
-| **Peso** | ~384 g (cercano a los 384,8 g de los Apple originales) | ~320 g (notablemente más ligeros) |
-| **Cancelación activa de ruido** | ANC híbrida con cuatro micrófonos (hasta 45 dB anunciados) | ANC híbrida (según el vendedor) |
-| **Audio espacial con seguimiento de cabeza** | ✅ | ❌ |
-| **Cambio entre varios dispositivos** | 2 dispositivos (multipunto Bluetooth) | 1 dispositivo |
-| **Funcionamiento de la corona digital** | Resistencia rotatoria pesada y suave | Giro con clic más ligero |
-| **Autonomía** | ~50 h (experiencias de usuarios) | ~50 h (según los vendedores) |
-| **Ventana emergente de emparejamiento** | Compatible (iOS 26/27) | Compatible (iOS 26/27) |
+| **Material das conchas** | Alumínio anodizado real, usinado em CNC | Plástico e aço / ABS pintado |
+| **Estrutura do arco** | Núcleo de aço inoxidável com malha de tecido | Compósito de plástico e liga metálica |
+| **Peso** | ~384 g (perto dos 384,8 g do original da Apple) | ~320 g (visivelmente mais leve) |
+| **Cancelamento ativo de ruído** | ANC híbrido com quatro microfones (até 45 dB anunciados) | ANC híbrido (informado pelos vendedores) |
+| **Áudio espacial com rastreamento da cabeça** | ✅ | ❌ |
+| **Alternância entre dispositivos** | 2 dispositivos (multiponto Bluetooth) | 1 dispositivo |
+| **Digital Crown** | Giro suave, com peso e resistência | Clique mais leve |
+| **Duração da bateria** | ~50 h (relatos de usuários) | ~50 h (segundo os vendedores) |
+| **Pop-up de emparelhamento** | Compatível (iOS 26/27) | Compatível (iOS 26/27) |
 
-La autonomía de los V3 es una estimación basada en la rapidez con la que usuarios de r/AirReps vieron bajar la batería ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)). La cifra de los V3P procede de los vendedores, que indican las mismas especificaciones que en el V2 TB (50 horas). La clasificación de ANC anunciada para los V3 proviene del [anuncio de los V3 de Jenny](https://jenny.airreps.info/product/max-v3-tb/). Tanto ese anuncio como el [de los V3P](https://jenny.airreps.info/product/max-v3p-tb/) se consultaron el 26 de diciembre de 2026. Ninguna de estas cifras se midió en condiciones equivalentes, así que no deduzcas de ellas que tienen la misma autonomía o calidad de sonido.
+O número da bateria do V3 é uma estimativa baseada na velocidade com que usuários do r/AirReps viram a carga cair ([1](https://www.reddit.com/r/AirReps/comments/1qv09s0/), [2](https://www.reddit.com/r/AirReps/comments/1qw1yi9/), [3](https://www.reddit.com/r/AirReps/comments/1pahkrl/)). O número do V3P vem dos vendedores, que o anunciam com as mesmas especificações do V2 TB (50 horas). A classificação de ANC anunciada para o V3 vem do [anúncio do V3 da Jenny](https://jenny.airreps.info/product/max-v3-tb/). Esse anúncio e o [anúncio do V3P](https://jenny.airreps.info/product/max-v3p-tb/) foram verificados em 26 de dezembro de 2026. Nenhum desses números foi medido em condições equivalentes, então não conclua deles que a autonomia ou a qualidade de som sejam iguais.
 
-## 1. Materiales y tacto: aluminio frente a plástico
+## 1. Materiais e sensação ao toque: alumínio vs plástico
 
-La principal diferencia entre los V3 y los V3P es el realismo táctil:
+A principal diferença entre o V3 e o V3P é o realismo ao toque:
 
-- **La experiencia con los V3**: Las copas están talladas a partir de bloques de aluminio auténtico. Al cogerlos después de haber estado en una habitación con aire acondicionado, se sienten fríos al tacto. Al golpear la carcasa con una uña, producen el tintineo metálico característico del hardware auténtico de Apple. Con aproximadamente 384 gramos, su peso coincide con el de los AirPods Max auténticos con una diferencia de apenas una fracción de gramo.
-- **La experiencia con los V3P**: Las copas son de plástico moldeado por inyección, recubierto con laca metálica. A un metro de distancia, el acabado parece convincente. Sin embargo, en cuanto levantas los auriculares, se nota de inmediato la diferencia de unos ~60 gramos menos. Las copas se sienten cálidas al tacto y la carcasa presenta una sutil resonancia plástica al golpearla.
+- **A experiência do V3**: as conchas são usinadas a partir de blocos de alumínio de verdade. Se você as pega depois de um tempo em uma sala com ar-condicionado, elas estão frias. Bater com a unha na carcaça produz o som metálico característico do hardware real da Apple. Com cerca de 384 gramas, o peso é praticamente igual ao dos AirPods Max genuínos.
+- **A experiência do V3P**: as conchas são de plástico injetado com um revestimento metálico. A um metro de distância, o acabamento convence. Mas, assim que você levanta os fones, percebe os ~60 gramas a menos. As conchas são mornas ao toque, e a carcaça ressoa levemente como plástico quando você bate nela.
 
-Si tu objetivo es llevar unos auriculares que parezcan y se sientan completamente indistinguibles del hardware auténtico de Apple en público o en redes sociales, los V3 son la única versión que lo consigue.
+Se o seu objetivo é usar fones que, em público ou nas redes sociais, sejam indistinguíveis de um hardware autêntico da Apple no visual e no toque, o V3 é a única versão que chega lá.
 
-## 2. Ajuste acústico y cancelación activa de ruido
+## 2. Ajuste acústico e cancelamento ativo de ruído
 
-Como el aluminio es mucho más denso que el plástico, las cámaras acústicas se comportan de manera distinta:
+Como o alumínio é bem mais denso que o plástico, as câmaras acústicas se comportam de forma diferente:
 
-- **Resonancia acústica**: El chasis de aluminio de los V3 reduce la distorsión armónica interna, lo que ofrece unos graves profundos más firmes y controlados. La carcasa de plástico de los V3P presenta más reverberación interna y produce unos graves más cálidos y ligeramente turbios.
-- **Cancelación de ruido**: Los V3 utilizan un sistema ANC híbrido mejorado con cuatro micrófonos. Los V3P conservan la plataforma Airoha 1561M, más antigua. Las descripciones de los vendedores indican que ambos ofrecen ANC híbrida; no tenemos pruebas comparables que respalden las cifras anteriores de 28–32 dB frente a 20–24 dB.
+- **Ressonância acústica**: o chassi de alumínio do V3 reduz a distorção harmônica interna, o que resulta em subgraves mais firmes e controlados. A carcaça de plástico do V3P tem mais reverberação interna e produz graves mais quentes e um pouco menos definidos.
+- **Cancelamento de ruído**: o V3 usa um sistema aprimorado de ANC híbrido com quatro microfones. O V3P mantém a plataforma mais antiga Airoha 1561M. As descrições dos vendedores indicam ANC híbrido nos dois; não temos um teste comparável que sustente os números anteriores de 28–32 dB contra 20–24 dB.
 
-## 3. Corona digital, botones y malla de la diadema
+## 3. Digital Crown, botões e malha do arco
 
-Los controles mecánicos reflejan la misma diferencia entre categorías:
+Os controles mecânicos mostram a mesma diferença de categoria:
 
-- **La corona digital**: En los V3, la corona gira con una resistencia mecánica suave y viscosa, similar a la del codificador rotatorio de Apple. En los V3P, el giro se siente más suelto y los clics suenan más fuerte.
-- **Malla de la diadema**: Ambos modelos cuentan con una malla tejida transpirable en la parte superior de la diadema. Los V3 usan un armazón reforzado de acero para muelles que sujeta con firmeza sin apretar, mientras que la diadema de los V3P cede un poco más.
+- **A Digital Crown**: no V3, a coroa gira com uma resistência mecânica suave e densa, como o codificador rotativo da Apple. No V3P, o giro é mais solto e os cliques são mais altos.
+- **Malha do arco**: os dois modelos têm uma malha de tecido respirável. O V3 usa uma estrutura reforçada de aço-mola que prende com firmeza sem apertar, enquanto o arco do V3P é um pouco mais flexível.
 
-## 4. A qué renuncias con ambos modelos frente a los Apple originales ($549)
+## 4. O que os dois modelos não oferecem em relação ao da Apple ($549)
 
-Tanto si eliges los V3 como los V3P, sigues comprando una réplica y debes aceptar estas limitaciones comunes:
+Seja o V3 ou o V3P, você ainda está comprando uma réplica e precisa aceitar estas limitações, comuns a todas:
 
-- **Sin la red Buscar de Apple**: Ninguna versión se puede localizar mediante la red Buscar colaborativa de Apple.
-- **Sin transferencia automática de iCloud**: Puedes conectarlos a varios dispositivos, pero no disponen de la transferencia automática y fluida que permite responder una llamada en un iPhone mientras ves un vídeo en un Mac.
-- **Modo de sonido ambiente menos fiel que el original**: Aunque el modo de sonido ambiente funciona lo bastante bien como para estar atento a lo que ocurre en la calle, no alcanza la fidelidad computacional de Apple, que ofrece la sensación de no llevar nada en los oídos.
+- **Sem a rede Buscar da Apple**: nenhuma das versões pode ser rastreada pela rede colaborativa Buscar.
+- **Sem troca automática via iCloud**: você pode conectar mais de um dispositivo, mas não há a transferência automática e contínua ao atender uma chamada no iPhone enquanto assiste a um vídeo no Mac.
+- **Modo Transparência do original**: a transparência funciona bem o suficiente para você ouvir o que acontece na rua, mas não chega à naturalidade do processamento computacional da Apple, que parece estar sem fones.
 
-## Veredicto: ¿cuál deberías pedir?
+## O veredicto: qual você deve pedir?
 
-### Elige los AirPods Max V3 si:
-- Te importa el lujo táctil: quieres copas de aluminio auténtico, frías al tacto, y el peso adecuado.
-- Quieres la mejor cancelación de ruido y calidad de sonido disponibles en una réplica supraaural.
-- Quieres unos auriculares que resistan una inspección de cerca por parte de amigos y compañeros de trabajo.
+### Escolha o AirPods Max V3 se:
+- Você valoriza o luxo ao toque: quer conchas de alumínio de verdade, frias ao toque, e o peso certo.
+- Você quer o melhor cancelamento de ruído e a melhor qualidade de som disponíveis em um clone over-ear.
+- Você quer fones que resistam ao olhar atento de amigos e colegas.
 
-<span class="pick-buy">Compra los V3 en [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
+<span class="pick-buy">Compre o V3 na [Earhive](https://airreps.link/emaxv3tb) [HiCity](https://airreps.link/hcmaxv3tb) [Jenny](https://airreps.link/jmaxv3tb)</span>
 
-### Elige los AirPods Max V3P si:
-- Tienes un presupuesto estricto de menos de $100.
-- Prefieres llevar auriculares más ligeros durante largas jornadas de trabajo.
-- Piensas guardar los auriculares en fundas protectoras de silicona de todos modos (que ocultan el acabado metálico).
+### Escolha o AirPods Max V3P se:
+- Seu orçamento é de no máximo $100.
+- Você prefere fones mais leves para longas jornadas de trabalho.
+- Você pretende usar os fones com capas protetoras de silicone de qualquer forma (o que esconde o acabamento em metal).
 
-<span class="pick-buy">Compra los V3P en [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
+<span class="pick-buy">Compre o V3P na [Earhive](https://airreps.link/emaxv3p) [Jenny](https://airreps.link/jmaxv3p)</span>
 
-## Lecturas relacionadas
+## Leitura relacionada
 
-- ¿Buscas una visión general de las réplicas supraaurales? Lee nuestra [guía de réplicas de AirPods Max](/pt/articles/airpods-max-dupe).
-- ¿Prefieres la portabilidad de los auriculares intraaurales? Compáralos con las [mejores réplicas de AirPods por menos de $50](/pt/articles/best-airpods-replicas-under-50) o responde el [cuestionario de 1 minuto](/pt/quiz).
-- ¿Te preocupan las aduanas o el IVA de la UE? Lee [Aduanas e IVA para réplicas de AirPods](/pt/articles/airpods-replica-customs-and-vat).
-- Consulta los precios actuales de los vendedores en el [directorio de enlaces de compra de AirPods Max](/pt/links/airpods-max).
+- Procura uma visão geral dos clones over-ear? Leia nosso [guia de imitações do AirPods Max](/pt/articles/airpods-max-dupe).
+- Prefere a portabilidade dos intra-auriculares? Compare com as [melhores réplicas de AirPods por menos de $50](/pt/articles/best-airpods-replicas-under-50) ou faça o [questionário de 1 minuto](/pt/quiz).
+- Preocupação com alfândega ou IVA da UE? Leia [Alfândega e IVA nas réplicas de AirPods](/pt/articles/airpods-replica-customs-and-vat).
+- Veja os preços atuais dos vendedores no [diretório de links de compra do AirPods Max](/pt/links/airpods-max).
 
-## Preguntas frecuentes
+## Perguntas frequentes
 
-::: details ¿Las copas de los AirPods Max V3 son realmente de metal?
-Sí. Los AirPods Max V3 tienen copas de aleación de aluminio anodizado mecanizadas por CNC, con un peso, una conductividad térmica y una sensación fría al tacto similares a los de los AirPods Max auténticos de Apple.
+::: details As conchas do AirPods Max V3 são mesmo de metal?
+Sim. O AirPods Max V3 usa conchas de liga de alumínio anodizado usinadas em CNC, com o mesmo peso, a mesma condutividade térmica e a mesma sensação fria ao toque dos AirPods Max autênticos da Apple.
 :::
 
-::: details ¿Los AirPods Max V3 pesan más que los V3P?
-Sí. Los V3 de aluminio pesan aproximadamente 384 g (prácticamente lo mismo que los 384,8 g de los Apple originales), mientras que los V3P de plástico pesan alrededor de 320 g.
+::: details O AirPods Max V3 é mais pesado que o V3P?
+Sim. O V3 de alumínio pesa cerca de 384 g (praticamente igual aos 384,8 g do original da Apple), enquanto o V3P de plástico pesa cerca de 320 g.
 :::
 
-::: details ¿Las réplicas de AirPods Max incluyen el Smart Case?
-Sí, tanto los V3 como los V3P incluyen el Smart Case magnético, que pone los auriculares en modo de reposo de consumo ultrabajo al guardarlos.
+::: details As réplicas do AirPods Max vêm com o Smart Case?
+Sim, tanto o V3 quanto o V3P incluem o Smart Case magnético, que coloca os fones em modo de repouso com consumo mínimo de energia quando guardados.
 :::

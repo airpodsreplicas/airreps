@@ -1,5 +1,5 @@
 ---
-title: AirPods Replica Häufige Probleme & Lösungen
+title: 'AirPods-Nachbildungen: Häufige Probleme und Lösungen'
 description: 'Leitfaden zur Fehlerbehebung bei häufigen Problemen mit AirPods-Kopien: Konnektivität, Tonunterbrechungen, Zurücksetzverfahren und Hardware-Prüfungen.'
 ---
 # **Häufige Probleme**
@@ -10,7 +10,7 @@ Die meisten neueren Modelle, die über die [vertrauenswürdigen Verkäufer](/de/
 
 ## **Soft Reset für AirPods-Replikate**
 Befolgen Sie diese Schritte, um einen Soft Reset an Ihren AirPods-Replikaten durchzuführen:
-![How to soft reset your AirPods](/airpodssoftreset.webp)
+![So führst du einen Soft-Reset deiner AirPods durch](/airpodssoftreset.webp)
 - Entfernen Sie Ihr Gerät in den Bluetooth-Einstellungen („Dieses Gerät vergessen“), und schalten Sie dann Bluetooth aus.
 - Öffnen Sie den Deckel und halten Sie die Rücktaste einige Sekunden lang gedrückt, bis die LED blinkt, und schließen Sie dann den Deckel. Keine Sorge, wenn Ihre LED nicht genau wie im Bild blinkt.
 - Warten Sie eine volle Minute, schalten Sie dann Bluetooth ein, öffnen Sie den Deckel und versuchen Sie, die Verbindung wiederherzustellen.
@@ -58,5 +58,9 @@ Um Verbindungsprobleme mit AirPods zu beheben, versuchen Sie folgende Schritte:
 
 ## **Keines davon hat geholfen?**
 Es ist möglich, dass Ihre AirPods defekt angekommen sind oder jetzt irreparabel beschädigt sind. Sie können versuchen, Soft- und Hard-Resets durchzuführen, z. B. das Gerät für eine Weile ungeladen zu lassen oder Musik abzuspielen statt es zu vergessen, um das Problem zu beheben. Wenn keine dieser Methoden funktioniert, ist Ihre beste Option, den [Verkäufer](/de/introduction/sellers) zu kontaktieren und eine Rückerstattung oder einen Ersatz anzufordern. Prüfen Sie auch unseren [iCloud-Kompatibilitätsfix](/de/troubleshooting/AirReps-Incompatibility-with-iCloud) und den [macOS-Lautstärke-Fix](/de/troubleshooting/macOS-volume-slider-fixup), falls diese auf Ihre Situation zutreffen.
+
+::: tip Möchten Sie ein älteres oder nicht verifiziertes Paar ersetzen?
+Bei unseren [vertrauenswürdigen Verkäufern](/de/links/info) finden Sie aktuelle Versionen mit laufendem Firmware-Support. Oder machen Sie das [1-Minuten-Quiz](/de/quiz), um einen Ersatz auszuwählen.
+:::
 
 <CommunityCta variant="unit" />

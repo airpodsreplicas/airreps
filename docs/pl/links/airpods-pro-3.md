@@ -17,7 +17,7 @@ Repliki AirPods Pro 3 to najnowszy model douszny, oferujący najnowsze funkcje w
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (TB)</span><br>Najlepsze ANC / Najnowsza TB</td>
+    <td><span class="version-badge">V7 (TB)</span><br>Najlepszy ogółem (wybór nr 1)</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">
@@ -39,7 +39,7 @@ Repliki AirPods Pro 3 to najnowszy model douszny, oferujący najnowsze funkcje w
     </td>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (Huilian)</span><br>Najlepszy wybór</td>
+    <td><span class="version-badge">V7 (Huilian)</span><br>Alternatywa iCloud bez wgrywania</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">

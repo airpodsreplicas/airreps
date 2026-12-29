@@ -6,7 +6,7 @@ order: 19
 ---
 # Virker falske AirPods med Find My?
 
-Kort svar: nej. Apples Find My-netværk er den ene funktion, som ingen AirPods-replika har. Det gælder alle modeller og versioner til enhver pris, fra den billigste AirPods 2-replika til AirPods Max V3 i metal. Det er den eneste funktion på guidens liste over funktioner, som alle mangler, og det er det hul, fællesskabet endnu ikke har løst.
+Kort svar: nej. Apples Find My-netværk er den ene funktion, som ingen AirPods-replika har. Det gælder alle modeller og versioner til enhver pris, fra den billigste AirPods 2-replika til AirPods Max V3 i metal. Det er den eneste funktion på guidens liste over funktioner, som alle mangler, og det er det hul, som ingen endnu har formået at lukke.
 
 > **Kort svar:** Nej. Ingen AirPods-replika virker med Apples Find My-netværk, uanset model, version eller pris, og en firmwareopdatering kan ikke tilføje det: Find My bygger på Apples proprietære kryptografiske certifikater. Hvis nogen parrer en replika og åbner Find My-appen, er præcis søgning ikke tilgængelig, hvilket gør Find My til en af de mest overbevisende måder at afsløre en falsk på. Hvis det er vigtigt for dig at kunne spore mistede øretelefoner via Apples netværk, så køb ægte AirPods.
 
@@ -66,7 +66,7 @@ Har du fundet en annonce, der lover Find My? Før du betaler, kan du lægge et s
 ## FAQ
 
 ::: details Virker nogen AirPods-replikaer med Find My?
-Nej. Alle AirPods-replikaer mangler Apples Find My-netværk, uanset model, version eller pris. Det er den ene funktion, som fællesskabet endnu ikke har løst.
+Nej. Alle AirPods-replikaer mangler Apples Find My-netværk, uanset model, version eller pris. Det er den ene funktion, som ingen kopiproducent endnu har formået at kopiere.
 :::
 
 ::: details Kan en firmwareopdatering tilføje Find My til falske AirPods?

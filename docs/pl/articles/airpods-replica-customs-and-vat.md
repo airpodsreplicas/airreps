@@ -1,7 +1,7 @@
 ---
 title: 'Repliki AirPods a cło i VAT: bezpieczna dostawa?'
 description: 'Co dzieje się z replikami AirPods na odprawie celnej: realne ryzyko konfiskaty, opakowanie bez logo lub podwójne, VAT UE opłacony z góry u zaufanych sprzedawców i dyskretne śledzenie przesyłki.'
-category: Kupowanie
+category: Zakup
 order: 7
 ---
 # Repliki AirPods a cło i VAT: Czy Twoja paczka przejdzie przez odprawę?

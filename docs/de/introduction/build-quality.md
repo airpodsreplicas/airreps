@@ -19,7 +19,7 @@ Das Case und die Pods haben im Allgemeinen ein gutes Gewicht. Die meisten Modell
 
 Einige Modelle verwenden ein Kunststoffscharnier mit Metalllack, während andere ein echtes Metallscharnier haben. Manche Kunststoffscharniere können billig wirken, quietschen, sich bewegen und an Solidität missen. Sie sind zwar nutzbar, fallen aber im Vergleich zu den originalen AirPods auf. Metallscharniere fühlen sich deutlich überlegen an.
 
-Es ist wichtig zu wissen, dass alle in AirReps verkauften Replikate Metallscharniere haben. Einige Einheiten (wie Huilian und HR+) verwenden eine nahezu perfekte Kopie des Apple-Scharniers. Stand jetzt hat HR+ jedoch einige Ausrichtungsprobleme, sodass der Preisunterschied möglicherweise nicht gerechtfertigt ist. Siehe den [Vergleich der AirPods Pro 2-Versionen](/de/version-info/airpods-pro-2) für detaillierte Unterschiede zwischen TB-, HR- und Huilian-Ausführungen.
+Wichtig zu wissen: Alle Nachbildungen der vertrauenswürdigen AirReps-Verkäufer haben Metallscharniere. Huilian-Modelle verwenden eine nahezu perfekte Kopie des Apple-Scharniers, TigerBuilder-Modelle ein stabiles Metallscharnier und ein robusteres, schweißbeständigeres weißes Case. Die Unterschiede zwischen den Herstellern findest du im [Versionsvergleich der AirPods Pro 2](/de/version-info/airpods-pro-2) und im [Versionsvergleich der AirPods Pro 3](/de/version-info/airpods-pro-3).
 
 ## Beschriftung
 

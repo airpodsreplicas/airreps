@@ -9,7 +9,7 @@ description: "Compare AirPods 2 replica versions by chip, features, and missing 
 This product line is no longer being actively updated by manufacturers, as development has shifted to newer models. AirPods 2 replicas are still excellent products and remain popular choices. If you're looking for the latest features and improvements, consider checking out [AirPods 3](/version-info/airpods-3) or [AirPods 4](/version-info/airpods-4).
 :::
 
-**Quick verdict:** the **V3E (Airoha 1562E)** is the only remaining actively produced AirPods Gen 2 replica — offering dual-device connectivity, [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder) EQ customization, reliable 5–6 hour battery life, and solid iOS 27 support at an unbeatable budget price. **[AirReps Studio](https://studio.airpodsreplicas.com)** (`v1.8.0`) now offers **Experimental Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods Chime & Name** builds (`"AirPods"` default name fix), alongside 1-click official FlyCC OTA updates (no Android required), for Classic Gen 2 V3E (`S235`). See the [AirPods 2 purchase links](/links/airpods-2).
+**Quick verdict:** the **V3E (Airoha 1562E)** is the only remaining actively produced AirPods Gen 2 replica — offering dual-device connectivity, [AirReps Studio](https://studio.airpodsreplicas.com) / [FlyCC](/useful-apps#tigerbuilder) EQ customization, reliable 5–6 hour battery life, and solid iOS 27 support at an unbeatable budget price. **[AirReps Studio](https://studio.airpodsreplicas.com)** now offers **Experimental Beta Apple iCloud Connect (`MagicPairing`) + 48 kHz AirPods Chime & Name** builds (`"AirPods"` default name fix), alongside 1-click official FlyCC OTA updates (no Android required), for Classic Gen 2 V3E (`S235`). See the [AirPods 2 purchase links](/links/airpods-2).
 
 <span class="pick-buy">Buy the V3E at [Earhive](https://airreps.link/e2v3e) [HiCity](https://airreps.link/hcgen2v3e) [Jenny](https://airreps.link/j2v3e)</span>
 
@@ -17,7 +17,7 @@ This product line is no longer being actively updated by manufacturers, as devel
 All Gen 2 models feature: original long-stem classic earbud fit, tap controls (double-tap to play/pause/skip), in-ear optical detection, Lightning charging, and iOS 27 support with About page popup. Note that Gen 2 earbuds do not feature ANC or Spatial Audio.
 :::
 
-Price from the sellers on 26 November 2026; see the [purchase links](/links/airpods-2) for current prices. Click a version name to read community reviews.
+Price from the sellers on 29 December 2026; see the [purchase links](/links/airpods-2) for current prices. Click a version name to read community reviews.
 
 <div class="compare-table">
 

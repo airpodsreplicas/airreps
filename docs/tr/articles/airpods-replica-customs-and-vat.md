@@ -38,7 +38,7 @@ Bilinmesi gereken bir istisna: **Alibaba üzerinden verilen siparişler her zama
 
 Gümrükle ilgili diğer büyük endişe, sürpriz faturadır — paketiniz teslim edilmeden önce istenen bir ücret. [Güvenilir bir satıcıdan](/tr/links/info) sipariş verirseniz, genellikle böyle bir durum yaşanmaz.
 
-[satın alma rehberi](/tr/ordering/how-to-buy), yalnızca “Avrupalı alıcılar için KDV/vergileri önceden halleden, böylece paket AB'ye ulaştığında KDV ödemenize gerek bırakmayan” güvenilir satıcılardan alışveriş yapmanızı öneriyor. Ödemeyi sipariş sırasında yaparsınız; teslimatta ikinci bir ücret çıkmaz. [50 dolar altı ürünler derlemesi](/tr/articles/best-airpods-replicas-under-50) de bütçesine dikkat eden alıcılar için aynı noktayı yineliyor.
+[satın alma rehberi](/tr/ordering/how-to-buy), yalnızca “Avrupalı alıcılar için KDV/vergileri önceden halleden, böylece paket AB'ye ulaştığında KDV ödemenize gerek bırakmayan” güvenilir satıcılardan alışveriş yapmanızı öneriyor. Ödemeyi sipariş sırasında yaparsınız; teslimatta ikinci bir ücret çıkmaz. [$50 altı ürünler derlemesi](/tr/articles/best-airpods-replicas-under-50) de bütçesine dikkat eden alıcılar için aynı noktayı yineliyor.
 
 Doğrudan HiCity veya Jenny sitelerinden sipariş verirseniz, süreç daha da zahmetsiz olur — satın alma rehberine göre bu sitelerde gümrük beyanları ve kutu türü otomatik olarak ayarlanır, dolayısıyla herhangi bir şeyi yapılandırmanız gerekmez. Diğer satıcılarda bu seçimleri kendiniz yaparsınız. Aradaki fark budur ve bu nedenle satıcının kendi sitesinden ya da Weidian mağazasından sipariş vermek genellikle daha güvenli bir seçenektir.
 
@@ -58,15 +58,15 @@ Bu durum ülkeden ülkeye farklılık gösterir ve zamanla değişir; bu nedenle
 
 ## Risk toleransı size bağlı
 
-Yukarıdakilerin hepsi tek bir açık noktada birleşiyor: **Riski siz seçersiniz.** Topluluğun temel önerisi basit — güvenilir bir satıcıdan alışveriş yapın, nötr veya çift kutu kullanın ve KDV işini satıcıya bırakın. Bu, düşük riskli seçenektir ve [50 dolar altı önerileri](/tr/articles/best-airpods-replicas-under-50) de bunu yaptığınızı varsayar.
+Yukarıdakilerin hepsi tek bir açık noktada birleşiyor: **Riski siz seçersiniz.** Topluluğun temel önerisi basit — güvenilir bir satıcıdan alışveriş yapın, nötr veya çift kutu kullanın ve KDV işini satıcıya bırakın. Bu, düşük riskli seçenektir ve [$50 altı önerileri](/tr/articles/best-airpods-replicas-under-50) de bunu yaptığınızı varsayar.
 
-Apple logolu kutu talep etmek, kolayca tamamen kaçınabileceğiniz tek risktir ve bundan kaçınmanın size maliyeti markalı bir kartondan ibarettir. Yine de istiyorsanız bu riski alabilirsiniz — yeter ki bunu bilerek yapın. AB KDV'sini önceden halleden bir satıcıdan sipariş vermeye hazır mısınız? [1 dakikalık testimizi](/tr/quiz çözün veya doğrudan öne çıkan ürünlere göz atın:
+Apple logolu kutu talep etmek, kolayca tamamen kaçınabileceğiniz tek risktir ve bundan kaçınmanın size maliyeti markalı bir kartondan ibarettir. Yine de istiyorsanız bu riski alabilirsiniz — yeter ki bunu bilerek yapın. AB KDV'sini önceden halleden bir satıcıdan sipariş vermeye hazır mısınız? [1 dakikalık testimizi](/tr/quiz) çözün veya doğrudan öne çıkan ürünlere göz atın:
 
 <span class="pick-buy">Pro 3 V7 Huilian ($67–68), [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl) mağazalarında</span> <span class="pick-buy">Pro 3 SE ($48), [Jenny](https://airreps.link/jpro3se) mağazasında</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57), [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb) mağazalarında</span>
 
 Alışveriş ve riskle ilgili diğer rehberler:
 - Donanım güvenliğiyle ilgili bilgi mi arıyorsunuz? [AirPods Replikaları Güvenli mi?](/tr/articles/are-airpods-replicas-safe) yazısını okuyun.
-- 50 dolar altı seçenekleri mi değerlendiriyorsunuz? [50 Dolar Altındaki En İyi AirPods Replikaları](/tr/articles/best-airpods-replicas-under-50) yazısına göz atın.
+- $50 altı seçenekleri mi değerlendiriyorsunuz? [$50 Altındaki En İyi AirPods Replikaları](/tr/articles/best-airpods-replicas-under-50) yazısına göz atın.
 - Kulak üstü kulaklık mı arıyorsunuz? [AirPods Max Muadili Rehberimizi](/tr/articles/airpods-max-dupe) okuyun.
 - Klonları orijinal ürünlerle mi karşılaştırıyorsunuz? [Replika AirPods ve Gerçek AirPods](/tr/articles/airpods-replicas-vs-real) yazısına göz atın.
 

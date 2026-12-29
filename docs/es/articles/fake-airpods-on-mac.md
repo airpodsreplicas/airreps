@@ -1,7 +1,7 @@
 ---
 title: ¿Funcionan los AirPods falsos en Mac? Configuración y solución del volumen
 description: 'Cómo conectar réplicas de AirPods a macOS: solucionar el error del control deslizante de volumen binario, el comportamiento del cambio de iCloud y qué chipset funciona mejor en los MacBook.'
-category: Cómo usar tus réplicas
+category: Usar tus réplicas
 order: 17
 ---
 # ¿Funcionan los AirPods falsos con Mac? Configuración, control de volumen y soluciones
@@ -37,7 +37,7 @@ macOS utiliza un protocolo de sincronización del volumen del hardware (`Absolut
 
 ### La solución
 1. **La solución de software**: La comunidad mantiene una corrección de código abierto para el control de volumen que desvincula el volumen del software de las tablas de ganancia del hardware. Sigue nuestra [guía paso a paso para corregir el control de volumen de macOS](/es/troubleshooting/macOS-volume-slider-fixup) y ejecutar el parche desde Terminal.
-2. **La solución de hardware**: Si aún no los has comprado, elige uno de los cinco modelos Huilian: **AirPods Pro 3 V7 Huilian** ($67–68, nuestra opción principal), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56) o **AirPods 4 V2 Huilian** ($39–42). Los modelos Huilian incorporan niveles de volumen asignados y iCloud Connect, sin necesidad de soluciones de terceros.
+2. **La solución de hardware**: Si aún no los has comprado, elige uno de los cinco modelos Huilian: **AirPods Pro 3 V7 Huilian** ($67–68), **Pro 3 V6 Huilian** ($43–45), **AirPods Pro 2 V5.4 Huilian** ($58), **Pro 2 V5.3 Huilian** ($56) o **AirPods 4 V2 Huilian** ($39–42). Los modelos Huilian incorporan niveles de volumen asignados e iCloud Connect, sin necesidad de soluciones de terceros.
 
 <span class="pick-buy">Pro 3 V7 Huilian en [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span> <span class="pick-buy">Pro 2 V5.4 Huilian en [Earhive](https://airreps.link/eprov54hl) [HiCity](https://airreps.link/hcprov54hl) [Jenny](https://airreps.link/jprov54hl)</span> <span class="pick-buy">AirPods 4 V2 Huilian en [Earhive](https://airreps.link/e4v2hl) [HiCity](https://airreps.link/hc4v2hl) [Jenny](https://airreps.link/j4v2hl)</span>
 

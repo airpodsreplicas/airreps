@@ -1,6 +1,6 @@
 ---
 title: "Buy AirPods Max Replicas: Seller Links"
-description: "Verified AirPods Max replica links and live prices for V3 Metal ($126–127), V3P ($85–94), V2.5, and V2 Metal from Earhive, HiCity, and Jenny."
+description: "Verified AirPods Max replica links and live prices for V3 Metal ($126–127), V3P ($85–93), V2.5, and V2 Metal from Earhive, HiCity, and Jenny."
 ---
 
 # Buy AirPods Max Replicas
@@ -42,7 +42,7 @@ AirPods Max replicas are the over-ear option, ranging from budget plastic builds
   </tr>
   <tr>
     <td><span class="version-badge">V3P</span></td>
-    <td style="white-space: nowrap;">$85–94</td>
+    <td style="white-space: nowrap;">$85–93</td>
     <td>
       <div class="link-column">
         <a href="https://airreps.link/emaxv3p">Website</a>

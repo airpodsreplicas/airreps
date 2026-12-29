@@ -33,7 +33,7 @@ Quelques fonctions pratiques dépendent des logiciels Apple et se comportent dif
 
 - **Le changement de nom et la configuration des commandes tactiles** s’effectuent depuis iOS. Comme indiqué dans notre [guide des fonctionnalités](/fr/introduction/features), empruntez un iPhone une fois, modifiez vos réglages, et ceux-ci seront transférés aux écouteurs eux-mêmes — la plupart du temps, ils sont conservés.
 - **L’affichage de la position GPS** dans les services Apple est réservé à iOS.
-- **Le basculement multi-appareils iCloud Connect** (le passage automatique d’un appareil Apple à un autre) concerne uniquement les appareils Apple et uniquement les modèles Huilian. Sur Android, vous changez d’appareil manuellement, comme avec n’importe quels écouteurs.
+- **Le basculement multi-appareils iCloud Connect** (le passage automatique d’un appareil Apple à un autre) concerne uniquement les appareils Apple. Sur Android, vous changez d’appareil manuellement, comme avec n’importe quels écouteurs.
 
 Aucune de ces limites ne gêne l’utilisation quotidienne sur Android ; il s’agit de fonctions pratiques pour la configuration et d’options propres à l’écosystème Apple.
 
@@ -52,7 +52,7 @@ Les principaux outils — [FlyCC](/fr/articles/flycc-app-guide), [StarFun](/fr/a
 
 Tous les conseils d’achat s’appliquent tels quels : choisissez une version sur la page de [comparaison des versions](/fr/version-info/general) (ou répondez au [questionnaire](/fr/quiz)), achetez auprès d’un [vendeur de confiance](/fr/links/info) et suivez le [guide de commande](/fr/ordering/how-to-buy) pour le paiement et la livraison. À noter pour Android : comme iCloud Connect est réservé aux appareils Apple, les modèles TigerBuilder dotés du **multipoint Bluetooth à 3 appareils** (comme les **Pro 3 V7 TB** ou **Pro 2 V5.3 TB**) sont particulièrement pratiques pour les utilisateurs d’Android et de Windows, tandis que les **Pro 3 V7 Huilian** restent un excellent choix polyvalent avec la prise en charge de StarFun.
 
-<span class="pick-buy">Pro 3 V7 TB (67–68 $) chez [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB (55–57 $) chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">Pro 3 V7 Huilian (67–68 $) chez [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
+<span class="pick-buy">Pro 3 V7 TB ($67–68) chez [Earhive](https://airreps.link/eprov7tb) [HiCity](https://airreps.link/hcprov7tb) [Jenny](https://airreps.link/jprov7tb)</span> <span class="pick-buy">Pro 2 V5.3 TB ($55–57) chez [Earhive](https://airreps.link/eprov53tb) [HiCity](https://airreps.link/hcprov53tb) [Jenny](https://airreps.link/jprov53tb)</span> <span class="pick-buy">Pro 3 V7 Huilian ($67–68) chez [Earhive](https://airreps.link/eprov7hl) [HiCity](https://airreps.link/hcprov7hl) [Jenny](https://airreps.link/jprov7hl)</span>
 
 Et si vous utilisez plusieurs écosystèmes (téléphone Android, Mac ou iPad), consultez nos [conseils de connectivité](/fr/introduction/connectivity) : les modèles Huilian sont recommandés dès qu’un MacBook entre en jeu.
 
@@ -60,7 +60,7 @@ Guides connexes pour les utilisateurs d’Android :
 - Vous rencontrez des problèmes de jumelage ou des coupures de connexion ? Suivez le guide [Mes faux AirPods ne se connectent pas](/fr/articles/fake-airpods-wont-connect).
 - Vous souhaitez effacer les jumelages enregistrés ou redémarrer un écouteur récalcitrant ? Consultez [Comment réinitialiser de faux AirPods](/fr/articles/how-to-reset-fake-airpods).
 - Vous comparez des répliques à des écouteurs Android d’entrée de gamme vendus en magasin ? Lisez [Faux AirPods ou écouteurs économiques](/fr/articles/fake-airpods-vs-budget-earbuds).
-- Vous cherchez des modèles économiques vérifiés ? Consultez [Les meilleures répliques d’AirPods à moins de 50 $](/fr/articles/best-airpods-replicas-under-50).
+- Vous cherchez des modèles économiques vérifiés ? Consultez [Les meilleures répliques d’AirPods à moins de $50](/fr/articles/best-airpods-replicas-under-50).
 
 ## FAQ
 

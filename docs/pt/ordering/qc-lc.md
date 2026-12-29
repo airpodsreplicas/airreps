@@ -4,7 +4,7 @@ description: 'Domine o Controle de Qualidade e a Verificação de Autenticidade 
 ---
 # QC & LC
 
-Welcome! If you're here, you're likely looking to quality check your replica AirPods or considering purchasing authentic ones. This section will guide you on discerning between retail and replica AirPods, from simple to advanced methods. If a deal seems too good to be true, it probably is. For more on what to expect from replica build quality, see the [qualidade de construção](/pt/introduction/build-quality) guide.
+Boas-vindas! Se você está aqui, provavelmente quer fazer o controle de qualidade das suas réplicas de AirPods ou pensa em comprar AirPods autênticos. Esta seção mostra como diferenciar AirPods originais de réplicas, dos métodos simples aos avançados. Se uma oferta parece boa demais para ser verdade, provavelmente é. Para saber o que esperar da construção das réplicas, veja o [guia de qualidade de construção](/pt/introduction/build-quality).
 
 ::: tip A melhor garantia de autenticidade
 Esta seção já foi mais detalhada, mas à medida que as réplicas ficaram mais sofisticadas, tornou-se cada vez mais difícil distinguir entre AirPods genuínos e falsos. Nosso melhor conselho para garantir a autenticidade é comprar seus AirPods de um vendedor confiável.

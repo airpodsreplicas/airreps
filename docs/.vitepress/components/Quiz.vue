@@ -1141,7 +1141,7 @@ const sellers = {
             'Wise',
             'Cash App',
             'Bitcoin/Crypto',
-            'Bank Transfer (UK)',
+            'Bank Transfer',
             'Alibaba',
         ],
     },
@@ -1483,10 +1483,10 @@ const product = computed<ProductRec | null>(() => {
             priceKey: 'pro3-v7-tb',
             reasons: [
                 'Our #1 overall recommendation: strongest ANC on any replica with adaptive noise cancelling and newest Pro 3 form factor',
-                'Real Apple iCloud Connect (MagicPairing) & Live Translation via AirReps Studio ULTRA v1.5.0 — plus 3-device multipoint across mixed ecosystems',
+                'Real Apple iCloud Connect (MagicPairing) & Live Translation via AirReps Studio ULTRA — plus 3-device multipoint across mixed ecosystems',
                 'Heart rate sensor, head gestures, conversation awareness, 10-band EQ & 15% gentler padded 48 kHz AirPods Pro chimes in AirReps Studio / FlyCC',
                 ...v7UseCaseReasons,
-                `Saving money? Pro 2 V5.3 TB ($${prices['pro2-v5.3-tb']}, also with iCloud Connect via ULTRA v1.5.0) or Pro 3 SE ($${prices['pro3-se']}, Jenny-exclusive) win on budget — or pick V7 Huilian ($${prices['pro3-v7-huilian']}) only if you don’t want to flash for iCloud Connect`,
+                `Saving money? Pro 2 V5.3 TB ($${prices['pro2-v5.3-tb']}, also with iCloud Connect via ULTRA) or Pro 3 SE ($${prices['pro3-se']}, Jenny-exclusive) win on budget — or pick V7 Huilian ($${prices['pro3-v7-huilian']}) only if you don’t want to flash for iCloud Connect`,
             ],
             links: [
                 { text: 'AirPods Pro 3 Version Info', url: '/version-info/airpods-pro-3' },
@@ -1509,7 +1509,7 @@ const product = computed<ProductRec | null>(() => {
                     'Newest Pro form factor with Huilian chip for out-of-the-box Mac compatibility',
                     `iCloud Connect & Live Translation at just $${prices['pro3-v6-huilian']}`,
                     'Good ANC, spatial audio, iOS 27 support',
-                    `Step up to Pro 3 V7 TigerBuilder ($${prices['pro3-v7-tb']}) for our #1 pick overall (best ANC, heart rate, head gestures & iCloud Connect via AirReps Studio ULTRA v1.5.0)`,
+                    `Step up to Pro 3 V7 TigerBuilder ($${prices['pro3-v7-tb']}) for our #1 pick overall (best ANC, heart rate, head gestures & iCloud Connect via AirReps Studio ULTRA)`,
                     `Also consider: AirPods 2 V3E ($${prices['gen2-v3e']}) for ultra-budget`,
                 ],
                 links: [
@@ -1521,7 +1521,7 @@ const product = computed<ProductRec | null>(() => {
                 ],
             };
         }
-        // Mac stable -> Pro 2 V5.3 TB (mature Pro 2 flagship with iCloud Connect via ULTRA v1.5.0, ~$12 cheaper than V7 TB)
+        // Mac stable -> Pro 2 V5.3 TB (mature Pro 2 flagship with iCloud Connect via ULTRA, ~$12 cheaper than V7 TB)
         return {
             title: 'AirPods Pro 2 V5.3 TB',
             linksPageKey: 'airpods-pro-2',
@@ -1529,7 +1529,7 @@ const product = computed<ProductRec | null>(() => {
             priceKey: 'pro2-v5.3-tb',
             reasons: [
                 'Best ANC of the Pro 2 lineup: 34.5 dB average, 41 dB peak — proven multi-year stability',
-                'Real Apple iCloud Connect (via AirReps Studio V310.1.705.59.ULTRA.v1.5.0) plus 3-device multipoint',
+                'Real Apple iCloud Connect (via AirReps Studio V310.1.705.59.ULTRA) plus 3-device multipoint',
                 '8h battery without ANC, 6h with ANC, sweatproof white case & ST gyroscope spatial audio',
                 `Want the newest Pro 3 features (heart rate, head gestures, stronger ANC)? Step up to our #1 pick, Pro 3 V7 TB ($${prices['pro3-v7-tb']}) — or Pro 2 V5.4 Huilian ($${prices['pro2-v5.4-huilian']}) if you don’t want to flash for iCloud Connect`,
             ],
@@ -1553,7 +1553,7 @@ const product = computed<ProductRec | null>(() => {
             reasons: [
                 'Best ANC of the Pro 2 lineup: 34.5 dB average, 41 dB peak',
                 '8h battery without ANC, 6h with ANC — longest in the Pro 2 lineup',
-                'Sweatproof white case, excellent spatial audio with ST gyroscope, 3-device multipoint & real Apple iCloud Connect (via AirReps Studio V310.1.705.59.ULTRA.v1.5.0)',
+                'Sweatproof white case, excellent spatial audio with ST gyroscope, 3-device multipoint & real Apple iCloud Connect (via AirReps Studio V310.1.705.59.ULTRA)',
                 'The most tried-and-tested version — proven stability',
                 ...(useCase === 'gym'
                     ? ['Sweatproof design, durable build — great for workouts']

@@ -1,6 +1,6 @@
 ---
-title: AirPods 4- und AirPods 2-Nachbildungen kaufen
-description: 'Vertrauenswürdige Verkäuferlinks und aktuelle Preise für Nachbildungen der AirPods 4 (V3 TB, V2 Huilian, V2 TB) und AirPods 2 (V3E) auf Websites, Weidian und Alibaba.'
+title: 'AirPods 5, 4 und 2: Nachbildungen kaufen'
+description: 'Vertrauenswürdige Verkäuferlinks und aktuelle Preise für Nachbildungen der AirPods 5 (5.1 Huilian), AirPods 4 (V3 TB, V2 Huilian, V2 TB) und AirPods 2 (V3E) auf Websites, Weidian und Alibaba.'
 ---
 <!-- product-family -->
 

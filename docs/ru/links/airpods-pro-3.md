@@ -17,7 +17,7 @@ description: 'Найдите версии реплик AirPods Pro 3 (V7, SE, V6
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (TB)</span><br>Лучшее ANC / Новейшая TB</td>
+    <td><span class="version-badge">V7 (TB)</span><br>Лучший выбор в целом (№1)</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">
@@ -39,7 +39,7 @@ description: 'Найдите версии реплик AirPods Pro 3 (V7, SE, V6
     </td>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (Huilian)</span><br>Лучший выбор</td>
+    <td><span class="version-badge">V7 (Huilian)</span><br>Альтернатива iCloud без прошивки</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">

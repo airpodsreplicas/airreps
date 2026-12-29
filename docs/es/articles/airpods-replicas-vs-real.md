@@ -25,7 +25,7 @@ Los AirPods originales cuestan a partir de unos $150, y los modelos Pro bastante
 
 - **La red Buscar.** No hay ninguna réplica que incluya esta función, sin importar el precio. Si para ti es importante rastrear auriculares perdidos mediante la red de Apple, tendrás que comprar unos AirPods originales; consulta [¿Funcionan los AirPods falsos con Buscar?](/es/articles/do-fake-airpods-work-with-find-my).
 - **Audio espacial perfecto.** Al actual Pro 2 insignia le falta específicamente un audio espacial *perfecto*: funciona, pero no de forma idéntica a la versión comercial.
-- **Cambio entre dispositivos en todo el ecosistema.** Solo los modelos basados en Huilian permiten cambiar entre varios dispositivos mediante iCloud Connect, y únicamente entre dispositivos Apple. La réplica de AirPods Max también prescinde de la conexión multidispositivo y ofrece un acabado menos pulido en la cancelación activa de ruido y el modo de transparencia que la versión comercial.
+- **Cambio entre dispositivos en todo el ecosistema.** Cambiar entre dispositivos Apple mediante iCloud Connect funciona de fábrica solo en los modelos basados en Huilian; los Pro 3 V7 TB y Pro 2 V5.3 TB necesitan antes el firmware `ULTRA` de [AirReps Studio](https://studio.airpodsreplicas.com). Las réplicas de AirPods Max no lo tienen, se conectan a un dispositivo (V3P) o a dos (V3 TB) y ofrecen una cancelación de ruido y un modo de transparencia menos pulidos que la versión comercial.
 - **Garantía y firmware de Apple.** Las réplicas no reciben actualizaciones de firmware ni servicio de Apple. Las actualizaciones llegan mediante [aplicaciones](/es/useful-apps) de la comunidad; el vendedor y la comunidad ofrecen asistencia.
 
 ## El detalle que nadie menciona: la calidad de la versión

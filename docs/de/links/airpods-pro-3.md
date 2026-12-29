@@ -17,7 +17,7 @@ AirPods Pro 3-Nachbildungen sind das neueste In-Ear-Modell mit den aktuellsten F
     <th>Jenny</th>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (TB)</span><br>Bestes ANC / Neueste TB</td>
+    <td><span class="version-badge">V7 (TB)</span><br>Insgesamt am besten (#1-Empfehlung)</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">
@@ -39,7 +39,7 @@ AirPods Pro 3-Nachbildungen sind das neueste In-Ear-Modell mit den aktuellsten F
     </td>
   </tr>
   <tr>
-    <td><span class="version-badge">V7 (Huilian)</span><br>Top-Empfehlung</td>
+    <td><span class="version-badge">V7 (Huilian)</span><br>iCloud-Alternative ohne Flashen</td>
     <td style="white-space: nowrap;">$67–68</td>
     <td>
       <div class="link-column">

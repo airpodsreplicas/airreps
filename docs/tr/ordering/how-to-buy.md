@@ -5,7 +5,7 @@ faq:
   - q: Güvenilir satıcılar hangi ödeme yöntemlerini kabul ediyor?
     a: 'Güvenilir satıcılar kredi kartları, Alipay, Revolut, Wise ve Bitcoin''i kabul eder. Tüm satıcıların ZentBuy gibi aracılar aracılığıyla erişilebilen Weidian vitrinleri vardır. PayPal, Earhive ve HiCity''de bazen kullanılabilir ve ZentBuy acentesi de PayPal''ı kabul eder.'
   - q: Kredi kartı ile ödeme yaparken neden bir kripto web sitesine yönlendiriliyorum?
-    a: Güvenilir satıcılar kredi kartı ödemelerini işlemek için güvenli bir kripto ödeme geçidi kullanır. Kartınız kripto satın alır; bu da siparişi tamamlar. Normal bir ödeme mi tercih ediyorsunuz? ZentBuy üzerinden sipariş verin - PayPal ve uluslararası kredi/banka kartlarını kabul eden bir acente. HiCity ayrıca Visa ve Mastercard kartları, kripto adımı olmadan normal bir kart ödeme sayfasında doğrudan kabul ediyor.
+    a: Güvenilir satıcılar kredi kartı ödemelerini işlemek için güvenli bir kripto ödeme geçidi kullanır. Kartınız kripto satın alır; bu da siparişi tamamlar. Normal bir ödeme mi tercih ediyorsunuz? ZentBuy üzerinden sipariş verin - PayPal ve uluslararası kredi/banka kartlarını kabul eden bir acente. Jenny ayrıca Visa, Mastercard, Apple Pay ve Google Pay'i kripto adımı olmadan normal bir kart ödeme sayfasında doğrudan kabul ediyor.
   - q: Alibaba Linkleri ve Ambalaj Hakkında Not
     a: 'Apple, AliExpress ve Alibaba''daki replik bağlantılarına karşı sert önlemler alıyor. Alibaba üzerinden verilen siparişler her zaman nötr ambalajla gelir (Apple logolu kutu yok). Satıcıların doğrudan web siteleri ve Weidian mağazaları daha fazla ambalaj seçeneği sunar.'
 ---
@@ -26,6 +26,13 @@ Sipariş vermek basittir: istediğiniz ürünü seçin ve ödeme yapın. Hangi m
 ::: tip Wise inceleme süresi
 Wise ile ödemeler satıcı tarafından manuel inceleme gerektirir; bu, siparişinizin işlenmesinden önce 24 saate kadar sürebilir.
 :::
+
+## Ödemeden Önce: Kutu, KYC'siz Ödeme ve AB KDV'si
+
+- **Kutu seçimi ve gümrük riski:** Yalnızca Apple logolu kutu yerine **logosuz** veya **çift/kamuflaj kutu** seçin. "Apple kutulu" seçenek, paketin gümrükte el konulma riskini artırır ve bu durumda para iadesi alamayabilirsiniz. Güvenilir bir satıcının web sitesinde Apple kutusunu seçtiğinizde, kutu nötr bir dış kutunun içinde gönderilir; Alibaba üzerinden verilen siparişler her zaman logosuz, nötr bir kutuda gönderilir. Fotoğraflar için [ambalaj rehberine](/tr/introduction/packaging) bakın.
+- **KYC'siz ödeme:** Doğrudan kredi kartı geçitleri bazen kimlik doğrulaması (KYC) isteyebilir. KYC'den kaçınmak için [Alipay](#paying-with-alipay) ile ödeyin.
+- **Normal PayPal veya kart ödemesi:** Satıcıların kripto kart geçidini kullanmak istemiyorsanız PayPal ile uluslararası kredi/banka kartlarını kabul eden [ZentBuy](/tr/ordering/zentbuy) üzerinden sipariş verin. Jenny ayrıca Visa, Mastercard, Apple Pay ve Google Pay'i kripto adımı olmadan normal bir kart ödeme sayfasında doğrudan kabul ediyor.
+- **AB KDV'si ve gümrük beyanı:** Güvenilir satıcılarımız Avrupalı alıcılar için KDV ve vergileri önceden halleder; bu nedenle paket AB'ye ulaştığında KDV ödemeniz gerekmez. HiCity ve Jenny gibi satıcıların web sitelerinde gümrük beyanı ve kamuflaj ambalajı otomatik olarak halledilir. Tüm ayrıntılar için [AirPods Replikalarında Gümrük ve KDV](/tr/articles/airpods-replica-customs-and-vat) yazısını okuyun.
 
 <span id="paying-with-alipay"></span>
 
@@ -48,7 +55,7 @@ Güvenilir satıcılar Kredi kartları, Alipay, Revolut, Wise ve Bitcoin dahil o
 ::: details Kredi kartı ile ödeme yaparken neden beni kripto bir siteye yönlendiriyorlar?
 Güvenilir satıcılar, kredi kartı ödemelerini işlemek için güvenli bir kripto ödeme geçidi kullanır. Kartınız kripto satın almak için kullanılır ve bu kripto siparişinizi güvenli ve verimli bir şekilde tamamlamak için kullanılır.
 
-**HiCity** ayrıca **Visa ve Mastercard** kartları doğrudan kabul ediyor: ödeme sırasındaki **Visa / Mastercard** seçeneği, kripto adımı olmayan normal bir kart ödeme sayfasıdır.
+**Jenny** kartları doğrudan da kabul ediyor: ödeme sırasındaki **Card, Apple & Google Pay** seçeneği, kripto adımı olmayan normal bir kart ödeme sayfasıdır (Visa, Mastercard, Apple Pay veya Google Pay).
 
 **Not: Bazı ödeme işlemcileri yerel düzenlemelere uymak için zaman zaman kimlik kontrolü (KYC) isteyebilir, ancak bu her zaman gerekli değildir.**
 

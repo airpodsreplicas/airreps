@@ -64,7 +64,7 @@ Aviso importante: **clones de nível muito baixo usam chipset Jieli e não se co
 Alguns comportamentos são específicos de determinados chipsets e versões, e não falhas gerais:
 
 - **Falhas na verificação do iCloud.** Algumas réplicas não são totalmente compatíveis com o iCloud, o que pode impedir o emparelhamento com o macOS. A solução é esquecer os fones em todos os dispositivos com iCloud, esquecê-los no macOS, manter o botão traseiro pressionado por 15 segundos até a luz piscar em âmbar e depois em branco e emparelhar novamente. Esse erro não ocorre no chipset Huilian — consulte a [solução para compatibilidade com o iCloud](/pt/troubleshooting/AirReps-Incompatibility-with-iCloud).
-- **Alternância automática entre dispositivos.** A alternância via iCloud Connect da Apple funciona exclusivamente nos cinco modelos Huilian (Pro 3 V7 Huilian e V6 Huilian, Pro 2 V5.4 Huilian e V5.3 Huilian, e AirPods 4 V2 Huilian). Todos os outros se conectam por Bluetooth multiponto padrão, em que a troca é manual. Esperar que um aparelho sem Huilian alterne via iCloud não é um defeito — é um recurso que não está disponível.
+- **Alternância automática entre dispositivos.** A alternância da Apple via iCloud Connect funciona de fábrica nos cinco modelos Huilian (Pro 3 V7 Huilian e V6 Huilian, Pro 2 V5.4 Huilian e V5.3 Huilian, e AirPods 4 V2 Huilian), e no Pro 3 V7 TB e no Pro 2 V5.3 TB depois de instalar o firmware `ULTRA` no [AirReps Studio](https://studio.airpodsreplicas.com). Todos os outros se conectam por Bluetooth multiponto padrão, em que a troca é manual. Se a sua versão não é uma dessas, a falta de alternância via iCloud não é um defeito — é um recurso que não está disponível.
 
 ## 7. Problemas específicos do macOS
 

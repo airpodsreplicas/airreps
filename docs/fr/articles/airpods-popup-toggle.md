@@ -1,14 +1,14 @@
 ---
 title: "Activer ou désactiver la fenêtre pop-up iOS, ou changer le numéro de série"
 description: "La fenêtre pop-up de jumelage iOS est un indicateur du firmware sur le Pro 3 V7 TB. Restaurez le pop-up et le numéro de série en un clic avec AirReps Studio (ou flashez le firmware ULTRA), ou utilisez FlyCC / l’outil CLI."
-category: "Utiliser vos répliques"
+category: Utiliser vos répliques
 order: 18
 ---
 
 # Activer ou désactiver la fenêtre pop-up iOS (ou changer le numéro de série)
 
 ::: tip Option la plus simple : utilisez AirReps Studio dans Chrome ou Edge
-Pas besoin de téléphone Android ni de commandes terminal : **[AirReps Studio](https://studio.airpodsreplicas.com)** restaure à la fois la fenêtre pop-up iOS et le numéro de série en un clic directement dans Chrome ou Edge sur ordinateur — et inclut le firmware communautaire **`V310.1.865.10.ULTRA`** (traduction en direct, sons AirPods Pro 48 kHz et pop-up restauré) ainsi que la parité complète `v1.1.0` avec FlyCC, StarFun et BullSuper. **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
+Pas besoin de téléphone Android ni de commandes terminal : **[AirReps Studio](https://studio.airpodsreplicas.com)** restaure à la fois la fenêtre pop-up iOS et le numéro de série en un clic directement dans Chrome ou Edge sur ordinateur — et inclut le firmware communautaire **`V310.1.865.10.ULTRA`** (traduction en direct, sons AirPods Pro 48 kHz et pop-up restauré) ainsi que la parité complète avec FlyCC, StarFun et BullSuper. **[Ouvrir AirReps Studio →](https://studio.airpodsreplicas.com)**
 :::
 
 La fenêtre animée « AirPods connectés » sur iPhone fonctionne vraiment sur la plupart des répliques — mais elle ne plaît pas à tout le monde. Certains préfèrent la masquer (elle attire l’attention ou s’affiche sans cesse sur un appareil sur lequel ils ne la veulent pas). D’autres l’ont perdue après une mise à jour du firmware dans FlyCC, ont reçu une paire sans elle ou se retrouvent bloqués parce qu’un ancien propriétaire l’a désactivée. Bonne nouvelle : **ce n’est qu’un réglage du firmware que vous pouvez basculer**, et cela fonctionne dans les deux sens.

@@ -57,7 +57,7 @@ The honest caveat: if a friend genuinely inspects your earbuds, picks them up, a
 
 There is a real-world scenario where being noticed matters: reselling them as genuine. That's a different problem with different consequences, and it's exactly why our [spotting guide](/articles/how-to-spot-fake-airpods) exists — to protect second-hand buyers. Wearing replicas yourself isn't fraud. Selling clones as real is. Keep those separate.
 
-If you want the pair that holds up best under scrutiny, you want the higher versions. The current top pick is the **AirPods Pro 3 V7 Huilian** — the newest, with a heart rate sensor, head gestures, and AI Hybrid ANC — with the V6 as the lower-priced Pro 3, and the **AirPods Pro 2 V5.3 TB** is the best Pro 2, with the strongest noise cancelling in the Pro 2 line. These are the ones with the better hinges, the closer build details, and the most complete feature sets.
+If you want the pair that holds up best under scrutiny, you want the higher versions. The current top pick is the **AirPods Pro 3 V7 TB** — the newest, with a heart rate sensor, head gestures, and the best ANC on any replica — with the V6 as the lower-priced Pro 3, and the **AirPods Pro 2 V5.3 TB** is the best Pro 2, with the strongest noise cancelling in the Pro 2 line. These are the ones with the better hinges, the closer build details, and the most complete feature sets.
 
 Lower versions are cheaper for a reason: more visible detail gaps and rougher fit and finish. They're still not going to be noticed in daily life, but they're the ones that fold under inspection fastest.
 
@@ -81,9 +81,9 @@ Most higher-version replicas do, sometimes faster than genuine AirPods. The popu
 :::
 
 ::: details What's the most obvious giveaway of fake AirPods?
-The missing Find My network. Every replica is missing it, and it's the one feature the community hasn't cracked. It's definitive if someone pairs your AirPods to their phone and checks the Find My app — but that requires them to have your AirPods connected to their device, which is a scenario that almost never comes up.
+The missing Find My network. Every replica is missing it, and it's the one feature no clone maker has managed to copy. It's definitive if someone pairs your AirPods to their phone and checks the Find My app — but that requires them to have your AirPods connected to their device, which is a scenario that almost never comes up.
 :::
 
 ::: details Which replica version is hardest to tell apart from the real thing?
-The higher versions. The current top pick is the AirPods Pro 3 V7 Huilian, the AirPods Pro 2 V5.3 TB is the best Pro 2, and the current AirPods Pro 3 family (V6 and V7) has the newest features and closest build details. They won't survive a full close inspection by an expert, but they're the ones that hold up best to everyday use and casual glances. See the [version comparison](/version-info/general) for the full breakdown.
+The higher versions. The current top pick is the AirPods Pro 3 V7 TB, the AirPods Pro 2 V5.3 TB is the best Pro 2, and the current AirPods Pro 3 family (V6 and V7) has the newest features and closest build details. They won't survive a full close inspection by an expert, but they're the ones that hold up best to everyday use and casual glances. See the [version comparison](/version-info/general) for the full breakdown.
 :::

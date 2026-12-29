@@ -7,7 +7,7 @@ order: 19
 
 # Do Fake AirPods Work With Find My?
 
-Short answer: no. Apple's Find My network is the one feature no AirPods replica has. That goes for every model and version at every price, from the cheapest AirPods 2 replica to the metal AirPods Max V3. It's the only feature on the guide's "all lack" list, and it's the gap the community hasn't cracked.
+Short answer: no. Apple's Find My network is the one feature no AirPods replica has. That goes for every model and version at every price, from the cheapest AirPods 2 replica to the metal AirPods Max V3. It's the only feature on the guide's "all lack" list, and it's the gap nobody has managed to close.
 
 > **Quick Answer:** No. No AirPods replica works with Apple's Find My network, whatever the model, version or price, and a firmware update can't add it: Find My relies on proprietary Apple cryptographic certificates. If someone pairs a replica and opens the Find My app, precision finding isn't there, which makes Find My one of the most conclusive ways to spot a fake. If tracking lost earbuds through Apple's network matters to you, buy genuine AirPods.
 
@@ -67,7 +67,7 @@ Found a listing that promises Find My? Before you pay, post a screenshot of the 
 ## FAQ
 
 ::: details Do any AirPods replicas work with Find My?
-No. Every AirPods replica is missing Apple's Find My network, whatever the model, version or price. It's the one feature the community hasn't cracked.
+No. Every AirPods replica is missing Apple's Find My network, whatever the model, version or price. It's the one feature no clone maker has managed to copy.
 :::
 
 ::: details Can a firmware update add Find My to fake AirPods?
